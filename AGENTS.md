@@ -1,7 +1,7 @@
 # ci-radar — CI Reliability Radar (agent brief)
 
-> **How to use this file.** Put it in the root of a new, empty repository as `AGENTS.md` (or `AGENTS.md` for Claude Code) and tell the agent: *"Read AGENTS.md and start with Milestone 0."*
-> "ci-radar" is a working title; rename freely.
+> Design brief and working agreement for AI coding agents working on this repository.
+> Decisions made after this brief are recorded in [`docs/adr/`](docs/adr/README.md); where an ADR differs from this brief, the ADR wins.
 > Research behind this brief was done in December 2026. Re-check versions before pinning them.
 
 ---
@@ -43,9 +43,6 @@ Teams waste hours re-running jobs and reading logs to tell these apart. Dashboar
 2. **Detects flaky tests** from re-runs and from test-result history (JUnit XML).
 3. **Computes the five DORA software-delivery metrics** from deployments.
 4. **Exports everything** as Prometheus metrics, with names aligned to the OpenTelemetry CI/CD semantic conventions. It ships Grafana dashboards, alert rules and a daily digest.
-
-**CV bullet the finished project should justify.** Only claim it once it is true, with real numbers:
-> Built **ci-radar**, an open-source CI reliability service (Python, FastAPI, PostgreSQL, Prometheus, Grafana, Helm). It classifies GitHub Actions failures into infra/flaky/regression with a versioned rule engine (precision X% on a held-out set), detects flaky tests from JUnit history, and exports DORA metrics and OTel-aligned CI/CD metrics. It is shipped as a cosign-signed image with a Helm chart.
 
 ---
 
@@ -172,7 +169,7 @@ flowchart LR
 
 | Concern | Choice | Why |
 |---|---|---|
-| Language | Python 3.12+ | The owner already knows Python, so it is defensible in interviews. Go is the alternative; record it in the ADR. |
+| Language | Python 3.12+ | The owner already knows Python well. Go is the alternative; record it in the ADR. |
 | Packaging | `uv`, `pyproject.toml` | fast and reproducible |
 | Web | FastAPI + Uvicorn | typed, async, easy to test |
 | DB | PostgreSQL (SQLite allowed only for unit tests) + Alembic migrations | |
