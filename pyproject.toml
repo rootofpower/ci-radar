@@ -1,0 +1,123 @@
+[build-system]
+requires = ["hatchling>=1.33", "hatch-vcs>=0.5"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ci-radar"
+dynamic = ["version"]
+description = "CI reliability radar: classifies GitHub Actions failures, detects flaky tests, exports DORA and OpenTelemetry-aligned CI/CD metrics."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.13"
+authors = [{ name = "rootofpower" }]
+keywords = ["ci", "github-actions", "flaky-tests", "dora", "prometheus", "observability"]
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Environment :: Web Environment",
+    "Framework :: FastAPI",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: System :: Monitoring",
+    "Typing :: Typed",
+]
+dependencies = [
+    "fastapi>=0.168",
+    "typer>=0.29",
+    "uvicorn>=0.58",
+]
+
+[project.scripts]
+ci-radar = "ci_radar.cli:app"
+
+[project.urls]
+Repository = "https://github.com/rootofpower/ci-radar"
+Issues = "https://github.com/rootofpower/ci-radar/issues"
+
+[dependency-groups]
+dev = [
+    "httpx2>=2.18",      # required by fastapi/starlette TestClient
+    "mypy>=2.5",
+    "pytest>=9.2",
+    "pytest-cov>=7.1",
+    "ruff>=0.17",
+]
+
+# --- Versioning: the version comes from git tags (see ADR-0001) -------------
+
+[tool.hatch.version]
+source = "vcs"
+
+[tool.hatch.version.raw-options]
+# Used when there is no git metadata at all (e.g. a source tarball).
+# Docker builds pass SETUPTOOLS_SCM_PRETEND_VERSION_FOR_CI_RADAR instead.
+fallback_version = "0.0.0"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ci_radar"]
+
+[tool.uv]
+# Rebuild the editable install when a commit or tag changes, so that
+# `ci-radar --version` stays in sync with git without a manual reinstall.
+cache-keys = [{ file = "pyproject.toml" }, { git = { commit = true, tags = true } }]
+
+# --- Linting and formatting --------------------------------------------------
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = [
+    "E", "W",  # pycodestyle
+    "F",       # pyflakes
+    "I",       # isort
+    "N",       # pep8-naming
+    "B",       # flake8-bugbear: likely bugs
+    "UP",      # pyupgrade: modern syntax
+    "S",       # flake8-bandit: security
+    "SIM",     # simplifications
+    "C4",      # comprehensions
+    "PTH",     # prefer pathlib
+    "RET",     # return statements
+    "PT",      # pytest style
+    "RUF",     # ruff-specific
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101"]  # assert is how pytest works
+
+# --- Type checking -----------------------------------------------------------
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
+warn_unreachable = true
+files = ["src", "tests"]
+
+[[tool.mypy.overrides]]
+# Tests are type-checked, but test functions do not need full annotations.
+module = "tests.*"
+disallow_untyped_defs = false
+disallow_incomplete_defs = false
+
+# --- Tests and coverage ------------------------------------------------------
+
+[tool.pytest.ini_options]
+minversion = "9.0"
+testpaths = ["tests"]
+addopts = ["-ra", "--strict-markers", "--strict-config", "--import-mode=importlib"]
+xfail_strict = true
+filterwarnings = ["error"]
+
+[tool.coverage.run]
+source = ["ci_radar"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
+fail_under = 80
+exclude_also = ["if TYPE_CHECKING:", "raise NotImplementedError"]
