@@ -51,7 +51,7 @@ source = "vcs"
 
 [tool.hatch.version.raw-options]
 # Used when there is no git metadata at all (e.g. a source tarball).
-# Docker builds pass SETUPTOOLS_SCM_PRETEND_VERSION_FOR_CI_RADAR instead.
+# Docker builds pass SETUPTOOLS_SCM_PRETEND_VERSION instead (no .git in the context).
 fallback_version = "0.0.0"
 
 [tool.hatch.build.targets.wheel]
@@ -60,7 +60,11 @@ packages = ["src/ci_radar"]
 [tool.uv]
 # Rebuild the editable install when a commit or tag changes, so that
 # `ci-radar --version` stays in sync with git without a manual reinstall.
-cache-keys = [{ file = "pyproject.toml" }, { git = { commit = true, tags = true } }]
+cache-keys = [
+    { file = "pyproject.toml" },
+    { git = { commit = true, tags = true } },
+    { env = "SETUPTOOLS_SCM_PRETEND_VERSION" },  # Docker builds have no .git
+]
 
 # --- Linting and formatting --------------------------------------------------
 
