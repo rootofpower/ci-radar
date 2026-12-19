@@ -155,9 +155,11 @@ jobs:
           test "$(docker image inspect ci-radar:ci --format '{{.Config.User}}')" = "65532:65532"
           docker run --detach --name smoke --read-only --cap-drop ALL \
             --publish 127.0.0.1:8000:8000 ci-radar:ci
-          curl --fail --silent --show-error --retry 15 --retry-connrefused --retry-delay 1 \
+          trap 'docker logs smoke; docker rm --force smoke > /dev/null' EXIT
+          # --retry-all-errors, not --retry-connrefused: docker-proxy accepts the TCP
+          # connection before the app listens and then resets it (curl error 56).
+          curl --fail --silent --show-error --retry 15 --retry-all-errors --retry-delay 1 \
             http://127.0.0.1:8000/healthz
-          docker rm --force smoke
 
       - name: Log in to GHCR
         if: github.event_name == 'push'
