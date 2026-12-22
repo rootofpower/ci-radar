@@ -61,7 +61,7 @@ attempt 2 does not exist yet. A later attempt can change the right answer.
 - The database schema (Milestone 1) needs an attempts model and a classifications table
   with history.
 - **Open question for Milestone 1:** how to derive the class of a *run* when its jobs
-  failed for different reasons.
+  failed for different reasons. *Answered in [ADR-0005](0005-run-failure-class.md).*
 - **Open question for Milestone 4:** Prometheus counters cannot go down. If a run is
   counted as `regression` and later becomes `flaky`, a naive counter is wrong. Options
   include counting only settled classifications or exporting windowed gauges from the
