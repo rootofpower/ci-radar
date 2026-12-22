@@ -1,0 +1,403 @@
+0	Process completed with exit code 1.
+0	Process completed with exit code 2.
+0	assignment mismatch: 1 variable but newGroupByTraceProcessor returns 2 values
+46	  token: [REDACTED]
+47	  ssh-strict: true
+48	  ssh-user: git
+49	  clean: true
+50	  sparse-checkout-cone-mode: true
+51	  fetch-depth: 1
+52	  fetch-tags: false
+53	  show-progress: true
+54	  lfs: false
+55	  submodules: false
+56	  set-safe-directory: true
+57	  allow-unsafe-pr-checkout: false
+58	env:
+59	  TEST_RESULTS: testbed/tests/results/junit/results.xml
+60	  SEGMENT_DOWNLOAD_TIMEOUT_MINS: 2
+61	  MATRIX_GROUP: processor/groupbytraceprocessor
+62	##[endgroup]
+63	Syncing repository: open-telemetry/opentelemetry-collector-contrib
+64	##[group]Getting Git version info
+65	Working directory is '/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib'
+66	[command]/usr/bin/git version
+67	git version 2.56.1
+68	##[endgroup]
+69	Temporarily overriding HOME='/home/runner/work/_temp/f82b24a3-76c3-43b6-a088-fc5425ebcf9f' before making global git config changes
+70	Adding repository directory to the temporary git global config as a safe directory
+71	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib
+72	Deleting the contents of '/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib'
+73	##[group]Determining repository object format
+74	##[endgroup]
+75	##[group]Initializing the repository
+76	[command]/usr/bin/git init /home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib
+77	hint: Using 'master' as the name for the initial branch. This default branch name
+78	hint: will change to "main" in Git 3.0. To configure the initial branch name
+79	hint: to use in all of your new repositories, which will suppress this warning,
+80	hint: call:
+81	hint:
+82	hint: 	git config --global init.defaultBranch <name>
+83	hint:
+84	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+85	hint: 'development'. The just-created branch can be renamed via this command:
+86	hint:
+87	hint: 	git branch -m <name>
+88	hint:
+89	hint: Disable this message with "git config set advice.defaultBranchName false"
+90	Initialized empty Git repository in /home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib/.git/
+91	[command]/usr/bin/git remote add origin https://github.com/open-telemetry/opentelemetry-collector-contrib
+92	##[endgroup]
+93	##[group]Disabling automatic garbage collection
+94	[command]/usr/bin/git config --local gc.auto 0
+95	##[endgroup]
+96	##[group]Setting up auth
+97	Removing SSH command configuration
+98	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+99	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+100	Removing HTTP extra header
+101	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+102	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+103	Removing includeIf entries pointing to credentials config files
+104	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+105	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+106	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-7d2cd0c2-69fc-4429-9efd-499c2bac45d1.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+107	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib/.git.path /home/runner/work/_temp/git-credentials-7d2cd0c2-69fc-4429-9efd-499c2bac45d1.config
+108	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-7d2cd0c2-69fc-4429-9efd-499c2bac45d1.config
+109	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-7d2cd0c2-69fc-4429-9efd-499c2bac45d1.config
+110	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-7d2cd0c2-69fc-4429-9efd-499c2bac45d1.config
+111	##[endgroup]
+112	##[group]Fetching the repository
+113	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +23131205f42be189f529a5991106c7f9eff98ce5:refs/remotes/pull/54815/merge
+114	From https://github.com/open-telemetry/opentelemetry-collector-contrib
+115	 * [new ref]           23131205f42be189f529a5991106c7f9eff98ce5 -> pull/54815/merge
+116	##[endgroup]
+117	##[group]Determining the checkout info
+118	##[endgroup]
+119	[command]/usr/bin/git sparse-checkout disable
+120	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+121	##[group]Checking out the ref
+122	[command]/usr/bin/git checkout --progress --force refs/remotes/pull/54815/merge
+123	Note: switching to 'refs/remotes/pull/54815/merge'.
+124
+125	You are in 'detached HEAD' state. You can look around, make experimental
+126	changes and commit them, and you can discard any commits you make in this
+127	state without impacting any branches by switching back to a branch.
+128
+129	If you want to create a new branch to retain commits you create, you may
+130	do so (now or later) by using -c with the switch command. Example:
+131
+132	  git switch -c <new-branch-name>
+133
+134	Or undo this operation with:
+135
+136	  git switch -
+137
+138	Turn off this advice by setting config variable advice.detachedHead to false
+139
+140	HEAD is now at 23131205 Merge 34ccf21aa627aa5ba433398191f361b178589edb into 7095b5591e159c13cb4738e4e9ab142ffeef5946
+141	##[endgroup]
+142	[command]/usr/bin/git log -1 --format=%H
+143	23131205f42be189f529a5991106c7f9eff98ce5
+144	##[group]Removing auth
+145	Removing SSH command configuration
+146	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+147	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+148	Removing HTTP extra header
+149	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+150	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+151	Removing includeIf entries pointing to credentials config files
+152	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+153	includeif.gitdir:/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib/.git.path
+154	includeif.gitdir:/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib/.git/worktrees/*.path
+155	includeif.gitdir:/github/workspace/.git.path
+156	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+157	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib/.git.path
+158	/home/runner/work/_temp/git-credentials-7d2cd0c2-69fc-4429-9efd-499c2bac45d1.config
+159	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-7d2cd0c2\-69fc\-4429\-9efd\-499c2bac45d1\.config
+160	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib/.git/worktrees/*.path
+161	/home/runner/work/_temp/git-credentials-7d2cd0c2-69fc-4429-9efd-499c2bac45d1.config
+162	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-7d2cd0c2\-69fc\-4429\-9efd\-499c2bac45d1\.config
+163	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+164	/github/runner_temp/git-credentials-7d2cd0c2-69fc-4429-9efd-499c2bac45d1.config
+165	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-7d2cd0c2\-69fc\-4429\-9efd\-499c2bac45d1\.config
+166	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+167	/github/runner_temp/git-credentials-7d2cd0c2-69fc-4429-9efd-499c2bac45d1.config
+168	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-7d2cd0c2\-69fc\-4429\-9efd\-499c2bac45d1\.config
+169	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+170	Removing credentials config '/home/runner/work/_temp/git-credentials-7d2cd0c2-69fc-4429-9efd-499c2bac45d1.config'
+171	##[endgroup]
+172	##[group]Run open-telemetry/opentelemetry-collector-contrib/.github/actions/setup-go-tools@23131205f42be189f529a5991106c7f9eff98ce5
+173	with:
+174	  go-version: oldstable
+175	  gomoddownload: true
+176	  build-cache: true
+177	  module-cache: true
+178	env:
+179	  TEST_RESULTS: testbed/tests/results/junit/results.xml
+180	  SEGMENT_DOWNLOAD_TIMEOUT_MINS: 2
+181	  MATRIX_GROUP: processor/groupbytraceprocessor
+182	##[endgroup]
+183	##[start-action display=Free disk space;id=__self.__run]
+184	##[group]Run chmod +x ./.github/workflows/scripts/free-disk-space.sh
+185	chmod +x ./.github/workflows/scripts/free-disk-space.sh
+186	./.github/workflows/scripts/free-disk-space.sh
+187	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+188	env:
+189	  TEST_RESULTS: testbed/tests/results/junit/results.xml
+190	  SEGMENT_DOWNLOAD_TIMEOUT_MINS: 2
+191	  MATRIX_GROUP: processor/groupbytraceprocessor
+192	##[endgroup]
+193	Deleting unused Android SDK and tools...
+194	Freed 0 MiB of disk space.
+195	##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=115]
+196	##[start-action display=Setup Go;id=__self.__actions_setup-go]
+197	##[group]Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5
+198	with:
+199	  go-version: oldstable
+200	  cache: false
+201	  check-latest: false
+202	  token: [REDACTED]
+203	env:
+204	  TEST_RESULTS: testbed/tests/results/junit/results.xml
+205	  SEGMENT_DOWNLOAD_TIMEOUT_MINS: 2
+206	  MATRIX_GROUP: processor/groupbytraceprocessor
+207	  BASELINE_SPACE: 108000
+208	##[endgroup]
+209	##[group]Installed version
+210	Setup go version spec oldstable
+211	oldstable version resolved as 1.26.12
+212	Found in cache @ /opt/hostedtoolcache/go/1.26.12/arm64
+213	Added go to the path
+214	Successfully set up Go version oldstable
+215	##[endgroup]
+216	go version go1.26.12 linux/arm64
+217
+218	##[group]go env
+219	AR='ar'
+220	CC='gcc'
+221	CGO_CFLAGS='-O2 -g'
+222	CGO_CPPFLAGS=''
+223	CGO_CXXFLAGS='-O2 -g'
+224	CGO_ENABLED='1'
+225	CGO_FFLAGS='-O2 -g'
+226	CGO_LDFLAGS='-O2 -g'
+227	CXX='g++'
+228	GCCGO='gccgo'
+229	GO111MODULE=''
+230	GOARCH='arm64'
+231	GOARM64='v8.0'
+232	GOAUTH='netrc'
+233	GOBIN=''
+234	GOCACHE='/home/runner/.cache/go-build'
+235	GOCACHEPROG=''
+236	GODEBUG=''
+237	GOENV='/home/runner/.config/go/env'
+238	GOEXE=''
+239	GOEXPERIMENT=''
+240	GOFIPS140='off'
+241	GOFLAGS=''
+242	GOGCCFLAGS='-fPIC -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build2299622214=/tmp/go-build -gno-record-gcc-switches'
+243	GOHOSTARCH='arm64'
+244	GOHOSTOS='linux'
+245	GOINSECURE=''
+246	GOMOD='/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib/go.mod'
+247	GOMODCACHE='/home/runner/go/pkg/mod'
+248	GONOPROXY=''
+249	GONOSUMDB=''
+250	GOOS='linux'
+251	GOPATH='/home/runner/go'
+252	GOPRIVATE=''
+253	GOPROXY='https://proxy.golang.org,direct'
+254	GOROOT='/opt/hostedtoolcache/go/1.26.12/arm64'
+255	GOSUMDB='sum.golang.org'
+256	GOTELEMETRY='local'
+257	GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+258	GOTMPDIR=''
+259	GOTOOLCHAIN='local'
+260	GOTOOLDIR='/opt/hostedtoolcache/go/1.26.12/arm64/pkg/tool/linux_arm64'
+261	GOVCS=''
+262	GOVERSION='go1.26.12'
+263	GOWORK=''
+264	PKG_CONFIG='pkg-config'
+265
+266	##[endgroup]
+267	##[end-action id=__self.__actions_setup-go;outcome=success;conclusion=success;duration_ms=2624]
+268	##[start-action display=Retry transient Go proxy errors;id=__self.__run_2]
+269	##[group]Run echo "GOPROXY=https://proxy.golang.org|https://proxy.golang.org/|https://proxy.golang.org:443,direct" >> "$GITHUB_ENV"
+270	echo "GOPROXY=https://proxy.golang.org|https://proxy.golang.org/|https://proxy.golang.org:443,direct" >> "$GITHUB_ENV"
+271	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+272	env:
+273	  TEST_RESULTS: testbed/tests/results/junit/results.xml
+274	  SEGMENT_DOWNLOAD_TIMEOUT_MINS: 2
+275	  MATRIX_GROUP: processor/groupbytraceprocessor
+276	  BASELINE_SPACE: 108000
+277	  GOTOOLCHAIN: local
+278	##[endgroup]
+279	##[end-action id=__self.__run_2;outcome=success;conclusion=success;duration_ms=11]
+280	##[start-action display=Resolve Go cache directories;id=__self.go-cache-paths]
+281	##[group]Run echo "gomodcache=$(go env GOMODCACHE)" >> "$GITHUB_OUTPUT"
+282	echo "gomodcache=$(go env GOMODCACHE)" >> "$GITHUB_OUTPUT"
+283	echo "gocache=$(go env GOCACHE)" >> "$GITHUB_OUTPUT"
+284	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+285	env:
+286	  TEST_RESULTS: testbed/tests/results/junit/results.xml
+287	  SEGMENT_DOWNLOAD_TIMEOUT_MINS: 2
+288	  MATRIX_GROUP: processor/groupbytraceprocessor
+289	  BASELINE_SPACE: 108000
+290	  GOTOOLCHAIN: local
+291	  GOPROXY: https://proxy.golang.org|https://proxy.golang.org/|https://proxy.golang.org:443,direct
+292	##[endgroup]
+293	##[end-action id=__self.go-cache-paths;outcome=success;conclusion=success;duration_ms=18]
+294	##[start-action display=Restore Go module cache (shared across OS/arch);id=__self.gomodcache]
+295	##[group]Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
+296	with:
+297	  path: /home/runner/go/pkg/mod
+298	  key: gomodcache-389c8efa84d2a9064b504b7bfd228c2ef87dc533d33e0668f85666d2fdd585be
+299	  restore-keys: gomodcache-
+300
+301	  enableCrossOsArchive: false
+302	  fail-on-cache-miss: false
+303	  lookup-only: false
+304	  save-always: false
+305	env:
+306	  TEST_RESULTS: testbed/tests/results/junit/results.xml
+307	  SEGMENT_DOWNLOAD_TIMEOUT_MINS: 2
+308	  MATRIX_GROUP: processor/groupbytraceprocessor
+309	  BASELINE_SPACE: 108000
+310	  GOTOOLCHAIN: local
+311	  GOPROXY: https://proxy.golang.org|https://proxy.golang.org/|https://proxy.golang.org:443,direct
+312	##[endgroup]
+313	Cache hit for: gomodcache-389c8efa84d2a9064b504b7bfd228c2ef87dc533d33e0668f85666d2fdd585be
+314	Received 58720256 of 2950207636 (2.0%), 56.0 MBs/sec
+315	Received 234881024 of 2950207636 (8.0%), 112.0 MBs/sec
+316	Received 415236096 of 2950207636 (14.1%), 131.9 MBs/sec
+317	Received 608174080 of 2950207636 (20.6%), 144.9 MBs/sec
+318	Received 767557632 of 2950207636 (26.0%), 146.3 MBs/sec
+319	Received 935329792 of 2950207636 (31.7%), 148.6 MBs/sec
+320	Received 1073741824 of 2950207636 (36.4%), 146.2 MBs/sec
+321	Received 1237319680 of 2950207636 (41.9%), 147.4 MBs/sec
+322	Received 1392508928 of 2950207636 (47.2%), 147.4 MBs/sec
+323	Received 1535115264 of 2950207636 (52.0%), 146.3 MBs/sec
+324	Received 1681915904 of 2950207636 (57.0%), 145.7 MBs/sec
+325	Received 1824522240 of 2950207636 (61.8%), 144.9 MBs/sec
+326	Received 1992294400 of 2950207636 (67.5%), 146.1 MBs/sec
+327	Received 2143289344 of 2950207636 (72.6%), 145.9 MBs/sec
+328	Received 2281701376 of 2950207636 (77.3%), 145.0 MBs/sec
+329	Received 2415919104 of 2950207636 (81.9%), 143.9 MBs/sec
+330	Received 2550136832 of 2950207636 (86.4%), 143.0 MBs/sec
+331	Received 2684354560 of 2950207636 (91.0%), 142.1 MBs/sec
+332	Received 2805989376 of 2950207636 (95.1%), 140.8 MBs/sec
+333	Received 2937624724 of 2950207636 (99.6%), 140.0 MBs/sec
+334	Received 2950207636 of 2950207636 (100.0%), 139.7 MBs/sec
+335	Cache Size: ~2814 MB (2950207636 B)
+336	[command]/usr/bin/tar -xf /home/runner/work/_temp/04434c7c-9a6d-422e-bab9-a7a7abb06ac0/cache.tzst -P -C /home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib --use-compress-program unzstd
+337	Cache restored successfully
+338	Cache restored from key: gomodcache-389c8efa84d2a9064b504b7bfd228c2ef87dc533d33e0668f85666d2fdd585be
+339	##[end-action id=__self.gomodcache;outcome=success;conclusion=success;duration_ms=59423]
+340	##[start-action display=Restore Go build cache (per OS/arch);id=__self.gocache]
+341	##[group]Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
+342	with:
+343	  path: /home/runner/.cache/go-build
+344	  key: gocache-Linux-ARM64-389c8efa84d2a9064b504b7bfd228c2ef87dc533d33e0668f85666d2fdd585be
+345	  restore-keys: gocache-Linux-ARM64-
+346
+347	  enableCrossOsArchive: false
+348	  fail-on-cache-miss: false
+349	  lookup-only: false
+350	  save-always: false
+351	env:
+352	  TEST_RESULTS: testbed/tests/results/junit/results.xml
+353	  SEGMENT_DOWNLOAD_TIMEOUT_MINS: 2
+354	  MATRIX_GROUP: processor/groupbytraceprocessor
+355	  BASELINE_SPACE: 108000
+356	  GOTOOLCHAIN: local
+357	  GOPROXY: https://proxy.golang.org|https://proxy.golang.org/|https://proxy.golang.org:443,direct
+358	##[endgroup]
+359	Cache hit for: gocache-Linux-ARM64-389c8efa84d2a9064b504b7bfd228c2ef87dc533d33e0668f85666d2fdd585be
+360	Received 7547 of 7547 (100.0%), 0.0 MBs/sec
+361	Cache Size: ~0 MB (7547 B)
+362	[command]/usr/bin/tar -xf /home/runner/work/_temp/0f7cb41c-5796-47bb-ae32-f7052fc4fafb/cache.tzst -P -C /home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib --use-compress-program unzstd
+363	Cache restored successfully
+364	Cache restored from key: gocache-Linux-ARM64-389c8efa84d2a9064b504b7bfd228c2ef87dc533d33e0668f85666d2fdd585be
+365	##[end-action id=__self.gocache;outcome=success;conclusion=success;duration_ms=887]
+366	##[start-action display=Install dependencies (gomoddownload);id=__self.__run_3]
+367	##[end-action id=__self.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+368	##[group]Run make -j2 gotest GROUP="$MATRIX_GROUP"
+369	make -j2 gotest GROUP="$MATRIX_GROUP"
+370	shell: /usr/bin/bash -e {0}
+371	env:
+372	  TEST_RESULTS: testbed/tests/results/junit/results.xml
+373	  SEGMENT_DOWNLOAD_TIMEOUT_MINS: 2
+374	  MATRIX_GROUP: processor/groupbytraceprocessor
+375	  BASELINE_SPACE: 108000
+376	  GOTOOLCHAIN: local
+377	  GOPROXY: https://proxy.golang.org|https://proxy.golang.org/|https://proxy.golang.org:443,direct
+378	##[endgroup]
+379	make processor/groupbytraceprocessor TARGET="test" GOTESTSUM="/home/runner/.cache/go-build/52/520fdfe21ec7a58ad56720deea1ecb42c17c7504bb1daebf69185ec6b2bd8c74-d/gotestsum"
+380	make[1]: Entering directory '/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib'
+381	Running target 'test' in module 'processor/groupbytraceprocessor' as part of group 'processor/groupbytraceprocessor'
+382	make --no-print-directory -C processor/groupbytraceprocessor test
+383	/home/runner/.cache/go-build/52/520fdfe21ec7a58ad56720deea1ecb42c17c7504bb1daebf69185ec6b2bd8c74-d/gotestsum --rerun-fails=1 --packages="./..." -- -race -timeout 900s -parallel 4 --tags=""
+384	✖  .
+385	✓  internal/metadata (1.022s)
+386	✓  internal/metadatatest (1.016s)
+387	ERROR rerun aborted because previous run had errors
+388
+389	=== Failed
+390	=== FAIL: .  (0.00s)
+391	FAIL	github.com/open-telemetry/opentelemetry-collector-contrib/processor/groupbytraceprocessor [build failed]
+392
+393	=== Errors
+394	##[error]./processor_test.go:156:7: assignment mismatch: 1 variable but newGroupByTraceProcessor returns 2 values
+395
+396
+397	DONE 3 tests, 1 failure, 1 error in 1.316s
+398	make[2]: *** [../../Makefile.Common:143: test] Error 3
+399	make[1]: *** [Makefile:309: processor/groupbytraceprocessor] Error 2
+400	make: *** [Makefile:218: gotest] Error 2
+401	make[1]: Leaving directory '/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib'
+402	##[error]Process completed with exit code 2.
+403	##[group]Run if [[ "${TESTS_WITH_JUNIT_OUTCOME}" == "failure" || "${TESTS_OUTCOME}" == "failure" ]]; then
+404	if [[ "${TESTS_WITH_JUNIT_OUTCOME}" == "failure" || "${TESTS_OUTCOME}" == "failure" ]]; then
+405	  echo "Tests failed. Failing workflow."
+406	  exit 1
+407	else
+408	  echo "Tests passed or were skipped. Continuing."
+409	fi
+410	shell: /usr/bin/bash -e {0}
+411	env:
+412	  TEST_RESULTS: testbed/tests/results/junit/results.xml
+413	  SEGMENT_DOWNLOAD_TIMEOUT_MINS: 2
+414	  MATRIX_GROUP: processor/groupbytraceprocessor
+415	  BASELINE_SPACE: 108000
+416	  GOTOOLCHAIN: local
+417	  GOPROXY: https://proxy.golang.org|https://proxy.golang.org/|https://proxy.golang.org:443,direct
+418	  TESTS_OUTCOME: failure
+419	  TESTS_WITH_JUNIT_OUTCOME: skipped
+420	##[endgroup]
+421	Tests failed. Failing workflow.
+422	##[error]Process completed with exit code 1.
+423	Post job cleanup.
+424	##[start-action display=Restore Go build cache (per OS/arch);id=__acb3e27d-a189-48cf-bff4-e65ec53dcfb3.gocache]
+425	##[end-action id=__acb3e27d-a189-48cf-bff4-e65ec53dcfb3.gocache;outcome=skipped;conclusion=skipped;duration_ms=0]
+426	##[start-action display=Restore Go module cache (shared across OS/arch);id=__acb3e27d-a189-48cf-bff4-e65ec53dcfb3.gomodcache]
+427	##[end-action id=__acb3e27d-a189-48cf-bff4-e65ec53dcfb3.gomodcache;outcome=skipped;conclusion=skipped;duration_ms=0]
+428	##[start-action display=Setup Go;id=__acb3e27d-a189-48cf-bff4-e65ec53dcfb3.__actions_setup-go]
+429	##[end-action id=__acb3e27d-a189-48cf-bff4-e65ec53dcfb3.__actions_setup-go;outcome=skipped;conclusion=skipped;duration_ms=0]
+430	Post job cleanup.
+431	[command]/usr/bin/git version
+432	git version 2.56.1
+433	Temporarily overriding HOME='/home/runner/work/_temp/ffe3a619-f19f-4585-9bf8-27904b7d0d76' before making global git config changes
+434	Adding repository directory to the temporary git global config as a safe directory
+435	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib
+436	Removing SSH command configuration
+437	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+438	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+439	Removing HTTP extra header
+440	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+441	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+442	Removing includeIf entries pointing to credentials config files
+443	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+444	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+445	Cleaning up orphan processes

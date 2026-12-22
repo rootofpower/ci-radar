@@ -1,0 +1,409 @@
+0	EXPORT_DIR: gs://cilium-scale-results/logs/l7-perf-benchmark-1-main/1797901702
+0	BUILD_ID: 1797901702
+0	Process completed with exit code 1.
+3880	I1222 01:07:02.089803   12250 prometheus.go:330] Get snapshot from Prometheus
+3881	I1222 01:07:03.513192   12250 util.go:133] Snapshot made: {{20261222T010702Z-54e66b34cb611a37}}
+3882	tar: removing leading '/' from member names
+3883	F1222 01:07:05.167600   12250 clusterloader.go:420] 2 tests have failed!
+3884	exit status 1
+3885	##[error]Process completed with exit code 1.
+4692	  gcloud_version: 595.0.0
+4693	  test_name: l7-perf
+4694	  cluster_name: 50937368248-1
+4695	  nighthawk_docker_image: docker.io/envoyproxy/nighthawk-dev:ee3f687f3485cf72f0c4262def369dfd89ad7ed1@sha256:b13687c0ac49025777ae8ed669b28fbf03626830d959e7452ec408d54ad8ffd1
+4696	  REGISTRY: quay.io
+4697	  REGISTRY_DEV: quay.io
+4698	  BACKUP_REGISTRY: docker.io
+4699	  ORGANIZATION: cilium
+4700	  ORGANIZATION_DEV: cilium
+4701	  ORGANIZATION_STAGING: cilium
+4702	  CHARTS_ORGANIZATION_DEV: cilium-charts-dev
+4703	  EGRESS_GATEWAY_HELM_VALUES: --helm-set=egressGateway.enabled=true
+4704	  CONN_DISRUPT_EXTRA_ARG:
+4705	  CONN_DISRUPT_EXTRA_TEST:
+4706	  BGP_CONTROL_PLANE_HELM_VALUES: --helm-set=bgpControlPlane.enabled=true
+4707	  CILIUM_CLI_RELEASE_REPO: cilium/cilium-cli
+4708	  CILIUM_CLI_VERSION:
+4709	  CILIUM_CLI_IMAGE_REPO: quay.io/cilium/cilium-cli-ci
+4710	  CILIUM_CLI_SKIP_BUILD: true
+4711	  CILIUM_CLI_CODE_OWNERS_PATHS: CODEOWNERS
+4712	  CILIUM_CLI_EXCLUDE_OWNERS: @cilium/github-sec
+4713	  PUSH_TO_DOCKER_HUB: true
+4714	  GCP_PERF_RESULTS_BUCKET: gs://cilium-scale-results
+4715	  CILIUM_RUNTIME_IMAGE_PREFIX: quay.io/cilium/
+4716	  KIND_FAKE_EXTERNAL_TARGET_IMAGE: docker.io/library/nginx:1.31.11-alpine-slim@sha256:16e1ee2677b0d3bd86f318c5d92e53e77fd84ee60a51313f712b805367059865
+4717	  KIND_VERSION: v0.33.0
+4718	  KIND_K8S_IMAGE: docker.io/kindest/node:v1.37.0@sha256:a1ed56cfb0e7b93589bdf97c8cd566405a265939e3620fc4f5de89adff580ae5
+4719	  KIND_K8S_VERSION: v1.37.0
+4720	  GOPROXY: https://proxy.golang.org|https://proxy.golang.org/|direct
+4721	  GOTOOLCHAIN: local
+4722	  CLOUDSDK_AUTH_CREDENTIAL_FILE_OVERRIDE: /home/runner/work/cilium/cilium/gha-creds-a58772b85e818fa0.json
+4723	  GOOGLE_APPLICATION_CREDENTIALS: /home/runner/work/cilium/cilium/gha-creds-a58772b85e818fa0.json
+4724	  GOOGLE_GHA_CREDS_PATH: /home/runner/work/cilium/cilium/gha-creds-a58772b85e818fa0.json
+4725	  CLOUDSDK_CORE_PROJECT: ***
+4726	  CLOUDSDK_PROJECT: ***
+4727	  GCLOUD_PROJECT: ***
+4728	  GCP_PROJECT: ***
+4729	  GOOGLE_CLOUD_PROJECT: ***
+4730	  CLOUDSDK_METRICS_ENVIRONMENT: github-actions-setup-gcloud
+4731	  CLOUDSDK_METRICS_ENVIRONMENT_VERSION: 3.0.1
+4732	  AWS_DEFAULT_REGION: us-west-2
+4733	  AWS_REGION: us-west-2
+4734	  AWS_ACCESS_KEY_ID: ***
+4735	  AWS_SECRET_ACCESS_KEY: ***
+4736	  AWS_SESSION_TOKEN: [REDACTED]
+4737	  CILIUM_CLI_WORKDIR: /home/runner/work/_temp/cilium-cli
+4738	##[endgroup]
+4739	##[notice]BUILD_ID: 1797901702
+4740	##[notice]EXPORT_DIR: gs://cilium-scale-results/logs/l7-perf-benchmark-1-main/1797901702
+4741	Copying file://./perf-tests/clusterloader2/report//GenericPrometheusQuery Avg HTTP Perf Client Throughput per Server Instance_l7_2026-12-22T01:06:51Z.json [Content-Type=application/json]...
+4742	Copying file://./perf-tests/clusterloader2/report//GenericPrometheusQuery Cilium Agent Average CPU Usage_l7_2026-12-22T01:06:51Z.json [Content-Type=application/json]...
+4743	/ [0/47 files][    0.0 B/ 55.7 MiB]   0% Done
+4744	/ [0/47 files][    0.0 B/ 55.7 MiB]   0% Done
+4745	Copying file://./perf-tests/clusterloader2/report//GenericPrometheusQuery Cilium Agent Max Memory Usage_l7_2026-12-22T01:06:51Z.json [Content-Type=application/json]...
+4746	/ [0/47 files][    0.0 B/ 55.7 MiB]   0% Done
+4747	Copying file://./perf-tests/clusterloader2/report//GenericPrometheusQuery Cilium Envoy Proxy Max CPU Usage_l7_2026-12-22T01:06:51Z.json [Content-Type=application/json]...
+4748	/ [0/47 files][    0.0 B/ 55.7 MiB]   0% Done
+4749	Copying file://./perf-tests/clusterloader2/report//GenericPrometheusQuery Cilium Envoy Proxy Max Memory Usage_l7_2026-12-22T01:06:51Z.json [Content-Type=application/json]...
+4750	/ [0/47 files][    0.0 B/ 55.7 MiB]   0% Done
+4751	Copying file://./perf-tests/clusterloader2/report//GenericPrometheusQuery Cilium Envoy Proxy Request Processing Time_l7_2026-12-22T01:06:51Z.json [Content-Type=application/json]...
+4752	/ [0/47 files][    0.0 B/ 55.7 MiB]   0% Done
+4753	Copying file://./perf-tests/clusterloader2/report//GenericPrometheusQuery HTTP Perf Client Latency_l7_2026-12-22T01:06:51Z.json [Content-Type=application/json]...
+4754	/ [0/47 files][    0.0 B/ 55.7 MiB]   0% Done
+4755	Copying file://./perf-tests/clusterloader2/report//GenericPrometheusQuery Policy impact on HTTP Perf Client Latency_l7_2026-12-22T01:06:51Z.json [Content-Type=application/json]...
+4756	/ [0/47 files][    0.0 B/ 55.7 MiB]   0% Done
+4757	Copying file://./perf-tests/clusterloader2/report//GenericPrometheusQuery Policy impact on HTTP Perf Client Throughput_l7_2026-12-22T01:06:51Z.json [Content-Type=application/json]...
+4758	/ [0/47 files][    0.0 B/ 55.7 MiB]   0% Done
+4759	Copying file://./perf-tests/clusterloader2/report//GenericPrometheusQuery Policy Implementation Delay_l7_2026-12-22T01:06:51Z.json [Content-Type=application/json]...
+4760	/ [0/47 files][    0.0 B/ 55.7 MiB]   0% Done
+4761	Copying file://./perf-tests/clusterloader2/report//GenericPrometheusQuery Unsuccessful HTTP Requests_l7_2026-12-22T01:06:51Z.json [Content-Type=application/json]...
+4762	/ [0/47 files][    0.0 B/ 55.7 MiB]   0% Done
+4763	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:01:54Z-kube-system-cilium-dddj8-Profiles-stdout_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4764	/ [0/47 files][    0.0 B/ 55.7 MiB]   0% Done
+4765	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:01:54Z-kube-system-cilium-dddj8-Profiles-stderr_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4766	/ [0/47 files][    0.0 B/ 55.7 MiB]   0% Done
+4767	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:01:54Z-kube-system-cilium-xnsdv-Profiles-stderr_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4768	/ [0/47 files][    0.0 B/ 55.7 MiB]   0% Done
+4769	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:01:54Z-kube-system-cilium-zfqw4-Profiles-stderr_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4770	/ [0/47 files][    0.0 B/ 55.7 MiB]   0% Done
+4771	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:01:54Z-kube-system-cilium-xnsdv-Profiles-stdout_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4772	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:01:54Z-kube-system-cilium-zfqw4-Profiles-stdout_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4773	/ [0/47 files][    0.0 B/ 55.7 MiB]   0% Done
+4774	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:02:54Z-kube-system-cilium-dddj8-Profiles-stderr_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4775	/ [0/47 files][    0.0 B/ 55.7 MiB]   0% Done
+4776	/ [0/47 files][    0.0 B/ 55.7 MiB]   0% Done
+4777	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:02:54Z-kube-system-cilium-dddj8-Profiles-stdout_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4778	/ [0/47 files][    0.0 B/ 55.7 MiB]   0% Done
+4779	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:02:54Z-kube-system-cilium-xnsdv-Profiles-stderr_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4780	/ [0/47 files][    0.0 B/ 55.7 MiB]   0% Done
+4781	-
+4782	- [1/47 files][  2.8 MiB/ 55.7 MiB]   5% Done
+4783	- [2/47 files][  2.8 MiB/ 55.7 MiB]   5% Done
+4784	- [3/47 files][  2.8 MiB/ 55.7 MiB]   5% Done
+4785	- [4/47 files][  2.8 MiB/ 55.7 MiB]   5% Done
+4786	- [5/47 files][  2.8 MiB/ 55.7 MiB]   5% Done
+4787	- [6/47 files][  2.8 MiB/ 55.7 MiB]   5% Done
+4788	- [7/47 files][  2.8 MiB/ 55.7 MiB]   5% Done
+4789	- [8/47 files][  2.8 MiB/ 55.7 MiB]   5% Done
+4790	- [9/47 files][  2.8 MiB/ 55.7 MiB]   5% Done
+4791	- [10/47 files][  2.8 MiB/ 55.7 MiB]   5% Done
+4792	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:02:54Z-kube-system-cilium-xnsdv-Profiles-stdout_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4793	- [10/47 files][  2.8 MiB/ 55.7 MiB]   5% Done
+4794	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:02:54Z-kube-system-cilium-zfqw4-Profiles-stdout_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4795	- [10/47 files][  2.8 MiB/ 55.7 MiB]   5% Done
+4796	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:03:54Z-kube-system-cilium-dddj8-Profiles-stderr_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4797	- [10/47 files][  2.8 MiB/ 55.7 MiB]   5% Done
+4798	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:02:54Z-kube-system-cilium-zfqw4-Profiles-stderr_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4799	- [10/47 files][  2.8 MiB/ 55.7 MiB]   5% Done
+4800	- [11/47 files][  2.8 MiB/ 55.7 MiB]   5% Done
+4801	- [12/47 files][  3.1 MiB/ 55.7 MiB]   5% Done
+4802	- [13/47 files][  3.1 MiB/ 55.7 MiB]   5% Done
+4803	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:03:54Z-kube-system-cilium-xnsdv-Profiles-stderr_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4804	- [13/47 files][  5.1 MiB/ 55.7 MiB]   9% Done
+4805	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:03:54Z-kube-system-cilium-xnsdv-Profiles-stdout_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4806	- [13/47 files][  5.1 MiB/ 55.7 MiB]   9% Done
+4807	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:03:54Z-kube-system-cilium-zfqw4-Profiles-stderr_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4808	- [13/47 files][  5.6 MiB/ 55.7 MiB]  10% Done
+4809	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:03:54Z-kube-system-cilium-zfqw4-Profiles-stdout_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4810	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:04:54Z-kube-system-cilium-dddj8-Profiles-stderr_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4811	- [13/47 files][  5.8 MiB/ 55.7 MiB]  10% Done
+4812	- [13/47 files][  5.8 MiB/ 55.7 MiB]  10% Done
+4813	- [14/47 files][  6.0 MiB/ 55.7 MiB]  10% Done
+4814	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:04:54Z-kube-system-cilium-xnsdv-Profiles-stderr_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4815	- [14/47 files][  6.0 MiB/ 55.7 MiB]  10% Done
+4816	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:04:54Z-kube-system-cilium-dddj8-Profiles-stdout_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4817	- [14/47 files][  6.0 MiB/ 55.7 MiB]  10% Done
+4818	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:04:54Z-kube-system-cilium-xnsdv-Profiles-stdout_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4819	- [14/47 files][  6.0 MiB/ 55.7 MiB]  10% Done
+4820	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:03:54Z-kube-system-cilium-dddj8-Profiles-stdout_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4821	- [14/47 files][  6.0 MiB/ 55.7 MiB]  10% Done
+4822	- [15/47 files][  6.0 MiB/ 55.7 MiB]  10% Done
+4823	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:04:54Z-kube-system-cilium-zfqw4-Profiles-stderr_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4824	- [15/47 files][  6.0 MiB/ 55.7 MiB]  10% Done
+4825	- [16/47 files][  6.0 MiB/ 55.7 MiB]  10% Done
+4826	- [17/47 files][  6.0 MiB/ 55.7 MiB]  10% Done
+4827	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:04:54Z-kube-system-cilium-zfqw4-Profiles-stdout_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4828	- [17/47 files][  6.0 MiB/ 55.7 MiB]  10% Done
+4829	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:05:54Z-kube-system-cilium-dddj8-Profiles-stderr_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4830	- [17/47 files][  6.0 MiB/ 55.7 MiB]  10% Done
+4831	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:05:54Z-kube-system-cilium-dddj8-Profiles-stdout_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4832	- [17/47 files][  6.0 MiB/ 55.7 MiB]  10% Done
+4833	- [18/47 files][  6.2 MiB/ 55.7 MiB]  11% Done
+4834	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:05:54Z-kube-system-cilium-xnsdv-Profiles-stderr_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4835	- [18/47 files][  8.3 MiB/ 55.7 MiB]  14% Done
+4836	- [19/47 files][ 10.8 MiB/ 55.7 MiB]  19% Done
+4837	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:05:54Z-kube-system-cilium-xnsdv-Profiles-stdout_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4838	- [19/47 files][ 11.7 MiB/ 55.7 MiB]  20% Done
+4839	- [20/47 files][ 12.0 MiB/ 55.7 MiB]  21% Done
+4840	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:05:54Z-kube-system-cilium-zfqw4-Profiles-stderr_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4841	- [20/47 files][ 12.0 MiB/ 55.7 MiB]  21% Done
+4842	- [21/47 files][ 16.1 MiB/ 55.7 MiB]  28% Done
+4843	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-2026-12-22T01:05:54Z-kube-system-cilium-zfqw4-Profiles-stdout_l7_2026-12-22T01:06:50Z.txt [Content-Type=text/plain]...
+4844	- [21/47 files][ 16.1 MiB/ 55.7 MiB]  28% Done
+4845	- [22/47 files][ 16.1 MiB/ 55.7 MiB]  28% Done
+4846	- [23/47 files][ 16.9 MiB/ 55.7 MiB]  30% Done
+4847	- [24/47 files][ 16.9 MiB/ 55.7 MiB]  30% Done
+4848	- [25/47 files][ 16.9 MiB/ 55.7 MiB]  30% Done
+4849	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand_l7_2026-12-22T01:06:50Z.json [Content-Type=application/json]...
+4850	Copying file://./perf-tests/clusterloader2/report//PodPeriodicCommand-stats_l7_2026-12-22T01:06:50Z.json [Content-Type=application/json]...
+4851	- [25/47 files][ 17.2 MiB/ 55.7 MiB]  30% Done
+4852	- [25/47 files][ 17.2 MiB/ 55.7 MiB]  30% Done
+4853	Copying file://./perf-tests/clusterloader2/report//cl2-metadata.json [Content-Type=application/json]...
+4854	- [25/47 files][ 17.2 MiB/ 55.7 MiB]  30% Done
+4855	Copying file://./perf-tests/clusterloader2/report//generatedConfig_l7.yaml [Content-Type=application/yaml]...
+4856	- [25/47 files][ 17.7 MiB/ 55.7 MiB]  31% Done
+4857	- [26/47 files][ 19.5 MiB/ 55.7 MiB]  35% Done
+4858	Copying file://./perf-tests/clusterloader2/report//junit.xml [Content-Type=application/xml]...
+4859	- [26/47 files][ 20.3 MiB/ 55.7 MiB]  36% Done
+4860	- [27/47 files][ 21.3 MiB/ 55.7 MiB]  38% Done
+4861	- [28/47 files][ 22.3 MiB/ 55.7 MiB]  40% Done
+4862	Copying file://./perf-tests/clusterloader2/report//prometheus_snapshot.tar.gz [Content-Type=application/x-tar]...
+4863	- [28/47 files][ 22.9 MiB/ 55.7 MiB]  41% Done
+4864	- [29/47 files][ 23.1 MiB/ 55.7 MiB]  41% Done
+4865	- [30/47 files][ 24.4 MiB/ 55.7 MiB]  43% Done
+4866	- [31/47 files][ 24.4 MiB/ 55.7 MiB]  43% Done
+4867	- [32/47 files][ 24.4 MiB/ 55.7 MiB]  43% Done
+4868	- [33/47 files][ 34.0 MiB/ 55.7 MiB]  61% Done
+4869	- [34/47 files][ 45.0 MiB/ 55.7 MiB]  80% Done
+4870	- [35/47 files][ 46.0 MiB/ 55.7 MiB]  82% Done
+4871	- [36/47 files][ 46.7 MiB/ 55.7 MiB]  83% Done
+4872	- [37/47 files][ 51.5 MiB/ 55.7 MiB]  92% Done
+4873	- [38/47 files][ 51.8 MiB/ 55.7 MiB]  92% Done
+4874	- [39/47 files][ 52.3 MiB/ 55.7 MiB]  93% Done
+4875	- [40/47 files][ 52.3 MiB/ 55.7 MiB]  93% Done
+4876	- [41/47 files][ 52.3 MiB/ 55.7 MiB]  93% Done
+4877	- [42/47 files][ 52.3 MiB/ 55.7 MiB]  93% Done
+4878	- [43/47 files][ 55.7 MiB/ 55.7 MiB]  99% Done
+4879	\
+4880	\ [44/47 files][ 55.7 MiB/ 55.7 MiB]  99% Done
+4881	\ [45/47 files][ 55.7 MiB/ 55.7 MiB]  99% Done
+4882	\ [46/47 files][ 55.7 MiB/ 55.7 MiB]  99% Done
+4883	\ [47/47 files][ 55.7 MiB/ 55.7 MiB] 100% Done
+4884	Operation completed over 47 objects/55.7 MiB.
+4885	Copying file://run-url.txt [Content-Type=text/plain]...
+4886	/ [0/4 files][    0.0 B/  7.4 MiB]   0% Done
+4887	Copying file://tested_version.txt [Content-Type=text/plain]...
+4888	/ [0/4 files][    0.0 B/  7.4 MiB]   0% Done
+4889	Copying file://cilium-sysdump-final.zip [Content-Type=application/zip]...
+4890	/ [0/4 files][    0.0 B/  7.4 MiB]   0% Done
+4891	Copying file://./perf-tests/clusterloader2/cl2-output.txt [Content-Type=text/plain]...
+4892	/ [0/4 files][    0.0 B/  7.4 MiB]   0% Done
+4893	/ [1/4 files][  7.4 MiB/  7.4 MiB]  99% Done
+4894	/ [2/4 files][  7.4 MiB/  7.4 MiB]  99% Done
+4895	/ [3/4 files][  7.4 MiB/  7.4 MiB]  99% Done
+4896	/ [4/4 files][  7.4 MiB/  7.4 MiB] 100% Done
+4897	Operation completed over 4 objects/7.4 MiB.
+4898	##[end-action id=__cilium_scale-tests-action.__run_2;outcome=success;conclusion=success;duration_ms=3746]
+4899	##[group]Run aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e
+4900	with:
+4901	  role-to-assume: ***
+4902	  aws-region: us-west-2
+4903	  audience: sts.amazonaws.com
+4904	env:
+4905	  eksctl_version: v0.234.0
+4906	  kubectl_version: v1.37.4
+4907	  gcloud_version: 595.0.0
+4908	  test_name: l7-perf
+4909	  cluster_name: 50937368248-1
+4910	  nighthawk_docker_image: docker.io/envoyproxy/nighthawk-dev:ee3f687f3485cf72f0c4262def369dfd89ad7ed1@sha256:b13687c0ac49025777ae8ed669b28fbf03626830d959e7452ec408d54ad8ffd1
+4911	  REGISTRY: quay.io
+4912	  REGISTRY_DEV: quay.io
+4913	  BACKUP_REGISTRY: docker.io
+4914	  ORGANIZATION: cilium
+4915	  ORGANIZATION_DEV: cilium
+4916	  ORGANIZATION_STAGING: cilium
+4917	  CHARTS_ORGANIZATION_DEV: cilium-charts-dev
+4918	  EGRESS_GATEWAY_HELM_VALUES: --helm-set=egressGateway.enabled=true
+4919	  CONN_DISRUPT_EXTRA_ARG:
+4920	  CONN_DISRUPT_EXTRA_TEST:
+4921	  BGP_CONTROL_PLANE_HELM_VALUES: --helm-set=bgpControlPlane.enabled=true
+4922	  CILIUM_CLI_RELEASE_REPO: cilium/cilium-cli
+4923	  CILIUM_CLI_VERSION:
+4924	  CILIUM_CLI_IMAGE_REPO: quay.io/cilium/cilium-cli-ci
+4925	  CILIUM_CLI_SKIP_BUILD: true
+4926	  CILIUM_CLI_CODE_OWNERS_PATHS: CODEOWNERS
+4927	  CILIUM_CLI_EXCLUDE_OWNERS: @cilium/github-sec
+4928	  PUSH_TO_DOCKER_HUB: true
+4929	  GCP_PERF_RESULTS_BUCKET: gs://cilium-scale-results
+4930	  CILIUM_RUNTIME_IMAGE_PREFIX: quay.io/cilium/
+4931	  KIND_FAKE_EXTERNAL_TARGET_IMAGE: docker.io/library/nginx:1.31.11-alpine-slim@sha256:16e1ee2677b0d3bd86f318c5d92e53e77fd84ee60a51313f712b805367059865
+4932	  KIND_VERSION: v0.33.0
+4933	  KIND_K8S_IMAGE: docker.io/kindest/node:v1.37.0@sha256:a1ed56cfb0e7b93589bdf97c8cd566405a265939e3620fc4f5de89adff580ae5
+4934	  KIND_K8S_VERSION: v1.37.0
+4935	  GOPROXY: https://proxy.golang.org|https://proxy.golang.org/|direct
+4936	  GOTOOLCHAIN: local
+4937	  CLOUDSDK_AUTH_CREDENTIAL_FILE_OVERRIDE: /home/runner/work/cilium/cilium/gha-creds-a58772b85e818fa0.json
+4938	  GOOGLE_APPLICATION_CREDENTIALS: /home/runner/work/cilium/cilium/gha-creds-a58772b85e818fa0.json
+4939	  GOOGLE_GHA_CREDS_PATH: /home/runner/work/cilium/cilium/gha-creds-a58772b85e818fa0.json
+4940	  CLOUDSDK_CORE_PROJECT: ***
+4941	  CLOUDSDK_PROJECT: ***
+4942	  GCLOUD_PROJECT: ***
+4943	  GCP_PROJECT: ***
+4944	  GOOGLE_CLOUD_PROJECT: ***
+4945	  CLOUDSDK_METRICS_ENVIRONMENT: github-actions-setup-gcloud
+4946	  CLOUDSDK_METRICS_ENVIRONMENT_VERSION: 3.0.1
+4947	  AWS_DEFAULT_REGION: us-west-2
+4948	  AWS_REGION: us-west-2
+4949	  AWS_ACCESS_KEY_ID: ***
+4950	  AWS_SECRET_ACCESS_KEY: ***
+4951	  AWS_SESSION_TOKEN: [REDACTED]
+4952	  CILIUM_CLI_WORKDIR: /home/runner/work/_temp/cilium-cli
+4953	##[endgroup]
+4954	Assuming role with OIDC
+4955	Authenticated as assumedRoleId AROAW63GOUM2KU5WI2O32:GitHubActions
+4956	##[group]Run eksctl delete cluster --name l7-perf-benchmark-1-50937368248-1 --region us-west-2
+4957	eksctl delete cluster --name l7-perf-benchmark-1-50937368248-1 --region us-west-2
+4958	shell: /usr/bin/bash -e {0}
+4959	env:
+4960	  eksctl_version: v0.234.0
+4961	  kubectl_version: v1.37.4
+4962	  gcloud_version: 595.0.0
+4963	  test_name: l7-perf
+4964	  cluster_name: 50937368248-1
+4965	  nighthawk_docker_image: docker.io/envoyproxy/nighthawk-dev:ee3f687f3485cf72f0c4262def369dfd89ad7ed1@sha256:b13687c0ac49025777ae8ed669b28fbf03626830d959e7452ec408d54ad8ffd1
+4966	  REGISTRY: quay.io
+4967	  REGISTRY_DEV: quay.io
+4968	  BACKUP_REGISTRY: docker.io
+4969	  ORGANIZATION: cilium
+4970	  ORGANIZATION_DEV: cilium
+4971	  ORGANIZATION_STAGING: cilium
+4972	  CHARTS_ORGANIZATION_DEV: cilium-charts-dev
+4973	  EGRESS_GATEWAY_HELM_VALUES: --helm-set=egressGateway.enabled=true
+4974	  CONN_DISRUPT_EXTRA_ARG:
+4975	  CONN_DISRUPT_EXTRA_TEST:
+4976	  BGP_CONTROL_PLANE_HELM_VALUES: --helm-set=bgpControlPlane.enabled=true
+4977	  CILIUM_CLI_RELEASE_REPO: cilium/cilium-cli
+4978	  CILIUM_CLI_VERSION:
+4979	  CILIUM_CLI_IMAGE_REPO: quay.io/cilium/cilium-cli-ci
+4980	  CILIUM_CLI_SKIP_BUILD: true
+4981	  CILIUM_CLI_CODE_OWNERS_PATHS: CODEOWNERS
+4982	  CILIUM_CLI_EXCLUDE_OWNERS: @cilium/github-sec
+4983	  PUSH_TO_DOCKER_HUB: true
+4984	  GCP_PERF_RESULTS_BUCKET: gs://cilium-scale-results
+4985	  CILIUM_RUNTIME_IMAGE_PREFIX: quay.io/cilium/
+4986	  KIND_FAKE_EXTERNAL_TARGET_IMAGE: docker.io/library/nginx:1.31.11-alpine-slim@sha256:16e1ee2677b0d3bd86f318c5d92e53e77fd84ee60a51313f712b805367059865
+4987	  KIND_VERSION: v0.33.0
+4988	  KIND_K8S_IMAGE: docker.io/kindest/node:v1.37.0@sha256:a1ed56cfb0e7b93589bdf97c8cd566405a265939e3620fc4f5de89adff580ae5
+4989	  KIND_K8S_VERSION: v1.37.0
+4990	  GOPROXY: https://proxy.golang.org|https://proxy.golang.org/|direct
+4991	  GOTOOLCHAIN: local
+4992	  CLOUDSDK_AUTH_CREDENTIAL_FILE_OVERRIDE: /home/runner/work/cilium/cilium/gha-creds-a58772b85e818fa0.json
+4993	  GOOGLE_APPLICATION_CREDENTIALS: /home/runner/work/cilium/cilium/gha-creds-a58772b85e818fa0.json
+4994	  GOOGLE_GHA_CREDS_PATH: /home/runner/work/cilium/cilium/gha-creds-a58772b85e818fa0.json
+4995	  CLOUDSDK_CORE_PROJECT: ***
+4996	  CLOUDSDK_PROJECT: ***
+4997	  GCLOUD_PROJECT: ***
+4998	  GCP_PROJECT: ***
+4999	  GOOGLE_CLOUD_PROJECT: ***
+5000	  CLOUDSDK_METRICS_ENVIRONMENT: github-actions-setup-gcloud
+5001	  CLOUDSDK_METRICS_ENVIRONMENT_VERSION: 3.0.1
+5002	  AWS_DEFAULT_REGION: us-west-2
+5003	  AWS_REGION: us-west-2
+5004	  AWS_ACCESS_KEY_ID: ***
+5005	  AWS_SECRET_ACCESS_KEY: ***
+5006	  AWS_SESSION_TOKEN: [REDACTED]
+5007	  CILIUM_CLI_WORKDIR: /home/runner/work/_temp/cilium-cli
+5008	##[endgroup]
+5009	2026-12-22 01:08:27 [ℹ]  deleting EKS cluster "l7-perf-benchmark-1-50937368248-1"
+5010	2026-12-22 01:08:28 [ℹ]  will drain 0 unmanaged nodegroup(s) in cluster "l7-perf-benchmark-1-50937368248-1"
+5011	2026-12-22 01:08:29 [ℹ]  deleted 0 Fargate profile(s)
+5012	2026-12-22 01:08:30 [✔]  kubeconfig has been updated
+5013	2026-12-22 01:08:30 [ℹ]  cleaning up AWS load balancers created by Kubernetes objects of Kind Service, Ingress, or Gateway
+5014	2026-12-22 01:08:34 [ℹ]
+5015	2 sequential tasks: {
+5016	    3 parallel sub-tasks: {
+5017	        delete nodegroup "ng-amd64-monitoring",
+5018	        delete nodegroup "ng-amd64-server",
+5019	        delete nodegroup "ng-amd64-client",
+5020	    }, delete cluster control plane "l7-perf-benchmark-1-50937368248-1" [async]
+5021	}
+5022	2026-12-22 01:08:34 [ℹ]  will delete stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-monitoring"
+5023	2026-12-22 01:08:34 [ℹ]  waiting for stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-monitoring" to get deleted
+5024	2026-12-22 01:08:34 [ℹ]  will delete stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-client"
+5025	2026-12-22 01:08:34 [ℹ]  waiting for stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-client" to get deleted
+5026	2026-12-22 01:08:34 [ℹ]  will delete stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-server"
+5027	2026-12-22 01:08:34 [ℹ]  waiting for stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-server" to get deleted
+5028	2026-12-22 01:08:34 [ℹ]  waiting for CloudFormation stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-monitoring"
+5029	2026-12-22 01:08:34 [ℹ]  waiting for CloudFormation stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-client"
+5030	2026-12-22 01:08:34 [ℹ]  waiting for CloudFormation stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-server"
+5031	2026-12-22 01:09:04 [ℹ]  waiting for CloudFormation stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-monitoring"
+5032	2026-12-22 01:09:04 [ℹ]  waiting for CloudFormation stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-client"
+5033	2026-12-22 01:09:04 [ℹ]  waiting for CloudFormation stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-server"
+5034	2026-12-22 01:09:38 [ℹ]  waiting for CloudFormation stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-monitoring"
+5035	2026-12-22 01:09:48 [ℹ]  waiting for CloudFormation stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-server"
+5036	2026-12-22 01:09:56 [ℹ]  waiting for CloudFormation stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-client"
+5037	2026-12-22 01:10:19 [ℹ]  waiting for CloudFormation stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-monitoring"
+5038	2026-12-22 01:10:49 [ℹ]  waiting for CloudFormation stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-server"
+5039	2026-12-22 01:11:13 [ℹ]  waiting for CloudFormation stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-client"
+5040	2026-12-22 01:11:39 [ℹ]  waiting for CloudFormation stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-monitoring"
+5041	2026-12-22 01:12:06 [ℹ]  waiting for CloudFormation stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-client"
+5042	2026-12-22 01:12:14 [ℹ]  waiting for CloudFormation stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-server"
+5043	2026-12-22 01:12:20 [ℹ]  waiting for CloudFormation stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-monitoring"
+5044	2026-12-22 01:13:27 [ℹ]  waiting for CloudFormation stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-server"
+5045	2026-12-22 01:13:39 [ℹ]  waiting for CloudFormation stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-client"
+5046	2026-12-22 01:14:18 [ℹ]  waiting for CloudFormation stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-monitoring"
+5047	2026-12-22 01:14:54 [ℹ]  waiting for CloudFormation stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-client"
+5048	2026-12-22 01:16:15 [ℹ]  waiting for CloudFormation stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-client"
+5049	2026-12-22 01:17:50 [ℹ]  waiting for CloudFormation stack "eksctl-l7-perf-benchmark-1-50937368248-1-nodegroup-ng-amd64-client"
+5050	2026-12-22 01:17:50 [ℹ]  will delete stack "eksctl-l7-perf-benchmark-1-50937368248-1-cluster"
+5051	2026-12-22 01:17:51 [✔]  all cluster resources were deleted
+5052	Post job cleanup.
+5053	Post job cleanup.
+5054	Post job cleanup.
+5055	Post job cleanup.
+5056	Post job cleanup.
+5057	[command]/usr/bin/git version
+5058	git version 2.56.1
+5059	Temporarily overriding HOME='/home/runner/work/_temp/faa5e305-cdc8-4703-8252-12fdc60cc12d' before making global git config changes
+5060	Adding repository directory to the temporary git global config as a safe directory
+5061	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/cilium/cilium/perf-tests
+5062	Removing SSH command configuration
+5063	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+5064	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+5065	Removing HTTP extra header
+5066	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+5067	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+5068	Removing includeIf entries pointing to credentials config files
+5069	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+5070	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+5071	Post job cleanup.
+5072	Post job cleanup.
+5073	Removed exported credentials at "/home/runner/work/cilium/cilium/gha-creds-a58772b85e818fa0.json".
+5074	Post job cleanup.
+5075	Post job cleanup.
+5076	Post job cleanup.
+5077	[command]/usr/bin/git version
+5078	git version 2.56.1
+5079	Temporarily overriding HOME='/home/runner/work/_temp/c973c084-e21e-4927-a65f-4f92d7a61485' before making global git config changes
+5080	Adding repository directory to the temporary git global config as a safe directory
+5081	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/cilium/cilium
+5082	Removing SSH command configuration
+5083	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+5084	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+5085	Removing HTTP extra header
+5086	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+5087	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+5088	Removing includeIf entries pointing to credentials config files
+5089	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+5090	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+5091	Cleaning up orphan processes

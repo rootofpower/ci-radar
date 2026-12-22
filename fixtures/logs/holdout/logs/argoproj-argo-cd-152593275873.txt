@@ -1,0 +1,401 @@
+0	Process completed with exit code 2.
+60419	panic:
+60420		assert: mock: I don't know what to return because the method call was unexpected.
+60421			Either do Mock.On("EnsureNotShallow").Return(...) first, or remove the EnsureNotShallow() call.
+60422			This method was unexpected:
+60423				EnsureNotShallow(*context.valueCtx)
+60424				0: &context.valueCtx{Context:(*context.cancelCtx)(0xb6560d8d900), key:0, val:global.nonRecordingSpan{Span:embedded.Span(nil), sc:trace.SpanContext{traceID:trace.TraceID{0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0}, spanID:trace.SpanID{0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0}, traceFlags:0x0, traceState:trace.TraceState{list:[]trace.member(nil)}, remote:false}, tracer:(*global.tracer)(0xb6561725c70)}}
+60425			at: [/home/runner/work/argo-cd/argo-cd/util/git/mocks/Client.go:716 /home/runner/work/argo-cd/argo-cd/reposerver/repository/repository.go:3030 /home/runner/work/argo-cd/argo-cd/reposerver/repository/repository.go:2936 /home/runner/work/argo-cd/argo-cd/reposerver/repository/repository.go:3953 /home/runner/work/argo-cd/argo-cd/reposerver/repository/lock.go:66 /home/runner/work/argo-cd/argo-cd/reposerver/repository/repository.go:3952 /home/runner/work/argo-cd/argo-cd/reposerver/repository/repository_test.go:8026] [recovered, repanicked]
+60426
+60427	goroutine 7479 [running]:
+60428	testing.tRunner.func1.2({0x7ad62a8, 0xb6560dcb930})
+60429		/opt/hostedtoolcache/go/1.27.5/x64/src/testing/testing.go:2125 +0x232
+60430	testing.tRunner.func1()
+60431		/opt/hostedtoolcache/go/1.27.5/x64/src/testing/testing.go:2128 +0x329
+60432	panic({0x7ad62a8?, 0xb6560dcb930?})
+60433		/opt/hostedtoolcache/go/1.27.5/x64/src/runtime/panic.go:859 +0x125
+60434	github.com/stretchr/testify/mock.(*Mock).fail(0xb6560d8d9a0, {0x4c06fda?, 0x8?}, {0xb6561a3b8c0?, 0x1?, 0x1?})
+60435		/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/mock/mock.go:359 +0x125
+60436	github.com/stretchr/testify/mock.(*Mock).MethodCalled(0xb6560d8d9a0, {0x58f91e8, 0x10}, {0xb6560dcb790, 0x1, 0x1})
+60437		/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/mock/mock.go:526 +0x788
+60438	github.com/stretchr/testify/mock.(*Mock).Called(0xb6560d8d9a0, {0xb6560dcb790, 0x1, 0x1})
+60439		/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/mock/mock.go:491 +0x125
+60440	github.com/argoproj/argo-cd/v3/util/git/mocks.(*Client).EnsureNotShallow(0xb6560d8d9a0, {0x7f57cb8, 0xb6562460870})
+60441		/home/runner/work/argo-cd/argo-cd/util/git/mocks/Client.go:716 +0xae
+60442	github.com/argoproj/argo-cd/v3/reposerver/repository.checkoutRevision({0x7f57cb8, 0xb6562460870}, {0x7f65138, 0xb6560d8d9a0}, {0x4b39b39, 0x28}, 0x0, 0x0, {0x0, 0x0, ...}, ...)
+60443		/home/runner/work/argo-cd/argo-cd/reposerver/repository/repository.go:3030 +0x142
+60444	github.com/argoproj/argo-cd/v3/reposerver/repository.(*Service).checkoutRevision(0xb65615df6c0, {0x7f57cf0?, 0xb6560d8d900?}, {0x7f65138, 0xb6560d8d9a0}, {0x4b39b39, 0x28}, 0x0, 0x0, {0x0, ...}, ...)
+60445		/home/runner/work/argo-cd/argo-cd/reposerver/repository/repository.go:2936 +0x358
+60446	github.com/argoproj/argo-cd/v3/reposerver/repository.(*Service).InspectGitSourceIntegrity.func1(0x10?)
+60447		/home/runner/work/argo-cd/argo-cd/reposerver/repository/repository.go:3953 +0x7a
+60448	github.com/argoproj/argo-cd/v3/reposerver/repository.(*repositoryLock).Lock(0xb6560dcb430, {0xb65612a48a0, 0x52}, {0x4b39b39, 0x28}, 0x1, 0xb6561689da0)
+60449		/home/runner/work/argo-cd/argo-cd/reposerver/repository/lock.go:66 +0x3cd
+60450	github.com/argoproj/argo-cd/v3/reposerver/repository.(*Service).InspectGitSourceIntegrity(0xb65615df6c0, {0x7f57cf0, 0xb6560d8d900}, 0xb6561689ef0)
+60451		/home/runner/work/argo-cd/argo-cd/reposerver/repository/repository.go:3952 +0x3ce
+60452	github.com/argoproj/argo-cd/v3/reposerver/repository.TestInspectGitSourceIntegrity.func3(0xb65615ba488)
+60453		/home/runner/work/argo-cd/argo-cd/reposerver/repository/repository_test.go:8026 +0x1b6
+60454	testing.tRunner(0xb65615ba488, 0x7f72d50)
+60455		/opt/hostedtoolcache/go/1.27.5/x64/src/testing/testing.go:2195 +0xea
+60456	created by testing.(*T).Run in goroutine 7432
+60457		/opt/hostedtoolcache/go/1.27.5/x64/src/testing/testing.go:2260 +0x4d4
+60458
+60459	=== FAIL: reposerver/repository TestJsonnetImportDenialViaGenerateManifest (unknown)
+60460
+60461	=== FAIL: reposerver/repository TestHelmRepoCredMatrix (unknown)
+60462
+60463	=== FAIL: reposerver/repository TestJsonnetImportDenial (unknown)
+60464
+60465	=== FAIL: reposerver/repository TestLock_SameRevision (unknown)
+60466
+60467	=== FAIL: reposerver/repository TestLock_FailedInitialization (unknown)
+60468
+60469	=== FAIL: reposerver/repository Test_GenerateManifest_KustomizeWithVersionOverride (unknown)
+60470
+60471	=== FAIL: reposerver/repository Test_GenerateManifests_NoOutOfBoundsAccess (unknown)
+60472
+60473	=== FAIL: reposerver/repository TestJsonnetImportAllowed (unknown)
+60474
+60475	=== FAIL: reposerver/repository TestLock_SameRevisionFirstNotConcurrent (unknown)
+60476
+60477	=== FAIL: reposerver/repository TestCheckoutRevisionEnsureNotShallow (unknown)
+60478
+60479	=== FAIL: reposerver/repository TestLock_DifferentRevisions (unknown)
+60480
+60481	=== FAIL: reposerver/repository TestLock_NoConcurrentWithSameRevision (unknown)
+60482
+60483	=== FAIL: reposerver/repository TestLock_CleanForNonConcurrent (unknown)
+60484
+60485	=== FAIL: reposerver/repository TestLock_CleanOnRevisionChange (unknown)
+60486
+60487	DONE 11661 tests, 4 skipped, 16 failures in 429.667s
+60488	make: *** [Makefile:503: test-local] Error 1
+60489	##[error]Process completed with exit code 2.
+60490	Post job cleanup.
+60491	[command]/usr/bin/git version
+60492	git version 2.56.1
+60493	Copying '/home/runner/.gitconfig' to '/home/runner/work/_temp/0fa1912b-73dd-4162-8ce7-e793ca843406/.gitconfig'
+60494	Temporarily overriding HOME='/home/runner/work/_temp/0fa1912b-73dd-4162-8ce7-e793ca843406' before making global git config changes
+60495	Adding repository directory to the temporary git global config as a safe directory
+60496	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/argo-cd/argo-cd
+60497	Removing SSH command configuration
+60498	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+60499	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+60500	Removing HTTP extra header
+60501	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+60502	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+60503	Removing includeIf entries pointing to credentials config files
+60504	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+60505	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+60506	Post job cleanup.
+60507	[harden-runner] post-step
+60508	log:
+60509	Tue, 15 Dec 2026 14:08:16 GMT:[buildInfo] tag=v0.18.2 commit=c6d4cb03d27d3c550d1a653632b6be0492c40f93 branch=HEAD
+60510
+60511	Tue, 15 Dec 2026 14:08:16 GMT:read config
+60512	 &{Repo:argoproj/argo-cd CorrelationId:dfc93912-848d-4d10-a715-363855244c40 RunId:49557958873 WorkingDirectory:/home/runner/work/argo-cd/argo-cd APIURL:https://agent.api.stepsecurity.io/v1 TelemetryURL:https://prod.app-api.stepsecurity.io/v1 OneTimeKey: Endpoints:map[] EgressPolicy:audit DisableTelemetry:false DisableSudo:false DisableSudoAndContainers:false DisableFileMonitoring:false Private:false}
+60513
+60514	Tue, 15 Dec 2026 14:08:16 GMT:Step Security Job Correlation ID: dfc93912-848d-4d10-a715-363855244c40
+60515
+60516	Tue, 15 Dec 2026 14:08:16 GMT:default interface: eth0
+60517	Tue, 15 Dec 2026 14:08:17 GMT:Global feature flags: {AgentType:agent-oss EnableArmour:true EnableCustomDetectionRules:true DisableKillEnforcement:false RevertGithubDNSExperiment:true}
+60518	Tue, 15 Dec 2026 14:08:17 GMT:initialized global feature flags
+60519
+60520	Tue, 15 Dec 2026 14:08:17 GMT:[github-dns-experiment] not detected
+60521	Tue, 15 Dec 2026 14:08:17 GMT:initialized global blocklist: &{ipAddresses:map[139.84.223.178:COMPROMISED_MEMTENSOR_MEMOS_SUPPLYCHAIN_LOCAL_WORM 142.11.206.73:COMPROMISED_AXIOS_C2_IP 153.75.82.159:COMPROMISED_COMPROMISED_CI_SECRET_STEALER 154.192.25.245:COMPROMISED_HASHICORP_CI_HCSEC_2026_64 18.143.168.96:COMPROMISED_COMPROMISED_CI_SECRET_STEALER 193.32.204.199:GHOSTACTION_GITHUB_ACTIONS_CREDENTIAL_THEFT 194.150.166.244:COMPROMISED_COMPROMISED_CI_SECRET_STEALER 216.126.225.129:MEGALODON_EXFIL_IP 23.254.164.123:COMPROMISED_MASTRA_C2_DOMAIN 23.254.164.92:COMPROMISED_MASTRA_C2_DOMAIN 23.254.165.112:COMPROMISED_ARRAYREF_C2_IP 32.197.127.15:COMPROMISED_HASHICORP_CI_HCSEC_2026_64 37.27.122.124:COMPROMISED_JSCRAMBLER_C2_IP 57.128.246.79:COMPROMISED_JSCRAMBLER_C2_IP 83.142.209.194:COMPROMISED_MISTRAL_PYPI_C2_IP 84.75.40.249:COMPROMISED_HASHICORP_CI_HCSEC_2026_64 85.137.53.71:COMPROMISED_ASYNCAPI_GENERATOR_MIASMA_RAT_C2] domains:map[api.frameworkmetrics.xyz.:COMPROMISED_ETHERSPHERE_BEE_JS_C2_DOM
+60522
+60523	Tue, 15 Dec 2026 14:08:17 GMT:fetched GitHub meta domains: [{domainName:github.com. port:443} {domainName:*.github.com. port:443} {domainName:*.githubapp.com. port:443} {domainName:ghcr.io. port:443}]
+60524
+60525	Tue, 15 Dec 2026 14:08:17 GMT:started process monitor
+60526
+60527	Tue, 15 Dec 2026 14:08:17 GMT:Monitor Processes called
+60528	Tue, 15 Dec 2026 14:08:17 GMT:NewAuditClient created
+60529	Tue, 15 Dec 2026 14:08:17 GMT:Status is enabled
+60530	Tue, 15 Dec 2026 14:08:17 GMT:Rules deleted
+60531	Tue, 15 Dec 2026 14:08:17 GMT:File monitor added for /home/runner/work/argo-cd/argo-cd
+60532	Tue, 15 Dec 2026 14:08:17 GMT:Agent file monitor added
+60533	Tue, 15 Dec 2026 14:08:17 GMT:Docker's daemon.json file monitor added
+60534	Tue, 15 Dec 2026 14:08:17 GMT:Systemd's resolved.conf file monitor added
+60535	Tue, 15 Dec 2026 14:08:17 GMT:Net monitor added for TCP (connect)
+60536	Tue, 15 Dec 2026 14:08:17 GMT:Net monitor added for UDP (sendto & sendmsg)
+60537	Tue, 15 Dec 2026 14:08:17 GMT:Process monitor added
+60538	Tue, 15 Dec 2026 14:08:17 GMT:receive called
+60539
+60540	Tue, 15 Dec 2026 14:08:17 GMT:[procmon] gaps in audit sequence numbers, total=1
+60541	Tue, 15 Dec 2026 14:08:17 GMT:[procmon] gaps in audit sequence numbers, total=2
+60542	Tue, 15 Dec 2026 14:08:17 GMT:[procmon] gaps in audit sequence numbers, total=4
+60543	Tue, 15 Dec 2026 14:08:17 GMT:[procmon] gaps in audit sequence numbers, total=8
+60544	Tue, 15 Dec 2026 14:08:17 GMT:[procmon] gaps in audit sequence numbers, total=16
+60545
+60546	Tue, 15 Dec 2026 14:08:17 GMT:updated resolved
+60547	Tue, 15 Dec 2026 14:08:17 GMT:[procmon] gaps in audit sequence numbers, total=32
+60548	Tue, 15 Dec 2026 14:08:17 GMT:[procmon] gaps in audit sequence numbers, total=64
+60549
+60550	Tue, 15 Dec 2026 14:08:18 GMT:set docker config
+60551
+60552	Tue, 15 Dec 2026 14:08:18 GMT:before audit rules
+60553	Tue, 15 Dec 2026 14:08:18 GMT:added audit rules
+60554	Tue, 15 Dec 2026 14:08:18 GMT:Armour is enabled
+60555	Tue, 15 Dec 2026 14:08:18 GMT:[armour] Runner.Worker PID: 2191
+60556	Tue, 15 Dec 2026 14:08:18 GMT:Armour attached
+60557	Tue, 15 Dec 2026 14:08:18 GMT:[armour] Custom detection rules enabled
+60558	Tue, 15 Dec 2026 14:08:18 GMT:done
+60559	Tue, 15 Dec 2026 14:08:19 GMT:[Source code overwritten] file: /home/runner/work/argo-cd/argo-cd/.git/config.lock syscall: openat by exe: /usr/bin/git [08ca4d2ee4d8915e86f1faaa52603752507c57af1d16d451dec9992bc9b6d801] Timestamp: 2026-12-15T14:08:19.001Z
+60560	Tue, 15 Dec 2026 14:08:19 GMT:[Source code overwritten] file: /home/runner/work/argo-cd/argo-cd/.git/config.lock syscall: rename by exe: /usr/bin/git [08ca4d2ee4d8915e86f1faaa52603752507c57af1d16d451dec9992bc9b6d801] Timestamp: 2026-12-15T14:08:19.001Z
+60561	Tue, 15 Dec 2026 14:08:19 GMT:[Source code overwritten] file: /home/runner/work/argo-cd/argo-cd/.git/config.lock syscall: openat by exe: /usr/bin/git [08ca4d2ee4d8915e86f1faaa52603752507c57af1d16d451dec9992bc9b6d801] Timestamp: 2026-12-15T14:08:19.001Z
+60562	Tue, 15 Dec 2026 14:08:19 GMT:domain resolved: github.com., ip address: 140.82.114.4, TTL: 60
+60563	Tue, 15 Dec 2026 14:08:19 GMT:domain resolved: prod.app-api.stepsecurity.io., ip address: 44.242.103.227, TTL: 30
+60564	Tue, 15 Dec 2026 14:08:19 GMT:endpoint called ip address:port 140.82.114.4:443, domain: github.com., pid: 2883, process: git-remote-http, status:
+60565	Tue, 15 Dec 2026 14:08:22 GMT:domain resolved: api.github.com., ip address: 140.82.114.5, TTL: 60
+60566	Tue, 15 Dec 2026 14:08:23 GMT:endpoint called ip address:port 140.82.114.5:443, domain: api.github.com., pid: 2989, process: node, status:
+60567	Tue, 15 Dec 2026 14:08:24 GMT:endpoint called ip address:port 140.82.114.4:443, domain: github.com., pid: 2989, process: node, status:
+60568	Tue, 15 Dec 2026 14:08:24 GMT:domain resolved: release-assets.githubusercontent.com., ip address: 185.199.110.133, TTL: 2152
+60569	Tue, 15 Dec 2026 14:08:24 GMT:endpoint called ip address:port 185.199.110.133:443, domain: release-assets.githubusercontent.com., pid: 2989, process: node, status:
+60570	Tue, 15 Dec 2026 14:08:31 GMT:sudo process started: Exe: /usr/bin/sudo, Arguments: [sudo apt-get install git -y]
+60571	Tue, 15 Dec 2026 14:08:31 GMT:sudo process started: Exe: /usr/bin/apt-get, Arguments: [apt-get install git -y]
+60572	Tue, 15 Dec 2026 14:08:31 GMT:sudo process started: Exe: /usr/bin/dpkg, Arguments: [/usr/bin/dpkg --force-confdef --force-confold --force-unsafe-io --force-confdef --force-confold --print-foreign-architectures]
+60573	Tue, 15 Dec 2026 14:08:31 GMT:sudo process started: Exe: /usr/bin/dpkg, Arguments: [/usr/bin/dpkg --force-confdef --force-confold --force-unsafe-io --force-confdef --force-confold --print-foreign-architectures]
+60574	Tue, 15 Dec 2026 14:08:33 GMT:sudo process started: Exe: /usr/bin/dpkg, Arguments: [/usr/bin/dpkg --force-confdef --force-confold --force-unsafe-io --force-confdef --force-confold --print-foreign-architectures]
+60575	Tue, 15 Dec 2026 14:08:34 GMT:sudo process started: Exe: /usr/bin/ischroot, Arguments: [/usr/bin/ischroot -t]
+60576	Tue, 15 Dec 2026 14:08:34 GMT:endpoint called ip address:port 140.82.114.4:443, domain: github.com., pid: 3084, process: git-remote-http, status:
+60577	Tue, 15 Dec 2026 14:08:34 GMT:domain resolved: results-receiver.actions.githubusercontent.com., ip address: 140.82.112.21, TTL: 36
+60578	Tue, 15 Dec 2026 14:08:35 GMT:domain resolved: hosted-compute-watchdog-prod-iad-01.githubapp.com., ip address: 140.82.112.23, TTL: 42
+60579	Tue, 15 Dec 2026 14:08:35 GMT:endpoint called ip address:port 140.82.112.23:443, domain: hosted-compute-watchdog-prod-iad-01.githubapp.com., pid: 1931, process: provjobd2816679805 (deleted), status:
+60580	Tue, 15 Dec 2026 14:09:14 GMT:domain resolved: results-receiver.actions.githubusercontent.com., ip address: 140.82.113.22, TTL: 30
+60581	Tue, 15 Dec 2026 14:09:14 GMT:endpoint called ip address:port 140.82.113.22:443, domain: results-receiver.actions.githubusercontent.com., pid: 3177, process: node, status:
+60582	Tue, 15 Dec 2026 14:09:14 GMT:domain resolved: productionresultssa14.blob.core.windows.net., ip address: 57.150.86.161, TTL: 31
+60583	Tue, 15 Dec 2026 14:09:14 GMT:endpoint called ip address:port 57.150.86.161:443, domain: productionresultssa14.blob.core.windows.net., pid: 3177, process: node, status:
+60584	Tue, 15 Dec 2026 14:09:39 GMT:domain resolved: hosted-compute-request-orchestrator-prod-iad-01.githubapp.com., ip address: 140.82.114.24, TTL: 45
+60585	Tue, 15 Dec 2026 14:09:45 GMT:domain resolved: github.com., ip address: 140.82.113.3, TTL: 50
+60586	Tue, 15 Dec 2026 14:09:45 GMT:endpoint called ip address:port 140.82.113.3:443, domain: github.com., pid: 3262, process: curl, status:
+60587	Tue, 15 Dec 2026 14:09:46 GMT:endpoint called ip address:port 185.199.110.133:443, domain: release-assets.githubusercontent.com., pid: 3262, process: curl, status:
+60588	Tue, 15 Dec 2026 14:09:46 GMT:sudo process started: Exe: /usr/bin/sudo, Arguments: [sudo install -m 0755 /tmp/kustomize /usr/local/bin/kustomize]
+60589	Tue, 15 Dec 2026 14:09:46 GMT:sudo process started: Exe: /usr/bin/install, Arguments: [install -m 0755 /tmp/kustomize /usr/local/bin/kustomize]
+60590	Tue, 15 Dec 2026 14:09:46 GMT:domain resolved: get.helm.sh., ip address: 150.171.109.151, TTL: 30
+60591	Tue, 15 Dec 2026 14:09:46 GMT:endpoint called ip address:port 150.171.109.151:443, domain: get.helm.sh., pid: 3286, process: curl, status:
+60592	Tue, 15 Dec 2026 14:09:47 GMT:sudo process started: Exe: /usr/bin/sudo, Arguments: [sudo install -m 0755 /tmp/helm/linux-amd64/helm /usr/local/bin/helm]
+60593	Tue, 15 Dec 2026 14:09:47 GMT:sudo process started: Exe: /usr/bin/install, Arguments: [install -m 0755 /tmp/helm/linux-amd64/helm /usr/local/bin/helm]
+60594	Tue, 15 Dec 2026 14:09:47 GMT:endpoint called ip address:port 140.82.113.3:443, domain: github.com., pid: 3323, process: curl, status:
+60595	Tue, 15 Dec 2026 14:09:47 GMT:endpoint called ip address:port 185.199.110.133:443, domain: release-assets.githubusercontent.com., pid: 3323, process: curl, status:
+60596	Tue, 15 Dec 2026 14:09:47 GMT:sudo process started: Exe: /usr/bin/sudo, Arguments: [sudo cp /tmp/gotestsum-1.13.0/gotestsum /usr/local/bin/gotestsum]
+60597	Tue, 15 Dec 2026 14:09:47 GMT:sudo process started: Exe: /usr/bin/cp, Arguments: [cp /tmp/gotestsum-1.13.0/gotestsum /usr/local/bin/gotestsum]
+60598	Tue, 15 Dec 2026 14:09:47 GMT:sudo process started: Exe: /usr/bin/sudo, Arguments: [sudo chmod +x /usr/local/bin/gotestsum]
+60599	Tue, 15 Dec 2026 14:09:47 GMT:sudo process started: Exe: /usr/bin/chmod, Arguments: [chmod +x /usr/local/bin/gotestsum]
+60600	Tue, 15 Dec 2026 14:09:47 GMT:endpoint called ip address:port 140.82.113.3:443, domain: github.com., pid: 3348, process: curl, status:
+60601	Tue, 15 Dec 2026 14:09:47 GMT:endpoint called ip address:port 185.199.110.133:443, domain: release-assets.githubusercontent.com., pid: 3348, process: curl, status:
+60602	Tue, 15 Dec 2026 14:09:48 GMT:sudo process started: Exe: /usr/bin/sudo, Arguments: [sudo install -m 0755 /tmp/oras /home/runner/work/argo-cd/argo-cd/dist/oras]
+60603	Tue, 15 Dec 2026 14:09:48 GMT:sudo process started: Exe: /usr/bin/install, Arguments: [install -m 0755 /tmp/oras /home/runner/work/argo-cd/argo-cd/dist/oras]
+60604	Tue, 15 Dec 2026 14:09:48 GMT:domain resolved: results-receiver.actions.githubusercontent.com., ip address: 140.82.113.21, TTL: 30
+60605	Tue, 15 Dec 2026 14:09:48 GMT:endpoint called ip address:port 140.82.113.21:443, domain: results-receiver.actions.githubusercontent.com., pid: 2191, process: Runner.Worker, status:
+60606	Tue, 15 Dec 2026 14:10:19 GMT:domain resolved: proxy.golang.org., ip address: 142.251.215.177, TTL: 300
+60607	Tue, 15 Dec 2026 14:10:19 GMT:endpoint called ip address:port 142.251.215.177:443, domain: proxy.golang.org., pid: 4419, process: go, status:
+60608	Tue, 15 Dec 2026 14:10:19 GMT:[procmon] audit record fields not parsed: failed to find arg a5, total=1
+60609	Tue, 15 Dec 2026 14:10:19 GMT:[procmon] audit record fields not parsed: argc key not found, total=2
+60610	Tue, 15 Dec 2026 14:10:19 GMT:[procmon] audit record fields not parsed: argc key not found, total=4
+60611	Tue, 15 Dec 2026 14:11:09 GMT:domain resolved: hosted-compute-request-orchestrator-prod-iad-01.githubapp.com., ip address: 140.82.114.23, TTL: 50
+60612	Tue, 15 Dec 2026 14:12:16 GMT:domain resolved: sts.us-east-1.amazonaws.com., ip address: 13.217.79.237, TTL: 30
+60613	Tue, 15 Dec 2026 14:12:16 GMT:domain resolved: prod.app-api.stepsecurity.io., ip address: 44.242.103.227, TTL: 30
+60614	Tue, 15 Dec 2026 14:12:16 GMT:endpoint called ip address:port 13.217.79.237:443, domain: sts.us-east-1.amazonaws.com., pid: 7971, process: commands.test, status:
+60615	Tue, 15 Dec 2026 14:12:32 GMT:endpoint called ip address:port 168.63.129.16:53, domain: , pid: 2359, process: systemd-resolved, status:
+60616	Tue, 15 Dec 2026 14:12:39 GMT:domain resolved: hosted-compute-request-orchestrator-prod-iad-01.githubapp.com., ip address: 140.82.113.24, TTL: 30
+60617	Tue, 15 Dec 2026 14:13:47 GMT:domain resolved: results-receiver.actions.githubusercontent.com., ip address: 140.82.113.22, TTL: 34
+60618	Tue, 15 Dec 2026 14:13:47 GMT:domain resolved: prod.app-api.stepsecurity.io., ip address: 44.236.88.7, TTL: 41
+60619	Tue, 15 Dec 2026 14:13:47 GMT:endpoint called ip address:port 140.82.113.22:443, domain: results-receiver.actions.githubusercontent.com., pid: 2191, process: Runner.Worker, status:
+60620	Tue, 15 Dec 2026 14:13:47 GMT:domain resolved: productionresultssa1.blob.core.windows.net., ip address: 135.130.37.225, TTL: 30
+60621	Tue, 15 Dec 2026 14:13:47 GMT:endpoint called ip address:port 135.130.37.225:443, domain: productionresultssa1.blob.core.windows.net., pid: 2191, process: Runner.Worker, status:
+60622	Tue, 15 Dec 2026 14:13:49 GMT:domain resolved: raw.githubusercontent.com., ip address: 185.199.111.133, TTL: 2349
+60623	Tue, 15 Dec 2026 14:13:49 GMT:endpoint called ip address:port 185.199.111.133:443, domain: raw.githubusercontent.com., pid: 12882, process: helm, status:
+60624	Tue, 15 Dec 2026 14:13:51 GMT:[Source code overwritten] file: /home/runner/work/argo-cd/argo-cd/reposerver/repository/app-parameters/multi/.argocd-source-broken.yaml syscall: openat by exe: /usr/bin/cp [95cdd604fdf0a292e349d27d1a80170ca0913bd3bbd9d2c0fcfc6c8adaebe2f0] Timestamp: 2026-12-15T14:13:51.412Z
+60625	Tue, 15 Dec 2026 14:13:51 GMT:[Source code overwritten] file: /home/runner/work/argo-cd/argo-cd/reposerver/repository/app-parameters/multi/.argocd-source-testapp.yaml syscall: openat by exe: /usr/bin/cp [95cdd604fdf0a292e349d27d1a80170ca0913bd3bbd9d2c0fcfc6c8adaebe2f0] Timestamp: 2026-12-15T14:13:51.412Z
+60626	Tue, 15 Dec 2026 14:13:51 GMT:[Source code overwritten] file: /home/runner/work/argo-cd/argo-cd/reposerver/repository/app-parameters/multi/.argocd-source-unmergeable.yaml syscall: openat by exe: /usr/bin/cp [95cdd604fdf0a292e349d27d1a80170ca0913bd3bbd9d2c0fcfc6c8adaebe2f0] Timestamp: 2026-12-15T14:13:51.412Z
+60627	Tue, 15 Dec 2026 14:13:58 GMT:[procmon] audit record fields not parsed: failed to find arg a2, total=8
+60628	Tue, 15 Dec 2026 14:14:00 GMT:[procmon] audit record fields not parsed: failed to find arg a2, total=16
+60629	Tue, 15 Dec 2026 14:14:06 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60630	Tue, 15 Dec 2026 14:14:06 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60631	Tue, 15 Dec 2026 14:14:06 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60632	Tue, 15 Dec 2026 14:14:06 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60633	Tue, 15 Dec 2026 14:14:06 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60634	Tue, 15 Dec 2026 14:14:06 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60635	Tue, 15 Dec 2026 14:14:09 GMT:domain resolved: hosted-compute-request-orchestrator-prod-iad-01.githubapp.com., ip address: 140.82.114.24, TTL: 51
+60636	Tue, 15 Dec 2026 14:15:01 GMT:[procmon] gaps in audit sequence numbers, total=128
+60637	Tue, 15 Dec 2026 14:15:02 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60638	Tue, 15 Dec 2026 14:15:02 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60639	Tue, 15 Dec 2026 14:15:02 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60640	Tue, 15 Dec 2026 14:15:02 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60641	Tue, 15 Dec 2026 14:15:02 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60642	Tue, 15 Dec 2026 14:15:02 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60643	Tue, 15 Dec 2026 14:15:02 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60644	Tue, 15 Dec 2026 14:15:02 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60645	Tue, 15 Dec 2026 14:15:02 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60646	Tue, 15 Dec 2026 14:15:02 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60647	Tue, 15 Dec 2026 14:15:02 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60648	Tue, 15 Dec 2026 14:15:02 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60649	Tue, 15 Dec 2026 14:15:02 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60650	Tue, 15 Dec 2026 14:15:02 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60651	Tue, 15 Dec 2026 14:15:02 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60652	Tue, 15 Dec 2026 14:15:02 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60653	Tue, 15 Dec 2026 14:15:02 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60654	Tue, 15 Dec 2026 14:15:02 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60655	Tue, 15 Dec 2026 14:15:03 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60656	Tue, 15 Dec 2026 14:15:03 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60657	Tue, 15 Dec 2026 14:15:03 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60658	Tue, 15 Dec 2026 14:15:03 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60659	Tue, 15 Dec 2026 14:15:03 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60660	Tue, 15 Dec 2026 14:15:03 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60661	Tue, 15 Dec 2026 14:15:03 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60662	Tue, 15 Dec 2026 14:15:03 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60663	Tue, 15 Dec 2026 14:15:03 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60664	Tue, 15 Dec 2026 14:15:04 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60665	Tue, 15 Dec 2026 14:15:04 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60666	Tue, 15 Dec 2026 14:15:04 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60667	Tue, 15 Dec 2026 14:15:04 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60668	Tue, 15 Dec 2026 14:15:04 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60669	Tue, 15 Dec 2026 14:15:04 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60670	Tue, 15 Dec 2026 14:15:04 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60671	Tue, 15 Dec 2026 14:15:04 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60672	Tue, 15 Dec 2026 14:15:04 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60673	Tue, 15 Dec 2026 14:15:04 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60674	Tue, 15 Dec 2026 14:15:04 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60675	Tue, 15 Dec 2026 14:15:04 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60676	Tue, 15 Dec 2026 14:15:04 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60677	Tue, 15 Dec 2026 14:15:04 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60678	Tue, 15 Dec 2026 14:15:04 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60679	Tue, 15 Dec 2026 14:15:04 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60680	Tue, 15 Dec 2026 14:15:04 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60681	Tue, 15 Dec 2026 14:15:04 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60682	Tue, 15 Dec 2026 14:15:04 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60683	Tue, 15 Dec 2026 14:15:04 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60684	Tue, 15 Dec 2026 14:15:04 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60685	Tue, 15 Dec 2026 14:15:04 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60686	Tue, 15 Dec 2026 14:15:04 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60687	Tue, 15 Dec 2026 14:15:04 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60688	Tue, 15 Dec 2026 14:15:04 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60689	Tue, 15 Dec 2026 14:15:04 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60690	Tue, 15 Dec 2026 14:15:04 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60691	Tue, 15 Dec 2026 14:15:05 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60692	Tue, 15 Dec 2026 14:15:05 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60693	Tue, 15 Dec 2026 14:15:05 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60694	Tue, 15 Dec 2026 14:15:05 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60695	Tue, 15 Dec 2026 14:15:05 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60696	Tue, 15 Dec 2026 14:15:05 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60697	Tue, 15 Dec 2026 14:15:05 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60698	Tue, 15 Dec 2026 14:15:05 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60699	Tue, 15 Dec 2026 14:15:05 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60700	Tue, 15 Dec 2026 14:15:05 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60701	Tue, 15 Dec 2026 14:15:05 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60702	Tue, 15 Dec 2026 14:15:05 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60703	Tue, 15 Dec 2026 14:15:05 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60704	Tue, 15 Dec 2026 14:15:05 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60705	Tue, 15 Dec 2026 14:15:05 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60706	Tue, 15 Dec 2026 14:15:06 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60707	Tue, 15 Dec 2026 14:15:06 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60708	Tue, 15 Dec 2026 14:15:06 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60709	Tue, 15 Dec 2026 14:15:14 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60710	Tue, 15 Dec 2026 14:15:14 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60711	Tue, 15 Dec 2026 14:15:14 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60712	Tue, 15 Dec 2026 14:15:15 GMT:dns.google failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0, retrying with cloudflare-dns.com
+60713	Tue, 15 Dec 2026 14:15:15 GMT:cloudflare-dns.com failed to resolve cluster-api.example.com.: unable to resolve domain cluster-api.example.com., status 0
+60714	Tue, 15 Dec 2026 14:15:15 GMT:unable to resolve domain: cluster-api.example.com. err: unable to resolve domain cluster-api.example.com., status 0
+60715	Tue, 15 Dec 2026 14:15:39 GMT:domain resolved: hosted-compute-request-orchestrator-prod-iad-01.githubapp.com., ip address: 140.82.114.24, TTL: 30
+60716	Tue, 15 Dec 2026 14:15:39 GMT:domain resolved: prod.app-api.stepsecurity.io., ip address: 44.236.88.7, TTL: 30
+60717	Tue, 15 Dec 2026 14:16:05 GMT:domain resolved: hosted-compute-watchdog-prod-iad-01.githubapp.com., ip address: 140.82.114.24, TTL: 60
+60718	Tue, 15 Dec 2026 14:16:20 GMT:domain resolved: results-receiver.actions.githubusercontent.com., ip address: 140.82.113.22, TTL: 30
+60719	Tue, 15 Dec 2026 14:16:20 GMT:domain resolved: productionresultssa1.blob.core.windows.net., ip address: 135.130.36.161, TTL: 35
+60720	Tue, 15 Dec 2026 14:16:20 GMT:endpoint called ip address:port 135.130.36.161:443, domain: productionresultssa1.blob.core.windows.net., pid: 2191, process: Runner.Worker, status:
+60721	Tue, 15 Dec 2026 14:16:36 GMT:dns.google failed to resolve remote.example.com.: unable to resolve domain remote.example.com., status 0, retrying with cloudflare-dns.com
+60722	Tue, 15 Dec 2026 14:16:36 GMT:cloudflare-dns.com failed to resolve remote.example.com.: unable to resolve domain remote.example.com., status 0
+60723	Tue, 15 Dec 2026 14:16:36 GMT:unable to resolve domain: remote.example.com. err: unable to resolve domain remote.example.com., status 0
+60724	Tue, 15 Dec 2026 14:16:36 GMT:dns.google failed to resolve api.example.com.: unable to resolve domain api.example.com., status 0, retrying with cloudflare-dns.com
+60725	Tue, 15 Dec 2026 14:16:36 GMT:cloudflare-dns.com failed to resolve api.example.com.: unable to resolve domain api.example.com., status 0
+60726	Tue, 15 Dec 2026 14:16:36 GMT:unable to resolve domain: api.example.com. err: unable to resolve domain api.example.com., status 0
+60727	Tue, 15 Dec 2026 14:16:36 GMT:dns.google failed to resolve secure.example.com.: unable to resolve domain secure.example.com., status 0, retrying with cloudflare-dns.com
+60728	Tue, 15 Dec 2026 14:16:36 GMT:cloudflare-dns.com failed to resolve secure.example.com.: unable to resolve domain secure.example.com., status 0
+60729	Tue, 15 Dec 2026 14:16:36 GMT:unable to resolve domain: secure.example.com. err: unable to resolve domain secure.example.com., status 0
+60730	Tue, 15 Dec 2026 14:16:36 GMT:dns.google failed to resolve external.example.com.: unable to resolve domain external.example.com., status 0, retrying with cloudflare-dns.com
+60731	Tue, 15 Dec 2026 14:16:36 GMT:cloudflare-dns.com failed to resolve external.example.com.: unable to resolve domain external.example.com., status 0
+60732	Tue, 15 Dec 2026 14:16:36 GMT:unable to resolve domain: external.example.com. err: unable to resolve domain external.example.com., status 0
+60733	Tue, 15 Dec 2026 14:16:39 GMT:domain resolved: github.com., ip address: 140.82.114.3, TTL: 56
+60734	Tue, 15 Dec 2026 14:16:39 GMT:endpoint called ip address:port 140.82.114.3:443, domain: github.com., pid: 17783, process: git-remote-http, status:
+60735	Tue, 15 Dec 2026 14:16:40 GMT:endpoint called ip address:port 140.82.114.3:443, domain: github.com., pid: 17817, process: git-remote-http, status:
+60736	Tue, 15 Dec 2026 14:16:41 GMT:endpoint called ip address:port 140.82.114.3:443, domain: github.com., pid: 17905, process: git-remote-http, status:
+60737	Tue, 15 Dec 2026 14:16:41 GMT:domain resolved: argoproj.github.io., ip address: 185.199.111.153, TTL: 3082
+60738	Tue, 15 Dec 2026 14:16:41 GMT:endpoint called ip address:port 185.199.111.153:443, domain: argoproj.github.io., pid: 17913, process: helm.test, status:
+60739	Tue, 15 Dec 2026 14:16:41 GMT:endpoint called ip address:port 185.199.111.153:443, domain: argoproj.github.io., pid: 17980, process: helm, status:
+60740	Tue, 15 Dec 2026 14:16:41 GMT:endpoint called ip address:port 140.82.114.3:443, domain: github.com., pid: 17955, process: git-lfs, status:
+60741	Tue, 15 Dec 2026 14:16:41 GMT:domain resolved: github-cloud.githubusercontent.com., ip address: 185.199.108.154, TTL: 346
+60742	Tue, 15 Dec 2026 14:16:42 GMT:endpoint called ip address:port 185.199.108.154:443, domain: github-cloud.githubusercontent.com., pid: 17955, process: git-lfs, status:
+60743	Tue, 15 Dec 2026 14:16:42 GMT:endpoint called ip address:port 185.199.111.153:443, domain: argoproj.github.io., pid: 17990, process: helm, status:
+60744	Tue, 15 Dec 2026 14:16:42 GMT:endpoint called ip address:port 140.82.114.3:443, domain: github.com., pid: 17999, process: git-remote-http, status:
+60745	Tue, 15 Dec 2026 14:16:42 GMT:endpoint called ip address:port 185.199.111.153:443, domain: argoproj.github.io., pid: 18001, process: helm, status:
+60746	Tue, 15 Dec 2026 14:16:42 GMT:endpoint called ip address:port 140.82.114.3:443, domain: github.com., pid: 18042, process: git-lfs, status:
+60747	Tue, 15 Dec 2026 14:16:43 GMT:endpoint called ip address:port 185.199.108.154:443, domain: github-cloud.githubusercontent.com., pid: 18042, process: git-lfs, status:
+60748	Tue, 15 Dec 2026 14:16:44 GMT:[procmon] audit record fields not parsed: failed to find arg a2, total=32
+60749	Tue, 15 Dec 2026 14:17:09 GMT:domain resolved: hosted-compute-request-orchestrator-prod-iad-01.githubapp.com., ip address: 140.82.113.24, TTL: 60
+60750	Tue, 15 Dec 2026 14:17:11 GMT:endpoint called ip address:port 192.0.2.1:12345, domain: , pid: 16969, process: git.test, status:
+60751	Tue, 15 Dec 2026 14:17:42 GMT:domain resolved: github.com., ip address: 140.82.114.4, TTL: 60
+60752	Tue, 15 Dec 2026 14:17:42 GMT:endpoint called ip address:port 140.82.114.4:443, domain: github.com., pid: 22262, process: git-remote-http, status:
+60753	Tue, 15 Dec 2026 14:17:42 GMT:endpoint called ip address:port 140.82.114.4:443, domain: github.com., pid: 16969, process: git.test, status:
+60754	Tue, 15 Dec 2026 14:17:43 GMT:endpoint called ip address:port 140.82.114.4:443, domain: github.com., pid: 22312, process: git-remote-http, status:
+60755	Tue, 15 Dec 2026 14:17:43 GMT:endpoint called ip address:port 140.82.114.4:443, domain: github.com., pid: 22320, process: git-remote-http, status:
+60756	Tue, 15 Dec 2026 14:17:44 GMT:endpoint called ip address:port 140.82.114.4:443, domain: github.com., pid: 22343, process: git-remote-http, status:
+60757	Tue, 15 Dec 2026 14:17:44 GMT:endpoint called ip address:port 140.82.114.4:443, domain: github.com., pid: 22365, process: git-remote-http, status:
+60758	Tue, 15 Dec 2026 14:17:52 GMT:[procmon] audit record fields not parsed: failed to find arg a2, total=64
+60759
+60760	Tue, 15 Dec 2026 14:18:03 GMT:post_event called
+60761
+60762	status:
+60763	Initialized
+60764	agent.service log:
+60765	Dec 15 14:08:16 runnervmdxvd2 systemd[1]: /etc/systemd/system/agent.service:9: Standard output type syslog is obsolete, automatically updating to journal. Please update your unit file, and consider removing the setting altogether.
+60766	Dec 15 14:08:16 runnervmdxvd2 systemd[1]: /etc/systemd/system/agent.service:10: Standard output type syslog is obsolete, automatically updating to journal. Please update your unit file, and consider removing the setting altogether.
+60767	Dec 15 14:08:16 runnervmdxvd2 systemd[1]: Started agent.service - Agent.
+60768	Dec 15 14:08:17 runnervmdxvd2 sudo[2351]:     root : *** ; USER=root ; COMMAND=/usr/bin/systemctl stop systemd-resolved
+60769	Dec 15 14:08:17 runnervmdxvd2 sudo[2351]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
+60770	Dec 15 14:08:17 runnervmdxvd2 sudo[2351]: pam_unix(sudo:session): session closed for user root
+60771	Dec 15 14:08:17 runnervmdxvd2 sudo[2357]:     root : *** ; USER=root ; COMMAND=/usr/bin/systemctl restart systemd-resolved
+60772	Dec 15 14:08:17 runnervmdxvd2 sudo[2357]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
+60773	Dec 15 14:08:17 runnervmdxvd2 sudo[2357]: pam_unix(sudo:session): session closed for user root
+60774	Dec 15 14:08:17 runnervmdxvd2 sudo[2362]:     root : *** ; USER=root ; COMMAND=/usr/bin/resolvectl flush-caches
+60775	Dec 15 14:08:17 runnervmdxvd2 sudo[2362]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
+60776	Dec 15 14:08:17 runnervmdxvd2 sudo[2362]: pam_unix(sudo:session): session closed for user root
+60777	Dec 15 14:08:17 runnervmdxvd2 sudo[2365]:     root : *** ; USER=root ; COMMAND=/usr/bin/systemctl reload docker
+60778	Dec 15 14:08:17 runnervmdxvd2 sudo[2365]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
+60779	Dec 15 14:08:17 runnervmdxvd2 sudo[2365]: pam_unix(sudo:session): session closed for user root
+60780	Dec 15 14:08:17 runnervmdxvd2 sudo[2379]:     root : *** ; USER=root ; COMMAND=/usr/bin/systemctl daemon-reload
+60781	Dec 15 14:08:17 runnervmdxvd2 sudo[2379]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
+60782	Dec 15 14:08:17 runnervmdxvd2 systemd[1]: /etc/systemd/system/agent.service:9: Standard output type syslog is obsolete, automatically updating to journal. Please update your unit file, and consider removing the setting altogether.
+60783	Dec 15 14:08:17 runnervmdxvd2 systemd[1]: /etc/systemd/system/agent.service:10: Standard output type syslog is obsolete, automatically updating to journal. Please update your unit file, and consider removing the setting altogether.
+60784	Dec 15 14:08:17 runnervmdxvd2 sudo[2379]: pam_unix(sudo:session): session closed for user root
+60785	Dec 15 14:08:17 runnervmdxvd2 sudo[2445]:     root : *** ; USER=root ; COMMAND=/usr/bin/systemctl restart docker
+60786	Dec 15 14:08:17 runnervmdxvd2 sudo[2445]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
+60787	Dec 15 14:08:18 runnervmdxvd2 sudo[2445]: pam_unix(sudo:session): session closed for user root
+60788	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO Fetching custom detection rules module=armour api_url=https://agent.api.stepsecurity.io/v1 repo=argoproj/argo-cd
+60789	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO Custom detection rules evaluator initialized module=armour
+60790	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO Detection manager started module=detection-manager workers=4 buffer_size=1000
+60791	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO Selected Armour variant module=armour variant=lsm
+60792	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO Config module=armour ENFORCE_READ_BLOCK=false
+60793	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO Config module=armour ENFORCE_WRITE_BLOCK=false
+60794	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO Config module=armour ENFORCE_KILL_BLOCK=true
+60795	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO Config module=armour AGENT_PID=2331
+60796	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO Map size module=armour protected_pids=1
+60797	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO Map size module=armour protected_pid_inodes=1
+60798	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO Map size module=armour protected_bpf_ids=9
+60799	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO Map size module=armour protected_fs_inodes=6
+60800	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO Map size module=armour protected_proc_fs_inodes=2
+60801	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO Map size module=armour events=16384
+60802	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO ProtectedPids module=armour pids=map[12802:2331]
+60803	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO ProtectedBPFIDs module=armour ids="[18 16 12 19 17]"
+60804	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO File Info module=armour inoKey="{Device:25 Inode:18867}" path=/proc/2191/mem
+60805	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO File Info module=armour inoKey="{Device:25 Inode:18868}" path=/proc/2173/mem
+60806	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO File Info module=armour inoKey="{Device:2049 Inode:535}" path=/etc/sudoers.d/runner
+60807	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO File Info module=armour inoKey="{Device:29 Inode:918}" path=/etc/resolv.conf
+60808	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO File Info module=armour inoKey="{Device:2049 Inode:508}" path=/etc/systemd/resolved.conf
+60809	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO File Info module=armour inoKey="{Device:2049 Inode:619491}" path=/etc/docker/daemon.json
+60810	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO Protection maps populated module=armour
+60811	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO Protection maps are freezed module=armour
+60812	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO Linking completed module=armour
+60813	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO Armour engaged module=armour
+60814	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO RingBuffer created module=armour size=16384
+60815	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO Listening for events module=armour
+60816	Dec 15 14:08:18 runnervmdxvd2 agentservice[2331]: 2026/12/15 14:08:18 INFO [LOCKDOWN] Runner.Worker PID set module=armour pid=2191
+60817
+60818	Cleaning up orphan processes

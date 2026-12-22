@@ -1,0 +1,275 @@
+0	Process completed with exit code 1.
+0	Parameter 'res' implicitly has an 'any' type.
+0	Could not find a declaration file for module '@bcoe/v8-coverage'. '/home/runner/work/jest/jest/node_modules/@bcoe/v8-coverage/src/lib/index.js' implicitly has an 'any' type.
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261207.648
+5	Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+6	Build Date: 2026-12-07T12:11:09Z
+7	Worker ID: {ccdb880d-805b-4bb4-8c1c-a78e5a860a1e}
+8	Region: centralus
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	26.04.1
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-26.04
+18	Version: 20261214.36.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Contents: read
+24	Metadata: read
+25	Packages: read
+26	##[endgroup]
+27	Secret source: Actions
+28	Cache mode: write
+29	Prepare workflow directory
+30	Prepare all required actions
+31	Getting action download info
+32	Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+33	Download action repository 'actions/setup-node@820762786026740c76f36085b0efc47a31fe5020' (SHA:820762786026740c76f36085b0efc47a31fe5020)
+34	Complete job name: publish
+35	##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+36	with:
+37	  repository: jestjs/jest
+38	  token: [REDACTED]
+39	  ssh-strict: true
+40	  ssh-user: git
+41	  persist-credentials: true
+42	  clean: true
+43	  sparse-checkout-cone-mode: true
+44	  fetch-depth: 1
+45	  fetch-tags: false
+46	  show-progress: true
+47	  lfs: false
+48	  submodules: false
+49	  set-safe-directory: true
+50	  allow-unsafe-pr-checkout: false
+51	##[endgroup]
+52	Syncing repository: jestjs/jest
+53	##[group]Getting Git version info
+54	Working directory is '/home/runner/work/jest/jest'
+55	[command]/usr/bin/git version
+56	git version 2.56.1
+57	##[endgroup]
+58	Temporarily overriding HOME='/home/runner/work/_temp/e22f92cc-e7f0-40d0-b743-a6c7eda47491' before making global git config changes
+59	Adding repository directory to the temporary git global config as a safe directory
+60	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/jest/jest
+61	Deleting the contents of '/home/runner/work/jest/jest'
+62	##[group]Determining repository object format
+63	##[endgroup]
+64	##[group]Initializing the repository
+65	[command]/usr/bin/git init /home/runner/work/jest/jest
+66	hint: Using 'master' as the name for the initial branch. This default branch name
+67	hint: will change to "main" in Git 3.0. To configure the initial branch name
+68	hint: to use in all of your new repositories, which will suppress this warning,
+69	hint: call:
+70	hint:
+71	hint: 	git config --global init.defaultBranch <name>
+72	hint:
+73	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+74	hint: 'development'. The just-created branch can be renamed via this command:
+75	hint:
+76	hint: 	git branch -m <name>
+77	hint:
+78	hint: Disable this message with "git config set advice.defaultBranchName false"
+79	Initialized empty Git repository in /home/runner/work/jest/jest/.git/
+80	[command]/usr/bin/git remote add origin https://github.com/jestjs/jest
+81	##[endgroup]
+82	##[group]Disabling automatic garbage collection
+83	[command]/usr/bin/git config --local gc.auto 0
+84	##[endgroup]
+85	##[group]Setting up auth
+86	Removing SSH command configuration
+87	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+88	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+89	Removing HTTP extra header
+90	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+91	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+92	Removing includeIf entries pointing to credentials config files
+93	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+94	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+95	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-462060c8-971b-4c9b-bcc2-ab2ebf6741a0.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+96	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/jest/jest/.git.path /home/runner/work/_temp/git-credentials-462060c8-971b-4c9b-bcc2-ab2ebf6741a0.config
+97	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/jest/jest/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-462060c8-971b-4c9b-bcc2-ab2ebf6741a0.config
+98	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-462060c8-971b-4c9b-bcc2-ab2ebf6741a0.config
+99	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-462060c8-971b-4c9b-bcc2-ab2ebf6741a0.config
+100	##[endgroup]
+101	##[group]Fetching the repository
+102	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +8098f074039c2003589fa2d4b0f0445bb29876d8:refs/remotes/pull/16630/merge
+103	From https://github.com/jestjs/jest
+104	 * [new ref]         8098f074039c2003589fa2d4b0f0445bb29876d8 -> pull/16630/merge
+105	##[endgroup]
+106	##[group]Determining the checkout info
+107	##[endgroup]
+108	[command]/usr/bin/git sparse-checkout disable
+109	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+110	##[group]Checking out the ref
+111	[command]/usr/bin/git checkout --progress --force refs/remotes/pull/16630/merge
+112	Note: switching to 'refs/remotes/pull/16630/merge'.
+113
+114	You are in 'detached HEAD' state. You can look around, make experimental
+115	changes and commit them, and you can discard any commits you make in this
+116	state without impacting any branches by switching back to a branch.
+117
+118	If you want to create a new branch to retain commits you create, you may
+119	do so (now or later) by using -c with the switch command. Example:
+120
+121	  git switch -c <new-branch-name>
+122
+123	Or undo this operation with:
+124
+125	  git switch -
+126
+127	Turn off this advice by setting config variable advice.detachedHead to false
+128
+129	HEAD is now at 8098f07 Merge 336ff41e51b8bf0ce485d5bfb532a80b1077ba69 into 0c0115e6d174fd3063f842816729d1e45c067598
+130	##[endgroup]
+131	[command]/usr/bin/git log -1 --format=%H
+132	8098f074039c2003589fa2d4b0f0445bb29876d8
+133	##[group]Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+134	with:
+135	  node-version: lts/*
+136	  cache: yarn
+137	  check-latest: false
+138	  token: [REDACTED]
+139	  package-manager-cache: true
+140	##[endgroup]
+141	Attempt to resolve LTS alias from manifest...
+142	Found in cache @ /opt/hostedtoolcache/node/26.15.0/x64
+143	##[group]Environment details
+144	node: v26.15.0
+145	npm: 11.21.3
+146	yarn: 4.18.0
+147	##[endgroup]
+148	[command]/usr/local/bin/yarn --version
+149	4.18.0
+150	[command]/usr/local/bin/yarn config get cacheFolder
+151	/home/runner/.yarn/berry/cache
+152	[command]/usr/local/bin/yarn config get enableGlobalCache
+153	true
+154	Cache hit for: node-cache-Linux-x64-yarn-838a68580c13ebb99c6fc16c296dc524aed90c6aca2eb8ca50aba58675aac84d
+155	Received 121634816 of 159720230 (76.2%), 116.0 MBs/sec
+156	Received 159720230 of 159720230 (100.0%), 116.8 MBs/sec
+157	Cache Size: ~152 MB (159720230 B)
+158	[command]/usr/bin/tar -xf /home/runner/work/_temp/d63e8767-5508-498a-bb23-8077da6fc2d7/cache.tzst -P -C /home/runner/work/jest/jest --use-compress-program unzstd
+159	Cache restored successfully
+160	Cache restored from key: node-cache-Linux-x64-yarn-838a68580c13ebb99c6fc16c296dc524aed90c6aca2eb8ca50aba58675aac84d
+161	##[group]Run yarn --immutable
+162	yarn --immutable
+163	shell: /usr/bin/bash -e {0}
+164	##[endgroup]
+165	➤ YN0000: Yarn detected that the current workflow is executed from a public pull request. For safety the hardened mode has been enabled.
+166	➤ YN0000: It will prevent malicious lockfile manipulations, in exchange for a slower install time. You can opt-out if necessary; check our documentation for more details.
+167
+168	➤ YN0000: · Yarn 4.18.0
+169	➤ YN0000: ┌ Resolution step
+170	##[group]Resolution step
+171	##[endgroup]
+172	➤ YN0000: └ Completed in 6s 882ms
+173	➤ YN0000: ┌ Post-resolution validation
+174	##[group]Post-resolution validation
+175	➤ YN0060: │ @babel/core is listed by your project with version 7.29.7 (pf247de), which doesn't satisfy what @babel/preset-react and other dependencies request (but they have non-overlapping ranges!).
+176	➤ YN0060: │ graphql is listed by your project with version 17.0.2 (p1ae269), which doesn't satisfy what graphql-request and other dependencies request (^14.0.0 || ^15.0.0 || ^16.0.0).
+177	➤ YN0060: │ react is listed by your project with version 19.3.0 (pbfd061), which doesn't satisfy what react-test-renderer and other dependencies request (but they have non-overlapping ranges!).
+178	➤ YN0002: │ @jest/diff-sequences@workspace:packages/diff-sequences doesn't provide @jest/globals (p03fd70), requested by @fast-check/jest.
+179	➤ YN0002: │ babel-preset-jest@workspace:packages/babel-preset-jest doesn't provide @babel/core (pa5adb7), requested by babel-preset-current-node-syntax.
+180	➤ YN0002: │ create-jest@workspace:packages/create-jest doesn't provide @types/node (p9c2ade), requested by jest-config.
+181	➤ YN0002: │ example-react-native@workspace:examples/react-native doesn't provide @types/react (p0285ab), requested by @react-native/jest-preset and other dependencies.
+182	➤ YN0002: │ expect@workspace:packages/expect doesn't provide @jest/globals (p9fb730), requested by @fast-check/jest.
+183	➤ YN0002: │ jest-cli@workspace:packages/jest-cli [023ef] doesn't provide @types/node (pdec1f7), requested by jest-config.
+184	➤ YN0002: │ jest-cli@workspace:packages/jest-cli [73877] doesn't provide @types/node (p6688de), requested by jest-config.
+185	➤ YN0002: │ jest-cli@workspace:packages/jest-cli doesn't provide @types/node (pdd7483), requested by jest-config.
+186	➤ YN0002: │ jest-config@workspace:packages/jest-config doesn't provide @types/node (p4a73ba), requested by ts-node.
+187	➤ YN0002: │ jest-website@workspace:website doesn't provide @mdx-js/react (p1a83d4), requested by @docusaurus/core.
+188	➤ YN0086: │ Some peer dependencies are incorrectly met by your project; run yarn explain peer-requirements <hash> for details, where <hash> is the six-letter p-prefixed code.
+189	➤ YN0086: │ Some peer dependencies are incorrectly met by dependencies; run yarn explain peer-requirements for details.
+190	##[endgroup]
+191	➤ YN0000: └ Completed
+192	➤ YN0000: ┌ Fetch step
+193	##[group]Fetch step
+194	##[endgroup]
+195	➤ YN0000: └ Completed in 0s 370ms
+196	➤ YN0000: ┌ Link step
+197	##[group]Link step
+198	➤ YN0004: │ core-js@npm:3.50.0 lists build scripts, but all build scripts have been disabled.
+199	➤ YN0007: │ @parcel/watcher@npm:2.6.0 must be built because it never has been before or the last one failed
+200	➤ YN0007: │ esbuild@npm:0.28.2 must be built because it never has been before or the last one failed
+201	##[endgroup]
+202	➤ YN0000: └ Completed in 9s 809ms
+203	➤ YN0000: · Done with warnings in 17s 376ms
+204	##[group]Run yarn build
+205	yarn build
+206	shell: /usr/bin/bash -e {0}
+207	##[endgroup]
+208	 Bundling packages
+209	 DONE
+210	 Building TypeScript definition files
+211	##[error]packages/jest-reporters/src/CoverageReporter.ts(9,32): error TS7016: Could not find a declaration file for module '@bcoe/v8-coverage'. '/home/runner/work/jest/jest/node_modules/@bcoe/v8-coverage/src/lib/index.js' implicitly has an 'any' type.
+212	  Try `npm i --save-dev @types/bcoe__v8-coverage` if it exists or add a new declaration (.d.ts) file containing `declare module '@bcoe/v8-coverage';`
+213	##[error]packages/jest-reporters/src/CoverageReporter.ts(487,42): error TS7006: Parameter 'res' implicitly has an 'any' type.
+214	 Unable to build TypeScript definition files
+215	/home/runner/work/jest/jest/node_modules/execa/lib/error.js:60
+216			error = new Error(message);
+217			        ^
+218
+219	Error: Command failed with exit code 2: yarn tsc -b /home/runner/work/jest/jest/packages/babel-jest /home/runner/work/jest/jest/packages/babel-plugin-jest-hoist /home/runner/work/jest/jest/packages/create-jest /home/runner/work/jest/jest/packages/diff-sequences /home/runner/work/jest/jest/packages/expect /home/runner/work/jest/jest/packages/expect-utils /home/runner/work/jest/jest/packages/jest /home/runner/work/jest/jest/packages/jest-changed-files /home/runner/work/jest/jest/packages/jest-circus /home/runner/work/jest/jest/packages/jest-cli /home/runner/work/jest/jest/packages/jest-config /home/runner/work/jest/jest/packages/jest-console /home/runner/work/jest/jest/packages/jest-core /home/runner/work/jest/jest/packages/jest-create-cache-key-function /home/runner/work/jest/jest/packages/jest-diff /home/runner/work/jest/jest/packages/jest-docblock /home/runner/work/jest/jest/packages/jest-each /home/runner/work/jest/jest/packages/jest-environment /home/runner/work/jest/jest/packages/j
+220	    at makeError (/home/runner/work/jest/jest/node_modules/execa/lib/error.js:60:11)
+221	    at handlePromise (/home/runner/work/jest/jest/node_modules/execa/index.js:118:26)
+222	    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+223	    at async file:///home/runner/work/jest/jest/scripts/buildTs.mjs:165:3 {
+224	  shortMessage: 'Command failed with exit code 2: yarn tsc -b /home/runner/work/jest/jest/packages/babel-jest /home/runner/work/jest/jest/packages/babel-plugin-jest-hoist /home/runner/work/jest/jest/packages/create-jest /home/runner/work/jest/jest/packages/diff-sequences /home/runner/work/jest/jest/packages/expect /home/runner/work/jest/jest/packages/expect-utils /home/runner/work/jest/jest/packages/jest /home/runner/work/jest/jest/packages/jest-changed-files /home/runner/work/jest/jest/packages/jest-circus /home/runner/work/jest/jest/packages/jest-cli /home/runner/work/jest/jest/packages/jest-config /home/runner/work/jest/jest/packages/jest-console /home/runner/work/jest/jest/packages/jest-core /home/runner/work/jest/jest/packages/jest-create-cache-key-function /home/runner/work/jest/jest/packages/jest-diff /home/runner/work/jest/jest/packages/jest-docblock /home/runner/work/jest/jest/packages/jest-each /home/runner/work/jest/jest/packages/jest-environment /home/runner/work/jest/jest/
+225	  command: 'yarn tsc -b /home/runner/work/jest/jest/packages/babel-jest /home/runner/work/jest/jest/packages/babel-plugin-jest-hoist /home/runner/work/jest/jest/packages/create-jest /home/runner/work/jest/jest/packages/diff-sequences /home/runner/work/jest/jest/packages/expect /home/runner/work/jest/jest/packages/expect-utils /home/runner/work/jest/jest/packages/jest /home/runner/work/jest/jest/packages/jest-changed-files /home/runner/work/jest/jest/packages/jest-circus /home/runner/work/jest/jest/packages/jest-cli /home/runner/work/jest/jest/packages/jest-config /home/runner/work/jest/jest/packages/jest-console /home/runner/work/jest/jest/packages/jest-core /home/runner/work/jest/jest/packages/jest-create-cache-key-function /home/runner/work/jest/jest/packages/jest-diff /home/runner/work/jest/jest/packages/jest-docblock /home/runner/work/jest/jest/packages/jest-each /home/runner/work/jest/jest/packages/jest-environment /home/runner/work/jest/jest/packages/jest-environment-jsdom /home/
+226	  escapedCommand: 'yarn tsc -b "/home/runner/work/jest/jest/packages/babel-jest" "/home/runner/work/jest/jest/packages/babel-plugin-jest-hoist" "/home/runner/work/jest/jest/packages/create-jest" "/home/runner/work/jest/jest/packages/diff-sequences" "/home/runner/work/jest/jest/packages/expect" "/home/runner/work/jest/jest/packages/expect-utils" "/home/runner/work/jest/jest/packages/jest" "/home/runner/work/jest/jest/packages/jest-changed-files" "/home/runner/work/jest/jest/packages/jest-circus" "/home/runner/work/jest/jest/packages/jest-cli" "/home/runner/work/jest/jest/packages/jest-config" "/home/runner/work/jest/jest/packages/jest-console" "/home/runner/work/jest/jest/packages/jest-core" "/home/runner/work/jest/jest/packages/jest-create-cache-key-function" "/home/runner/work/jest/jest/packages/jest-diff" "/home/runner/work/jest/jest/packages/jest-docblock" "/home/runner/work/jest/jest/packages/jest-each" "/home/runner/work/jest/jest/packages/jest-environment" "/home/runner/work/jest
+227	  exitCode: 2,
+228	  signal: undefined,
+229	  signalDescription: undefined,
+230	  stdout: undefined,
+231	  stderr: undefined,
+232	  failed: true,
+233	  timedOut: false,
+234	  isCanceled: false,
+235	  killed: false
+236	}
+237
+238	Node.js v26.15.0
+239	##[error]Process completed with exit code 1.
+240	Post job cleanup.
+241	[command]/usr/bin/git version
+242	git version 2.56.1
+243	Temporarily overriding HOME='/home/runner/work/_temp/6c3beda1-2967-4d92-b984-92144eead696' before making global git config changes
+244	Adding repository directory to the temporary git global config as a safe directory
+245	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/jest/jest
+246	Removing SSH command configuration
+247	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+248	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+249	Removing HTTP extra header
+250	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+251	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+252	Removing includeIf entries pointing to credentials config files
+253	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+254	includeif.gitdir:/home/runner/work/jest/jest/.git.path
+255	includeif.gitdir:/home/runner/work/jest/jest/.git/worktrees/*.path
+256	includeif.gitdir:/github/workspace/.git.path
+257	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+258	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/jest/jest/.git.path
+259	/home/runner/work/_temp/git-credentials-462060c8-971b-4c9b-bcc2-ab2ebf6741a0.config
+260	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/jest/jest/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-462060c8\-971b\-4c9b\-bcc2\-ab2ebf6741a0\.config
+261	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/jest/jest/.git/worktrees/*.path
+262	/home/runner/work/_temp/git-credentials-462060c8-971b-4c9b-bcc2-ab2ebf6741a0.config
+263	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/jest/jest/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-462060c8\-971b\-4c9b\-bcc2\-ab2ebf6741a0\.config
+264	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+265	/github/runner_temp/git-credentials-462060c8-971b-4c9b-bcc2-ab2ebf6741a0.config
+266	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-462060c8\-971b\-4c9b\-bcc2\-ab2ebf6741a0\.config
+267	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+268	/github/runner_temp/git-credentials-462060c8-971b-4c9b-bcc2-ab2ebf6741a0.config
+269	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-462060c8\-971b\-4c9b\-bcc2\-ab2ebf6741a0\.config
+270	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+271	Removing credentials config '/home/runner/work/_temp/git-credentials-462060c8-971b-4c9b-bcc2-ab2ebf6741a0.config'
+272	Cleaning up orphan processes

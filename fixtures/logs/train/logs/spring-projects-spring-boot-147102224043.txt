@@ -1,0 +1,403 @@
+0	The job has exceeded the maximum execution time of 6h0m0s
+0	The operation was canceled.
+0	The 'tool-cache' input is deprecated; it was renamed to 'preinstalled-runtimes'. It still works and will keep working until v3.0.0 — please rename it when convenient.
+25915	Ignoring small image ccc189ace632 ghcr.io/github/gh-aw-firewall/squid:latest
+25916	Considering f8ee4dedc7d5 ghcr.io/github/github-mcp-server:latest 73000000
+25917	Ignoring small image f8ee4dedc7d5 ghcr.io/github/github-mcp-server:latest
+25918	Considering 0a28bde59d7e paketobuildpacks/ubuntu-resolute-run-tiny:latest 58000000
+25919	Ignoring small image 0a28bde59d7e paketobuildpacks/ubuntu-resolute-run-tiny:latest
+25920	Considering 16ee29606dc5 axllent/mailpit:v1.19.0 42000000
+25921	Ignoring small image 16ee29606dc5 axllent/mailpit:v1.19.0
+25922	Considering 085e183ca334 fullstorydev/grpcurl:v1.9.3 39000000
+25923	Ignoring small image 085e183ca334 fullstorydev/grpcurl:v1.9.3
+25924	Considering c443ba9afcd2 paketobuildpacks/ubuntu-resolute-run-tiny:<none> 28000000
+25925	Ignoring untagged image c443ba9afcd2 paketobuildpacks/ubuntu-resolute-run-tiny:<none>
+25926	Considering 684087b40cec paketobuildpacks/ubuntu-resolute-run-tiny:<none> 28000000
+25927	Ignoring untagged image 684087b40cec paketobuildpacks/ubuntu-resolute-run-tiny:<none>
+25928	Considering c50c0f59554d testcontainers/sshd:1.3.0 21000000
+25929	Ignoring small image c50c0f59554d testcontainers/sshd:1.3.0
+25930	Considering 7c1a8a9a47c7 testcontainers/ryuk:0.14.0 4000000
+25931	Ignoring small image 7c1a8a9a47c7 testcontainers/ryuk:0.14.0
+25932	Finished cleanup, leaving the following containers:
+25933
+25934	422MB 957aead5c5a6 localhost/testcontainers/w4m3zuariwcdddz9:latest
+25935	422MB 957aead5c5a6 localhost/testcontainers/9qvnk18r25kert4n:latest
+25936	422MB 957aead5c5a6 localhost/testcontainers/4qq9lyjovsaokvup:latest
+25937	287MB c77a9f2c55e7 1b484f:561494e2cd774480b9632285b52414b6
+25938	193MB 1008c73f08e9 redis:7.0.11
+25939	91.7MB 4931eeeb841b lldap/lldap:v0.6.1-alpine
+25940	85.1MB ccc189ace632 ghcr.io/github/gh-aw-firewall/squid:latest
+25941	73MB f8ee4dedc7d5 ghcr.io/github/github-mcp-server:latest
+25942	58.5MB 0a28bde59d7e paketobuildpacks/ubuntu-resolute-run-tiny:latest
+25943	42MB 16ee29606dc5 axllent/mailpit:v1.19.0
+25944	39.8MB 085e183ca334 fullstorydev/grpcurl:v1.9.3
+25945	28.5MB c443ba9afcd2 paketobuildpacks/ubuntu-resolute-run-tiny:<none>
+25946	28.5MB 684087b40cec paketobuildpacks/ubuntu-resolute-run-tiny:<none>
+25947	21.3MB c50c0f59554d testcontainers/sshd:1.3.0
+25948	4.83MB 7c1a8a9a47c7 testcontainers/ryuk:0.14.0
+25949
+25950	Filesystem       Size  Used Avail Use% Mounted on
+25951	/dev/root        145G   49G   97G  34% /
+25952	tmpfs            7.9G     0  7.9G   0% /dev/shm
+25953	tmpfs            3.2G  1.1M  3.2G   1% /run
+25954	efivarfs         128M   32K  128M   1% /sys/firmware/efi/efivars
+25955	none             1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+25956	none             1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+25957	/dev/nvme0n1p13  989M   84M  838M  10% /boot
+25958	/dev/nvme0n1p15  105M  6.3M   99M   7% /boot/efi
+25959	none             1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+25960	tmpfs            1.6G  8.0K  1.6G   1% /run/user/1001
+25961	none             1.0M     0  1.0M   0% /run/credentials/[REDACTED]
+25962	none             1.0M     0  1.0M   0% /run/credentials/[REDACTED]
+25963
+25964
+25965	> Task :smoke-test:spring-boot-smoke-test-session-data-redis:check
+25966	> Task :smoke-test:spring-boot-smoke-test-session-data-redis:build
+25967	WARNING: A restricted method in java.lang.System has been called
+25968	WARNING: java.lang.System::loadLibrary has been called by io.netty.util.internal.NativeLibraryUtil in an unnamed module (file:/home/runner/.gradle/caches/modules-2/files-2.1/io.netty/netty-common/4.2.21.Final/d9dc7cbc8da4890f29a105608bdb27ed130a625e/netty-common-4.2.21.Final.jar)
+25969	WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+25970	WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+25971
+25972	OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+25973	2026-12-08T02:24:57.278Z  INFO 325624 --- [ionShutdownHook] o.s.boot.reactor.netty.GracefulShutdown  : Commencing graceful shutdown. Waiting for active requests to complete
+25974	2026-12-08T02:24:57.279Z  INFO 325624 --- [ netty-shutdown] o.s.boot.reactor.netty.GracefulShutdown  : Graceful shutdown complete
+25975	> Task :smoke-test:spring-boot-smoke-test-session-data-redis-webflux:dockerTest
+25976
+25977	> Task :smoke-test:spring-boot-smoke-test-session-data-redis-webflux:reclaimDockerSpace
+25978	Error response from daemon: conflict: unable to delete 957aead5c5a6 (must be forced) - image is referenced in multiple repositories
+25979	Reclaiming Docker Disk Space
+25980
+25981	Considering 957aead5c5a6 localhost/testcontainers/w4m3zuariwcdddz9:latest 422000000
+25982	Cleaning 957aead5c5a6 localhost/testcontainers/w4m3zuariwcdddz9:latest
+25983	Considering 957aead5c5a6 localhost/testcontainers/9qvnk18r25kert4n:latest 422000000
+25984	Cleaning 957aead5c5a6 localhost/testcontainers/9qvnk18r25kert4n:latest
+25985	Considering 957aead5c5a6 localhost/testcontainers/4qq9lyjovsaokvup:latest 422000000
+25986	Cleaning 957aead5c5a6 localhost/testcontainers/4qq9lyjovsaokvup:latest
+25987	Considering c77a9f2c55e7 1b484f:561494e2cd774480b9632285b52414b6 287000000
+25988	Ignoring GitHub action image c77a9f2c55e7 1b484f:561494e2cd774480b9632285b52414b6
+25989	Considering 1008c73f08e9 redis:7.0.11 193000000
+25990	Ignoring small image 1008c73f08e9 redis:7.0.11
+25991	Considering 4931eeeb841b lldap/lldap:v0.6.1-alpine 91000000
+25992	Ignoring small image 4931eeeb841b lldap/lldap:v0.6.1-alpine
+25993	Considering ccc189ace632 ghcr.io/github/gh-aw-firewall/squid:latest 85000000
+25994	Ignoring small image ccc189ace632 ghcr.io/github/gh-aw-firewall/squid:latest
+25995	Considering f8ee4dedc7d5 ghcr.io/github/github-mcp-server:latest 73000000
+25996	Ignoring small image f8ee4dedc7d5 ghcr.io/github/github-mcp-server:latest
+25997	Considering 0a28bde59d7e paketobuildpacks/ubuntu-resolute-run-tiny:latest 58000000
+25998	Ignoring small image 0a28bde59d7e paketobuildpacks/ubuntu-resolute-run-tiny:latest
+25999	Considering 16ee29606dc5 axllent/mailpit:v1.19.0 42000000
+26000	Ignoring small image 16ee29606dc5 axllent/mailpit:v1.19.0
+26001	Considering 085e183ca334 fullstorydev/grpcurl:v1.9.3 39000000
+26002	Ignoring small image 085e183ca334 fullstorydev/grpcurl:v1.9.3
+26003	Considering c443ba9afcd2 paketobuildpacks/ubuntu-resolute-run-tiny:<none> 28000000
+26004	Ignoring untagged image c443ba9afcd2 paketobuildpacks/ubuntu-resolute-run-tiny:<none>
+26005	Considering 684087b40cec paketobuildpacks/ubuntu-resolute-run-tiny:<none> 28000000
+26006	Ignoring untagged image 684087b40cec paketobuildpacks/ubuntu-resolute-run-tiny:<none>
+26007	Considering c50c0f59554d testcontainers/sshd:1.3.0 21000000
+26008	Ignoring small image c50c0f59554d testcontainers/sshd:1.3.0
+26009	Considering 7c1a8a9a47c7 testcontainers/ryuk:0.14.0 4000000
+26010	Ignoring small image 7c1a8a9a47c7 testcontainers/ryuk:0.14.0
+26011	Finished cleanup, leaving the following containers:
+26012
+26013	422MB 957aead5c5a6 localhost/testcontainers/w4m3zuariwcdddz9:latest
+26014	422MB 957aead5c5a6 localhost/testcontainers/9qvnk18r25kert4n:latest
+26015	422MB 957aead5c5a6 localhost/testcontainers/4qq9lyjovsaokvup:latest
+26016	Error response from daemon: conflict: unable to delete 957aead5c5a6 (must be forced) - image is referenced in multiple repositories
+26017	Error response from daemon: conflict: unable to delete 957aead5c5a6 (must be forced) - image is referenced in multiple repositories
+26018
+26019	Found test failures in 2 test tasks:
+26020
+26021	:module:spring-boot-r2dbc:dockerTest
+26022	    org.springframework.boot.r2dbc.docker.compose.SqlServerR2dbcDockerComposeConnectionDetailsFactoryIntegrationTests > runCreatesConnectionDetailsThatCanBeUsedToAccessDatabase(R2dbcConnectionDetails)
+26023
+26024	:smoke-test:spring-boot-smoke-test-data-couchbase:dockerTest
+26025	    smoketest.data.couchbase.SampleDataCouchbaseApplicationSslTests > testRepository()
+26026	287MB c77a9f2c55e7 1b484f:561494e2cd774480b9632285b52414b6
+26027	193MB 1008c73f08e9 redis:7.0.11
+26028	91.7MB 4931eeeb841b lldap/lldap:v0.6.1-alpine
+26029	85.1MB ccc189ace632 ghcr.io/github/gh-aw-firewall/squid:latest
+26030	73MB f8ee4dedc7d5 ghcr.io/github/github-mcp-server:latest
+26031	58.5MB 0a28bde59d7e paketobuildpacks/ubuntu-resolute-run-tiny:latest
+26032	42MB 16ee29606dc5 axllent/mailpit:v1.19.0
+26033	39.8MB 085e183ca334 fullstorydev/grpcurl:v1.9.3
+26034	28.5MB c443ba9afcd2 paketobuildpacks/ubuntu-resolute-run-tiny:<none>
+26035	28.5MB 684087b40cec paketobuildpacks/ubuntu-resolute-run-tiny:<none>
+26036	21.3MB c50c0f59554d testcontainers/sshd:1.3.0
+26037	4.83MB 7c1a8a9a47c7 testcontainers/ryuk:0.14.0
+26038
+26039	Filesystem       Size  Used Avail Use% Mounted on
+26040	/dev/root        145G   49G   97G  34% /
+26041	tmpfs            7.9G     0  7.9G   0% /dev/shm
+26042	tmpfs            3.2G  1.1M  3.2G   1% /run
+26043	efivarfs         128M   32K  128M   1% /sys/firmware/efi/efivars
+26044	none             1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+26045	none             1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+26046	/dev/nvme0n1p13  989M   84M  838M  10% /boot
+26047	/dev/nvme0n1p15  105M  6.3M   99M   7% /boot/efi
+26048	none             1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+26049	tmpfs            1.6G  8.0K  1.6G   1% /run/user/1001
+26050	none             1.0M     0  1.0M   0% /run/credentials/[REDACTED]
+26051	none             1.0M     0  1.0M   0% /run/credentials/[REDACTED]
+26052
+26053
+26054	> Task :smoke-test:spring-boot-smoke-test-session-data-redis-webflux:check
+26055	> Task :smoke-test:spring-boot-smoke-test-session-data-redis-webflux:build
+26056	gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-and-publish-1796690339311.json
+26057
+26058	[Incubating] Problems report is available at: file:///home/runner/work/spring-boot/spring-boot/build/reports/problems/problems-report.html
+26059
+26060	Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+26061
+26062	You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+26063
+26064	For more on this, please refer to https://docs.gradle.org/9.9.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+26065
+26066	BUILD SUCCESSFUL in 1h 46m 7s
+26067	9882 actionable tasks: 9369 executed, 513 from cache
+26068
+26069	Publishing Build Scan to Develocity...
+26070	gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-scans/build-and-publish-1796690339311.json
+26071	https://ge.spring.io/s/zlmxhwtypeadc
+26072
+26073	##[end-action id=build-and-publish.publish;outcome=success;conclusion=success;duration_ms=6370142]
+26074	##[start-action display=Read Version From gradle.properties;id=build-and-publish.read-version]
+26075	##[group]Run version=$(sed -n 's/version=\(.*\)/\1/p' gradle.properties)
+26076	version=$(sed -n 's/version=\(.*\)/\1/p' gradle.properties)
+26077	echo "Version is $version"
+26078	echo "version=$version" >> $GITHUB_OUTPUT
+26079	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+26080	env:
+26081	  JAVA_HOME: /opt/hostedtoolcache/Java_Liberica_jdk/25.0.5-1.5/x64
+26082	  JAVA_HOME_25_X64: /opt/hostedtoolcache/Java_Liberica_jdk/25.0.5-1.5/x64
+26083	  MAVEN_ARGS: -ntp
+26084	  GRADLE_ACTION_ID: gradle/actions/setup-gradle
+26085	  GRADLE_USER_HOME: /home/runner/.gradle
+26086	  GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+26087	  DEVELOCITY_ACCESS_KEY: ***
+26088	  GRADLE_ENTERPRISE_ACCESS_KEY: ***
+26089	  DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+26090	  DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+26091	  GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+26092	##[endgroup]
+26093	Version is 4.2.1-SNAPSHOT
+26094	##[end-action id=build-and-publish.read-version;outcome=success;conclusion=success;duration_ms=84]
+26095	##[group]Run spring-io/artifactory-deploy-action@860632611280011966e3f460520dca3733bd9a93
+26096	with:
+26097	  build-name: spring-boot-4.2.x
+26098	  folder: deployment-repository
+26099	  password: [REDACTED]
+26100	  repository: libs-snapshot-local
+26101	  signing-key: ***
+26102	  signing-passphrase: ***
+26103	  threads: 8
+26104	  uri: https://repo.spring.io
+26105	  username: ***
+26106	  build-number: 9375
+26107	  build-uri: https://github.com/spring-projects/spring-boot/actions/runs/47954894827
+26108	  vcs-revision: 16c03ddc2421f18c42cc6260b60166d53a563c35
+26109	env:
+26110	  JAVA_HOME: /opt/hostedtoolcache/Java_Liberica_jdk/25.0.5-1.5/x64
+26111	  JAVA_HOME_25_X64: /opt/hostedtoolcache/Java_Liberica_jdk/25.0.5-1.5/x64
+26112	  MAVEN_ARGS: -ntp
+26113	  GRADLE_ACTION_ID: gradle/actions/setup-gradle
+26114	  GRADLE_USER_HOME: /home/runner/.gradle
+26115	  GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+26116	  DEVELOCITY_ACCESS_KEY: ***
+26117	  GRADLE_ENTERPRISE_ACCESS_KEY: ***
+26118	  DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+26119	  DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+26120	  GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+26121	##[endgroup]
+26122	##[command]/usr/bin/docker run --name b484f561494e2cd774480b9632285b52414b6_1c1ecc --label 1b484f --workdir /github/workspace --rm -e "JAVA_HOME" -e "JAVA_HOME_25_X64" -e "MAVEN_ARGS" -e "GRADLE_ACTION_ID" -e "GRADLE_USER_HOME" -e "GRADLE_BUILD_ACTION_SETUP_COMPLETED" -e "DEVELOCITY_ACCESS_KEY" -e "GRADLE_ENTERPRISE_ACCESS_KEY" -e "DEVELOCITY_INJECTION_INIT_SCRIPT_NAME" -e "DEVELOCITY_INJECTION_CUSTOM_VALUE" -e "GITHUB_DEPENDENCY_GRAPH_ENABLED" -e "INPUT_BUILD-NAME" -e "INPUT_FOLDER" -e "INPUT_PASSWORD" -e "INPUT_PROJECT" -e "INPUT_REPOSITORY" -e "INPUT_SIGNING-KEY" -e "INPUT_SIGNING-PASSPHRASE" -e "INPUT_THREADS" -e "INPUT_URI" -e "INPUT_USERNAME" -e "INPUT_BUILD-NUMBER" -e "INPUT_BUILD-URI" -e "INPUT_VCS-REVISION" -e "INPUT_SIGNING-KEY-ID" -e "INPUT_ARTIFACT-PROPERTIES" -e "HOME" -e "GITHUB_JOB" -e "GITHUB_REF" -e "GITHUB_SHA" -e "GITHUB_REPOSITORY" -e "GITHUB_REPOSITORY_OWNER" -e "GITHUB_REPOSITORY_OWNER_ID" -e "GITHUB_RUN_ID" -e "GITHUB_RUN_NUMBER" -e "GITHUB_RETENTION_DAYS" -e "GI
+26123	Signing artifacts
+26124	Deploying 3248 artifacts to libs-snapshot-local in https://repo.spring.io as build 9375 of spring-boot-4.2.x using 8 thread(s)
+26125	Deployed 50 of 3248 artifacts in 3s
+26126	Deployed 100 of 3248 artifacts in 6s
+26127	Deployed 150 of 3248 artifacts in 9s
+26128	Deployed 200 of 3248 artifacts in 11s
+26129	Deployed 250 of 3248 artifacts in 14s
+26130	Deployed 300 of 3248 artifacts in 16s
+26131	Deployed 350 of 3248 artifacts in 19s
+26132	Deployed 400 of 3248 artifacts in 22s
+26133	Deployed 450 of 3248 artifacts in 25s
+26134	Deployed 500 of 3248 artifacts in 27s
+26135	Deployed 550 of 3248 artifacts in 30s
+26136	Deployed 600 of 3248 artifacts in 33s
+26137	Deployed 650 of 3248 artifacts in 37s
+26138	Deployed 700 of 3248 artifacts in 39s
+26139	Deployed 750 of 3248 artifacts in 42s
+26140	Deployed 800 of 3248 artifacts in 44s
+26141	Deployed 850 of 3248 artifacts in 46s
+26142	Deployed 900 of 3248 artifacts in 48s
+26143	Deployed 950 of 3248 artifacts in 50s
+26144	Deployed 1000 of 3248 artifacts in 54s
+26145	Deployed 1050 of 3248 artifacts in 59s
+26146	Deployed 1100 of 3248 artifacts in 62s
+26147	Deployed 1150 of 3248 artifacts in 65s
+26148	Deployed 1200 of 3248 artifacts in 69s
+26149	Deployed 1250 of 3248 artifacts in 72s
+26150	Deployed 1300 of 3248 artifacts in 74s
+26151	Deployed 1350 of 3248 artifacts in 76s
+26152	Deployed 1400 of 3248 artifacts in 79s
+26153	Deployed 1450 of 3248 artifacts in 81s
+26154	Deployed 1500 of 3248 artifacts in 84s
+26155	Deployed 1550 of 3248 artifacts in 86s
+26156	Deployed 1600 of 3248 artifacts in 89s
+26157	Deploy failed with null response. Retrying in 5000ms.
+26158	Deployed 1650 of 3248 artifacts in 396s
+26159	Deployed 1700 of 3248 artifacts in 399s
+26160	Deployed 1750 of 3248 artifacts in 402s
+26161	Deployed 1800 of 3248 artifacts in 404s
+26162	Deployed 1850 of 3248 artifacts in 407s
+26163	Deployed 1900 of 3248 artifacts in 409s
+26164	Deployed 1950 of 3248 artifacts in 412s
+26165	Deployed 2000 of 3248 artifacts in 414s
+26166	Deployed 2050 of 3248 artifacts in 417s
+26167	Deployed 2100 of 3248 artifacts in 420s
+26168	Deployed 2150 of 3248 artifacts in 422s
+26169	Deployed 2200 of 3248 artifacts in 425s
+26170	Deployed 2250 of 3248 artifacts in 428s
+26171	Deployed 2300 of 3248 artifacts in 430s
+26172	Deployed 2350 of 3248 artifacts in 432s
+26173	Deployed 2400 of 3248 artifacts in 434s
+26174	Deployed 2450 of 3248 artifacts in 436s
+26175	Deployed 2500 of 3248 artifacts in 439s
+26176	Deployed 2550 of 3248 artifacts in 441s
+26177	Deployed 2600 of 3248 artifacts in 443s
+26178	Deployed 2650 of 3248 artifacts in 446s
+26179	Deployed 2700 of 3248 artifacts in 449s
+26180	Deployed 2750 of 3248 artifacts in 451s
+26181	Deployed 2800 of 3248 artifacts in 454s
+26182	Deployed 2850 of 3248 artifacts in 456s
+26183	Deployed 2900 of 3248 artifacts in 459s
+26184	Deployed 2950 of 3248 artifacts in 461s
+26185	Deployed 3000 of 3248 artifacts in 464s
+26186	Deployed 3050 of 3248 artifacts in 466s
+26187	Deployed 3100 of 3248 artifacts in 469s
+26188	Deployed 3150 of 3248 artifacts in 472s
+26189	Deployed 3200 of 3248 artifacts in 474s
+26190	Deployed all 3248 artifacts in 480s
+26191	##[error]The operation was canceled.
+26192	Prepare all required actions
+26193	##[group]Run ./.github/actions/send-notification
+26194	with:
+26195	  build-scan-url: https://ge.spring.io/s/zlmxhwtypeadc
+26196	  run-name: main | Linux | Java 25
+26197	  status: cancelled
+26198	  webhook-url: ***
+26199	env:
+26200	  JAVA_HOME: /opt/hostedtoolcache/Java_Liberica_jdk/25.0.5-1.5/x64
+26201	  JAVA_HOME_25_X64: /opt/hostedtoolcache/Java_Liberica_jdk/25.0.5-1.5/x64
+26202	  MAVEN_ARGS: -ntp
+26203	  GRADLE_ACTION_ID: gradle/actions/setup-gradle
+26204	  GRADLE_USER_HOME: /home/runner/.gradle
+26205	  GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+26206	  DEVELOCITY_ACCESS_KEY: ***
+26207	  GRADLE_ENTERPRISE_ACCESS_KEY: ***
+26208	  DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+26209	  DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+26210	  GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+26211	##[endgroup]
+26212	##[start-action display=Prepare Variables;id=__self.__run]
+26213	##[group]Run echo "BUILD_SCAN= [<https://ge.spring.io/s/zlmxhwtypeadc|Build Scan>]" >> "$GITHUB_ENV"
+26214	echo "BUILD_SCAN= [<https://ge.spring.io/s/zlmxhwtypeadc|Build Scan>]" >> "$GITHUB_ENV"
+26215	echo "RUN_URL=https://github.com/spring-projects/spring-boot/actions/runs/47954894827" >> "$GITHUB_ENV"
+26216	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+26217	env:
+26218	  JAVA_HOME: /opt/hostedtoolcache/Java_Liberica_jdk/25.0.5-1.5/x64
+26219	  JAVA_HOME_25_X64: /opt/hostedtoolcache/Java_Liberica_jdk/25.0.5-1.5/x64
+26220	  MAVEN_ARGS: -ntp
+26221	  GRADLE_ACTION_ID: gradle/actions/setup-gradle
+26222	  GRADLE_USER_HOME: /home/runner/.gradle
+26223	  GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+26224	  DEVELOCITY_ACCESS_KEY: ***
+26225	  GRADLE_ENTERPRISE_ACCESS_KEY: ***
+26226	  DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+26227	  DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+26228	  GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+26229	##[endgroup]
+26230	##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=13]
+26231	##[start-action display=Success Notification;id=__self.__run_2]
+26232	##[end-action id=__self.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+26233	##[start-action display=Failure Notification;id=__self.__run_3]
+26234	##[end-action id=__self.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+26235	##[start-action display=Cancel Notification;id=__self.__run_4]
+26236	##[group]Run curl -X POST '***' -H 'Content-Type: application/json' -d '{ text: "<https://github.com/spring-projects/spring-boot/actions/runs/47954894827|main | Linux | Java 25> was cancelled"}' || true
+26237	curl -X POST '***' -H 'Content-Type: application/json' -d '{ text: "<https://github.com/spring-projects/spring-boot/actions/runs/47954894827|main | Linux | Java 25> was cancelled"}' || true
+26238	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+26239	env:
+26240	  JAVA_HOME: /opt/hostedtoolcache/Java_Liberica_jdk/25.0.5-1.5/x64
+26241	  JAVA_HOME_25_X64: /opt/hostedtoolcache/Java_Liberica_jdk/25.0.5-1.5/x64
+26242	  MAVEN_ARGS: -ntp
+26243	  GRADLE_ACTION_ID: gradle/actions/setup-gradle
+26244	  GRADLE_USER_HOME: /home/runner/.gradle
+26245	  GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+26246	  DEVELOCITY_ACCESS_KEY: ***
+26247	  GRADLE_ENTERPRISE_ACCESS_KEY: ***
+26248	  DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+26249	  DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+26250	  GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+26251	  BUILD_SCAN:  [<https://ge.spring.io/s/zlmxhwtypeadc|Build Scan>]
+26252	  RUN_URL: https://github.com/spring-projects/spring-boot/actions/runs/47954894827
+26253	##[endgroup]
+26254	  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+26255	                                 Dload  Upload  Total   Spent   Left   Speed
+26256
+26257	  0      0   0      0   0      0      0      0                              0
+26258	100    446   0    325 100    121    877    326                              0
+26259	100    446   0    325 100    121    877    326                              0
+26260	{
+26261	  "name": "spaces/AAAAuk_dnXc/messages/e9BEK-oYmB8.e9BEK-oYmB8",
+26262	  "text": "\u003chttps://github.com/spring-projects/spring-boot/actions/runs/47954894827|main | Linux | Java 25\u003e was cancelled",
+26263	  "thread": {
+26264	    "name": "spaces/AAAAuk_dnXc/threads/e9BEK-oYmB8"
+26265	  },
+26266	  "space": {
+26267	    "name": "spaces/AAAAuk_dnXc"
+26268	  }
+26269	}
+26270	100    446   0    325 100    121    876    326                              0
+26271	##[end-action id=__self.__run_4;outcome=success;conclusion=success;duration_ms=417]
+26272	Post job cleanup.
+26273	##[start-action display=Set Up Gradle;id=__9722f5d7-9ac9-4170-b094-32027451bd07.__gradle_actions_2]
+26274	##[end-action id=__9722f5d7-9ac9-4170-b094-32027451bd07.__gradle_actions_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+26275	##[start-action display=Set Up Gradle With Read/Write Cache;id=__9722f5d7-9ac9-4170-b094-32027451bd07.__gradle_actions]
+26276	##[end-action id=__9722f5d7-9ac9-4170-b094-32027451bd07.__gradle_actions;outcome=skipped;conclusion=skipped;duration_ms=0]
+26277	##[start-action display=Set Up Java;id=__9722f5d7-9ac9-4170-b094-32027451bd07.__actions_setup-java]
+26278	Post job cleanup.
+26279	##[end-action id=__9722f5d7-9ac9-4170-b094-32027451bd07.__actions_setup-java;outcome=success;conclusion=success;duration_ms=248]
+26280	Post job cleanup.
+26281	[command]/usr/bin/git version
+26282	git version 2.56.1
+26283	Temporarily overriding HOME='/home/runner/work/_temp/ac421196-2f1a-4917-89d9-b0d9c71ae44d' before making global git config changes
+26284	Adding repository directory to the temporary git global config as a safe directory
+26285	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/spring-boot/spring-boot
+26286	Removing SSH command configuration
+26287	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+26288	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+26289	Removing HTTP extra header
+26290	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+26291	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+26292	Removing includeIf entries pointing to credentials config files
+26293	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+26294	includeif.gitdir:/home/runner/work/spring-boot/spring-boot/.git.path
+26295	includeif.gitdir:/home/runner/work/spring-boot/spring-boot/.git/worktrees/*.path
+26296	includeif.gitdir:/github/workspace/.git.path
+26297	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+26298	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/spring-boot/spring-boot/.git.path
+26299	/home/runner/work/_temp/git-credentials-23a6898a-a1b4-47ab-8ff6-ae6711aef71d.config
+26300	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/spring-boot/spring-boot/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-23a6898a\-a1b4\-47ab\-8ff6\-ae6711aef71d\.config
+26301	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/spring-boot/spring-boot/.git/worktrees/*.path
+26302	/home/runner/work/_temp/git-credentials-23a6898a-a1b4-47ab-8ff6-ae6711aef71d.config
+26303	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/spring-boot/spring-boot/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-23a6898a\-a1b4\-47ab\-8ff6\-ae6711aef71d\.config
+26304	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+26305	/github/runner_temp/git-credentials-23a6898a-a1b4-47ab-8ff6-ae6711aef71d.config
+26306	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-23a6898a\-a1b4\-47ab\-8ff6\-ae6711aef71d\.config
+26307	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+26308	/github/runner_temp/git-credentials-23a6898a-a1b4-47ab-8ff6-ae6711aef71d.config
+26309	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-23a6898a\-a1b4\-47ab\-8ff6\-ae6711aef71d\.config
+26310	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+26311	Removing credentials config '/home/runner/work/_temp/git-credentials-23a6898a-a1b4-47ab-8ff6-ae6711aef71d.config'
+26312	Evaluate and set job outputs
+26313	Set output 'version'
+26314	Cleaning up orphan processes

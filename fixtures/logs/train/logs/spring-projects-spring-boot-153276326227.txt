@@ -1,0 +1,402 @@
+0	Process completed with exit code 1.
+0	The 'tool-cache' input is deprecated; it was renamed to 'preinstalled-runtimes'. It still works and will keep working until v3.0.0 — please rename it when convenient.
+2424	PaketoBuilderTests > plainDistZipJarApp() FAILED
+2425	    java.lang.AssertionError at PaketoBuilderTests.java:486
+2426
+2427	PaketoBuilderTests > executableJarApp() FAILED
+2428	    java.lang.AssertionError at PaketoBuilderTests.java:486
+2429
+2430	PaketoBuilderTests > executableWarApp() FAILED
+2431	    java.lang.AssertionError at PaketoBuilderTests.java:486
+2432
+2433	PaketoBuilderTests > classDataSharingApp() FAILED
+2434	    java.lang.AssertionError at PaketoBuilderTests.java:486
+2435
+2436	PaketoBuilderTests > plainWarApp() FAILED
+2437	    java.lang.AssertionError at PaketoBuilderTests.java:486
+2438
+2439	PaketoBuilderTests > plainDistZipJarApp() FAILED
+2440	    java.lang.AssertionError at PaketoBuilderTests.java:486
+2441
+2442	PaketoBuilderTests > executableJarApp() FAILED
+2443	    java.lang.AssertionError at PaketoBuilderTests.java:486
+2444
+2445	PaketoBuilderTests > executableWarApp() FAILED
+2446	    java.lang.AssertionError at PaketoBuilderTests.java:486
+2447
+2448	PaketoBuilderTests > classDataSharingApp() FAILED
+2449	    java.lang.AssertionError at PaketoBuilderTests.java:486
+2450
+2451	PaketoBuilderTests > plainWarApp() FAILED
+2452	    java.lang.AssertionError at PaketoBuilderTests.java:486
+2453
+2454	PaketoBuilderTests > plainDistZipJarApp() FAILED
+2455	    java.lang.AssertionError at PaketoBuilderTests.java:486
+2456
+2457	PaketoBuilderTests > executableJarApp() FAILED
+2458	    java.lang.AssertionError at PaketoBuilderTests.java:486
+2459
+2460	PaketoBuilderTests > executableWarApp() FAILED
+2461	    java.lang.AssertionError at PaketoBuilderTests.java:486
+2462
+2463	PaketoBuilderTests > classDataSharingApp() FAILED
+2464	    java.lang.AssertionError at PaketoBuilderTests.java:486
+2465
+2466
+2467	24 tests completed, 20 failed, 1 skipped
+2468	PaketoBuilderTests > plainWarApp() FAILED
+2469	    java.lang.AssertionError at PaketoBuilderTests.java:486
+2470
+2471	> Task :system-test:spring-boot-image-system-tests:systemTest FAILED
+2472
+2473	Found test failures in 1 test task:
+2474
+2475	:system-test:spring-boot-image-system-tests:systemTest
+2476	    org.springframework.boot.image.paketo.PaketoBuilderTests > classDataSharingApp()
+2477	    org.springframework.boot.image.paketo.PaketoBuilderTests > classDataSharingApp()
+2478	    org.springframework.boot.image.paketo.PaketoBuilderTests > classDataSharingApp()
+2479	    org.springframework.boot.image.paketo.PaketoBuilderTests > classDataSharingApp()
+2480	    org.springframework.boot.image.paketo.PaketoBuilderTests > executableJarApp()
+2481	    org.springframework.boot.image.paketo.PaketoBuilderTests > executableJarApp()
+2482	    org.springframework.boot.image.paketo.PaketoBuilderTests > executableJarApp()
+2483	    org.springframework.boot.image.paketo.PaketoBuilderTests > executableJarApp()
+2484	    org.springframework.boot.image.paketo.PaketoBuilderTests > executableWarApp()
+2485	    org.springframework.boot.image.paketo.PaketoBuilderTests > executableWarApp()
+2486	    org.springframework.boot.image.paketo.PaketoBuilderTests > executableWarApp()
+2487	    org.springframework.boot.image.paketo.PaketoBuilderTests > executableWarApp()
+2488	    org.springframework.boot.image.paketo.PaketoBuilderTests > plainDistZipJarApp()
+2489	    org.springframework.boot.image.paketo.PaketoBuilderTests > plainDistZipJarApp()
+2490	    org.springframework.boot.image.paketo.PaketoBuilderTests > plainDistZipJarApp()
+2491	    org.springframework.boot.image.paketo.PaketoBuilderTests > plainDistZipJarApp()
+2492	    org.springframework.boot.image.paketo.PaketoBuilderTests > plainWarApp()
+2493	    org.springframework.boot.image.paketo.PaketoBuilderTests > plainWarApp()
+2494	    org.springframework.boot.image.paketo.PaketoBuilderTests > plainWarApp()
+2495	    org.springframework.boot.image.paketo.PaketoBuilderTests > plainWarApp()
+2496
+2497	FAILURE: Build failed with an exception.
+2498
+2499	gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/run-system-tests-1797410423840.json
+2500	* What went wrong:
+2501	Execution failed for task ':system-test:spring-boot-image-system-tests:systemTest'.
+2502	> There were failing tests. See the report at: file:///home/runner/work/spring-boot/spring-boot/system-test/spring-boot-image-system-tests/build/reports/tests/systemTest/index.html
+2503
+2504	BUILD FAILED in 19m 8s
+2505
+2506	[Incubating] Problems report is available at: file:///home/runner/work/spring-boot/spring-boot/build/reports/problems/problems-report.html
+2507
+2508	Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+2509
+2510	You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+2511
+2512	For more on this, please refer to https://docs.gradle.org/9.9.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+2513	275 actionable tasks: 212 executed, 63 from cache
+2514
+2515	Publishing Build Scan to Develocity...
+2516	gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-scans/run-system-tests-1797410423840.json
+2517	https://ge.spring.io/s/xvlmrshy63o6s
+2518
+2519	##[error]Process completed with exit code 1.
+2520	##[group]Run docker version ; docker info
+2521	docker version ; docker info
+2522	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2523	env:
+2524	  JAVA_HOME: /opt/hostedtoolcache/Java_Liberica_jdk/25.0.5-1.5/x64
+2525	  JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Liberica_jdk/21.0.13-1.5/x64
+2526	  JAVA_HOME_25_X64: /opt/hostedtoolcache/Java_Liberica_jdk/25.0.5-1.5/x64
+2527	  MAVEN_ARGS: -ntp
+2528	  GRADLE_ACTION_ID: gradle/actions/setup-gradle
+2529	  GRADLE_USER_HOME: /home/runner/.gradle
+2530	  GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+2531	  DEVELOCITY_ACCESS_KEY: ***
+2532	  GRADLE_ENTERPRISE_ACCESS_KEY: ***
+2533	  DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+2534	  DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+2535	  GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+2536	##[endgroup]
+2537	Client: Docker Engine - Community
+2538	 Version:           29.4.2
+2539	 API version:       1.54
+2540	 Go version:        go1.26.2
+2541	 Git commit:        055a478
+2542	 Built:             Fri May  1 10:24:04 2026
+2543	 OS/Arch:           linux/amd64
+2544	 Context:           default
+2545
+2546	Server: Docker Engine - Community
+2547	 Engine:
+2548	  Version:          29.4.2
+2549	  API version:      1.54 (minimum version 1.40)
+2550	  Go version:       go1.26.2
+2551	  Git commit:       d329809
+2552	  Built:            Fri May  1 10:24:04 2026
+2553	  OS/Arch:          linux/amd64
+2554	  Experimental:     false
+2555	 containerd:
+2556	  Version:          v2.4.2
+2557	  GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+2558	 runc:
+2559	  Version:          1.5.3
+2560	  GitCommit:        v1.5.3-0-g46365c62
+2561	 docker-init:
+2562	  Version:          0.19.0
+2563	  GitCommit:        de40ad0
+2564	Client: Docker Engine - Community
+2565	 Version:    29.4.2
+2566	 Context:    default
+2567	 Debug Mode: false
+2568	 Plugins:
+2569	  buildx: Docker Buildx (Docker Inc.)
+2570	    Version:  v0.39.1
+2571	    Path:     /usr/libexec/docker/cli-plugins/docker-buildx
+2572	  compose: Docker Compose (Docker Inc.)
+2573	    Version:  v5.1.3
+2574	    Path:     /usr/libexec/docker/cli-plugins/docker-compose
+2575
+2576	Server:
+2577	 Containers: 1
+2578	  Running: 1
+2579	  Paused: 0
+2580	  Stopped: 0
+2581	 Images: 5
+2582	 Server Version: 29.4.2
+2583	 Storage Driver: overlay2
+2584	  Backing Filesystem: extfs
+2585	  Supports d_type: true
+2586	  Using metacopy: false
+2587	  Native Overlay Diff: false
+2588	  userxattr: false
+2589	 Logging Driver: json-file
+2590	 Cgroup Driver: systemd
+2591	 Cgroup Version: 2
+2592	 Plugins:
+2593	  Volume: local
+2594	  Network: bridge host ipvlan macvlan null overlay
+2595	  Log: awslogs fluentd gcplogs gelf journald json-file local splunk syslog
+2596	 CDI spec directories:
+2597	  /etc/cdi
+2598	  /var/run/cdi
+2599	 Swarm: inactive
+2600	 Runtimes: io.containerd.runc.v2 runc
+2601	 Default Runtime: runc
+2602	 Init Binary: docker-init
+2603	 containerd version: b7a25261e029d68978bbf290df0a62fc819b3c51
+2604	 runc version: v1.5.3-0-g46365c62
+2605	 init version: de40ad0
+2606	 Security Options:
+2607	  apparmor
+2608	  seccomp
+2609	   Profile: builtin
+2610	  cgroupns
+2611	 Kernel Version: 7.0.0-1020-azure
+2612	 Operating System: Ubuntu 26.04.1 LTS
+2613	 OSType: linux
+2614	 Architecture: x86_64
+2615	 CPUs: 4
+2616	 Total Memory: 15.61GiB
+2617	 Name: runnervm5g69j
+2618	 ID: 5e6d5f43-d65b-4607-ab1a-5e3524e9d4fe
+2619	 Docker Root Dir: /var/lib/docker
+2620	 Debug Mode: false
+2621	 Username: githubactions
+2622	 Experimental: false
+2623	 Insecure Registries:
+2624	  ::1/128
+2625	  127.0.0.0/8
+2626	 Live Restore Enabled: false
+2627	 Firewall Backend: iptables
+2628
+2629	##[group]Run docker image ls --digests
+2630	docker image ls --digests
+2631	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2632	env:
+2633	  JAVA_HOME: /opt/hostedtoolcache/Java_Liberica_jdk/25.0.5-1.5/x64
+2634	  JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Liberica_jdk/21.0.13-1.5/x64
+2635	  JAVA_HOME_25_X64: /opt/hostedtoolcache/Java_Liberica_jdk/25.0.5-1.5/x64
+2636	  MAVEN_ARGS: -ntp
+2637	  GRADLE_ACTION_ID: gradle/actions/setup-gradle
+2638	  GRADLE_USER_HOME: /home/runner/.gradle
+2639	  GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+2640	  DEVELOCITY_ACCESS_KEY: ***
+2641	  GRADLE_ENTERPRISE_ACCESS_KEY: ***
+2642	  DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+2643	  DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+2644	  GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+2645	##[endgroup]
+2646	REPOSITORY                                  TAG             DIGEST                                                                    IMAGE ID       CREATED         SIZE
+2647	paketobuildpacks/ubuntu-resolute-run        latest          sha256:22d626add874c8008b7c2fb691297bb5935a8cbd769344334aed1875d84f6433   40bf6c0e8787   8 hours ago     195MB
+2648	paketobuildpacks/ubuntu-resolute-run-tiny   latest          sha256:d03b481cabe79354bb266c45e809a739551b2eaab0d77d6f6c755885c360b00b   b3d3b6efb9e2   8 hours ago     18.9MB
+2649	testcontainers/ryuk                         0.14.0          sha256:7c1a8a9a47c780ed0f983770a662f80deb115d95cce3e2daa3d12115b8cd28f0   9a5f93e8f930   14 months ago   2.4MB
+2650	tomcat                                      11.0.10-jdk17   sha256:e1fe6ae3e857f06a4a3e92d82df4e32fc5208467fc3164d8b12113b9b38c6c77   5cdeb474b031   16 months ago   440MB
+2651	paketobuildpacks/ubuntu-resolute-builder    latest          sha256:bb714f9852b0f06acf349d6fec369f5fb7595e543e55575efa0669a917b3c230   73dbfd667924   46 years ago    3.28GB
+2652	Prepare all required actions
+2653	##[group]Run ./.github/actions/send-notification
+2654	with:
+2655	  build-scan-url: https://ge.spring.io/s/xvlmrshy63o6s
+2656	  run-name: main | System Tests | Java 21
+2657	  status: failure
+2658	  webhook-url: ***
+2659	env:
+2660	  JAVA_HOME: /opt/hostedtoolcache/Java_Liberica_jdk/25.0.5-1.5/x64
+2661	  JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Liberica_jdk/21.0.13-1.5/x64
+2662	  JAVA_HOME_25_X64: /opt/hostedtoolcache/Java_Liberica_jdk/25.0.5-1.5/x64
+2663	  MAVEN_ARGS: -ntp
+2664	  GRADLE_ACTION_ID: gradle/actions/setup-gradle
+2665	  GRADLE_USER_HOME: /home/runner/.gradle
+2666	  GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+2667	  DEVELOCITY_ACCESS_KEY: ***
+2668	  GRADLE_ENTERPRISE_ACCESS_KEY: ***
+2669	  DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+2670	  DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+2671	  GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+2672	##[endgroup]
+2673	##[start-action display=Prepare Variables;id=__self_2.__run]
+2674	##[group]Run echo "BUILD_SCAN= [<https://ge.spring.io/s/xvlmrshy63o6s|Build Scan>]" >> "$GITHUB_ENV"
+2675	echo "BUILD_SCAN= [<https://ge.spring.io/s/xvlmrshy63o6s|Build Scan>]" >> "$GITHUB_ENV"
+2676	echo "RUN_URL=https://github.com/spring-projects/spring-boot/actions/runs/49755244497" >> "$GITHUB_ENV"
+2677	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2678	env:
+2679	  JAVA_HOME: /opt/hostedtoolcache/Java_Liberica_jdk/25.0.5-1.5/x64
+2680	  JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Liberica_jdk/21.0.13-1.5/x64
+2681	  JAVA_HOME_25_X64: /opt/hostedtoolcache/Java_Liberica_jdk/25.0.5-1.5/x64
+2682	  MAVEN_ARGS: -ntp
+2683	  GRADLE_ACTION_ID: gradle/actions/setup-gradle
+2684	  GRADLE_USER_HOME: /home/runner/.gradle
+2685	  GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+2686	  DEVELOCITY_ACCESS_KEY: ***
+2687	  GRADLE_ENTERPRISE_ACCESS_KEY: ***
+2688	  DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+2689	  DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+2690	  GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+2691	##[endgroup]
+2692	##[end-action id=__self_2.__run;outcome=success;conclusion=success;duration_ms=14]
+2693	##[start-action display=Success Notification;id=__self_2.__run_2]
+2694	##[end-action id=__self_2.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+2695	##[start-action display=Failure Notification;id=__self_2.__run_3]
+2696	##[group]Run curl -X POST '***' -H 'Content-Type: application/json' -d '{ text: "<users/all> *<https://github.com/spring-projects/spring-boot/actions/runs/49755244497|main | System Tests | Java 21> failed*  [<https://ge.spring.io/s/xvlmrshy63o6s|Build Scan>]"}' || true
+2697	curl -X POST '***' -H 'Content-Type: application/json' -d '{ text: "<users/all> *<https://github.com/spring-projects/spring-boot/actions/runs/49755244497|main | System Tests | Java 21> failed*  [<https://ge.spring.io/s/xvlmrshy63o6s|Build Scan>]"}' || true
+2698	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2699	env:
+2700	  JAVA_HOME: /opt/hostedtoolcache/Java_Liberica_jdk/25.0.5-1.5/x64
+2701	  JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Liberica_jdk/21.0.13-1.5/x64
+2702	  JAVA_HOME_25_X64: /opt/hostedtoolcache/Java_Liberica_jdk/25.0.5-1.5/x64
+2703	  MAVEN_ARGS: -ntp
+2704	  GRADLE_ACTION_ID: gradle/actions/setup-gradle
+2705	  GRADLE_USER_HOME: /home/runner/.gradle
+2706	  GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+2707	  DEVELOCITY_ACCESS_KEY: ***
+2708	  GRADLE_ENTERPRISE_ACCESS_KEY: ***
+2709	  DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+2710	  DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+2711	  GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+2712	  BUILD_SCAN:  [<https://ge.spring.io/s/xvlmrshy63o6s|Build Scan>]
+2713	  RUN_URL: https://github.com/spring-projects/spring-boot/actions/runs/49755244497
+2714	##[endgroup]
+2715	  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+2716	                                 Dload  Upload  Total   Spent   Left   Speed
+2717
+2718	  0      0   0      0   0      0      0      0                              0
+2719	100    600   0    412 100    188    756    345                              0
+2720	100    600   0    412 100    188    756    345                              0
+2721	100    600   0    412 100    188    755    344                              0
+2722	{
+2723	  "name": "spaces/AAAAuk_dnXc/messages/kzJYxupYmAY.kzJYxupYmAY",
+2724	  "text": "\u003cusers/all\u003e *\u003chttps://github.com/spring-projects/spring-boot/actions/runs/49755244497|main | System Tests | Java 21\u003e failed*  [\u003chttps://ge.spring.io/s/xvlmrshy63o6s|Build Scan\u003e]",
+2725	  "thread": {
+2726	    "name": "spaces/AAAAuk_dnXc/threads/kzJYxupYmAY"
+2727	  },
+2728	  "space": {
+2729	    "name": "spaces/AAAAuk_dnXc"
+2730	  }
+2731	}
+2732	##[end-action id=__self_2.__run_3;outcome=success;conclusion=success;duration_ms=579]
+2733	##[start-action display=Cancel Notification;id=__self_2.__run_4]
+2734	##[end-action id=__self_2.__run_4;outcome=skipped;conclusion=skipped;duration_ms=0]
+2735	Post job cleanup.
+2736	##[start-action display=Set Up Gradle;id=__bc3d2c05-b3c4-4b35-96a6-f6be71efefff.__gradle_actions_2]
+2737	Post job cleanup.
+2738	In post-action step
+2739	Basic Caching: This build uses the basic open-source caching provider. For faster builds and advanced features, consider switching to the Enhanced Caching provider. See https://github.com/gradle/actions/blob/main/DISTRIBUTION.md for details.
+2740	Basic caching restored entry with key `setup-java-Linux-x64-gradle-00fd59f76ea20fca177666d10a7bbbff69f7737ac477939096af7ce142b2df3c`. Save was skipped.
+2741	##[group]Generating Job Summary
+2742
+2743
+2744	<table>
+2745	    <tr>
+2746	        <th>Gradle Root Project</th>
+2747	        <th>Requested Tasks</th>
+2748	        <th>Gradle Version</th>
+2749	        <th>Build Outcome</th>
+2750	        <th>Build&nbsp;Scan®</th>
+2751	    </tr>
+2752	    <tr>
+2753	        <td>spring-boot-build</td>
+2754	        <td>systemTest</td>
+2755	        <td align='center'>9.9.2</td>
+2756	        <td align='center'>:x:</td>
+2757	        <td><a href="https://ge.spring.io/s/xvlmrshy63o6s" rel="nofollow" target="_blank"><img src="https://img.shields.io/badge/Build%20Scan%C2%AE-06A0CE?logo=Gradle" alt="Build Scan published" /></a></td>
+2758	    </tr>
+2759	</table>
+2760
+2761	============================
+2762	<h4>Gradle State Caching - 🛡️ Basic</h4>
+2763
+2764	**[Basic Caching](https://github.com/gradle/actions/blob/main/docs/setup-gradle.md#basic-caching)** uses the basic open-source caching provider. For faster builds and advanced features, consider the **[Enhanced Caching](https://github.com/gradle/actions/blob/main/docs/setup-gradle.md#enhanced-caching)** provider.
+2765
+2766	<details>
+2767	<summary>Entries: 1 restored, 0 saved - Expand for more details</summary>
+2768
+2769	[Cache was enabled](https://github.com/gradle/actions/blob/main/docs/setup-gradle.md#caching-build-state-between-jobs) — Gradle User Home was restored from the cache and saved for use by subsequent jobs.
+2770
+2771	<pre>
+2772	Entry: Gradle User Home
+2773	    Requested Key : setup-java-Linux-x64-gradle-00fd59f76ea20fca177666d10a7bbbff69f7737ac477939096af7ce142b2df3c
+2774	    Restored  Key : setup-java-Linux-x64-gradle-00fd59f76ea20fca177666d10a7bbbff69f7737ac477939096af7ce142b2df3c
+2775	              Size:
+2776	              Time:
+2777	              (Entry restored: exact match found)
+2778	    Saved     Key :
+2779	              Size:
+2780	              Time:
+2781	              (Entry not saved: entry with key already exists)
+2782	</pre>
+2783	</details>
+2784
+2785	##[endgroup]
+2786	Completed post-action step
+2787	##[end-action id=__bc3d2c05-b3c4-4b35-96a6-f6be71efefff.__gradle_actions_2;outcome=success;conclusion=success;duration_ms=336]
+2788	##[start-action display=Set Up Java;id=__bc3d2c05-b3c4-4b35-96a6-f6be71efefff.__actions_setup-java]
+2789	Post job cleanup.
+2790	##[end-action id=__bc3d2c05-b3c4-4b35-96a6-f6be71efefff.__actions_setup-java;outcome=success;conclusion=success;duration_ms=91]
+2791	Post job cleanup.
+2792	[command]/usr/bin/git version
+2793	git version 2.56.1
+2794	Temporarily overriding HOME='/home/runner/work/_temp/24d73003-5075-420f-a164-95a73436a203' before making global git config changes
+2795	Adding repository directory to the temporary git global config as a safe directory
+2796	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/spring-boot/spring-boot
+2797	Removing SSH command configuration
+2798	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2799	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2800	Removing HTTP extra header
+2801	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2802	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2803	Removing includeIf entries pointing to credentials config files
+2804	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2805	includeif.gitdir:/home/runner/work/spring-boot/spring-boot/.git.path
+2806	includeif.gitdir:/home/runner/work/spring-boot/spring-boot/.git/worktrees/*.path
+2807	includeif.gitdir:/github/workspace/.git.path
+2808	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2809	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/spring-boot/spring-boot/.git.path
+2810	/home/runner/work/_temp/git-credentials-9e2d6adf-2b63-45b0-a503-a1b8ec3636de.config
+2811	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/spring-boot/spring-boot/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-9e2d6adf\-2b63\-45b0\-a503\-a1b8ec3636de\.config
+2812	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/spring-boot/spring-boot/.git/worktrees/*.path
+2813	/home/runner/work/_temp/git-credentials-9e2d6adf-2b63-45b0-a503-a1b8ec3636de.config
+2814	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/spring-boot/spring-boot/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-9e2d6adf\-2b63\-45b0\-a503\-a1b8ec3636de\.config
+2815	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2816	/github/runner_temp/git-credentials-9e2d6adf-2b63-45b0-a503-a1b8ec3636de.config
+2817	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-9e2d6adf\-2b63\-45b0\-a503\-a1b8ec3636de\.config
+2818	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2819	/github/runner_temp/git-credentials-9e2d6adf-2b63-45b0-a503-a1b8ec3636de.config
+2820	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-9e2d6adf\-2b63\-45b0\-a503\-a1b8ec3636de\.config
+2821	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2822	Removing credentials config '/home/runner/work/_temp/git-credentials-9e2d6adf-2b63-45b0-a503-a1b8ec3636de.config'
+2823	Cleaning up orphan processes

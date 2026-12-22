@@ -1,0 +1,409 @@
+0	Process completed with exit code 1.
+0	Same-run benchmark comparison failed. See the comparison report and workflow log.
+0	Process completed with exit code 1.
+269	env:
+270	  BLACKSMITH_RUNNER_MESSAGE_WAIT_MS: 132
+271	  BLACKSMITH_RUNNER_ACQUIRE_JOB_MS: 481
+272	  GITHUB_REPO_NAME: pnpm/pnpm
+273	##[endgroup]
+274	##[error]Process completed with exit code 1.
+386	  },
+387	  "isolated-linker.repeat-install.cold-cache.hot-store": {
+388	    "latency": {
+389	      "value": 9553326
+390	    },
+391	    "peak_rss": {
+392	      "value": 61665280
+393	    }
+394	  },
+395	  "isolated-linker.fresh-install.cold-cache.cold-store": {
+396	    "latency": {
+397	      "value": 2381441172
+398	    },
+399	    "peak_rss": {
+400	      "value": 895393792
+401	    }
+402	  },
+403	  "isolated-linker.fresh-install.hot-cache.hot-store": {
+404	    "latency": {
+405	      "value": 509744584
+406	    },
+407	    "peak_rss": {
+408	      "value": 1687420928
+409	    }
+410	  },
+411	  "isolated-linker.fresh-install.cold-cache.hot-store": {
+412	    "latency": {
+413	      "value": 1497726982
+414	    },
+415	    "peak_rss": {
+416	      "value": 583331840
+417	    }
+418	  },
+419	  "isolated-linker.fresh-install.cold-cache.hot-store.cold-pnpr-resolve": {
+420	    "latency": {
+421	      "value": 1491963757.0000002
+422	    },
+423	    "peak_rss": {
+424	      "value": 588115968
+425	    }
+426	  },
+427	  "isolated-linker.fresh-resolve.hot-cache.offline": {
+428	    "latency": {
+429	      "value": 216404031.00000003
+430	    },
+431	    "peak_rss": {
+432	      "value": 881508352
+433	    }
+434	  },
+435	  "isolated-linker.peer-heavy-resolve.hot-cache.offline": {
+436	    "latency": {
+437	      "value": 194690446.00000003
+438	    },
+439	    "peak_rss": {
+440	      "value": 271499264
+441	    }
+442	  },
+443	  "isolated-linker.linked-workspace-resolve.hot-cache.offline": {
+444	    "latency": {
+445	      "value": 80501767
+446	    },
+447	    "peak_rss": {
+448	      "value": 145154048
+449	    }
+450	  },
+451	  "isolated-linker.workspace-heavy-resolve.hot-cache.offline": {
+452	    "latency": {
+453	      "value": 20325651
+454	    },
+455	    "peak_rss": {
+456	      "value": 103882752
+457	    }
+458	  },
+459	  "isolated-linker.injected-workspace-repeat-install.hot-cache.hot-store": {
+460	    "latency": {
+461	      "value": 84975489
+462	    },
+463	    "peak_rss": {
+464	      "value": 100274176
+465	    }
+466	  },
+467	  "isolated-linker.fresh-restore.cold-cache.cold-store.cold-pnpr": {
+468	    "latency": {
+469	      "value": 4398853652
+470	    },
+471	    "peak_rss": {
+472	      "value": 683245568
+473	    }
+474	  },
+475	  "gvs-linker.fresh-restore.hot-cache.hot-store": {
+476	    "latency": {
+477	      "value": 113614649.00000001
+478	    },
+479	    "peak_rss": {
+480	      "value": 310394880
+481	    }
+482	  },
+483	  "store-only.unlocked-direct-deps.cold-cache.hot-store": {
+484	    "latency": {
+485	      "value": 1118922638
+486	    },
+487	    "peak_rss": {
+488	      "value": 505344000
+489	    }
+490	  },
+491	  "cargo.repeat-install.hot-cache.hot-store": {
+492	    "latency": {
+493	      "value": 31943602
+494	    },
+495	    "peak_rss": {
+496	      "value": 107487232
+497	    }
+498	  }
+499	}
+500
+501
+502	Bencher New Report:
+503	{
+504	  "bmf_version": 0,
+505	  "branch": "pr/19158",
+506	  "context": {
+507	    "bencher.dev/v0/testbed/os": "Linux",
+508	    "bencher.dev/v0/testbed/fingerprint": "0nhcdhjbrtyy2"
+509	  },
+510	  "end_time": "2026-12-19T18:57:01.191840353Z",
+511	  "idempotency_key": "[REDACTED]",
+512	  "project": "pnpm",
+513	  "results": [
+514	    "{\n  \"isolated-linker.fresh-restore.cold-cache.cold-store\": {\n    \"latency\": {\n      \"value\": 2243783045\n    },\n    \"peak_rss\": {\n      \"value\": 598282240\n    }\n  },\n  \"isolated-linker.fresh-restore.hot-cache.hot-store\": {\n    \"latency\": {\n      \"value\": 207179656.00000003\n    },\n    \"peak_rss\": {\n      \"value\": 323334144\n    }\n  },\n  \"isolated-linker.repeat-install.hot-cache.hot-store\": {\n    \"latency\": {\n      \"value\": 10695843\n    },\n    \"peak_rss\": {\n      \"value\": 61673472\n    }\n  },\n  \"isolated-linker.repeat-install.cold-cache.hot-store\": {\n    \"latency\": {\n      \"value\": 9553326\n    },\n    \"peak_rss\": {\n      \"value\": 61665280\n    }\n  },\n  \"isolated-linker.fresh-install.cold-cache.cold-store\": {\n    \"latency\": {\n      \"value\": 2381441172\n    },\n    \"peak_rss\": {\n      \"value\": 895393792\n    }\n  },\n  \"isolated-linker.fresh-install.hot-cache.hot-store\": {\n    \"latency\": {\n      \"v
+515	  ],
+516	  "settings": {
+517	    "adapter": "json"
+518	  },
+519	  "start_point": {
+520	    "branch": "main",
+521	    "clone_thresholds": true,
+522	    "idempotency_key": "[REDACTED]",
+523	    "max_versions": 64,
+524	    "reset": true
+525	  },
+526	  "start_time": "2026-12-19T18:57:01.191824173Z",
+527	  "testbed": "pacquet"
+528	}
+529
+530	View report: https://bencher.dev/console/projects/pnpm/reports/01a28faa-212f-7603-8b52-97affb50c912
+531
+532	View results:
+533	- cargo.repeat-install.hot-cache.hot-store (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=01a15458-2905-79a2-b3ea-aeae5c353c44&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+534	- cargo.repeat-install.hot-cache.hot-store (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=01a15458-2905-79a2-b3ea-aeae5c353c44&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+535	- gvs-linker.fresh-restore.hot-cache.hot-store (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=baaa9409-c82d-4340-a8fe-c20e7cb435db&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+536	- gvs-linker.fresh-restore.hot-cache.hot-store (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=baaa9409-c82d-4340-a8fe-c20e7cb435db&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+537	- isolated-linker.fresh-install.cold-cache.cold-store (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=d9e5dbb5-fb8b-42b4-b5bd-6c3afc491616&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+538	- isolated-linker.fresh-install.cold-cache.cold-store (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=d9e5dbb5-fb8b-42b4-b5bd-6c3afc491616&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+539	- isolated-linker.fresh-install.cold-cache.hot-store (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=5dea358b-796f-4493-a4c5-ad5b05cfda50&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+540	- isolated-linker.fresh-install.cold-cache.hot-store (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=5dea358b-796f-4493-a4c5-ad5b05cfda50&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+541	- isolated-linker.fresh-install.cold-cache.hot-store.cold-pnpr-resolve (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=01a0e1a7-0e40-7021-99a3-bd87a7c2a38d&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+542	- isolated-linker.fresh-install.cold-cache.hot-store.cold-pnpr-resolve (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=01a0e1a7-0e40-7021-99a3-bd87a7c2a38d&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+543	- isolated-linker.fresh-install.hot-cache.hot-store (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=cbb1df50-ee25-4018-9aa3-9dd41b4d125f&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+544	- isolated-linker.fresh-install.hot-cache.hot-store (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=cbb1df50-ee25-4018-9aa3-9dd41b4d125f&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+545	- isolated-linker.fresh-resolve.hot-cache.offline (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=bcbc582e-7495-443a-9661-3b37658275a9&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+546	- isolated-linker.fresh-resolve.hot-cache.offline (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=bcbc582e-7495-443a-9661-3b37658275a9&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+547	- isolated-linker.fresh-restore.cold-cache.cold-store (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=fdd40d3d-8887-442c-9ba2-82d218ba4d4f&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+548	- isolated-linker.fresh-restore.cold-cache.cold-store (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=fdd40d3d-8887-442c-9ba2-82d218ba4d4f&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+549	- isolated-linker.fresh-restore.cold-cache.cold-store.cold-pnpr (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=34a64a48-7226-45b8-b5d6-3ed112b6f93f&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+550	- isolated-linker.fresh-restore.cold-cache.cold-store.cold-pnpr (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=34a64a48-7226-45b8-b5d6-3ed112b6f93f&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+551	- isolated-linker.fresh-restore.hot-cache.hot-store (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=94a7b145-0268-4341-904c-6caa15e85686&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+552	- isolated-linker.fresh-restore.hot-cache.hot-store (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=94a7b145-0268-4341-904c-6caa15e85686&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+553	- isolated-linker.injected-workspace-repeat-install.hot-cache.hot-store (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=01a125a4-f1ca-7f90-9fdd-1e55193c2360&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+554	- isolated-linker.injected-workspace-repeat-install.hot-cache.hot-store (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=01a125a4-f1ca-7f90-9fdd-1e55193c2360&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+555	- isolated-linker.linked-workspace-resolve.hot-cache.offline (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=01a0a2b2-3a3e-7a13-ac1f-bf58268e73c0&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+556	- isolated-linker.linked-workspace-resolve.hot-cache.offline (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=01a0a2b2-3a3e-7a13-ac1f-bf58268e73c0&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+557	- isolated-linker.peer-heavy-resolve.hot-cache.offline (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=019fbd4c-b83b-71f2-8ad1-eb72e5bde9d3&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+558	- isolated-linker.peer-heavy-resolve.hot-cache.offline (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=019fbd4c-b83b-71f2-8ad1-eb72e5bde9d3&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+559	- isolated-linker.repeat-install.cold-cache.hot-store (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=01a00034-7e4e-7331-92a7-48f1f90ada81&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+560	- isolated-linker.repeat-install.cold-cache.hot-store (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=01a00034-7e4e-7331-92a7-48f1f90ada81&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+561	- isolated-linker.repeat-install.hot-cache.hot-store (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=01a00034-7ea1-7d50-8cf8-4fb2afa2c260&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+562	- isolated-linker.repeat-install.hot-cache.hot-store (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=01a00034-7ea1-7d50-8cf8-4fb2afa2c260&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+563	- isolated-linker.workspace-heavy-resolve.hot-cache.offline (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=01a2576b-54c3-7530-865b-6a4356c5454d&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+564	- isolated-linker.workspace-heavy-resolve.hot-cache.offline (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=01a2576b-54c3-7530-865b-6a4356c5454d&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+565	- store-only.unlocked-direct-deps.cold-cache.hot-store (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=01a133ef-0919-75c1-a142-376677701a29&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+566	- store-only.unlocked-direct-deps.cold-cache.hot-store (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=b58edc2c-31ef-4847-8a0c-abedae7cf793&benchmarks=01a133ef-0919-75c1-a142-376677701a29&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-212f-7603-8b52-97affb50c912
+567
+568	Link this project to GitHub: https://bencher.dev/console/projects/pnpm/connections
+569
+570	Benchmark Harness Results:
+571	{
+572	  "isolated-linker.fresh-restore.cold-cache.cold-store": {
+573	    "latency": {
+574	      "value": 1328232891
+575	    },
+576	    "peak_rss": {
+577	      "value": 890626048
+578	    }
+579	  },
+580	  "isolated-linker.fresh-restore.hot-cache.hot-store": {
+581	    "latency": {
+582	      "value": 223946231.00000003
+583	    },
+584	    "peak_rss": {
+585	      "value": 331280384
+586	    }
+587	  },
+588	  "isolated-linker.repeat-install.hot-cache.hot-store": {
+589	    "latency": {
+590	      "value": 10519634
+591	    },
+592	    "peak_rss": {
+593	      "value": 61362176
+594	    }
+595	  },
+596	  "isolated-linker.repeat-install.cold-cache.hot-store": {
+597	    "latency": {
+598	      "value": 9449993
+599	    },
+600	    "peak_rss": {
+601	      "value": 61800448
+602	    }
+603	  },
+604	  "isolated-linker.fresh-install.cold-cache.cold-store": {
+605	    "latency": {
+606	      "value": 1454307700
+607	    },
+608	    "peak_rss": {
+609	      "value": 1068883968
+610	    }
+611	  },
+612	  "isolated-linker.fresh-install.hot-cache.hot-store": {
+613	    "latency": {
+614	      "value": 266719448.00000003
+615	    },
+616	    "peak_rss": {
+617	      "value": 338341888
+618	    }
+619	  },
+620	  "isolated-linker.fresh-install.cold-cache.hot-store": {
+621	    "latency": {
+622	      "value": 273999341
+623	    },
+624	    "peak_rss": {
+625	      "value": 313667584
+626	    }
+627	  },
+628	  "isolated-linker.fresh-install.cold-cache.hot-store.cold-pnpr-resolve": {
+629	    "latency": {
+630	      "value": 662793750.0000001
+631	    },
+632	    "peak_rss": {
+633	      "value": 609001472
+634	    }
+635	  },
+636	  "isolated-linker.fresh-resolve.hot-cache.offline": {
+637	    "latency": {
+638	      "value": 91342905
+639	    },
+640	    "peak_rss": {
+641	      "value": 135094272
+642	    }
+643	  },
+644	  "isolated-linker.fresh-restore.cold-cache.cold-store.cold-pnpr": {
+645	    "latency": {
+646	      "value": 3479380363
+647	    },
+648	    "peak_rss": {
+649	      "value": 762953728
+650	    }
+651	  },
+652	  "gvs-linker.fresh-restore.hot-cache.hot-store": {
+653	    "latency": {
+654	      "value": 124371242
+655	    },
+656	    "peak_rss": {
+657	      "value": 325070848
+658	    }
+659	  }
+660	}
+661
+662
+663	Bencher New Report:
+664	{
+665	  "bmf_version": 0,
+666	  "branch": "pr/19158",
+667	  "context": {
+668	    "bencher.dev/v0/testbed/os": "Linux",
+669	    "bencher.dev/v0/testbed/fingerprint": "0nhcdhjbrtyy2"
+670	  },
+671	  "end_time": "2026-12-19T18:57:01.291361977Z",
+672	  "idempotency_key": "[REDACTED]",
+673	  "project": "pnpm",
+674	  "results": [
+675	    "{\n  \"isolated-linker.fresh-restore.cold-cache.cold-store\": {\n    \"latency\": {\n      \"value\": 1328232891\n    },\n    \"peak_rss\": {\n      \"value\": 890626048\n    }\n  },\n  \"isolated-linker.fresh-restore.hot-cache.hot-store\": {\n    \"latency\": {\n      \"value\": 223946231.00000003\n    },\n    \"peak_rss\": {\n      \"value\": 331280384\n    }\n  },\n  \"isolated-linker.repeat-install.hot-cache.hot-store\": {\n    \"latency\": {\n      \"value\": 10519634\n    },\n    \"peak_rss\": {\n      \"value\": 61362176\n    }\n  },\n  \"isolated-linker.repeat-install.cold-cache.hot-store\": {\n    \"latency\": {\n      \"value\": 9449993\n    },\n    \"peak_rss\": {\n      \"value\": 61800448\n    }\n  },\n  \"isolated-linker.fresh-install.cold-cache.cold-store\": {\n    \"latency\": {\n      \"value\": 1454307700\n    },\n    \"peak_rss\": {\n      \"value\": 1068883968\n    }\n  },\n  \"isolated-linker.fresh-install.hot-cache.hot-store\": {\n    \"latency\": {\n      \"
+676	  ],
+677	  "settings": {
+678	    "adapter": "json"
+679	  },
+680	  "start_point": {
+681	    "branch": "main",
+682	    "clone_thresholds": true,
+683	    "idempotency_key": "[REDACTED]",
+684	    "max_versions": 64,
+685	    "reset": true
+686	  },
+687	  "start_time": "2026-12-19T18:57:01.291343507Z",
+688	  "testbed": "pnpr"
+689	}
+690
+691	View report: https://bencher.dev/console/projects/pnpm/reports/01a28faa-217c-7227-9a4c-489cc26d9da1
+692
+693	View results:
+694	- gvs-linker.fresh-restore.hot-cache.hot-store (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=5de8ccdf-e4e3-481b-9f41-ec72eff398b9&benchmarks=baaa9409-c82d-4340-a8fe-c20e7cb435db&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-217c-7227-9a4c-489cc26d9da1
+695	- gvs-linker.fresh-restore.hot-cache.hot-store (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=5de8ccdf-e4e3-481b-9f41-ec72eff398b9&benchmarks=baaa9409-c82d-4340-a8fe-c20e7cb435db&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-217c-7227-9a4c-489cc26d9da1
+696	- isolated-linker.fresh-install.cold-cache.cold-store (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=5de8ccdf-e4e3-481b-9f41-ec72eff398b9&benchmarks=d9e5dbb5-fb8b-42b4-b5bd-6c3afc491616&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-217c-7227-9a4c-489cc26d9da1
+697	- isolated-linker.fresh-install.cold-cache.cold-store (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=5de8ccdf-e4e3-481b-9f41-ec72eff398b9&benchmarks=d9e5dbb5-fb8b-42b4-b5bd-6c3afc491616&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-217c-7227-9a4c-489cc26d9da1
+698	- isolated-linker.fresh-install.cold-cache.hot-store (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=5de8ccdf-e4e3-481b-9f41-ec72eff398b9&benchmarks=5dea358b-796f-4493-a4c5-ad5b05cfda50&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-217c-7227-9a4c-489cc26d9da1
+699	- isolated-linker.fresh-install.cold-cache.hot-store (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=5de8ccdf-e4e3-481b-9f41-ec72eff398b9&benchmarks=5dea358b-796f-4493-a4c5-ad5b05cfda50&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-217c-7227-9a4c-489cc26d9da1
+700	- isolated-linker.fresh-install.cold-cache.hot-store.cold-pnpr-resolve (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=5de8ccdf-e4e3-481b-9f41-ec72eff398b9&benchmarks=01a0e1a7-0e40-7021-99a3-bd87a7c2a38d&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-217c-7227-9a4c-489cc26d9da1
+701	- isolated-linker.fresh-install.cold-cache.hot-store.cold-pnpr-resolve (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=5de8ccdf-e4e3-481b-9f41-ec72eff398b9&benchmarks=01a0e1a7-0e40-7021-99a3-bd87a7c2a38d&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-217c-7227-9a4c-489cc26d9da1
+702	- isolated-linker.fresh-install.hot-cache.hot-store (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=5de8ccdf-e4e3-481b-9f41-ec72eff398b9&benchmarks=cbb1df50-ee25-4018-9aa3-9dd41b4d125f&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-217c-7227-9a4c-489cc26d9da1
+703	- isolated-linker.fresh-install.hot-cache.hot-store (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=5de8ccdf-e4e3-481b-9f41-ec72eff398b9&benchmarks=cbb1df50-ee25-4018-9aa3-9dd41b4d125f&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-217c-7227-9a4c-489cc26d9da1
+704	- isolated-linker.fresh-resolve.hot-cache.offline (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=5de8ccdf-e4e3-481b-9f41-ec72eff398b9&benchmarks=bcbc582e-7495-443a-9661-3b37658275a9&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-217c-7227-9a4c-489cc26d9da1
+705	- isolated-linker.fresh-resolve.hot-cache.offline (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=5de8ccdf-e4e3-481b-9f41-ec72eff398b9&benchmarks=bcbc582e-7495-443a-9661-3b37658275a9&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-217c-7227-9a4c-489cc26d9da1
+706	- isolated-linker.fresh-restore.cold-cache.cold-store (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=5de8ccdf-e4e3-481b-9f41-ec72eff398b9&benchmarks=fdd40d3d-8887-442c-9ba2-82d218ba4d4f&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-217c-7227-9a4c-489cc26d9da1
+707	- isolated-linker.fresh-restore.cold-cache.cold-store (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=5de8ccdf-e4e3-481b-9f41-ec72eff398b9&benchmarks=fdd40d3d-8887-442c-9ba2-82d218ba4d4f&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-217c-7227-9a4c-489cc26d9da1
+708	- isolated-linker.fresh-restore.cold-cache.cold-store.cold-pnpr (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=5de8ccdf-e4e3-481b-9f41-ec72eff398b9&benchmarks=34a64a48-7226-45b8-b5d6-3ed112b6f93f&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-217c-7227-9a4c-489cc26d9da1
+709	- isolated-linker.fresh-restore.cold-cache.cold-store.cold-pnpr (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=5de8ccdf-e4e3-481b-9f41-ec72eff398b9&benchmarks=34a64a48-7226-45b8-b5d6-3ed112b6f93f&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-217c-7227-9a4c-489cc26d9da1
+710	- isolated-linker.fresh-restore.hot-cache.hot-store (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=5de8ccdf-e4e3-481b-9f41-ec72eff398b9&benchmarks=94a7b145-0268-4341-904c-6caa15e85686&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-217c-7227-9a4c-489cc26d9da1
+711	- isolated-linker.fresh-restore.hot-cache.hot-store (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=5de8ccdf-e4e3-481b-9f41-ec72eff398b9&benchmarks=94a7b145-0268-4341-904c-6caa15e85686&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-217c-7227-9a4c-489cc26d9da1
+712	- isolated-linker.repeat-install.cold-cache.hot-store (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=5de8ccdf-e4e3-481b-9f41-ec72eff398b9&benchmarks=01a00034-7e4e-7331-92a7-48f1f90ada81&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-217c-7227-9a4c-489cc26d9da1
+713	- isolated-linker.repeat-install.cold-cache.hot-store (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=5de8ccdf-e4e3-481b-9f41-ec72eff398b9&benchmarks=01a00034-7e4e-7331-92a7-48f1f90ada81&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-217c-7227-9a4c-489cc26d9da1
+714	- isolated-linker.repeat-install.hot-cache.hot-store (Latency): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=5de8ccdf-e4e3-481b-9f41-ec72eff398b9&benchmarks=01a00034-7ea1-7d50-8cf8-4fb2afa2c260&measures=d54343e2-b40b-4dec-a120-2fc6cb336362&start_time=1795287421000&end_time=1797706621000&report=01a28faa-217c-7227-9a4c-489cc26d9da1
+715	- isolated-linker.repeat-install.hot-cache.hot-store (peak_rss): https://bencher.dev/perf/pnpm?branches=01a27cd0-d299-7297-a8cd-5ecd804be4d7&heads=01a28faa-2124-730f-b51a-aadec57ffaf1&testbeds=5de8ccdf-e4e3-481b-9f41-ec72eff398b9&benchmarks=01a00034-7ea1-7d50-8cf8-4fb2afa2c260&measures=01a2576b-54c5-7652-a52f-4f72a957a5c3&start_time=1795287421000&end_time=1797706621000&report=01a28faa-217c-7227-9a4c-489cc26d9da1
+716
+717	Link this project to GitHub: https://bencher.dev/console/projects/pnpm/connections
+718	##[group]Run conclusion=failure
+719	conclusion=failure
+720	if [ "$OUTCOME" = success ]; then
+721	  conclusion=success
+722	fi
+723	if [ ! -s comparison.md ]; then
+724	  echo 'Benchmark comparison could not complete. See the workflow log.' > comparison.md
+725	fi
+726	# Preserve the existing required check name while replacing its
+727	# historical threshold with the same-run comparison.
+728	jq -n --arg sha "$HEAD_SHA" --arg conclusion "$conclusion" \
+729	  --arg url "$RUN_URL" --rawfile summary comparison.md \
+730	  --arg name "Bencher Report (pnpm's project)" \
+731	  '{name: $name, head_sha: $sha, status: "completed", conclusion: $conclusion,
+732	    details_url: $url, output: {title: "Same-run benchmark comparison", summary: $summary}}' \
+733	  > check.json
+734	gh api --method POST "repos/$REPO/check-runs" --input check.json
+735	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+736	env:
+737	  BLACKSMITH_RUNNER_MESSAGE_WAIT_MS: 132
+738	  BLACKSMITH_RUNNER_ACQUIRE_JOB_MS: 481
+739	  GITHUB_REPO_NAME: pnpm/pnpm
+740	  GH_TOKEN: [REDACTED]
+741	  HEAD_SHA: 16a7d7145e50e36fe9f337ed01a82f62404acf39
+742	  REPO: pnpm/pnpm
+743	  OUTCOME: failure
+744	  RUN_URL: https://github.com/pnpm/pnpm/actions/runs/50526626931
+745	##[endgroup]
+746	{"id":155903672077,"name":"Bencher Report (pnpm's project)","node_id":"CR_kwDOAwORNs8AAAAkTJU_DQ","head_sha":"16a7d7145e50e36fe9f337ed01a82f62404acf39","external_id":"","url":"https://api.github.com/repos/pnpm/pnpm/check-runs/155903672077","html_url":"https://github.com/pnpm/pnpm/runs/155903672077","details_url":"https://github.com/pnpm/pnpm/runs/155903672077","status":"completed","conclusion":"failure","started_at":"2026-12-19T18:57:01Z","completed_at":"2026-12-19T18:57:01Z","output":{"title":"Same-run benchmark comparison","summary":"### Same-run regression check\n\nHEAD and main are measured on the same runner. The tolerance is 5% of the main median or 2 ms, whichever is larger. A regression requires both the median slowdown and the gap between the fastest retained HEAD sample and slowest retained main sample to exceed this tolerance, after trimming up to 10% from each tail. Suspected regressions are rerun once with target order reversed and only fail if reproduced. This conservativ
+747	##[group]Run echo '::error::Same-run benchmark comparison failed. See the comparison report and workflow log.'
+748	echo '::error::Same-run benchmark comparison failed. See the comparison report and workflow log.'
+749	exit 1
+750	shell: /usr/bin/bash -e {0}
+751	env:
+752	  BLACKSMITH_RUNNER_MESSAGE_WAIT_MS: 132
+753	  BLACKSMITH_RUNNER_ACQUIRE_JOB_MS: 481
+754	  GITHUB_REPO_NAME: pnpm/pnpm
+755	##[endgroup]
+756	##[error]Same-run benchmark comparison failed. See the comparison report and workflow log.
+757	##[error]Process completed with exit code 1.
+758	Post job cleanup.
+759	[command]/usr/local/bin/git version
+760	git version 2.55.0
+761	Temporarily overriding HOME='/home/runner/_work/_temp/f970cc66-a38d-4ec8-af37-5be1cdb1c89f' before making global git config changes
+762	Adding repository directory to the temporary git global config as a safe directory
+763	[command]/usr/local/bin/git config --global --add safe.directory /home/runner/_work/pnpm/pnpm/trusted-tools
+764	Removing SSH command configuration
+765	[command]/usr/local/bin/git config --local --name-only --get-regexp core\.sshCommand
+766	[command]/usr/local/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+767	Removing HTTP extra header
+768	[command]/usr/local/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+769	[command]/usr/local/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+770	Removing includeIf entries pointing to credentials config files
+771	[command]/usr/local/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+772	[command]/usr/local/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+773	A job completed hook has been configured by the self-hosted runner administrator
+774	##[group]Run '/job_completed.sh'
+775	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+776	env:
+777	  BLACKSMITH_RUNNER_MESSAGE_WAIT_MS: 132
+778	  BLACKSMITH_RUNNER_ACQUIRE_JOB_MS: 481
+779	  BLACKSMITH_CHECK_RUN_ID: 155903620564
+780	  BLACKSMITH_JOB_DISPLAY_NAME: Post benchmark comment
+781	  GITHUB_ACTIONS_CACHE_MODE: read
+782	##[endgroup]
+783	Docker container cache not activated, skipping hash computation.
+784	SSH not enabled for this VM (BLACKSMITH_SSH_PORT not set). Exiting.
+785	Cleaning up orphan processes

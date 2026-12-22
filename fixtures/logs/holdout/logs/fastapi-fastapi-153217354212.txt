@@ -1,0 +1,220 @@
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261111.635
+5	Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+6	Build Date: 2026-11-11T01:49:01Z
+7	Worker ID: {54519518-46ba-4d74-a122-8f84b247ed47}
+8	Region: eastus
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	26.04.1
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-26.04
+18	Version: 20261129.15.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Actions: read
+24	Metadata: read
+25	Statuses: write
+26	##[endgroup]
+27	Secret source: Actions
+28	Cache mode: read
+29	Using locked action versions from the workflow's lockfile
+30	Prepare workflow directory
+31	Prepare all required actions
+32	Getting action download info
+33	Download action repository 'tiangolo/artifact-viewer@0.0.1' (SHA:12a42514ef1e5b20269f8e2ccd1dff0861987746)
+34	Complete job name: report
+35	##[group]Build container for action use: '/home/runner/work/_actions/tiangolo/artifact-viewer/0.0.1/Dockerfile'.
+36	##[command]/usr/bin/docker build -t 0f6edf:5944dccbc7de4802957fc0c41114bbec -f "/home/runner/work/_actions/tiangolo/artifact-viewer/0.0.1/Dockerfile" "/home/runner/work/_actions/tiangolo/artifact-viewer/0.0.1"
+37	#0 building with "default" instance using docker driver
+38
+39	#1 [internal] load build definition from Dockerfile
+40	#1 transferring dockerfile: 266B done
+41	#1 DONE 0.0s
+42
+43	#2 [auth] library/python:pull token for registry-1.docker.io
+44	#2 DONE 0.0s
+45
+46	#3 [internal] load metadata for docker.io/library/python:3.14-slim
+47	#3 DONE 0.3s
+48
+49	#4 [internal] load metadata for ghcr.io/astral-sh/uv:0.13.8
+50	#4 DONE 0.7s
+51
+52	#5 [internal] load .dockerignore
+53	#5 transferring context: 2B done
+54	#5 DONE 0.0s
+55
+56	#6 [internal] load build context
+57	#6 transferring context: 320.12kB done
+58	#6 DONE 0.0s
+59
+60	#7 FROM ghcr.io/astral-sh/uv:0.13.8@sha256:5cc1805e2426484abca4ad46ea783bab281fdb225fd82d8ce6d66a81254bac85
+61	#7 resolve ghcr.io/astral-sh/uv:0.13.8@sha256:5cc1805e2426484abca4ad46ea783bab281fdb225fd82d8ce6d66a81254bac85 0.0s done
+62	#7 sha256:987f32bd8f8b6cd9d87d9a5d8934692454f59a936d95325ac93ca6993e1a89e3 96B / 96B 0.1s done
+63	#7 sha256:97af2ea1c7fd547e813b6187828ca257292709f51ede021ec8020ea2b8d04d2f 12.58MB / 19.57MB 0.2s
+64	#7 sha256:97af2ea1c7fd547e813b6187828ca257292709f51ede021ec8020ea2b8d04d2f 19.57MB / 19.57MB 0.2s done
+65	#7 extracting sha256:97af2ea1c7fd547e813b6187828ca257292709f51ede021ec8020ea2b8d04d2f
+66	#7 extracting sha256:97af2ea1c7fd547e813b6187828ca257292709f51ede021ec8020ea2b8d04d2f 0.3s done
+67	#7 DONE 0.6s
+68
+69	#8 [stage-0 1/6] FROM docker.io/library/python:3.14-slim@sha256:03d49e06b761277805c529646a538515c22d7b1e2240fc62b704b0e027a2ae2e
+70	#8 resolve docker.io/library/python:3.14-slim@sha256:03d49e06b761277805c529646a538515c22d7b1e2240fc62b704b0e027a2ae2e 0.0s done
+71	#8 sha256:7e02df976815715a223d4d96b514a84beebefa63dbc5a4c0aea364a85e0b8ed4 248B / 248B 0.0s done
+72	#8 sha256:fbad06553ea45f4dfc271051c64bbb56649f6102dac28054135077f661ab1234 4.27MB / 4.27MB 0.1s done
+73	#8 sha256:a5a6967a7392ae8d5500840a564c0e9d837dbb947b0ec6e5e3add1632168a609 18.91MB / 18.91MB 0.1s done
+74	#8 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 0.2s done
+75	#8 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+76	#8 ...
+77
+78	#7 FROM ghcr.io/astral-sh/uv:0.13.8@sha256:5cc1805e2426484abca4ad46ea783bab281fdb225fd82d8ce6d66a81254bac85
+79	#7 extracting sha256:987f32bd8f8b6cd9d87d9a5d8934692454f59a936d95325ac93ca6993e1a89e3 done
+80	#7 DONE 0.6s
+81
+82	#8 [stage-0 1/6] FROM docker.io/library/python:3.14-slim@sha256:03d49e06b761277805c529646a538515c22d7b1e2240fc62b704b0e027a2ae2e
+83	#8 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0.8s done
+84	#8 DONE 1.0s
+85
+86	#8 [stage-0 1/6] FROM docker.io/library/python:3.14-slim@sha256:03d49e06b761277805c529646a538515c22d7b1e2240fc62b704b0e027a2ae2e
+87	#8 extracting sha256:fbad06553ea45f4dfc271051c64bbb56649f6102dac28054135077f661ab1234 0.1s done
+88	#8 DONE 1.1s
+89
+90	#8 [stage-0 1/6] FROM docker.io/library/python:3.14-slim@sha256:03d49e06b761277805c529646a538515c22d7b1e2240fc62b704b0e027a2ae2e
+91	#8 extracting sha256:a5a6967a7392ae8d5500840a564c0e9d837dbb947b0ec6e5e3add1632168a609
+92	#8 extracting sha256:a5a6967a7392ae8d5500840a564c0e9d837dbb947b0ec6e5e3add1632168a609 0.5s done
+93	#8 DONE 1.6s
+94
+95	#8 [stage-0 1/6] FROM docker.io/library/python:3.14-slim@sha256:03d49e06b761277805c529646a538515c22d7b1e2240fc62b704b0e027a2ae2e
+96	#8 extracting sha256:7e02df976815715a223d4d96b514a84beebefa63dbc5a4c0aea364a85e0b8ed4 done
+97	#8 DONE 1.7s
+98
+99	#9 [stage-0 2/6] COPY --from=ghcr.io/astral-sh/uv:0.13.8 /uv /bin/uv
+100	#9 DONE 0.4s
+101
+102	#10 [stage-0 3/6] WORKDIR /action
+103	#10 DONE 0.0s
+104
+105	#11 [stage-0 4/6] COPY pyproject.toml uv.lock ./
+106	#11 DONE 0.0s
+107
+108	#12 [stage-0 5/6] RUN uv sync --locked --no-dev
+109	#12 0.367 Using CPython 3.14.11 interpreter at: /usr/local/bin/python3
+110	#12 0.368 Creating virtual environment at: .venv
+111	#12 0.372 Resolved 76 packages in 1ms
+112	#12 0.482 Downloading uvloop (4.2MiB)
+113	#12 0.485 Downloading pygments (1.2MiB)
+114	#12 0.485 Downloading cryptography (4.7MiB)
+115	#12 0.487 Downloading pydantic-core (2.2MiB)
+116	#12 0.731  Downloaded pydantic-core
+117	#12 0.767  Downloaded uvloop
+118	#12 0.778  Downloaded cryptography
+119	#12 0.787  Downloaded pygments
+120	#12 0.787 Prepared 63 packages in 413ms
+121	#12 0.837 Installed 63 packages in 49ms
+122	#12 0.837  + agent-detector==2.0.0
+123	#12 0.837  + annotated-doc==0.0.7
+124	#12 0.837  + annotated-types==0.8.0
+125	#12 0.837  + anyio==4.16.0
+126	#12 0.838  + certifi==2026.11.20
+127	#12 0.838  + cffi==2.1.1
+128	#12 0.838  + charset-normalizer==3.5.3
+129	#12 0.838  + click==8.5.1
+130	#12 0.838  + cryptography==51.0.0
+131	#12 0.838  + detect-installer==0.2.1
+132	#12 0.838  + dnspython==2.9.2
+133	#12 0.838  + email-validator==2.4.0
+134	#12 0.838  + fastapi==0.165.0
+135	#12 0.838  + fastapi-cli==0.0.34
+136	#12 0.838  + fastapi-cloud-cli==0.28.1
+137	#12 0.838  + fastar==0.12.0
+138	#12 0.838  + googleapis-common-protos==1.76.0
+139	#12 0.838  + h11==0.16.0
+140	#12 0.838  + httpcore==1.0.9
+141	#12 0.838  + httpcore2==2.17.0
+142	#12 0.838  + httptools==0.9.0
+143	#12 0.838  + httpx==0.28.1
+144	#12 0.838  + httpx2==2.17.0
+145	#12 0.838  + idna==3.20
+146	#12 0.838  + jinja2==3.1.6
+147	#12 0.838  + markdown-it-py==4.3.0
+148	#12 0.838  + markupsafe==3.0.4
+149	#12 0.838  + mdurl==0.1.2
+150	#12 0.838  + opentelemetry-api==1.45.3
+151	#12 0.838  + opentelemetry-exporter-http-transport==0.66b3
+152	#12 0.838  + opentelemetry-exporter-otlp-common==0.66b3
+153	#12 0.838  + opentelemetry-exporter-otlp-proto-common==1.45.3
+154	#12 0.838  + opentelemetry-exporter-otlp-proto-http==1.45.3
+155	#12 0.839  + opentelemetry-proto==1.45.3
+156	#12 0.839  + opentelemetry-sdk==1.45.3
+157	#12 0.839  + opentelemetry-semantic-conventions==0.66b3
+158	#12 0.839  + protobuf==7.36.2
+159	#12 0.840  + pycparser==3.12
+160	#12 0.840  + pydantic==2.14.4
+161	#12 0.840  + pydantic-core==2.50.5
+162	#12 0.840  + pydantic-extra-types==2.11.1
+163	#12 0.840  + pydantic-settings==2.16.4
+164	#12 0.840  + pygments==2.21.0
+165	#12 0.840  + pyjwt==2.15.1
+166	#12 0.840  + python-dotenv==1.2.4
+167	#12 0.840  + python-multipart==0.0.34
+168	#12 0.840  + pyyaml==6.0.4
+169	#12 0.840  + requests==2.34.2
+170	#12 0.840  + rich==15.0.0
+171	#12 0.841  + rich-toolkit==0.20.6
+172	#12 0.841  + rignore==0.8.1
+173	#12 0.841  + sentry-sdk==3.0.2
+174	#12 0.841  + shellingham==1.5.4
+175	#12 0.841  + starlette==1.10.0
+176	#12 0.842  + truststore==0.10.5
+177	#12 0.842  + typer==0.29.3
+178	#12 0.842  + typing-extensions==4.16.0
+179	#12 0.842  + typing-inspection==0.4.5
+180	#12 0.842  + urllib3==2.8.0
+181	#12 0.842  + uvicorn==0.55.0
+182	#12 0.842  + uvloop==0.23.0
+183	#12 0.843  + watchfiles==1.3.0
+184	#12 0.843  + websockets==17.4
+185	#12 DONE 0.9s
+186
+187	#13 [stage-0 6/6] COPY app/action.py ./
+188	#13 DONE 0.1s
+189
+190	#14 exporting to image
+191	#14 exporting layers
+192	#14 exporting layers 3.0s done
+193	#14 exporting manifest sha256:ae0be585db08e7630e80ded409837e7d87da64e52d0af2708200ba97aa549163 done
+194	#14 exporting config sha256:1fdddc73d0733583da071d46e6128ad5e2805ba8cfb4ee91d78e0bd0143d385c done
+195	#14 exporting attestation manifest sha256:64165806825162b0f1b31b7f19b8c5091ae038e8a5c15c826f509d00d1eeeb95 done
+196	#14 exporting manifest list sha256:446d84943918202554568ff56781bc8c60301a621a9eefd8f0527f43788ce943 done
+197	#14 naming to docker.io/library/0f6edf:5944dccbc7de4802957fc0c41114bbec done
+198	#14 unpacking to docker.io/library/0f6edf:5944dccbc7de4802957fc0c41114bbec
+199	#14 unpacking to docker.io/library/0f6edf:5944dccbc7de4802957fc0c41114bbec 1.3s done
+200	#14 DONE 4.4s
+201	##[endgroup]
+202	##[group]Run tiangolo/artifact-viewer@0.0.1
+203	with:
+204	  viewer_url: https://artifact-viewer.fastapicloud.dev
+205	  workflow: .github/workflows/test.yml
+206	  coverage_job: coverage-combine
+207	  token: [REDACTED]
+208	##[endgroup]
+209	##[command]/usr/bin/docker run --name f6edf5944dccbc7de4802957fc0c41114bbec_eabb20 --label 0f6edf --workdir /github/workspace --rm -e "INPUT_VIEWER_URL" -e "INPUT_WORKFLOW" -e "INPUT_COVERAGE_JOB" -e "INPUT_TOKEN" -e "HOME" -e "GITHUB_JOB" -e "GITHUB_REF" -e "GITHUB_SHA" -e "GITHUB_REPOSITORY" -e "GITHUB_REPOSITORY_OWNER" -e "GITHUB_REPOSITORY_OWNER_ID" -e "GITHUB_RUN_ID" -e "GITHUB_RUN_NUMBER" -e "GITHUB_RETENTION_DAYS" -e "GITHUB_RUN_ATTEMPT" -e "GITHUB_ACTOR_ID" -e "GITHUB_ACTOR" -e "GITHUB_WORKFLOW" -e "GITHUB_HEAD_REF" -e "GITHUB_BASE_REF" -e "GITHUB_EVENT_NAME" -e "GITHUB_SERVER_URL" -e "GITHUB_API_URL" -e "GITHUB_GRAPHQL_URL" -e "GITHUB_REF_NAME" -e "GITHUB_REF_PROTECTED" -e "GITHUB_REF_TYPE" -e "GITHUB_WORKFLOW_REF" -e "GITHUB_WORKFLOW_SHA" -e "GITHUB_REPOSITORY_ID" -e "GITHUB_TRIGGERING_ACTOR" -e "GITHUB_WORKSPACE" -e "GITHUB_ACTION" -e "GITHUB_EVENT_PATH" -e "GITHUB_ACTION_REPOSITORY" -e "GITHUB_ACTION_REF" -e "GITHUB_PATH" -e "GITHUB_ENV" -e "GITHUB_STEP_SUMMARY" -e "GITHUB_
+210	Traceback (most recent call last):
+211	  File "/action/action.py", line 160, in <module>
+212	    main()
+213	    ~~~~^^
+214	  File "/action/action.py", line 156, in main
+215	    report(api=api, run=run, settings=settings)
+216	    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+217	  File "/action/action.py", line 106, in report
+218	    raise ValueError("Coverage job must appear exactly once")
+219	ValueError: Coverage job must appear exactly once
+220	Cleaning up orphan processes

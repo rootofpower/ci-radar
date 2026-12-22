@@ -1,0 +1,410 @@
+0	1.30s setup    tests/components/matter/test_climate.py::test_climates
+0	1.31s setup    tests/components/matter/test_lock.py::test_locks
+0	1.32s setup    tests/components/matter/test_number.py::test_numbers
+0	1.35s setup    tests/components/matter/test_binary_sensor.py::test_binary_sensors
+0	1.35s setup    tests/components/matter/test_select.py::test_selects
+0	1.42s setup    tests/components/matter/test_switch.py::test_switches
+0	1.43s setup    tests/components/matter/test_button.py::test_buttons
+0	1.45s setup    tests/components/matter/test_light.py::test_lights
+0	1.62s setup    tests/components/matter/test_event.py::test_events
+0	2.20s setup    tests/components/matter/test_sensor.py::test_sensors
+3724	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.laundrywasher_thread_channel
+3725	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.laundrywasher_thread_routing_role
+3726	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.laundrywasher_thread_network_name
+3727	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.laundrywasher_reboot_count
+3728	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.laundrywasher_uptime
+3729	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.laundrywasher_boot_reason
+3730	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.laundrywasher_operational_state
+3731	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.laundrywasher_current_phase
+3732	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.laundrywasher_operational_error
+3733	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.laundrywasher_power
+3734	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.laundrywasher_effective_voltage
+3735	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.laundrywasher_effective_current
+3736	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.laundrywasher_energy
+3737	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.light_switch_example_thread_channel
+3738	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.light_switch_example_thread_routing_role
+3739	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.light_switch_example_thread_network_name
+3740	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.light_switch_example_reboot_count
+3741	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.light_switch_example_uptime
+3742	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.light_switch_example_boot_reason
+3743	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.light_switch_example_current_switch_position
+3744	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.sl_rangehood_thread_channel
+3745	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.sl_rangehood_thread_routing_role
+3746	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.sl_rangehood_thread_network_name
+3747	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.sl_rangehood_reboot_count
+3748	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.sl_rangehood_uptime
+3749	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.sl_rangehood_boot_reason
+3750	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.refrigerator_thread_channel
+3751	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.refrigerator_thread_routing_role
+3752	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.refrigerator_thread_network_name
+3753	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.refrigerator_reboot_count
+3754	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.refrigerator_uptime
+3755	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.refrigerator_boot_reason
+3756	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.water_heater_reboot_count
+3757	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.water_heater_uptime
+3758	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.water_heater_power
+3759	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.water_heater_apparent_power
+3760	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.water_heater_reactive_power
+3761	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.water_heater_voltage
+3762	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.water_heater_effective_voltage
+3763	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.water_heater_apparent_current
+3764	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.water_heater_active_current
+3765	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.water_heater_reactive_current
+3766	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.water_heater_effective_current
+3767	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.water_heater_frequency
+3768	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.water_heater_power_factor
+3769	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.water_heater_energy
+3770	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.water_heater_tank_volume
+3771	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.water_heater_hot_water_level
+3772	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.water_heater_required_heating_energy
+3773	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.water_heater_appliance_energy_state
+3774	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.water_heater_energy_optimization_opt_out
+3775	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.k11_reboot_count
+3776	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.k11_uptime
+3777	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.k11_boot_reason
+3778	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.k11_operational_state
+3779	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.k11_operational_error
+3780	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_radiator_thermostat_x_reboot_count
+3781	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_radiator_thermostat_x_uptime
+3782	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_radiator_thermostat_x_boot_reason
+3783	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_radiator_thermostat_x_humidity
+3784	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_radiator_thermostat_x_temperature
+3785	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_outdoor_plug_in_dimmer_reboot_count
+3786	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_outdoor_plug_in_dimmer_uptime
+3787	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_outdoor_plug_in_dimmer_boot_reason
+3788	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_outdoor_plug_in_dimmer_power
+3789	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_outdoor_plug_in_dimmer_effective_voltage
+3790	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_outdoor_plug_in_dimmer_effective_current
+3791	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_outdoor_plug_in_dimmer_energy
+3792	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_outdoor_plug_in_dimmer_energy_exported
+3793	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.tapo_smart_wi_fi_outlet_reboot_count
+3794	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.tapo_smart_wi_fi_outlet_uptime
+3795	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.tapo_smart_wi_fi_outlet_boot_reason
+3796	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_plug_reboot_count
+3797	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_plug_uptime
+3798	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_plug_boot_reason
+3799	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_plug_power
+3800	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_plug_effective_voltage
+3801	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_plug_effective_current
+3802	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_plug_energy
+3803	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_plug_energy_exported
+3804	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_reboot_count
+3805	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_uptime
+3806	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_boot_reason
+3807	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_power_7
+3808	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_effective_voltage_7
+3809	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_effective_current_7
+3810	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_energy_7
+3811	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_energy_exported_7
+3812	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_power_8
+3813	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_effective_voltage_8
+3814	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_effective_current_8
+3815	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_energy_8
+3816	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_energy_exported_8
+3817	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_power_9
+3818	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_effective_voltage_9
+3819	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_effective_current_9
+3820	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_energy_9
+3821	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_energy_exported_9
+3822	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_power_10
+3823	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_effective_voltage_10
+3824	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_effective_current_10
+3825	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_energy_10
+3826	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_energy_exported_10
+3827	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_power_11
+3828	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_effective_voltage_11
+3829	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_effective_current_11
+3830	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_energy_11
+3831	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_energy_exported_11
+3832	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_power_12
+3833	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_effective_voltage_12
+3834	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_effective_current_12
+3835	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_energy_12
+3836	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_wi_fi_power_strip_energy_exported_12
+3837	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_outdoor_plug_reboot_count
+3838	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_outdoor_plug_uptime
+3839	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_outdoor_plug_boot_reason
+3840	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_switch_wi_fi_rssi
+3841	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smart_switch_reboot_count
+3842	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.home_blind_wi_fi_wi_fi_rssi
+3843	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.home_blind_wi_fi_reboot_count
+3844	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.home_blind_wi_fi_uptime
+3845	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.home_blind_wi_fi_target_opening_position
+3846	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.home_blind_wi_fi_current_switch_position_2
+3847	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.home_blind_wi_fi_current_switch_position_3
+3848	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.home_relay_16a_thread_thread_channel
+3849	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.home_relay_16a_thread_thread_routing_role
+3850	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.home_relay_16a_thread_thread_network_name
+3851	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.home_relay_16a_thread_reboot_count
+3852	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.home_relay_16a_thread_uptime
+3853	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.home_relay_16a_thread_current_switch_position
+3854	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.yndx_00540_wi_fi_rssi
+3855	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.yndx_00540_reboot_count
+3856	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.yndx_00540_uptime
+3857	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.yndx_00540_boot_reason
+3858	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.yndx_00540_power
+3859	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.yndx_00540_voltage
+3860	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.yndx_00540_current
+3861	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.zemismart_mt25b_roller_motor_thread_channel
+3862	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.zemismart_mt25b_roller_motor_thread_routing_role
+3863	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.zemismart_mt25b_roller_motor_thread_network_name
+3864	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.zemismart_mt25b_roller_motor_reboot_count
+3865	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.zemismart_mt25b_roller_motor_battery
+3866	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.zemismart_mt25b_roller_motor_battery_voltage
+3867	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.zemismart_mt25b_roller_motor_battery_charge_state
+3868	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.zemismart_wifi_smart_switch_wi_fi_rssi
+3869	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.zemismart_wifi_smart_switch_reboot_count
+3870	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.zemismart_wifi_smart_switch_uptime
+3871	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smpp_reboot_count
+3872	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smpp_uptime
+3873	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smpp_boot_reason
+3874	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smpp_left_power
+3875	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smpp_left_periodic_energy
+3876	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smpp_right_power
+3877	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smpp_right_periodic_energy
+3878	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smsw6_reboot_count
+3879	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smsw6_uptime
+3880	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smsw6_boot_reason
+3881	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smsw6_top_left_power
+3882	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smsw6_top_left_periodic_energy
+3883	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smsw6_top_right_power
+3884	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smsw6_top_right_periodic_energy
+3885	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smsw6_middle_left_power
+3886	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smsw6_middle_left_periodic_energy
+3887	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smsw6_middle_right_power
+3888	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smsw6_middle_right_periodic_energy
+3889	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smsw6_current_switch_position_5
+3890	2025-01-01 14:00:00.000 INFO     MainThread homeassistant.helpers.entity_registry:entity_registry.py:1838 Registered new sensor.matter entity: sensor.smsw6_current_switch_position_6
+3891	=============================== warnings summary ===============================
+3892	venv/lib/python3.14/site-packages/acme/crypto_util.py:80
+3893	venv/lib/python3.14/site-packages/acme/crypto_util.py:80
+3894	venv/lib/python3.14/site-packages/acme/crypto_util.py:80
+3895	venv/lib/python3.14/site-packages/acme/crypto_util.py:80
+3896	venv/lib/python3.14/site-packages/acme/crypto_util.py:80
+3897	  /home/runner/work/core/core/venv/lib/python3.14/site-packages/acme/crypto_util.py:80: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+3898	    dsa.DSAPrivateKey,
+3899
+3900	tests/components/matter/test_climate.py: 43 warnings
+3901	tests/components/matter/test_adapter.py: 68 warnings
+3902	tests/components/matter/test_button.py: 9 warnings
+3903	tests/components/matter/test_api.py: 14 warnings
+3904	tests/components/matter/test_config_flow.py: 58 warnings
+3905	tests/components/matter/test_camera.py: 22 warnings
+3906	tests/components/matter/test_binary_sensor.py: 22 warnings
+3907	tests/components/matter/test_cover.py: 80 warnings
+3908	tests/components/matter/test_event.py: 7 warnings
+3909	tests/components/matter/test_init.py: 57 warnings
+3910	tests/components/matter/test_entity.py: 51 warnings
+3911	tests/components/matter/test_device.py: 24 warnings
+3912	tests/components/matter/test_fan.py: 20 warnings
+3913	tests/components/matter/test_diagnostics.py: 2 warnings
+3914	tests/components/matter/test_helpers.py: 2 warnings
+3915	tests/components/matter/test_lock.py: 73 warnings
+3916	tests/components/matter/test_light.py: 19 warnings
+3917	tests/components/matter/test_number.py: 39 warnings
+3918	tests/components/matter/test_select.py: 31 warnings
+3919	tests/components/matter/test_sensor.py: 104 warnings
+3920	tests/components/matter/test_switch.py: 41 warnings
+3921	tests/components/matter/test_siren.py: 4 warnings
+3922	tests/components/matter/test_update.py: 18 warnings
+3923	tests/components/matter/test_vacuum.py: 11 warnings
+3924	tests/components/matter/test_valve.py: 3 warnings
+3925	tests/components/matter/test_water_heater.py: 10 warnings
+3926	  /home/runner/work/core/core/homeassistant/components/http/server.py:393: NotAppKeyWarning: It is recommended to use web.AppKey instances for keys.
+3927	  https://docs.aiohttp.org/en/stable/web_advanced.html#application-s-config
+3928	    self.app["hass"] = self.hass  # For backwards compatibility
+3929
+3930	tests/components/matter/test_api.py::test_commission
+3931	tests/components/matter/test_camera.py::test_camera_webrtc[mock_camera]
+3932	tests/components/matter/test_init.py::test_remove_config_entry_device
+3933	tests/components/matter/test_vacuum.py::test_vacuum_get_segments_nullable_location_info[roborock_saros_10]
+3934	  /home/runner/work/core/core/homeassistant/components/http/const.py:94: NotAppKeyWarning: It is recommended to use web.RequestKey instances for keys.
+3935	  https://docs.aiohttp.org/en/stable/web_advanced.html#request-s-storage
+3936	    request[KEY_SUPERVISOR_UNIX_SOCKET] = result
+3937
+3938	tests/components/matter/test_api.py::test_commission
+3939	tests/components/matter/test_camera.py::test_camera_webrtc[mock_camera]
+3940	tests/components/matter/test_init.py::test_remove_config_entry_device
+3941	tests/components/matter/test_vacuum.py::test_vacuum_get_segments_nullable_location_info[roborock_saros_10]
+3942	  /home/runner/work/core/core/homeassistant/components/http/auth.py:250: NotAppKeyWarning: It is recommended to use web.RequestKey instances for keys.
+3943	  https://docs.aiohttp.org/en/stable/web_advanced.html#request-s-storage
+3944	    request[KEY_AUTHENTICATED] = authenticated
+3945
+3946	tests/components/matter/test_diagnostics.py::test_config_entry_diagnostics
+3947	  /home/runner/work/core/core/homeassistant/components/http/auth.py:147: NotAppKeyWarning: It is recommended to use web.RequestKey instances for keys.
+3948	  https://docs.aiohttp.org/en/stable/web_advanced.html#request-s-storage
+3949	    request[KEY_HASS_USER] = refresh_token.user
+3950
+3951	tests/components/matter/test_diagnostics.py::test_config_entry_diagnostics
+3952	  /home/runner/work/core/core/homeassistant/components/http/auth.py:148: NotAppKeyWarning: It is recommended to use web.RequestKey instances for keys.
+3953	  https://docs.aiohttp.org/en/stable/web_advanced.html#request-s-storage
+3954	    request[KEY_HASS_REFRESH_TOKEN_ID] = refresh_token.id
+3955
+3956	-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+3957	================================ tests coverage ================================
+3958	_______________ coverage: platform linux, python 3.14.10-final-0 _______________
+3959
+3960	Name                                               Stmts   Miss  Cover   Missing
+3961	--------------------------------------------------------------------------------
+3962	homeassistant/components/matter/__init__.py          258      8    97%   245, 255-256, 444, 466, 471-473, 477
+3963	homeassistant/components/matter/adapter.py           292      7    98%   143, 150, 217, 247-248, 290-291
+3964	homeassistant/components/matter/addon.py               9      0   100%
+3965	homeassistant/components/matter/api.py               190      0   100%
+3966	homeassistant/components/matter/binary_sensor.py      33      1    97%   54
+3967	homeassistant/components/matter/ble_proxy.py          43      0   100%
+3968	homeassistant/components/matter/button.py             23      0   100%
+3969	homeassistant/components/matter/camera.py            125      0   100%
+3970	homeassistant/components/matter/climate.py           275      5    98%   371, 459-460, 607, 628
+3971	homeassistant/components/matter/config_flow.py       186      0   100%
+3972	homeassistant/components/matter/const.py              64      0   100%
+3973	homeassistant/components/matter/cover.py             399      0   100%
+3974	homeassistant/components/matter/diagnostics.py        36      0   100%
+3975	homeassistant/components/matter/discovery.py          96      2    98%   145, 248
+3976	homeassistant/components/matter/entity.py            203      1    99%   238
+3977	homeassistant/components/matter/event.py              80      2    98%   67, 146
+3978	homeassistant/components/matter/fan.py               146      4    97%   88-93, 302
+3979	homeassistant/components/matter/helpers.py           130      1    99%   341
+3980	homeassistant/components/matter/light.py             217      8    96%   365-366, 420, 575, 581-582, 638-639
+3981	homeassistant/components/matter/lock.py              171      2    99%   337-338
+3982	homeassistant/components/matter/lock_helpers.py      206      8    96%   131, 150, 167, 182, 184, 194, 260, 584
+3983	homeassistant/components/matter/models.py             39      0   100%
+3984	homeassistant/components/matter/number.py            122      0   100%
+3985	homeassistant/components/matter/select.py            146      1    99%   320
+3986	homeassistant/components/matter/semantic_tags.py     115      0   100%
+3987	homeassistant/components/matter/sensor.py            242      1    99%   888
+3988	homeassistant/components/matter/services.py           16      0   100%
+3989	homeassistant/components/matter/siren.py              29      0   100%
+3990	homeassistant/components/matter/switch.py            172      6    97%   138-140, 366-369
+3991	homeassistant/components/matter/update.py            153      6    96%   81, 173, 203-204, 294, 310
+3992	homeassistant/components/matter/util.py               18      0   100%
+3993	homeassistant/components/matter/vacuum.py            150      0   100%
+3994	homeassistant/components/matter/valve.py              69      1    99%   103
+3995	homeassistant/components/matter/water_heater.py       84      3    96%   103-104, 213
+3996	--------------------------------------------------------------------------------
+3997	TOTAL                                               4537     67    99%
+3998	Coverage XML written to file coverage.xml
+3999	--------------------------- snapshot report summary ----------------------------
+4000	1 snapshot failed. 3590 snapshots passed. 20 snapshots unused.
+4001
+4002	Unused test_sensors[zimi_smarter_power_point][sensor.smpp_right_power-entry], test_sensors[zimi_smarter_power_point][sensor.smpp_right_power-state], test_sensors[zimi_smarter_switch_6_gang][sensor.smsw6_boot_reason-entry], test_sensors[zimi_smarter_switch_6_gang][sensor.smsw6_boot_reason-state], test_sensors[zimi_smarter_switch_6_gang][sensor.smsw6_current_switch_position_5-entry], test_sensors[zimi_smarter_switch_6_gang][sensor.smsw6_current_switch_position_5-state], test_sensors[zimi_smarter_switch_6_gang][sensor.smsw6_current_switch_position_6-entry], test_sensors[zimi_smarter_switch_6_gang][sensor.smsw6_current_switch_position_6-state], test_sensors[zimi_smarter_switch_6_gang][sensor.smsw6_middle_left_power-entry], test_sensors[zimi_smarter_switch_6_gang][sensor.smsw6_middle_left_power-state], test_sensors[zimi_smarter_switch_6_gang][sensor.smsw6_middle_right_power-entry], test_sensors[zimi_smarter_switch_6_gang][sensor.smsw6_middle_right_power-state], test_sensors[zimi_smarter_swi
+4003	Re-run pytest with --snapshot-update to delete unused snapshots.
+4004	============================== slowest durations ===============================
+4005	##[error]2.20s setup    tests/components/matter/test_sensor.py::test_sensors
+4006	##[error]1.62s setup    tests/components/matter/test_event.py::test_events
+4007	##[error]1.45s setup    tests/components/matter/test_light.py::test_lights
+4008	##[error]1.43s setup    tests/components/matter/test_button.py::test_buttons
+4009	##[error]1.42s setup    tests/components/matter/test_switch.py::test_switches
+4010	##[error]1.35s setup    tests/components/matter/test_select.py::test_selects
+4011	##[error]1.35s setup    tests/components/matter/test_binary_sensor.py::test_binary_sensors
+4012	##[error]1.32s setup    tests/components/matter/test_number.py::test_numbers
+4013	##[error]1.31s setup    tests/components/matter/test_lock.py::test_locks
+4014	##[error]1.30s setup    tests/components/matter/test_climate.py::test_climates
+4015	##[error]1.30s setup    tests/components/matter/test_fan.py::test_fans
+4016	##[error]1.27s setup    tests/components/matter/test_camera.py::test_cameras
+4017	##[error]1.26s setup    tests/components/matter/test_cover.py::test_covers
+4018	##[error]1.22s setup    tests/components/matter/test_siren.py::test_sirens
+4019	##[error]1.17s setup    tests/components/matter/test_vacuum.py::test_vacuum
+4020	##[error]1.04s setup    tests/components/matter/test_water_heater.py::test_water_heaters
+4021
+4022	(3046 durations < 1s hidden.)
+4023	=========================== short test summary info ============================
+4024	FAILED tests/components/matter/test_sensor.py::test_sensors - AssertionError
+4025	##[error]Process completed with exit code 1.
+4026	##[group]Run actions/upload-artifact@v7.0.2
+4027	with:
+4028	  name: pytest-411765-3.14.10-matter
+4029	  path: pytest-*.txt
+4030	  overwrite: true
+4031	  if-no-files-found: warn
+4032	  compression-level: 6
+4033	  include-hidden-files: false
+4034	  archive: true
+4035	env:
+4036	  CACHE_VERSION: 1
+4037	  MYPY_CACHE_VERSION: 1
+4038	  HA_SHORT_VERSION: 2027.1
+4039	  ADDITIONAL_PYTHON_VERSIONS: []
+4040	  MARIADB_VERSIONS: ['mariadb:10.3.32','mariadb:10.6.10','mariadb:10.11.2','mariadb:11.4.9','mariadb:11.8.8','mariadb:12.3.3','mysql:8.0.32']
+4041	  POSTGRESQL_VERSIONS: ['postgres:12.22','postgres:15.20', 'postgres:18.7']
+4042	  SQLITE_VERSIONS: [{"version": "3.40.1", "year": "2022"}, {"version": "3.53.4", "year": "2026"}]
+4043	  RECORDER_TEST_DIRS: tests/components/history tests/components/logbook tests/components/recorder tests/components/sensor
+4044	  UV_CACHE_DIR: /tmp/uv-cache
+4045	  APT_CACHE_VERSION: 2
+4046	  SQLALCHEMY_WARN_20: 1
+4047	  PYTHONASYNCIODEBUG: 1
+4048	  HASS_CI: 1
+4049	  UV_PYTHON_INSTALL_DIR: /home/runner/work/_temp/uv-python-dir
+4050	  UV_PYTHON: 3.14.10
+4051	##[endgroup]
+4052	With the provided path, there will be 1 file uploaded
+4053	Artifact name is valid!
+4054	Root directory input is valid!
+4055	Uploading artifact: pytest-411765-3.14.10-matter.zip
+4056	Beginning upload of artifact content to blob storage
+4057	Uploaded bytes 15783
+4058	Finished uploading artifact content to blob storage!
+4059	SHA256 digest of uploaded artifact is 426939d4d4fd0f7437e42675e4abb1270f5235ac6bfc60c410e79f0033e7e6a8
+4060	Finalizing artifact upload
+4061	Artifact pytest-411765-3.14.10-matter successfully finalized. Artifact ID 17436014803
+4062	Artifact pytest-411765-3.14.10-matter has been successfully uploaded! Final size is 15783 bytes. Artifact ID is 17436014803
+4063	Artifact download URL: https://github.com/home-assistant/core/actions/runs/50800416657/artifacts/17436014803
+4064	##[group]Run actions/upload-artifact@v7.0.2
+4065	with:
+4066	  name: test-results-partial-3.14.10-matter
+4067	  path: junit.xml
+4068	  if-no-files-found: warn
+4069	  compression-level: 6
+4070	  overwrite: false
+4071	  include-hidden-files: false
+4072	  archive: true
+4073	env:
+4074	  CACHE_VERSION: 1
+4075	  MYPY_CACHE_VERSION: 1
+4076	  HA_SHORT_VERSION: 2027.1
+4077	  ADDITIONAL_PYTHON_VERSIONS: []
+4078	  MARIADB_VERSIONS: ['mariadb:10.3.32','mariadb:10.6.10','mariadb:10.11.2','mariadb:11.4.9','mariadb:11.8.8','mariadb:12.3.3','mysql:8.0.32']
+4079	  POSTGRESQL_VERSIONS: ['postgres:12.22','postgres:15.20', 'postgres:18.7']
+4080	  SQLITE_VERSIONS: [{"version": "3.40.1", "year": "2022"}, {"version": "3.53.4", "year": "2026"}]
+4081	  RECORDER_TEST_DIRS: tests/components/history tests/components/logbook tests/components/recorder tests/components/sensor
+4082	  UV_CACHE_DIR: /tmp/uv-cache
+4083	  APT_CACHE_VERSION: 2
+4084	  SQLALCHEMY_WARN_20: 1
+4085	  PYTHONASYNCIODEBUG: 1
+4086	  HASS_CI: 1
+4087	  UV_PYTHON_INSTALL_DIR: /home/runner/work/_temp/uv-python-dir
+4088	  UV_PYTHON: 3.14.10
+4089	##[endgroup]
+4090	With the provided path, there will be 1 file uploaded
+4091	Artifact name is valid!
+4092	Root directory input is valid!
+4093	Uploading artifact: test-results-partial-3.14.10-matter.zip
+4094	Beginning upload of artifact content to blob storage
+4095	Uploaded bytes 21417
+4096	Finished uploading artifact content to blob storage!
+4097	SHA256 digest of uploaded artifact is abdff6f81ffa74e5ab85a0908b20c5b475d04309971a2e1117d73ddf4beed6ed
+4098	Finalizing artifact upload
+4099	Artifact test-results-partial-3.14.10-matter successfully finalized. Artifact ID 17437087323
+4100	Artifact test-results-partial-3.14.10-matter has been successfully uploaded! Final size is 21417 bytes. Artifact ID is 17437087323
+4101	Artifact download URL: https://github.com/home-assistant/core/actions/runs/50800416657/artifacts/17437087323
+4102	Post job cleanup.
+4103	##[start-action display=Set up uv and managed Python;id=__8516a9fd-2d14-412e-98e9-89f494ab6fed.python]
+4104	Post job cleanup.
+4105	##[start-action display=Set up uv;id=__8516a9fd-2d14-412e-98e9-89f494ab6fed.python.uv]
+4106	##[end-action id=__8516a9fd-2d14-412e-98e9-89f494ab6fed.python.uv;outcome=skipped;conclusion=skipped;duration_ms=0]
+4107	##[end-action id=__8516a9fd-2d14-412e-98e9-89f494ab6fed.python;outcome=success;conclusion=success;duration_ms=3]
+4108	Post job cleanup.
+4109	[command]/usr/bin/git version
+4110	git version 2.56.1
+4111	Temporarily overriding HOME='/home/runner/work/_temp/61f2c7ec-39ec-458f-852d-306d712daf5a' before making global git config changes
+4112	Adding repository directory to the temporary git global config as a safe directory
+4113	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/core/core
+4114	Removing SSH command configuration
+4115	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+4116	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+4117	Removing HTTP extra header
+4118	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+4119	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+4120	Removing includeIf entries pointing to credentials config files
+4121	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+4122	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+4123	Cleaning up orphan processes

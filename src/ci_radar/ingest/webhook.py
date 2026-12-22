@@ -6,6 +6,7 @@ from typing import Any
 from sqlalchemy.dialects.postgresql import insert as pg_insert
 from sqlalchemy.orm import Session
 
+from ci_radar.classify.service import queue_classification
 from ci_radar.db.models import Task, WebhookDelivery
 from ci_radar.github.payloads import WorkflowJobEvent, WorkflowRunEvent
 from ci_radar.ingest.store import save_job, save_run
@@ -42,5 +43,6 @@ def process_delivery(session: Session, task_payload: dict[str, Any]) -> None:
     elif delivery.event == "workflow_job":
         job_event = WorkflowJobEvent.model_validate(delivery.payload)
         save_job(session, job_event.repository, job_event.workflow_job)
+        queue_classification(session, job_event.workflow_job.id)
     else:
         raise ValueError(f"unsupported event: {delivery.event}")

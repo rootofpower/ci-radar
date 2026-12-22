@@ -1,0 +1,236 @@
+0	The job has exceeded the maximum execution time of 15m0s
+0	The operation was canceled.
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261207.648
+5	Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+6	Build Date: 2026-12-07T12:11:09Z
+7	Worker ID: {d13dc989-e497-4c8e-b529-1a5cd362ced7}
+8	Region: northcentralus
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]VM Image
+12	- OS: Linux (x64)
+13	- Source: Docker
+14	- Name: ubuntu:24.04
+15	- Version: 20261213.83.1
+16	##[endgroup]
+17	##[group]GITHUB_TOKEN Permissions
+18	Contents: read
+19	Metadata: read
+20	##[endgroup]
+21	Secret source: Actions
+22	Cache mode: write
+23	Prepare workflow directory
+24	Prepare all required actions
+25	Getting action download info
+26	Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+27	Download action repository 'fossas/fossa-action@29693cc50323968e039056be419b32989fc5880c' (SHA:29693cc50323968e039056be419b32989fc5880c)
+28	Uses: open-telemetry/shared-workflows/.github/workflows/fossa.yml@e08215a06572ffdd2d30a22f3a8117f863698371
+29	Complete job name: fossa / FOSSA scanning
+30	##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+31	with:
+32	  persist-credentials: false
+33	  repository: open-telemetry/opentelemetry-collector-contrib
+34	  token: [REDACTED]
+35	  ssh-strict: true
+36	  ssh-user: git
+37	  clean: true
+38	  sparse-checkout-cone-mode: true
+39	  fetch-depth: 1
+40	  fetch-tags: false
+41	  show-progress: true
+42	  lfs: false
+43	  submodules: false
+44	  set-safe-directory: true
+45	  allow-unsafe-pr-checkout: false
+46	##[endgroup]
+47	Syncing repository: open-telemetry/opentelemetry-collector-contrib
+48	##[group]Getting Git version info
+49	Working directory is '/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib'
+50	[command]/usr/bin/git version
+51	git version 2.56.1
+52	##[endgroup]
+53	Temporarily overriding HOME='/home/runner/work/_temp/e08342cc-7062-4d37-b67e-163fca0533de' before making global git config changes
+54	Adding repository directory to the temporary git global config as a safe directory
+55	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib
+56	Deleting the contents of '/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib'
+57	##[group]Determining repository object format
+58	##[endgroup]
+59	##[group]Initializing the repository
+60	[command]/usr/bin/git init /home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib
+61	hint: Using 'master' as the name for the initial branch. This default branch name
+62	hint: will change to "main" in Git 3.0. To configure the initial branch name
+63	hint: to use in all of your new repositories, which will suppress this warning,
+64	hint: call:
+65	hint:
+66	hint: 	git config --global init.defaultBranch <name>
+67	hint:
+68	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+69	hint: 'development'. The just-created branch can be renamed via this command:
+70	hint:
+71	hint: 	git branch -m <name>
+72	hint:
+73	hint: Disable this message with "git config set advice.defaultBranchName false"
+74	Initialized empty Git repository in /home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib/.git/
+75	[command]/usr/bin/git remote add origin https://github.com/open-telemetry/opentelemetry-collector-contrib
+76	##[endgroup]
+77	##[group]Disabling automatic garbage collection
+78	[command]/usr/bin/git config --local gc.auto 0
+79	##[endgroup]
+80	##[group]Setting up auth
+81	Removing SSH command configuration
+82	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+83	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+84	Removing HTTP extra header
+85	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+86	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+87	Removing includeIf entries pointing to credentials config files
+88	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+89	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+90	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-2b3310e5-989c-4ccf-a0db-c42a61276e71.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+91	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib/.git.path /home/runner/work/_temp/git-credentials-2b3310e5-989c-4ccf-a0db-c42a61276e71.config
+92	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-2b3310e5-989c-4ccf-a0db-c42a61276e71.config
+93	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-2b3310e5-989c-4ccf-a0db-c42a61276e71.config
+94	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-2b3310e5-989c-4ccf-a0db-c42a61276e71.config
+95	##[endgroup]
+96	##[group]Fetching the repository
+97	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +c4aa526197af3cb0c1e8abafa1d3fc72e3f4cd38:refs/remotes/origin/main
+98	From https://github.com/open-telemetry/opentelemetry-collector-contrib
+99	 * [new ref]           c4aa526197af3cb0c1e8abafa1d3fc72e3f4cd38 -> origin/main
+100	[command]/usr/bin/git branch --list --remote origin/main
+101	  origin/main
+102	[command]/usr/bin/git rev-parse refs/remotes/origin/main
+103	c4aa526197af3cb0c1e8abafa1d3fc72e3f4cd38
+104	##[endgroup]
+105	##[group]Determining the checkout info
+106	##[endgroup]
+107	[command]/usr/bin/git sparse-checkout disable
+108	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+109	##[group]Checking out the ref
+110	[command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+111	Updating files:  41% (6075/14663)
+112	Updating files:  42% (6159/14663)
+113	Updating files:  43% (6306/14663)
+114	Updating files:  44% (6452/14663)
+115	Updating files:  45% (6599/14663)
+116	Updating files:  46% (6745/14663)
+117	Updating files:  47% (6892/14663)
+118	Updating files:  48% (7039/14663)
+119	Updating files:  49% (7185/14663)
+120	Updating files:  50% (7332/14663)
+121	Updating files:  51% (7479/14663)
+122	Updating files:  52% (7625/14663)
+123	Updating files:  53% (7772/14663)
+124	Updating files:  54% (7919/14663)
+125	Updating files:  55% (8065/14663)
+126	Updating files:  56% (8212/14663)
+127	Updating files:  57% (8358/14663)
+128	Updating files:  58% (8505/14663)
+129	Updating files:  59% (8652/14663)
+130	Updating files:  60% (8798/14663)
+131	Updating files:  61% (8945/14663)
+132	Updating files:  62% (9092/14663)
+133	Updating files:  63% (9238/14663)
+134	Updating files:  64% (9385/14663)
+135	Updating files:  65% (9531/14663)
+136	Updating files:  66% (9678/14663)
+137	Updating files:  67% (9825/14663)
+138	Updating files:  68% (9971/14663)
+139	Updating files:  69% (10118/14663)
+140	Updating files:  69% (10131/14663)
+141	Updating files:  70% (10265/14663)
+142	Updating files:  71% (10411/14663)
+143	Updating files:  72% (10558/14663)
+144	Updating files:  73% (10704/14663)
+145	Updating files:  74% (10851/14663)
+146	Updating files:  75% (10998/14663)
+147	Updating files:  76% (11144/14663)
+148	Updating files:  77% (11291/14663)
+149	Updating files:  78% (11438/14663)
+150	Updating files:  79% (11584/14663)
+151	Updating files:  80% (11731/14663)
+152	Updating files:  81% (11878/14663)
+153	Updating files:  82% (12024/14663)
+154	Updating files:  83% (12171/14663)
+155	Updating files:  84% (12317/14663)
+156	Updating files:  85% (12464/14663)
+157	Updating files:  86% (12611/14663)
+158	Updating files:  87% (12757/14663)
+159	Updating files:  88% (12904/14663)
+160	Updating files:  89% (13051/14663)
+161	Updating files:  90% (13197/14663)
+162	Updating files:  91% (13344/14663)
+163	Updating files:  92% (13490/14663)
+164	Updating files:  93% (13637/14663)
+165	Updating files:  94% (13784/14663)
+166	Updating files:  94% (13889/14663)
+167	Updating files:  95% (13930/14663)
+168	Updating files:  96% (14077/14663)
+169	Updating files:  97% (14224/14663)
+170	Updating files:  98% (14370/14663)
+171	Updating files:  99% (14517/14663)
+172	Updating files: 100% (14663/14663)
+173	Updating files: 100% (14663/14663), done.
+174	Switched to a new branch 'main'
+175	branch 'main' set up to track 'origin/main'.
+176	##[endgroup]
+177	[command]/usr/bin/git log -1 --format=%H
+178	c4aa526197af3cb0c1e8abafa1d3fc72e3f4cd38
+179	##[group]Removing auth
+180	Removing SSH command configuration
+181	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+182	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+183	Removing HTTP extra header
+184	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+185	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+186	Removing includeIf entries pointing to credentials config files
+187	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+188	includeif.gitdir:/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib/.git.path
+189	includeif.gitdir:/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib/.git/worktrees/*.path
+190	includeif.gitdir:/github/workspace/.git.path
+191	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+192	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib/.git.path
+193	/home/runner/work/_temp/git-credentials-2b3310e5-989c-4ccf-a0db-c42a61276e71.config
+194	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-2b3310e5\-989c\-4ccf\-a0db\-c42a61276e71\.config
+195	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib/.git/worktrees/*.path
+196	/home/runner/work/_temp/git-credentials-2b3310e5-989c-4ccf-a0db-c42a61276e71.config
+197	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-2b3310e5\-989c\-4ccf\-a0db\-c42a61276e71\.config
+198	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+199	/github/runner_temp/git-credentials-2b3310e5-989c-4ccf-a0db-c42a61276e71.config
+200	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-2b3310e5\-989c\-4ccf\-a0db\-c42a61276e71\.config
+201	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+202	/github/runner_temp/git-credentials-2b3310e5-989c-4ccf-a0db-c42a61276e71.config
+203	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-2b3310e5\-989c\-4ccf\-a0db\-c42a61276e71\.config
+204	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+205	Removing credentials config '/home/runner/work/_temp/git-credentials-2b3310e5-989c-4ccf-a0db-c42a61276e71.config'
+206	##[endgroup]
+207	##[group]Run fossas/fossa-action@29693cc50323968e039056be419b32989fc5880c
+208	with:
+209	  api-key: [REDACTED]
+210	  team: OpenTelemetry
+211	  run-tests: false
+212	  debug: false
+213	##[endgroup]
+214	[command]/opt/hostedtoolcache/fossa/3.24.1/linux_amd64/fossa analyze --team OpenTelemetry
+215	License Scanning 'first-party' at '.'
+216	##[error]The operation was canceled.
+217	Post job cleanup.
+218	[command]/usr/bin/git version
+219	git version 2.56.1
+220	Temporarily overriding HOME='/home/runner/work/_temp/dcba5afe-e3f1-4245-a946-a31301cc8c1b' before making global git config changes
+221	Adding repository directory to the temporary git global config as a safe directory
+222	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib
+223	Removing SSH command configuration
+224	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+225	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+226	Removing HTTP extra header
+227	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+228	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+229	Removing includeIf entries pointing to credentials config files
+230	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+231	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+232	Cleaning up orphan processes
+233	Terminate orphan process: pid (477) (fossa)
+234	Terminate orphan process: pid (484) (themis-cli)

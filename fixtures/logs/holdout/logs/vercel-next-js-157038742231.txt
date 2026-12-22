@@ -1,0 +1,402 @@
+0	Process completed with exit code 1.
+0	Due to capacity constraints, jobs targeting macOS arm64 runners may experience longer queue times.
+598	  # If value is set the directory must exist
+599	  if [[ -d "$rust_src_dir" ]]
+600	  then
+601	    cd "$rust_src_dir"
+602	  else
+603	    echo "'rust-src-dir' does not point to an existing directory" >&2
+604	    echo "The value of 'rust-src-dir' is: ${rust_src_dir}" >&2
+605	    exit 1
+606	  fi
+607	fi
+608	if [[ -z "$toolchain" && ( -f "rust-toolchain" || -f "rust-toolchain.toml") ]]
+609	then
+610	  # Install the toolchain as specified in the file
+611	  # rustup show is the old way that implicitly installed a toolchain
+612	  # rustup toolchain install is the new explicit way
+613	  # https://github.com/rust-lang/rustup/issues/3635#issuecomment-2343511297
+614	  rustup show active-toolchain || rustup toolchain install
+615	  if [[ -n $components ]]; then
+616	    rustup component add ${components//,/ }
+617	  fi
+618	  if [[ -n $targets ]]; then
+619	    rustup target add ${targets//,/ }
+620	  fi
+621	else
+622	  if [[ -z "$toolchain" ]]
+623	  then
+624	    toolchain=stable
+625	  fi
+626	  rustup toolchain install ${toolchain//,/ }  --target aarch64-apple-darwin --profile minimal --no-self-update
+627	  # Take the last element from the list
+628	  if [[ "$override" == "true" ]]
+629	  then
+630	    rustup override set ${toolchain//*,/ }
+631	  fi
+632	fi
+633	shell: /opt/homebrew/bin/bash --noprofile --norc -e -o pipefail {0}
+634	env:
+635	  COREPACK_VERSION: 0.34.7
+636	  NAPI_CLI_VERSION: 3.7.2
+637	  TURBO_VERSION: 2.11.10
+638	  TURBO_ARGS: --env-mode loose --remote-cache-timeout 90 --summarize --log-order stream
+639	  TURBO_TEAM: vtest314-next-adapter-e2e-tests
+640	  TURBO_CACHE: local:rw,remote:rw
+641	  MACOSX_DEPLOYMENT_TARGET: 11.0
+642	  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+643	  NEXT_SKIP_BUILD_CACHE: 1
+644	  TURBO_TOKEN: [REDACTED]
+645	  CARGO_INCREMENTAL: 0
+646	  CARGO_PROFILE_DEV_DEBUG: 0
+647	  CARGO_TERM_COLOR: always
+648	  RUST_BACKTRACE: short
+649	  CARGO_UNSTABLE_SPARSE_REGISTRY: true
+650	  CARGO_REGISTRIES_CRATES_IO_PROTOCOL: sparse
+651	  toolchain:
+652	  targets: aarch64-apple-darwin
+653	  components:
+654	  override: true
+655	  rust_src_dir:
+656	##[endgroup]
+657	info: syncing channel updates for nightly-2026-12-13-aarch64-apple-darwin
+658	info: latest update on 2026-12-13 for version 1.102.0-nightly (fb83c26bd 2026-12-12)
+659	info: downloading 7 components
+660	warn: the missing active toolchain `nightly-2026-12-13-aarch64-apple-darwin` has been auto-installed
+661	nightly-2026-12-13-aarch64-apple-darwin (overridden by '/Users/runner/work/next.js/next.js/rust-toolchain.toml')
+662	warn: auto-installation is deprecated for most `rustup` commands
+663	warn: scripts relying on this behavior in `rustup` may stop working in the future
+664	warn: to install the active toolchain, use `rustup install` instead
+665	warn: see <https://github.com/rust-lang/rustup/issues/4836> for more info
+666	info: component rust-std is up to date
+667	##[end-action id=__self.__actions-rust-lang_setup-rust-toolchain.__run_5;outcome=success;conclusion=success;duration_ms=7158]
+668	##[start-action display=Print installed versions;id=__self.__actions-rust-lang_setup-rust-toolchain.versions]
+669	##[group]Run echo "rustc-version=$(rustc --version)" >> $GITHUB_OUTPUT
+670	echo "rustc-version=$(rustc --version)" >> $GITHUB_OUTPUT
+671	rustc --version --verbose
+672	echo "cargo-version=$(cargo --version)" >> $GITHUB_OUTPUT
+673	cargo --version --verbose
+674	echo "rustup-version=$(rustup --version)" >> $GITHUB_OUTPUT
+675	rustup --version
+676
+677	DATE=$(rustc --version --verbose | sed -ne 's/^commit-date: \(20[0-9][0-9]\)-\([01][0-9]\)-\([0-3][0-9]\)$/\1\2\3/p')
+678	HASH=$(rustc --version --verbose | sed -ne 's/^commit-hash: //p')
+679	echo "cachekey=$(echo $DATE$HASH | head -c12)" >> $GITHUB_OUTPUT
+680	shell: /opt/homebrew/bin/bash --noprofile --norc -e -o pipefail {0}
+681	env:
+682	  COREPACK_VERSION: 0.34.7
+683	  NAPI_CLI_VERSION: 3.7.2
+684	  TURBO_VERSION: 2.11.10
+685	  TURBO_ARGS: --env-mode loose --remote-cache-timeout 90 --summarize --log-order stream
+686	  TURBO_TEAM: vtest314-next-adapter-e2e-tests
+687	  TURBO_CACHE: local:rw,remote:rw
+688	  MACOSX_DEPLOYMENT_TARGET: 11.0
+689	  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+690	  NEXT_SKIP_BUILD_CACHE: 1
+691	  TURBO_TOKEN: [REDACTED]
+692	  CARGO_INCREMENTAL: 0
+693	  CARGO_PROFILE_DEV_DEBUG: 0
+694	  CARGO_TERM_COLOR: always
+695	  RUST_BACKTRACE: short
+696	  CARGO_UNSTABLE_SPARSE_REGISTRY: true
+697	  CARGO_REGISTRIES_CRATES_IO_PROTOCOL: sparse
+698	##[endgroup]
+699	rustc 1.102.0-nightly (fb83c26bd 2026-12-12)
+700	binary: rustc
+701	commit-hash: fb83c26bd62fa7807a969a71d8ef9f3e04b07921
+702	commit-date: 2026-12-12
+703	host: aarch64-apple-darwin
+704	release: 1.102.0-nightly
+705	LLVM version: 23.1.7
+706	cargo 1.102.0-nightly (7eba9fe95 2026-12-11)
+707	release: 1.102.0-nightly
+708	commit-hash: 7eba9fe95aa9abbde5f1b15cdb27cc7e7e8d6e4e
+709	commit-date: 2026-12-11
+710	host: aarch64-apple-darwin
+711	libgit2: 1.9.6 (sys:0.21.0 vendored)
+712	libcurl: 8.7.1 (sys:0.4.90+curl-8.21.0 system ssl:(SecureTransport) LibreSSL/3.3.6)
+713	ssl: OpenSSL 3.6.3 9 Jun 2026
+714	os: Mac OS 15.8.3 [64-bit]
+715	info: This is the version for the rustup toolchain manager, not the rustc compiler.
+716	info: the currently active `rustc` version is `rustc 1.102.0-nightly (fb83c26bd 2026-12-12)`
+717	info: This is the version for the rustup toolchain manager, not the rustc compiler.
+718	rustup 1.29.3 (2026-11-02)
+719	info: the currently active `rustc` version is `rustc 1.102.0-nightly (fb83c26bd 2026-12-12)`
+720	##[end-action id=__self.__actions-rust-lang_setup-rust-toolchain.versions;outcome=success;conclusion=success;duration_ms=381]
+721	##[start-action display=Downgrade registry access protocol when needed;id=__self.__actions-rust-lang_setup-rust-toolchain.__run_6]
+722	##[group]Run # Not all versions support setting CARGO_REGISTRIES_CRATES_IO_PROTOCOL
+723	# Not all versions support setting CARGO_REGISTRIES_CRATES_IO_PROTOCOL
+724	# On versions 1.66, 1.67, and 1.68.0-nightly the value "sparse" is still unstable.
+725	# https://github.com/dtolnay/rust-toolchain/pull/69#discussion_r1107268108
+726	# If we detect an incompatible value, set it to "git" which is always supported.
+727	if [[ "rustc 1.102.0-nightly (fb83c26bd 2026-12-12)" =~ ^rustc\ (1\.6[67]\.|1\.68\.0-nightly) && "${CARGO_REGISTRIES_CRATES_IO_PROTOCOL}" == "sparse" ]]; then
+728	  echo "Downgrade cargo registry protocol to git"
+729	  echo "CARGO_REGISTRIES_CRATES_IO_PROTOCOL=git" >> $GITHUB_ENV
+730	fi
+731	shell: /opt/homebrew/bin/bash --noprofile --norc -e -o pipefail {0}
+732	env:
+733	  COREPACK_VERSION: 0.34.7
+734	  NAPI_CLI_VERSION: 3.7.2
+735	  TURBO_VERSION: 2.11.10
+736	  TURBO_ARGS: --env-mode loose --remote-cache-timeout 90 --summarize --log-order stream
+737	  TURBO_TEAM: vtest314-next-adapter-e2e-tests
+738	  TURBO_CACHE: local:rw,remote:rw
+739	  MACOSX_DEPLOYMENT_TARGET: 11.0
+740	  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+741	  NEXT_SKIP_BUILD_CACHE: 1
+742	  TURBO_TOKEN: [REDACTED]
+743	  CARGO_INCREMENTAL: 0
+744	  CARGO_PROFILE_DEV_DEBUG: 0
+745	  CARGO_TERM_COLOR: always
+746	  RUST_BACKTRACE: short
+747	  CARGO_UNSTABLE_SPARSE_REGISTRY: true
+748	  CARGO_REGISTRIES_CRATES_IO_PROTOCOL: sparse
+749	##[endgroup]
+750	##[end-action id=__self.__actions-rust-lang_setup-rust-toolchain.__run_6;outcome=success;conclusion=success;duration_ms=32]
+751	##[start-action display=Setup Rust Caching;id=__self.__actions-rust-lang_setup-rust-toolchain.__Swatinem_rust-cache]
+752	##[end-action id=__self.__actions-rust-lang_setup-rust-toolchain.__Swatinem_rust-cache;outcome=skipped;conclusion=skipped;duration_ms=0]
+753	##[end-action id=__self.__actions-rust-lang_setup-rust-toolchain;outcome=success;conclusion=success;duration_ms=16346]
+754	##[start-action display=Install cargo-binstall;id=__self.__cargo-bins_cargo-binstall]
+755	##[group]Run cargo-bins/cargo-binstall@4d49f1d1ac88532b821c23d8f99c7ead3753d536
+756	with:
+757	  version: 1.29.0
+758	env:
+759	  COREPACK_VERSION: 0.34.7
+760	  NAPI_CLI_VERSION: 3.7.2
+761	  TURBO_VERSION: 2.11.10
+762	  TURBO_ARGS: --env-mode loose --remote-cache-timeout 90 --summarize --log-order stream
+763	  TURBO_TEAM: vtest314-next-adapter-e2e-tests
+764	  TURBO_CACHE: local:rw,remote:rw
+765	  MACOSX_DEPLOYMENT_TARGET: 11.0
+766	  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+767	  NEXT_SKIP_BUILD_CACHE: 1
+768	  TURBO_TOKEN: [REDACTED]
+769	  CARGO_INCREMENTAL: 0
+770	  CARGO_PROFILE_DEV_DEBUG: 0
+771	  CARGO_TERM_COLOR: always
+772	  RUST_BACKTRACE: short
+773	  CARGO_UNSTABLE_SPARSE_REGISTRY: true
+774	  CARGO_REGISTRIES_CRATES_IO_PROTOCOL: sparse
+775	##[endgroup]
+776	##[start-action display=Install cargo-binstall;id=__self.__cargo-bins_cargo-binstall.__run]
+777	##[group]Run set -eu
+778	set -eu
+779	BINSTALL_ACTION_PATH="$GITHUB_ACTION_PATH" bash "$GITHUB_ACTION_PATH/install-from-binstall-release.sh"
+780	shell: /bin/sh -e {0}
+781	env:
+782	  COREPACK_VERSION: 0.34.7
+783	  NAPI_CLI_VERSION: 3.7.2
+784	  TURBO_VERSION: 2.11.10
+785	  TURBO_ARGS: --env-mode loose --remote-cache-timeout 90 --summarize --log-order stream
+786	  TURBO_TEAM: vtest314-next-adapter-e2e-tests
+787	  TURBO_CACHE: local:rw,remote:rw
+788	  MACOSX_DEPLOYMENT_TARGET: 11.0
+789	  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+790	  NEXT_SKIP_BUILD_CACHE: 1
+791	  TURBO_TOKEN: [REDACTED]
+792	  CARGO_INCREMENTAL: 0
+793	  CARGO_PROFILE_DEV_DEBUG: 0
+794	  CARGO_TERM_COLOR: always
+795	  RUST_BACKTRACE: short
+796	  CARGO_UNSTABLE_SPARSE_REGISTRY: true
+797	  CARGO_REGISTRIES_CRATES_IO_PROTOCOL: sparse
+798	  BINSTALL_VERSION: 1.29.0
+799	##[endgroup]
+800	+ user_agent='Mozilla/5.0 (X11; Linux x86_64; rv:60.0) Gecko/20100101 Firefox/81.0'
+801	+ command -v curl
+802	+ set -o pipefail
+803	+ set -o pipefail
+804	+ checkout_version=
+805	+ '[' -z 1.29.0 ']'
+806	+ case "${BINSTALL_VERSION:-}" in
+807	+ BINSTALL_VERSION=v1.29.0
+808	++ mktemp -d
+809	+ cd /var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/tmp.njeExmeR8U
+810	+ '[' -z v1.29.0 ']'
+811	+ base_url=https://github.com/cargo-bins/cargo-binstall/releases/download/v1.29.0/
+812	++ uname -s
+813	+ os=Darwin
+814	+ '[' Darwin = Darwin ']'
+815	+ fetch cargo-binstall-universal-apple-darwin.zip
+816	+ '[' -n '' ']'
+817	+ download https://github.com/cargo-bins/cargo-binstall/releases/download/v1.29.0/cargo-binstall-universal-apple-darwin.zip
+818	+ curl --retry 10 -A 'Mozilla/5.0 (X11; Linux x86_64; rv:60.0) Gecko/20100101 Firefox/81.0' -L --proto =https --tlsv1.2 -sSf https://github.com/cargo-bins/cargo-binstall/releases/download/v1.29.0/cargo-binstall-universal-apple-darwin.zip
+819	+ downloaded_version=v1.29.0
+820	+ downloaded_version=1.29.0
+821	+ unzip cargo-binstall-universal-apple-darwin.zip
+822	Archive:  cargo-binstall-universal-apple-darwin.zip
+823	  inflating: cargo-binstall
+824	+ ./cargo-binstall --self-install
+825	+ CARGO_HOME=/Users/runner/.cargo
+826	+ case ":$PATH:" in
+827	+ '[' -n '' ']'
+828	##[end-action id=__self.__cargo-bins_cargo-binstall.__run;outcome=success;conclusion=success;duration_ms=567]
+829	##[start-action display=Install cargo-binstall;id=__self.__cargo-bins_cargo-binstall.__run_2]
+830	##[end-action id=__self.__cargo-bins_cargo-binstall.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+831	##[end-action id=__self.__cargo-bins_cargo-binstall;outcome=success;conclusion=success;duration_ms=577]
+832	##[start-action display=Add cargo problem matchers;id=__self.__run]
+833	##[group]Run echo "::add-matcher::/Users/runner/work/next.js/next.js/./.github/actions/setup-rust/matchers.json"
+834	echo "::add-matcher::/Users/runner/work/next.js/next.js/./.github/actions/setup-rust/matchers.json"
+835	shell: /opt/homebrew/bin/bash --noprofile --norc -e -o pipefail {0}
+836	env:
+837	  COREPACK_VERSION: 0.34.7
+838	  NAPI_CLI_VERSION: 3.7.2
+839	  TURBO_VERSION: 2.11.10
+840	  TURBO_ARGS: --env-mode loose --remote-cache-timeout 90 --summarize --log-order stream
+841	  TURBO_TEAM: vtest314-next-adapter-e2e-tests
+842	  TURBO_CACHE: local:rw,remote:rw
+843	  MACOSX_DEPLOYMENT_TARGET: 11.0
+844	  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+845	  NEXT_SKIP_BUILD_CACHE: 1
+846	  TURBO_TOKEN: [REDACTED]
+847	  CARGO_INCREMENTAL: 0
+848	  CARGO_PROFILE_DEV_DEBUG: 0
+849	  CARGO_TERM_COLOR: always
+850	  RUST_BACKTRACE: short
+851	  CARGO_UNSTABLE_SPARSE_REGISTRY: true
+852	  CARGO_REGISTRIES_CRATES_IO_PROTOCOL: sparse
+853	##[endgroup]
+854	##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=31]
+855	##[start-action display=Deny Rust warnings in CI;id=__self.__run_2]
+856	##[group]Run echo 'CARGO_BUILD_WARNINGS=deny' >> "$GITHUB_ENV"
+857	echo 'CARGO_BUILD_WARNINGS=deny' >> "$GITHUB_ENV"
+858	shell: /opt/homebrew/bin/bash --noprofile --norc -e -o pipefail {0}
+859	env:
+860	  COREPACK_VERSION: 0.34.7
+861	  NAPI_CLI_VERSION: 3.7.2
+862	  TURBO_VERSION: 2.11.10
+863	  TURBO_ARGS: --env-mode loose --remote-cache-timeout 90 --summarize --log-order stream
+864	  TURBO_TEAM: vtest314-next-adapter-e2e-tests
+865	  TURBO_CACHE: local:rw,remote:rw
+866	  MACOSX_DEPLOYMENT_TARGET: 11.0
+867	  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+868	  NEXT_SKIP_BUILD_CACHE: 1
+869	  TURBO_TOKEN: [REDACTED]
+870	  CARGO_INCREMENTAL: 0
+871	  CARGO_PROFILE_DEV_DEBUG: 0
+872	  CARGO_TERM_COLOR: always
+873	  RUST_BACKTRACE: short
+874	  CARGO_UNSTABLE_SPARSE_REGISTRY: true
+875	  CARGO_REGISTRIES_CRATES_IO_PROTOCOL: sparse
+876	##[endgroup]
+877	##[end-action id=__self.__run_2;outcome=success;conclusion=success;duration_ms=29]
+878	##[group]Run set -euo pipefail
+879	set -euo pipefail
+880	enabled=$(node scripts/native-release.js --needs-llvm "$TARGET" "$BUILD_TASK")
+881	version=$(<scripts/native-llvm-version.txt)
+882	echo "enabled=$enabled" >> "$GITHUB_OUTPUT"
+883	echo "version=$version" >> "$GITHUB_OUTPUT"
+884	shell: /opt/homebrew/bin/bash --noprofile --norc -e -o pipefail {0}
+885	env:
+886	  COREPACK_VERSION: 0.34.7
+887	  NAPI_CLI_VERSION: 3.7.2
+888	  TURBO_VERSION: 2.11.10
+889	  TURBO_ARGS: --env-mode loose --remote-cache-timeout 90 --summarize --log-order stream
+890	  TURBO_TEAM: vtest314-next-adapter-e2e-tests
+891	  TURBO_CACHE: local:rw,remote:rw
+892	  MACOSX_DEPLOYMENT_TARGET: 11.0
+893	  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+894	  NEXT_SKIP_BUILD_CACHE: 1
+895	  TURBO_TOKEN: [REDACTED]
+896	  CARGO_INCREMENTAL: 0
+897	  CARGO_PROFILE_DEV_DEBUG: 0
+898	  CARGO_TERM_COLOR: always
+899	  RUST_BACKTRACE: short
+900	  CARGO_UNSTABLE_SPARSE_REGISTRY: true
+901	  CARGO_REGISTRIES_CRATES_IO_PROTOCOL: sparse
+902	  CARGO_BUILD_WARNINGS: deny
+903	  TARGET: aarch64-apple-darwin
+904	  BUILD_TASK: build-native-release
+905	##[endgroup]
+906	##[group]Run actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae
+907	with:
+908	  path: /Users/runner/work/_temp/llvm-18.1.8
+909	  key: native-llvm-18.1.8-macOS-ARM64
+910	  enableCrossOsArchive: false
+911	  fail-on-cache-miss: false
+912	  lookup-only: false
+913	  save-always: false
+914	env:
+915	  COREPACK_VERSION: 0.34.7
+916	  NAPI_CLI_VERSION: 3.7.2
+917	  TURBO_VERSION: 2.11.10
+918	  TURBO_ARGS: --env-mode loose --remote-cache-timeout 90 --summarize --log-order stream
+919	  TURBO_TEAM: vtest314-next-adapter-e2e-tests
+920	  TURBO_CACHE: local:rw,remote:rw
+921	  MACOSX_DEPLOYMENT_TARGET: 11.0
+922	  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+923	  NEXT_SKIP_BUILD_CACHE: 1
+924	  TURBO_TOKEN: [REDACTED]
+925	  CARGO_INCREMENTAL: 0
+926	  CARGO_PROFILE_DEV_DEBUG: 0
+927	  CARGO_TERM_COLOR: always
+928	  RUST_BACKTRACE: short
+929	  CARGO_UNSTABLE_SPARSE_REGISTRY: true
+930	  CARGO_REGISTRIES_CRATES_IO_PROTOCOL: sparse
+931	  CARGO_BUILD_WARNINGS: deny
+932	##[endgroup]
+933	Cache not found for input keys: native-llvm-18.1.8-macOS-ARM64
+934	##[group]Run set -euo pipefail
+935	set -euo pipefail
+936	if [[ ! -x "$LLVM_ROOT/bin/clang" ]]; then
+937	  scripts/install-native-llvm.sh "$LLVM_ROOT"
+938	fi
+939	shell: /opt/homebrew/bin/bash -leo pipefail {0}
+940	env:
+941	  COREPACK_VERSION: 0.34.7
+942	  NAPI_CLI_VERSION: 3.7.2
+943	  TURBO_VERSION: 2.11.10
+944	  TURBO_ARGS: --env-mode loose --remote-cache-timeout 90 --summarize --log-order stream
+945	  TURBO_TEAM: vtest314-next-adapter-e2e-tests
+946	  TURBO_CACHE: local:rw,remote:rw
+947	  MACOSX_DEPLOYMENT_TARGET: 11.0
+948	  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+949	  NEXT_SKIP_BUILD_CACHE: 1
+950	  TURBO_TOKEN: [REDACTED]
+951	  CARGO_INCREMENTAL: 0
+952	  CARGO_PROFILE_DEV_DEBUG: 0
+953	  CARGO_TERM_COLOR: always
+954	  RUST_BACKTRACE: short
+955	  CARGO_UNSTABLE_SPARSE_REGISTRY: true
+956	  CARGO_REGISTRIES_CRATES_IO_PROTOCOL: sparse
+957	  CARGO_BUILD_WARNINGS: deny
+958	  LLVM_ROOT: /Users/runner/work/_temp/llvm-18.1.8
+959	##[endgroup]
+960	  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+961	                                 Dload  Upload   Total   Spent    Left  Speed
+962
+963	  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+964	  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+965
+966	  8  799M    8 66.9M    0     0  75.0M      0  0:00:10 --:--:--  0:00:10 75.0M
+967	 21  799M   21  168M    0     0  88.8M      0  0:00:09  0:00:01  0:00:08  101M
+968	 34  799M   34  278M    0     0  96.2M      0  0:00:08  0:00:02  0:00:06  105M
+969	 49  799M   49  398M    0     0   102M      0  0:00:07  0:00:03  0:00:04  110M
+970	 61  799M   61  493M    0     0   100M      0  0:00:07  0:00:04  0:00:03  106M
+971	 75  799M   75  605M    0     0   102M      0  0:00:07  0:00:05  0:00:02  107M
+972	 86  799M   86  690M    0     0   100M      0  0:00:07  0:00:06  0:00:01  104M
+973	 97  799M   97  777M    0     0  98.4M      0  0:00:08  0:00:07  0:00:01 99.7M
+974	100  799M  100  799M    0     0  98.8M      0  0:00:08  0:00:08 --:--:-- 95.5M
+975	usage: sha256sum [-bctwz] [files ...]
+976	##[error]Process completed with exit code 1.
+977	Post job cleanup.
+978	##[start-action display=Setup Rust toolchain;id=__7d6b4927-0f93-4be1-b456-206be0fc8eee.__actions-rust-lang_setup-rust-toolchain]
+979	Post job cleanup.
+980	##[end-action id=__7d6b4927-0f93-4be1-b456-206be0fc8eee.__actions-rust-lang_setup-rust-toolchain;outcome=success;conclusion=success;duration_ms=14]
+981	Post job cleanup.
+982	[command]/opt/homebrew/bin/git version
+983	git version 2.56.1
+984	Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/209a90a8-c58f-4846-9a62-c4926fef2682/.gitconfig'
+985	Temporarily overriding HOME='/Users/runner/work/_temp/209a90a8-c58f-4846-9a62-c4926fef2682' before making global git config changes
+986	Adding repository directory to the temporary git global config as a safe directory
+987	[command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/next.js/next.js
+988	Removing SSH command configuration
+989	[command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+990	[command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+991	Removing HTTP extra header
+992	[command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+993	[command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+994	Removing includeIf entries pointing to credentials config files
+995	[command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+996	[command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+997	Cleaning up orphan processes

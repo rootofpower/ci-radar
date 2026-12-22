@@ -1,0 +1,401 @@
+0	Process completed with exit code 1.
+767	      "badge_url": "https://github.com/apache/kafka/workflows/Pull%20Request%20Reviewed/badge.svg",
+768	      "created_at": "2024-12-10T17:34:11.000Z",
+769	      "html_url": "https://github.com/apache/kafka/blob/trunk/.github/workflows/pr-reviewed.yml",
+770	      "id": 132514342,
+771	      "name": "Pull Request Reviewed",
+772	      "node_id": "W_kwDOACG9q84H5gIm",
+773	      "path": ".github/workflows/pr-reviewed.yml",
+774	      "state": "active",
+775	      "updated_at": "2025-02-25T20:33:54.000Z",
+776	      "url": "https://api.github.com/repos/apache/kafka/actions/workflows/132514342"
+777	    },
+778	    "workflow_run": {
+779	      "actor": {
+780	        "avatar_url": "https://avatars.githubusercontent.com/u/84255167?v=4",
+781	        "events_url": "https://api.github.com/users/ezhou413/events{/privacy}",
+782	        "followers_url": "https://api.github.com/users/ezhou413/followers",
+783	        "following_url": "https://api.github.com/users/ezhou413/following{/other_user}",
+784	        "gists_url": "https://api.github.com/users/ezhou413/gists{/gist_id}",
+785	        "gravatar_id": "",
+786	        "html_url": "https://github.com/ezhou413",
+787	        "id": 84255167,
+788	        "login": "ezhou413",
+789	        "node_id": "MDQ6VXNlcjg0MjU1MTY3",
+790	        "organizations_url": "https://api.github.com/users/ezhou413/orgs",
+791	        "received_events_url": "https://api.github.com/users/ezhou413/received_events",
+792	        "repos_url": "https://api.github.com/users/ezhou413/repos",
+793	        "site_admin": false,
+794	        "starred_url": "https://api.github.com/users/ezhou413/starred{/owner}{/repo}",
+795	        "subscriptions_url": "https://api.github.com/users/ezhou413/subscriptions",
+796	        "type": "User",
+797	        "url": "https://api.github.com/users/ezhou413",
+798	        "user_view_type": "public"
+799	      },
+800	      "artifacts_url": "https://api.github.com/repos/apache/kafka/actions/runs/50881325904/artifacts",
+801	      "cancel_url": "https://api.github.com/repos/apache/kafka/actions/runs/50881325904/cancel",
+802	      "check_suite_id": 137472874619,
+803	      "check_suite_node_id": "CS_kwDOACG9q88AAAAgAgWYew",
+804	      "check_suite_url": "https://api.github.com/repos/apache/kafka/check-suites/137472874619",
+805	      "conclusion": "action_required",
+806	      "created_at": "2026-12-21T19:31:38Z",
+807	      "display_title": "KAFKA-20579: Implement compression support for KIP-1332",
+808	      "event": "pull_request_review",
+809	      "head_branch": "ezhou/kip-1332-compression",
+810	      "head_commit": {
+811	        "author": {
+812	          "email": "[REDACTED]",
+813	          "name": "Evan Zhou"
+814	        },
+815	        "committer": {
+816	          "email": "[REDACTED]",
+817	          "name": "Evan Zhou"
+818	        },
+819	        "id": "6a0b3b2fe43891330547c06ed4306f055ea90409",
+820	        "message": "add back early return for perf",
+821	        "timestamp": "2026-12-16T18:56:43Z",
+822	        "tree_id": "adf6f59fa91f34811c3c883a19694dc9c1ef2485"
+823	      },
+824	      "head_repository": {
+825	        "archive_url": "https://api.github.com/repos/apache/kafka/{archive_format}{/ref}",
+826	        "assignees_url": "https://api.github.com/repos/apache/kafka/assignees{/user}",
+827	        "blobs_url": "https://api.github.com/repos/apache/kafka/git/blobs{/sha}",
+828	        "branches_url": "https://api.github.com/repos/apache/kafka/branches{/branch}",
+829	        "collaborators_url": "https://api.github.com/repos/apache/kafka/collaborators{/collaborator}",
+830	        "comments_url": "https://api.github.com/repos/apache/kafka/comments{/number}",
+831	        "commits_url": "https://api.github.com/repos/apache/kafka/commits{/sha}",
+832	        "compare_url": "https://api.github.com/repos/apache/kafka/compare/{base}...{head}",
+833	        "contents_url": "https://api.github.com/repos/apache/kafka/contents/{+path}",
+834	        "contributors_url": "https://api.github.com/repos/apache/kafka/contributors",
+835	        "deployments_url": "https://api.github.com/repos/apache/kafka/deployments",
+836	        "description": "Apache Kafka - A distributed event streaming platform",
+837	        "downloads_url": "https://api.github.com/repos/apache/kafka/downloads",
+838	        "events_url": "https://api.github.com/repos/apache/kafka/events",
+839	        "fork": false,
+840	        "forks_url": "https://api.github.com/repos/apache/kafka/forks",
+841	        "full_name": "apache/kafka",
+842	        "git_commits_url": "https://api.github.com/repos/apache/kafka/git/commits{/sha}",
+843	        "git_refs_url": "https://api.github.com/repos/apache/kafka/git/refs{/sha}",
+844	        "git_tags_url": "https://api.github.com/repos/apache/kafka/git/tags{/sha}",
+845	        "hooks_url": "https://api.github.com/repos/apache/kafka/hooks",
+846	        "html_url": "https://github.com/apache/kafka",
+847	        "id": 2211243,
+848	        "issue_comment_url": "https://api.github.com/repos/apache/kafka/issues/comments{/number}",
+849	        "issue_events_url": "https://api.github.com/repos/apache/kafka/issues/events{/number}",
+850	        "issues_url": "https://api.github.com/repos/apache/kafka/issues{/number}",
+851	        "keys_url": "https://api.github.com/repos/apache/kafka/keys{/key_id}",
+852	        "labels_url": "https://api.github.com/repos/apache/kafka/labels{/name}",
+853	        "languages_url": "https://api.github.com/repos/apache/kafka/languages",
+854	        "merges_url": "https://api.github.com/repos/apache/kafka/merges",
+855	        "milestones_url": "https://api.github.com/repos/apache/kafka/milestones{/number}",
+856	        "name": "kafka",
+857	        "node_id": "MDEwOlJlcG9zaXRvcnkyMjExMjQz",
+858	        "notifications_url": "https://api.github.com/repos/apache/kafka/notifications{?since,all,participating}",
+859	        "owner": {
+860	          "avatar_url": "https://avatars.githubusercontent.com/u/47359?v=4",
+861	          "events_url": "https://api.github.com/users/apache/events{/privacy}",
+862	          "followers_url": "https://api.github.com/users/apache/followers",
+863	          "following_url": "https://api.github.com/users/apache/following{/other_user}",
+864	          "gists_url": "https://api.github.com/users/apache/gists{/gist_id}",
+865	          "gravatar_id": "",
+866	          "html_url": "https://github.com/apache",
+867	          "id": 47359,
+868	          "login": "apache",
+869	          "node_id": "MDEyOk9yZ2FuaXphdGlvbjQ3MzU5",
+870	          "organizations_url": "https://api.github.com/users/apache/orgs",
+871	          "received_events_url": "https://api.github.com/users/apache/received_events",
+872	          "repos_url": "https://api.github.com/users/apache/repos",
+873	          "site_admin": false,
+874	          "starred_url": "https://api.github.com/users/apache/starred{/owner}{/repo}",
+875	          "subscriptions_url": "https://api.github.com/users/apache/subscriptions",
+876	          "type": "Organization",
+877	          "url": "https://api.github.com/users/apache",
+878	          "user_view_type": "public"
+879	        },
+880	        "private": false,
+881	        "pulls_url": "https://api.github.com/repos/apache/kafka/pulls{/number}",
+882	        "releases_url": "https://api.github.com/repos/apache/kafka/releases{/id}",
+883	        "stargazers_url": "https://api.github.com/repos/apache/kafka/stargazers",
+884	        "statuses_url": "https://api.github.com/repos/apache/kafka/statuses/{sha}",
+885	        "subscribers_url": "https://api.github.com/repos/apache/kafka/subscribers",
+886	        "subscription_url": "https://api.github.com/repos/apache/kafka/subscription",
+887	        "tags_url": "https://api.github.com/repos/apache/kafka/tags",
+888	        "teams_url": "https://api.github.com/repos/apache/kafka/teams",
+889	        "trees_url": "https://api.github.com/repos/apache/kafka/git/trees{/sha}",
+890	        "url": "https://api.github.com/repos/apache/kafka"
+891	      },
+892	      "head_sha": "6a0b3b2fe43891330547c06ed4306f055ea90409",
+893	      "html_url": "https://github.com/apache/kafka/actions/runs/50881325904",
+894	      "id": 50881325904,
+895	      "jobs_url": "https://api.github.com/repos/apache/kafka/actions/runs/50881325904/jobs",
+896	      "logs_url": "https://api.github.com/repos/apache/kafka/actions/runs/50881325904/logs",
+897	      "name": "Pull Request Reviewed",
+898	      "node_id": "WFR_kwLOACG9q88AAAAL2MNrUA",
+899	      "path": ".github/workflows/pr-reviewed.yml",
+900	      "previous_attempt_url": null,
+901	      "pull_requests": [],
+902	      "referenced_workflows": [],
+903	      "repository": {
+904	        "archive_url": "https://api.github.com/repos/apache/kafka/{archive_format}{/ref}",
+905	        "assignees_url": "https://api.github.com/repos/apache/kafka/assignees{/user}",
+906	        "blobs_url": "https://api.github.com/repos/apache/kafka/git/blobs{/sha}",
+907	        "branches_url": "https://api.github.com/repos/apache/kafka/branches{/branch}",
+908	        "collaborators_url": "https://api.github.com/repos/apache/kafka/collaborators{/collaborator}",
+909	        "comments_url": "https://api.github.com/repos/apache/kafka/comments{/number}",
+910	        "commits_url": "https://api.github.com/repos/apache/kafka/commits{/sha}",
+911	        "compare_url": "https://api.github.com/repos/apache/kafka/compare/{base}...{head}",
+912	        "contents_url": "https://api.github.com/repos/apache/kafka/contents/{+path}",
+913	        "contributors_url": "https://api.github.com/repos/apache/kafka/contributors",
+914	        "deployments_url": "https://api.github.com/repos/apache/kafka/deployments",
+915	        "description": "Apache Kafka - A distributed event streaming platform",
+916	        "downloads_url": "https://api.github.com/repos/apache/kafka/downloads",
+917	        "events_url": "https://api.github.com/repos/apache/kafka/events",
+918	        "fork": false,
+919	        "forks_url": "https://api.github.com/repos/apache/kafka/forks",
+920	        "full_name": "apache/kafka",
+921	        "git_commits_url": "https://api.github.com/repos/apache/kafka/git/commits{/sha}",
+922	        "git_refs_url": "https://api.github.com/repos/apache/kafka/git/refs{/sha}",
+923	        "git_tags_url": "https://api.github.com/repos/apache/kafka/git/tags{/sha}",
+924	        "hooks_url": "https://api.github.com/repos/apache/kafka/hooks",
+925	        "html_url": "https://github.com/apache/kafka",
+926	        "id": 2211243,
+927	        "issue_comment_url": "https://api.github.com/repos/apache/kafka/issues/comments{/number}",
+928	        "issue_events_url": "https://api.github.com/repos/apache/kafka/issues/events{/number}",
+929	        "issues_url": "https://api.github.com/repos/apache/kafka/issues{/number}",
+930	        "keys_url": "https://api.github.com/repos/apache/kafka/keys{/key_id}",
+931	        "labels_url": "https://api.github.com/repos/apache/kafka/labels{/name}",
+932	        "languages_url": "https://api.github.com/repos/apache/kafka/languages",
+933	        "merges_url": "https://api.github.com/repos/apache/kafka/merges",
+934	        "milestones_url": "https://api.github.com/repos/apache/kafka/milestones{/number}",
+935	        "name": "kafka",
+936	        "node_id": "MDEwOlJlcG9zaXRvcnkyMjExMjQz",
+937	        "notifications_url": "https://api.github.com/repos/apache/kafka/notifications{?since,all,participating}",
+938	        "owner": {
+939	          "avatar_url": "https://avatars.githubusercontent.com/u/47359?v=4",
+940	          "events_url": "https://api.github.com/users/apache/events{/privacy}",
+941	          "followers_url": "https://api.github.com/users/apache/followers",
+942	          "following_url": "https://api.github.com/users/apache/following{/other_user}",
+943	          "gists_url": "https://api.github.com/users/apache/gists{/gist_id}",
+944	          "gravatar_id": "",
+945	          "html_url": "https://github.com/apache",
+946	          "id": 47359,
+947	          "login": "apache",
+948	          "node_id": "MDEyOk9yZ2FuaXphdGlvbjQ3MzU5",
+949	          "organizations_url": "https://api.github.com/users/apache/orgs",
+950	          "received_events_url": "https://api.github.com/users/apache/received_events",
+951	          "repos_url": "https://api.github.com/users/apache/repos",
+952	          "site_admin": false,
+953	          "starred_url": "https://api.github.com/users/apache/starred{/owner}{/repo}",
+954	          "subscriptions_url": "https://api.github.com/users/apache/subscriptions",
+955	          "type": "Organization",
+956	          "url": "https://api.github.com/users/apache",
+957	          "user_view_type": "public"
+958	        },
+959	        "private": false,
+960	        "pulls_url": "https://api.github.com/repos/apache/kafka/pulls{/number}",
+961	        "releases_url": "https://api.github.com/repos/apache/kafka/releases{/id}",
+962	        "stargazers_url": "https://api.github.com/repos/apache/kafka/stargazers",
+963	        "statuses_url": "https://api.github.com/repos/apache/kafka/statuses/{sha}",
+964	        "subscribers_url": "https://api.github.com/repos/apache/kafka/subscribers",
+965	        "subscription_url": "https://api.github.com/repos/apache/kafka/subscription",
+966	        "tags_url": "https://api.github.com/repos/apache/kafka/tags",
+967	        "teams_url": "https://api.github.com/repos/apache/kafka/teams",
+968	        "trees_url": "https://api.github.com/repos/apache/kafka/git/trees{/sha}",
+969	        "url": "https://api.github.com/repos/apache/kafka"
+970	      },
+971	      "rerun_url": "https://api.github.com/repos/apache/kafka/actions/runs/50881325904/rerun",
+972	      "run_attempt": 1,
+973	      "run_number": 44274,
+974	      "run_started_at": "2026-12-21T19:31:38Z",
+975	      "status": "completed",
+976	      "triggering_actor": {
+977	        "avatar_url": "https://avatars.githubusercontent.com/u/84255167?v=4",
+978	        "events_url": "https://api.github.com/users/ezhou413/events{/privacy}",
+979	        "followers_url": "https://api.github.com/users/ezhou413/followers",
+980	        "following_url": "https://api.github.com/users/ezhou413/following{/other_user}",
+981	        "gists_url": "https://api.github.com/users/ezhou413/gists{/gist_id}",
+982	        "gravatar_id": "",
+983	        "html_url": "https://github.com/ezhou413",
+984	        "id": 84255167,
+985	        "login": "ezhou413",
+986	        "node_id": "MDQ6VXNlcjg0MjU1MTY3",
+987	        "organizations_url": "https://api.github.com/users/ezhou413/orgs",
+988	        "received_events_url": "https://api.github.com/users/ezhou413/received_events",
+989	        "repos_url": "https://api.github.com/users/ezhou413/repos",
+990	        "site_admin": false,
+991	        "starred_url": "https://api.github.com/users/ezhou413/starred{/owner}{/repo}",
+992	        "subscriptions_url": "https://api.github.com/users/ezhou413/subscriptions",
+993	        "type": "User",
+994	        "url": "https://api.github.com/users/ezhou413",
+995	        "user_view_type": "public"
+996	      },
+997	      "updated_at": "2026-12-21T19:31:38Z",
+998	      "url": "https://api.github.com/repos/apache/kafka/actions/runs/50881325904",
+999	      "workflow_id": 132514342,
+1000	      "workflow_url": "https://api.github.com/repos/apache/kafka/actions/workflows/132514342"
+1001	    }
+1002	  },
+1003	  "workflow_ref": "apache/kafka/.github/workflows/workflow-requested.yml@refs/heads/trunk",
+1004	  "workflow_sha": "04d969646458b56deec9e4918aef4c071743f5ac",
+1005	  "repository_id": "2211243",
+1006	  "triggering_actor": "ezhou413",
+1007	  "workspace": "/home/runner/work/kafka/kafka",
+1008	  "action": "__run"
+1009	}
+1010	GITHUB_ARTIFACTS=/home/runner/work/_temp/_runner_file_commands/artifacts_a487d988-305c-4e77-9877-76618eb36d2c
+1011	GITHUB_WORKFLOW_SHA=04d969646458b56deec9e4918aef4c071743f5ac
+1012	GITHUB_REF_NAME=trunk
+1013	GITHUB_JOB=check-pr-labels
+1014	XDG_RUNTIME_DIR=/run/user/1001
+1015	AZURE_EXTENSION_DIR=/opt/az/azcliextensions
+1016	GOROOT_1_26_X64=/opt/hostedtoolcache/go/1.26.12/x64
+1017	GITHUB_REPOSITORY=apache/kafka
+1018	CHROME_BIN=/usr/bin/google-chrome
+1019	ANDROID_NDK_ROOT=/usr/local/lib/android/sdk/ndk/27.3.13750724
+1020	GITHUB_RETENTION_DAYS=90
+1021	JOURNAL_STREAM=10:13204
+1022	RUNNER_WORKSPACE=/home/runner/work/kafka
+1023	GITHUB_ACTION_REPOSITORY=
+1024	HCA_CLOUD_PROVIDER=azure
+1025	PATH=/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+1026	GITHUB_BASE_REF=
+1027	GHCUP_INSTALL_BASE_PREFIX=/usr/local
+1028	CI=true
+1029	SWIFT_PATH=/usr/share/swift/usr/bin
+1030	ImageOS=ubuntu26
+1031	GITHUB_REPOSITORY_OWNER=apache
+1032	GITHUB_HEAD_REF=
+1033	GITHUB_ACTION_REF=
+1034	ENABLE_RUNNER_TRACING=true
+1035	GITHUB_WORKFLOW=Workflow Requested
+1036	DEBIAN_FRONTEND=noninteractive
+1037	GITHUB_OUTPUT=/home/runner/work/_temp/_runner_file_commands/set_output_a487d988-305c-4e77-9877-76618eb36d2c
+1038	AGENT_TOOLSDIRECTORY=/opt/hostedtoolcache
+1039	_=/usr/bin/printenv
+1040	##[group]Run actions/checkout@v5
+1041	with:
+1042	  persist-credentials: false
+1043	  repository: apache/kafka
+1044	  token: [REDACTED]
+1045	  ssh-strict: true
+1046	  ssh-user: git
+1047	  clean: true
+1048	  sparse-checkout-cone-mode: true
+1049	  fetch-depth: 1
+1050	  fetch-tags: false
+1051	  show-progress: true
+1052	  lfs: false
+1053	  submodules: false
+1054	  set-safe-directory: true
+1055	  allow-unsafe-pr-checkout: false
+1056	##[endgroup]
+1057	Syncing repository: apache/kafka
+1058	##[group]Getting Git version info
+1059	Working directory is '/home/runner/work/kafka/kafka'
+1060	[command]/usr/bin/git version
+1061	git version 2.56.1
+1062	##[endgroup]
+1063	Temporarily overriding HOME='/home/runner/work/_temp/fd5795ed-11d5-48b4-8499-0df0d517af33' before making global git config changes
+1064	Adding repository directory to the temporary git global config as a safe directory
+1065	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/kafka/kafka
+1066	Deleting the contents of '/home/runner/work/kafka/kafka'
+1067	##[group]Initializing the repository
+1068	[command]/usr/bin/git init /home/runner/work/kafka/kafka
+1069	hint: Using 'master' as the name for the initial branch. This default branch name
+1070	hint: will change to "main" in Git 3.0. To configure the initial branch name
+1071	hint: to use in all of your new repositories, which will suppress this warning,
+1072	hint: call:
+1073	hint:
+1074	hint: 	git config --global init.defaultBranch <name>
+1075	hint:
+1076	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+1077	hint: 'development'. The just-created branch can be renamed via this command:
+1078	hint:
+1079	hint: 	git branch -m <name>
+1080	hint:
+1081	hint: Disable this message with "git config set advice.defaultBranchName false"
+1082	Initialized empty Git repository in /home/runner/work/kafka/kafka/.git/
+1083	[command]/usr/bin/git remote add origin https://github.com/apache/kafka
+1084	##[endgroup]
+1085	##[group]Disabling automatic garbage collection
+1086	[command]/usr/bin/git config --local gc.auto 0
+1087	##[endgroup]
+1088	##[group]Setting up auth
+1089	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+1090	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+1091	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+1092	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+1093	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+1094	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+1095	[command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+1096	##[endgroup]
+1097	##[group]Fetching the repository
+1098	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +04d969646458b56deec9e4918aef4c071743f5ac:refs/remotes/origin/trunk
+1099	From https://github.com/apache/kafka
+1100	 * [new ref]         04d969646458b56deec9e4918aef4c071743f5ac -> origin/trunk
+1101	##[endgroup]
+1102	##[group]Determining the checkout info
+1103	##[endgroup]
+1104	[command]/usr/bin/git sparse-checkout disable
+1105	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+1106	##[group]Checking out the ref
+1107	[command]/usr/bin/git checkout --progress --force -B trunk refs/remotes/origin/trunk
+1108	Switched to a new branch 'trunk'
+1109	branch 'trunk' set up to track 'origin/trunk'.
+1110	##[endgroup]
+1111	[command]/usr/bin/git log -1 --format=%H
+1112	04d969646458b56deec9e4918aef4c071743f5ac
+1113	##[group]Removing auth
+1114	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+1115	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+1116	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+1117	http.https://github.com/.extraheader
+1118	[command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+1119	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+1120	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+1121	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+1122	##[endgroup]
+1123	##[group]Run set +e
+1124	set +e
+1125	PR_NUMBER=$(gh api \
+1126	  -H "Accept: application/vnd.github+json" \
+1127	  -H "X-GitHub-Api-Version: 2022-11-28" \
+1128	  /repos/$REPO/pulls?head=$HEAD_REPO:$HEAD_BRANCH \
+1129	  --jq '.[0].number')
+1130	if [ -z "$PR_NUMBER" ]; then
+1131	  echo "Could not find the PR that triggered this workflow request";
+1132	  exit 1;
+1133	fi
+1134	gh pr view $PR_NUMBER --json labels -q '.labels[].name' | grep -q 'ci-approved'
+1135	exitcode="$?"
+1136	if [ $exitcode -ne 0 ]; then
+1137	  echo "No ci-approved label set on PR #$PR_NUMBER. Will not auto-approve.";
+1138	  exit 0;
+1139	else
+1140	  echo "Found 'ci-approved' label on PR #$PR_NUMBER. Auto-approving workflow run $RUN_ID.";
+1141	fi
+1142	echo "PR_NUMBER=$PR_NUMBER" >> "$GITHUB_ENV"
+1143	echo "RUN_ID=$RUN_ID" >> "$GITHUB_ENV"
+1144	shell: /usr/bin/bash -e {0}
+1145	env:
+1146	  GH_TOKEN: [REDACTED]
+1147	  REPO: apache/kafka
+1148	  RUN_ID: 50881325904
+1149	  HEAD_BRANCH: ezhou/kip-1332-compression
+1150	  HEAD_REPO: apache
+1151	##[endgroup]
+1152	Could not find the PR that triggered this workflow request
+1153	##[error]Process completed with exit code 1.
+1154	Post job cleanup.
+1155	[command]/usr/bin/git version
+1156	git version 2.56.1
+1157	Temporarily overriding HOME='/home/runner/work/_temp/cbfef0a8-0852-46e5-836b-d96dce8631da' before making global git config changes
+1158	Adding repository directory to the temporary git global config as a safe directory
+1159	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/kafka/kafka
+1160	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+1161	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+1162	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+1163	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+1164	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+1165	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+1166	Cleaning up orphan processes

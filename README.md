@@ -90,7 +90,7 @@ token needed) is complete from Milestone 4.
 |---|---|---|
 | M0 | Bootstrap: packaging, quality gates, container image, CI, ADRs | ✅ done |
 | M1 | Ingestion: webhook receiver (HMAC, idempotency), data model, backfill CLI | ✅ done |
-| M2 | Failure classification: rule engine, labeled corpus, precision/recall in CI | ⏳ next |
+| M2 | Failure classification: rule engine, labeled corpus, precision/recall in CI | 🚧 in progress |
 | M3 | Flaky tests: JUnit parsing (pytest, Surefire, Jest), re-run and flip-rate detection | |
 | M4 | Prometheus metrics, Grafana dashboards, alert rules, `make demo` | |
 | M5 | DORA metrics | |
@@ -106,9 +106,10 @@ needs is missing.
 |---|---|---|---|
 | `CI_RADAR_DATABASE_URL` | all commands | required | `postgresql://user:password@host:5432/name` |
 | `CI_RADAR_WEBHOOK_SECRET` | `serve` | required | The webhook's secret, at least 16 characters |
-| `CI_RADAR_GITHUB_TOKEN` | `backfill` | required | Token with read access to Actions |
-| `CI_RADAR_GITHUB_API_URL` | `backfill` | `https://api.github.com` | For GitHub Enterprise Server |
-| `CI_RADAR_PAYLOAD_RETENTION_DAYS` | `worker` | `14` | How long redacted webhook payloads are kept |
+| `CI_RADAR_GITHUB_TOKEN` | `backfill`, `worker` | required for `backfill` | Token with read access to Actions and Checks. Without it, the worker classifies failures without their logs |
+| `CI_RADAR_GITHUB_API_URL` | `backfill`, `worker` | `https://api.github.com` | For GitHub Enterprise Server |
+| `CI_RADAR_PAYLOAD_RETENTION_DAYS` | `worker` | `14` | How long redacted payloads and log excerpts are kept |
+| `CI_RADAR_RULES_DIR` | `worker`, `classify` | `rules` (`/rules` in the image) | Directory with the classification rules |
 | `CI_RADAR_WORKER_POLL_SECONDS` | `worker` | `1` | Pause between checks when the queue is empty |
 
 Run `ci-radar migrate` before starting a new version. `/healthz` is the liveness probe and

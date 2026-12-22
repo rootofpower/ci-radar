@@ -1,0 +1,401 @@
+0	Process completed with exit code 101.
+1613	   Compiling anstyle-query v1.1.6
+1614	   Compiling colorchoice v1.0.6
+1615	   Compiling is_terminal_polyfill v1.70.2
+1616	   Compiling pnpm-directory-fetcher v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/directory-fetcher)
+1617	   Compiling clap_lex v1.1.2
+1618	   Compiling anstream v1.0.1
+1619	   Compiling pnpm-patching v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/patching)
+1620	   Compiling clap_derive v4.6.9
+1621	   Compiling clap_builder v4.6.10
+1622	   Compiling pnpm-reachability v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/reachability)
+1623	   Compiling pgp v0.23.0
+1624	   Compiling ordered-float v2.10.1
+1625	   Compiling serde-value v0.7.0
+1626	   Compiling pnpm-python-resolver v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/python-resolver)
+1627	   Compiling pnpm-graph-hasher v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/graph-hasher)
+1628	   Compiling pnpm-workspace-task-scheduler v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/workspace-task-scheduler)
+1629	   Compiling pnpm-real-hoist v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/real-hoist)
+1630	   Compiling der v0.7.10
+1631	   Compiling typeid v1.0.3
+1632	   Compiling pnpm-workspace-projects-graph v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/workspace-projects-graph)
+1633	   Compiling erased-serde v0.4.12
+1634	   Compiling spki v0.7.3
+1635	   Compiling text-block-macros v0.2.0
+1636	   Compiling jiff-core v0.1.8
+1637	   Compiling cargo-lock v11.1.0
+1638	   Compiling darling_core v0.24.1
+1639	   Compiling pnpm-catalogs-config v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/catalogs-config)
+1640	   Compiling jiff v0.2.46
+1641	   Compiling serde-untagged v0.1.9
+1642	   Compiling pnpm-intervals v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/intervals)
+1643	   Compiling bstr v1.14.0
+1644	   Compiling num-integer v0.1.47
+1645	   Compiling libmimalloc-sys v0.1.49
+1646	   Compiling async-recursion v1.2.0
+1647	   Compiling num-bigint-dig v0.8.6
+1648	   Compiling darling_macro v0.24.1
+1649	   Compiling num-iter v0.1.46
+1650	   Compiling pkcs8 v0.10.2
+1651	   Compiling cty v0.2.2
+1652	   Compiling darling v0.24.1
+1653	   Compiling pkcs1 v0.7.5
+1654	   Compiling cargo-util-schemas v0.15.0
+1655	   Compiling serde_with_macros v3.25.0
+1656	   Compiling pnpm-injected-deps-syncer v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/injected-deps-syncer)
+1657	   Compiling pnpm-text-section v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/text-section)
+1658	   Compiling rsa v0.9.10
+1659	   Compiling oauth2 v5.0.0
+1660	   Compiling clap v4.6.10
+1661	   Compiling pnpm-cargo-resolver v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/cargo-resolver)
+1662	   Compiling serde_plain v1.0.2
+1663	   Compiling hmac v0.12.1
+1664	   Compiling unicode-script v0.5.9
+1665	   Compiling dyn-clone v1.0.20
+1666	   Compiling ctor v1.0.15
+1667	   Compiling unicode-security v0.1.3
+1668	   Compiling is-docker v0.2.0
+1669	   Compiling signal-hook v0.3.18
+1670	   Compiling is-wsl v0.4.0
+1671	   Compiling pnpr-oci v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpr/crates/oci)
+1672	   Compiling tower-http v0.7.1
+1673	   Compiling open v5.4.5
+1674	   Compiling litrs v1.1.0
+1675	   Compiling globset v0.4.22
+1676	   Compiling document-features v0.2.12
+1677	   Compiling signal-hook-mio v0.2.5
+1678	   Compiling serde_with v3.25.0
+1679	   Compiling insta v1.49.0
+1680	   Compiling serde_json_canonicalizer v0.4.1
+1681	   Compiling pem v4.0.1
+1682	   Compiling qrcode v0.15.0
+1683	   Compiling sigstore-types v0.18.0
+1684	   Compiling predicates-core v1.0.10
+1685	   Compiling x509-cert v0.2.5
+1686	   Compiling assert_cmd v2.2.2
+1687	   Compiling openidconnect v4.1.0
+1688	   Compiling termtree v0.5.1
+1689	   Compiling crossterm v0.29.0
+1690	   Compiling difflib v0.4.0
+1691	   Compiling predicates-tree v1.0.13
+1692	   Compiling predicates v3.1.4
+1693	   Compiling wait-timeout v0.2.1
+1694	   Compiling secrecy v0.10.3
+1695	   Compiling option-ext v0.2.0
+1696	   Compiling icu_collator_data v2.4.0
+1697	   Compiling arrayvec v0.7.9
+1698	   Compiling dirs-sys v0.5.0
+1699	   Compiling vte v0.14.1
+1700	   Compiling cms v0.2.3
+1701	   Compiling mimalloc v0.1.52
+1702	   Compiling pnpm-ffi-mimalloc v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/ffi-mimalloc)
+1703	   Compiling directories v6.0.0
+1704	   Compiling pnpm-exportable-manifest v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/exportable-manifest)
+1705	   Compiling ansitok v0.3.0
+1706	   Compiling sigstore-bundle v0.18.0
+1707	   Compiling pnpm-install-coordinator v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/install-coordinator)
+1708	   Compiling icu_collator v2.4.1
+1709	   Compiling ansi-str v0.9.0
+1710	   Compiling junction v2.1.0
+1711	   Compiling testing_table v0.3.0
+1712	   Compiling pnpm-workspace-projects-filter v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/workspace-projects-filter)
+1713	   Compiling pnpm-release-notes v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/release-notes)
+1714	   Compiling papergrid v0.18.0
+1715	   Compiling pnpm-global v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/global)
+1716	   Compiling tabled_derive v0.12.0
+1717	   Compiling rand_xorshift v0.5.0
+1718	   Compiling unarray v0.1.4
+1719	   Compiling pnpm-cli v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/cli)
+1720	   Compiling proptest v1.12.0
+1721	   Compiling spdx v0.13.8
+1722	   Compiling napi-build v2.7.0
+1723	   Compiling pnpm-unsafe-audit v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/tasks/unsafe-audit)
+1724	   Compiling napi-sys v3.4.1
+1725	   Compiling napi v3.17.0
+1726	   Compiling convert_case v0.12.0
+1727	   Compiling libloading v0.9.1
+1728	   Compiling napi-derive-backend v9.0.0
+1729	   Compiling pnpm-napi v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/napi)
+1730	   Compiling prost-derive v0.14.6
+1731	   Compiling pnpm-ffi-terminal v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/ffi-terminal)
+1732	   Compiling similar v3.3.0
+1733	   Compiling pnpm-ffi-sqlite v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/ffi-sqlite)
+1734	   Compiling pnpm-which v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/which)
+1735	   Compiling object v0.41.1
+1736	   Compiling pnpm-creusot-models v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/creusot-models)
+1737	   Compiling pnpm-ffi-webcontainer v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/ffi-webcontainer)
+1738	   Compiling pnpm-ffi-security v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/ffi-security)
+1739	   Compiling pnpm-wasm-host v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/wasm-host)
+1740	   Compiling tabled v0.22.0
+1741	   Compiling napi-derive v3.8.0
+1742	   Compiling pnpm-webcontainer-sys v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/webcontainer-sys)
+1743	   Compiling libsql-rusqlite v0.9.30 (https://github.com/pnpm/libsql?rev=f1163c94b50cb45670496caf9154436bfefa4625#f1163c94)
+1744	   Compiling libsql-sys v0.9.30 (https://github.com/pnpm/libsql?rev=f1163c94b50cb45670496caf9154436bfefa4625#f1163c94)
+1745	   Compiling libsql_replication v0.9.30 (https://github.com/pnpm/libsql?rev=f1163c94b50cb45670496caf9154436bfefa4625#f1163c94)
+1746	   Compiling pnpm-engine-size v0.0.0 (/home/runner/_work/pnpm/pnpm/pnpm/tasks/engine-size)
+1747	   Compiling prost v0.14.6
+1748	   Compiling libsql v0.9.30 (https://github.com/pnpm/libsql?rev=f1163c94b50cb45670496caf9154436bfefa4625#f1163c94)
+1749	   Compiling pnpm-crate-layers v0.0.0 (/home/runner/_work/pnpm/pnpm/pnpm/tasks/crate-layers)
+1750	   Compiling pnpm-ffi-libsql v0.0.0 (/home/runner/_work/pnpm/pnpm/pnpm/crates/ffi-libsql)
+1751	   Compiling pnpm-ecosystem-e2e v0.0.0 (/home/runner/_work/pnpm/pnpm/pnpm/tasks/ecosystem-e2e)
+1752	   Compiling pnpm-cargo-equivalence v0.0.0 (/home/runner/_work/pnpm/pnpm/pnpm/tasks/cargo-equivalence)
+1753	   Compiling rustls-webpki v0.103.17
+1754	   Compiling sigstore-crypto v0.18.0
+1755	   Compiling tokio-rustls v0.26.6
+1756	   Compiling rustls-platform-verifier v0.7.1
+1757	   Compiling sqlx-core v0.9.1
+1758	   Compiling pnpm-testing-utils v0.0.0 (/home/runner/_work/pnpm/pnpm/pnpm/crates/testing-utils)
+1759	   Compiling hyper-rustls v0.27.11
+1760	   Compiling reqwest v0.13.5
+1761	   Compiling sqlx-mysql v0.9.1
+1762	   Compiling pnpm-network v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/network)
+1763	   Compiling pnpm-registry v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/registry)
+1764	   Compiling sqlx-postgres v0.9.1
+1765	   Compiling pnpm-resolving-resolver-base v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/resolving-resolver-base)
+1766	   Compiling object_store v0.14.3
+1767	   Compiling sqlx v0.9.1
+1768	   Compiling pnpm-config v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/config)
+1769	   Compiling pnpm-tarball v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/tarball)
+1770	   Compiling pnpm-crypto-shasums-file v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/crypto-shasums-file)
+1771	   Compiling pnpm-resolving-npm-resolver v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/resolving-npm-resolver)
+1772	   Compiling pnpm-git-fetcher v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/git-fetcher)
+1773	   Compiling pnpm-github-releases v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/github-releases)
+1774	   Compiling pnpm-hooks v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/hooks)
+1775	   Compiling pnpm-engine-pm-yarn-resolver v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/engine-pm-yarn-resolver)
+1776	   Compiling pnpm-resolving-git-resolver v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/resolving-git-resolver)
+1777	   Compiling pnpm-engine-runtime-deno-resolver v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/engine-runtime-deno-resolver)
+1778	   Compiling pnpm-engine-runtime-bun-resolver v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/engine-runtime-bun-resolver)
+1779	   Compiling pnpm-resolving-tarball-resolver v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/resolving-tarball-resolver)
+1780	   Compiling pnpr-error v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpr/crates/error)
+1781	   Compiling pnpm-tool-registry-resolver v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/tool-registry-resolver)
+1782	   Compiling pnpm-engine-runtime-node-resolver v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/engine-runtime-node-resolver)
+1783	   Compiling pnpm-engine-runtime-rustup-resolver v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/engine-runtime-rustup-resolver)
+1784	   Compiling pnpm-resolving-local-resolver v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/resolving-local-resolver)
+1785	   Compiling pnpm-lockfile-verification v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/lockfile-verification)
+1786	   Compiling pnpr-package-name v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpr/crates/package-name)
+1787	   Compiling pnpm-crate-tool v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/crate-tool)
+1788	   Compiling pnpm-resolving-deps-resolver v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/resolving-deps-resolver)
+1789	   Compiling pnpm-lockfile-preferred-versions v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/lockfile-preferred-versions)
+1790	   Compiling pnpr-registry v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpr/crates/registry)
+1791	   Compiling pnpm-resolving-default-resolver v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/resolving-default-resolver)
+1792	   Compiling pnpm-package-extensions v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/package-extensions)
+1793	   Compiling pnpm-workspace-manifest-writer v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/workspace-manifest-writer)
+1794	   Compiling pnpm-deps-inspection-peers v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/deps-inspection-peers)
+1795	   Compiling pnpm-pnpr-client v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/pnpr-client)
+1796	   Compiling pnpr-cargo v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpr/crates/cargo)
+1797	   Compiling pnpr-policy v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpr/crates/policy)
+1798	   Compiling pnpr-pypi v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpr/crates/pypi)
+1799	   Compiling pnpr-maven v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpr/crates/maven)
+1800	   Compiling pnpm-network-web-auth v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/network-web-auth)
+1801	   Compiling pnpr-config v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpr/crates/config)
+1802	   Compiling astral-reqwest-middleware v0.5.1
+1803	   Compiling sigstore-tuf v0.18.0
+1804	   Compiling pnpm-deps-restorer v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/deps-restorer)
+1805	   Compiling sigstore-tsa v0.18.0
+1806	   Compiling pnpm-network-web-auth-testing v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/network-web-auth-testing)
+1807	   Compiling sigstore-rekor v0.18.0
+1808	   Compiling ambient-id v0.0.11
+1809	   Compiling pnpm-default-reporter v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/default-reporter)
+1810	   Compiling pnpm-pack v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/pack)
+1811	   Compiling pnpm-auth-commands v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/auth-commands)
+1812	   Compiling sigstore-oidc v0.18.0
+1813	   Compiling sigstore-trust-root v0.18.0
+1814	   Compiling pnpm-rust-toolchain v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/rust-toolchain)
+1815	   Compiling pnpm-github-actions v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/github-actions)
+1816	   Compiling pnpm-lockfile-import v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/lockfile-import)
+1817	   Compiling sigstore-fulcio v0.18.0
+1818	   Compiling pnpm-http v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/http)
+1819	   Compiling pnpr-libsql v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpr/crates/libsql)
+1820	   Compiling pnpr-osv v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpr/crates/osv)
+1821	   Compiling pnpr-upstream v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpr/crates/upstream)
+1822	   Compiling pnpr-route v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpr/crates/route)
+1823	   Compiling pnpr-shared-artifacts v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpr/crates/shared-artifacts)
+1824	   Compiling sigstore-sign v0.18.0
+1825	   Compiling pnpr-sql v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpr/crates/sql)
+1826	   Compiling pnpm-publish v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/publish)
+1827	   Compiling pnpr-storage v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpr/crates/storage)
+1828	   Compiling pnpr-auth v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpr/crates/auth)
+1829	   Compiling pnpm-package-manager v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/package-manager)
+1830	   Compiling pnpr-fixtures v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpr/crates/pnpr-fixtures)
+1831	   Compiling pnpr-pipeline-runs v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpr/crates/pipeline-runs)
+1832	   Compiling pnpr-search v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpr/crates/search)
+1833	   Compiling pnpm-deps-inspection v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/deps-inspection)
+1834	   Compiling pnpm-python-installer v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/python-installer)
+1835	   Compiling pnpr v0.1.0-alpha.24 (/home/runner/_work/pnpm/pnpm/pnpr/crates/pnpr)
+1836	   Compiling pnpm-env-installer v0.0.1 (/home/runner/_work/pnpm/pnpm/pnpm/crates/env-installer)
+1837	   Compiling pnpm-engine-size-probe v0.0.0 (/home/runner/_work/pnpm/pnpm/pnpm/tasks/engine-size-probe)
+1838	   Compiling pnpm-testing-utils-registry v0.0.0 (/home/runner/_work/pnpm/pnpm/pnpm/crates/testing-utils-registry)
+1839	error: expected `,`, found `$`
+1840	  --> pnpm/crates/cli/src/shim_dispatch/native_shim/wasm_shim.rs:18:22
+1841	   |
+1842	18 | ':' //; exec {node} "$0" "$@"
+1843	   |                      ^ expected `,`
+1844
+1845	error: process didn't exit successfully: `/home/runner/_work/pnpm/pnpm/.config/tools/node_modules/.bin/sccache /home/runner/.rustup/toolchains/1.100.1-x86_64-unknown-linux-gnu/bin/rustc --crate-name pnpm_cli --edition=2024 pnpm/crates/cli/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --emit=dep-info,link -C embed-bitcode=no -C debuginfo=line-tables-only '--warn=clippy::pedantic' '--warn=clippy::nursery' '--warn=clippy::wildcard_dependencies' '--warn=clippy::verbose_file_reads' '--allow=clippy::useless_let_if_seq' '--allow=clippy::use_self' '--warn=clippy::unused_result_ok' '--allow=clippy::unused_async_trait_impl' --warn=unsafe_code '--warn=clippy::unnecessary_safety_comment' '--allow=clippy::unnecessary_debug_formatting' '--warn=clippy::unimplemented' --warn=unexpected_cfgs '--warn=clippy::undocumented_unsafe_blocks' '--allow=clippy::too_many_lines' '--allow=clippy::too_long_first_doc_paragraph' '--warn=clippy::todo' '--
+1846	error: could not compile `pnpm-cli` (lib test) due to 1 previous error
+1847	warning: build failed, waiting for other jobs to finish...
+1848	error: command `/home/runner/.rustup/toolchains/1.100.1-x86_64-unknown-linux-gnu/bin/cargo '--color=auto' test '--manifest-path=/home/runner/_work/pnpm/pnpm/Cargo.toml' --no-run '--message-format=json-render-diagnostics' --workspace '--exclude=pnpm-integrated-benchmark' '--exclude=pnpm-micro-benchmark' '--exclude=pnpm-registry-mock' '--target-dir=/home/runner/_work/pnpm/pnpm/target/llvm-cov-target'` exited with code 101
+1849	error: process didn't exit successfully: `/home/runner/.rustup/toolchains/1.100.1-x86_64-unknown-linux-gnu/bin/cargo nextest run --manifest-path /home/runner/_work/pnpm/pnpm/Cargo.toml --target-dir /home/runner/_work/pnpm/pnpm/target/llvm-cov-target --workspace --exclude pnpm-integrated-benchmark --exclude pnpm-micro-benchmark --exclude pnpm-registry-mock` (exit status: 101)
+1850	##[error]Process completed with exit code 101.
+1851	##[group]Run sccache --stop-server || true
+1852	sccache --stop-server || true
+1853	shell: /usr/bin/bash -e {0}
+1854	env:
+1855	  CARGO_PROFILE_DEV_DEBUG: line-tables-only
+1856	  CARGO_PROFILE_TEST_DEBUG: line-tables-only
+1857	  LLVM_PROFILE_FILE_NAME: coverage-%8m.profraw
+1858	  SCCACHE_SCOPE: pr19270
+1859	  BLACKSMITH_RUNNER_MESSAGE_WAIT_MS: 216
+1860	  BLACKSMITH_RUNNER_ACQUIRE_JOB_MS: 462
+1861	  GITHUB_REPO_NAME: pnpm/pnpm
+1862	  CACHE_ON_FAILURE: false
+1863	  CARGO_INCREMENTAL: 0
+1864	  pythonLocation: /opt/hostedtoolcache/Python/3.13.15/x64
+1865	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.15/x64/lib/pkgconfig
+1866	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.15/x64
+1867	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.15/x64
+1868	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.15/x64
+1869	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.15/x64/lib
+1870	  SCCACHE_DAY: 2026-12-21
+1871	  SCCACHE_DIR: /home/runner/_work/_temp/sccache
+1872	  SCCACHE_CACHE_SIZE: 2G
+1873	  SCCACHE_IDLE_TIMEOUT: 0
+1874	  RUSTC_WRAPPER: /home/runner/_work/pnpm/pnpm/.config/tools/node_modules/.bin/sccache
+1875	  PNPM_HOME: /home/runner/setup-pnpm
+1876	  PNPM_CONFIG_GLOBAL_SHIMS: {"node":false}
+1877	##[endgroup]
+1878	Stopping sccache server...
+1879	Compile requests                    1124
+1880	Compile requests executed            811
+1881	Cache hits                           805
+1882	Cache hits (Rust)                    805
+1883	Direct cache hits                      0
+1884	Cache misses                           2
+1885	Cache misses (Rust)                    2
+1886	Direct cache misses                    0
+1887	Cache hits rate                    99.75 %
+1888	Direct cache hits rate                 -
+1889	Cache hits rate (Rust)             99.75 %
+1890	Cache timeouts                         0
+1891	Cache read errors                      0
+1892	Forced recaches                        0
+1893	Cache write errors                     0
+1894	Cache errors                           0
+1895	Compilations                           2
+1896	Compilation failures                   4
+1897	Non-cacheable compilations             0
+1898	Non-cacheable calls                  306
+1899	Non-compilation calls                  7
+1900	Unsupported compiler calls             0
+1901	Average cache write                0.009 s
+1902	Average compiler                  42.957 s
+1903	Average cache read hit             0.000 s
+1904	Failed distributed compilations        0
+1905
+1906	Non-cacheable reasons:
+1907	crate-type                           156
+1908	crate-type (bin)                      80
+1909	crate-type (proc-macro)               42
+1910	-                                      9
+1911	-o                                     8
+1912	missing input                          8
+1913	crate-type (cdylib)                    3
+1914
+1915	Cache location                  Local disk: "/home/runner/_work/_temp/sccache"
+1916	Base directories                (none)
+1917	Use direct/preprocessor mode?   yes
+1918	Version (client)                0.21.0
+1919	Cache size                           766 MiB
+1920	Max cache size                         2 GiB
+1921	##[group]Run actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
+1922	with:
+1923	  path: /home/runner/_work/_temp/sccache
+1924	  key: sccache-cov-v1-Linux-pr19270-2026-12-21
+1925	  enableCrossOsArchive: false
+1926	env:
+1927	  CARGO_PROFILE_DEV_DEBUG: line-tables-only
+1928	  CARGO_PROFILE_TEST_DEBUG: line-tables-only
+1929	  LLVM_PROFILE_FILE_NAME: coverage-%8m.profraw
+1930	  SCCACHE_SCOPE: pr19270
+1931	  BLACKSMITH_RUNNER_MESSAGE_WAIT_MS: 216
+1932	  BLACKSMITH_RUNNER_ACQUIRE_JOB_MS: 462
+1933	  GITHUB_REPO_NAME: pnpm/pnpm
+1934	  CACHE_ON_FAILURE: false
+1935	  CARGO_INCREMENTAL: 0
+1936	  pythonLocation: /opt/hostedtoolcache/Python/3.13.15/x64
+1937	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.15/x64/lib/pkgconfig
+1938	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.15/x64
+1939	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.15/x64
+1940	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.15/x64
+1941	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.15/x64/lib
+1942	  SCCACHE_DAY: 2026-12-21
+1943	  SCCACHE_DIR: /home/runner/_work/_temp/sccache
+1944	  SCCACHE_CACHE_SIZE: 2G
+1945	  SCCACHE_IDLE_TIMEOUT: 0
+1946	  RUSTC_WRAPPER: /home/runner/_work/pnpm/pnpm/.config/tools/node_modules/.bin/sccache
+1947	  PNPM_HOME: /home/runner/setup-pnpm
+1948	  PNPM_CONFIG_GLOBAL_SHIMS: {"node":false}
+1949	##[endgroup]
+1950	[command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/_work/pnpm/pnpm --files-from manifest.txt --use-compress-program zstdmt
+1951	Failed to save: Unable to reserve cache with key sccache-cov-v1-Linux-pr19270-2026-12-21, another job may be creating this cache.
+1952	##[group]Run df -h /
+1953	df -h /
+1954	shell: /usr/bin/bash -e {0}
+1955	env:
+1956	  CARGO_PROFILE_DEV_DEBUG: line-tables-only
+1957	  CARGO_PROFILE_TEST_DEBUG: line-tables-only
+1958	  LLVM_PROFILE_FILE_NAME: coverage-%8m.profraw
+1959	  SCCACHE_SCOPE: pr19270
+1960	  BLACKSMITH_RUNNER_MESSAGE_WAIT_MS: 216
+1961	  BLACKSMITH_RUNNER_ACQUIRE_JOB_MS: 462
+1962	  GITHUB_REPO_NAME: pnpm/pnpm
+1963	  CACHE_ON_FAILURE: false
+1964	  CARGO_INCREMENTAL: 0
+1965	  pythonLocation: /opt/hostedtoolcache/Python/3.13.15/x64
+1966	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.15/x64/lib/pkgconfig
+1967	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.15/x64
+1968	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.15/x64
+1969	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.15/x64
+1970	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.15/x64/lib
+1971	  SCCACHE_DAY: 2026-12-21
+1972	  SCCACHE_DIR: /home/runner/_work/_temp/sccache
+1973	  SCCACHE_CACHE_SIZE: 2G
+1974	  SCCACHE_IDLE_TIMEOUT: 0
+1975	  RUSTC_WRAPPER: /home/runner/_work/pnpm/pnpm/.config/tools/node_modules/.bin/sccache
+1976	  PNPM_HOME: /home/runner/setup-pnpm
+1977	  PNPM_CONFIG_GLOBAL_SHIMS: {"node":false}
+1978	##[endgroup]
+1979	Filesystem      Size  Used Avail Use% Mounted on
+1980	/dev/root       246G   63G  171G  27% /
+1981	Post job cleanup.
+1982	Post job cleanup.
+1983	##[start-action display=Cache on 19270/merge;id=__8569baa2-e861-4632-b850-3377ad31e9e9.__Swatinem_rust-cache]
+1984	##[end-action id=__8569baa2-e861-4632-b850-3377ad31e9e9.__Swatinem_rust-cache;outcome=skipped;conclusion=skipped;duration_ms=0]
+1985	Post job cleanup.
+1986	[command]/usr/local/bin/git version
+1987	git version 2.55.0
+1988	Temporarily overriding HOME='/home/runner/_work/_temp/467801a5-90f2-46c4-9647-cbe47adae7d6' before making global git config changes
+1989	Adding repository directory to the temporary git global config as a safe directory
+1990	[command]/usr/local/bin/git config --global --add safe.directory /home/runner/_work/pnpm/pnpm
+1991	Removing SSH command configuration
+1992	[command]/usr/local/bin/git config --local --name-only --get-regexp core\.sshCommand
+1993	[command]/usr/local/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+1994	Removing HTTP extra header
+1995	[command]/usr/local/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+1996	[command]/usr/local/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+1997	Removing includeIf entries pointing to credentials config files
+1998	[command]/usr/local/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+1999	[command]/usr/local/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2000	A job completed hook has been configured by the self-hosted runner administrator
+2001	##[group]Run '/job_completed.sh'
+2002	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2003	env:
+2004	  BLACKSMITH_RUNNER_MESSAGE_WAIT_MS: 216
+2005	  BLACKSMITH_RUNNER_ACQUIRE_JOB_MS: 462
+2006	  BLACKSMITH_CHECK_RUN_ID: 157123834709
+2007	  BLACKSMITH_JOB_DISPLAY_NAME: Code Coverage
+2008	  GITHUB_ACTIONS_CACHE_MODE: write
+2009	##[endgroup]
+2010	Docker container cache not activated, skipping hash computation.
+2011	No active SSH sessions detected. Proceeding with shutdown immediately.
+2012	Cleaning up orphan processes

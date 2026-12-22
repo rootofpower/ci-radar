@@ -36,6 +36,7 @@ class Base(DeclarativeBase):
         datetime: DateTime(timezone=True),
         dict[str, Any]: JSONB,
         list[str]: JSONB,
+        list[dict[str, Any]]: JSONB,
     }
 
 
@@ -105,6 +106,8 @@ class Job(Base):
     labels: Mapped[list[str]]
     # True when GitHub copied this job from an earlier attempt instead of running it.
     carried_over: Mapped[bool]
+    # True when a later attempt of this failed job passed, whatever its class is.
+    rerun_recovered: Mapped[bool] = mapped_column(server_default="false")
 
 
 class Step(Base):
@@ -117,6 +120,31 @@ class Step(Base):
     conclusion: Mapped[str | None]
     started_at: Mapped[datetime | None]
     completed_at: Mapped[datetime | None]
+
+
+class JobLog(Base):
+    """The redacted excerpt of a job log, kept for a limited time (docs/adr/0011)."""
+
+    __tablename__ = "job_logs"
+
+    job_id: Mapped[int] = mapped_column(ForeignKey("jobs.id", ondelete="CASCADE"), primary_key=True)
+    excerpt: Mapped[list[dict[str, Any]]]
+    fetched_at: Mapped[datetime] = mapped_column(server_default=func.now(), index=True)
+
+
+class Classification(Base):
+    """One answer to "why did this job fail?". Append-only: the newest row is current."""
+
+    __tablename__ = "classifications"
+    __table_args__ = (Index(None, "job_id", "id"),)
+
+    id: Mapped[int] = mapped_column(BigInteger, Identity(always=True), primary_key=True)
+    job_id: Mapped[int] = mapped_column(ForeignKey("jobs.id", ondelete="CASCADE"))
+    failure_class: Mapped[str]
+    rule_id: Mapped[str | None]
+    ruleset_version: Mapped[str]
+    evidence: Mapped[list[dict[str, Any]]]
+    classified_at: Mapped[datetime] = mapped_column(server_default=func.now())
 
 
 class WebhookDelivery(Base):

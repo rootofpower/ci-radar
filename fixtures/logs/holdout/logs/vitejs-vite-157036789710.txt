@@ -1,0 +1,360 @@
+0	Process completed with exit code 1.
+0	eslint(no-restricted-properties): playground/css/__tests__/url-base/css-url-base.spec.ts:54:3: 'test.each' is restricted from being used.
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261207.648
+5	Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+6	Build Date: 2026-12-07T12:11:09Z
+7	Worker ID: {f60c1d43-2a5f-4ff2-bf19-2be601c3323b}
+8	Region: centralus
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	26.04.1
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-26.04
+18	Version: 20261214.36.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Metadata: read
+24	##[endgroup]
+25	Secret source: None
+26	Cache mode: write
+27	Prepare workflow directory
+28	Prepare all required actions
+29	Getting action download info
+30	Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+31	Download action repository 'pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1' (SHA:731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1)
+32	Complete job name: Lint: node-26, ubuntu-latest
+33	##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+34	with:
+35	  persist-credentials: false
+36	  repository: vitejs/vite
+37	  token: [REDACTED]
+38	  ssh-strict: true
+39	  ssh-user: git
+40	  clean: true
+41	  sparse-checkout-cone-mode: true
+42	  fetch-depth: 1
+43	  fetch-tags: false
+44	  show-progress: true
+45	  lfs: false
+46	  submodules: false
+47	  set-safe-directory: true
+48	  allow-unsafe-pr-checkout: false
+49	env:
+50	  NODE_OPTIONS: --max-old-space-size=6144
+51	  PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: 1
+52	  VITEST_SEGFAULT_RETRY: 3
+53	##[endgroup]
+54	Syncing repository: vitejs/vite
+55	##[group]Getting Git version info
+56	Working directory is '/home/runner/work/vite/vite'
+57	[command]/usr/bin/git version
+58	git version 2.56.1
+59	##[endgroup]
+60	Temporarily overriding HOME='/home/runner/work/_temp/f67c0b91-50ba-40ee-84bf-7fc15887f900' before making global git config changes
+61	Adding repository directory to the temporary git global config as a safe directory
+62	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/vite/vite
+63	Deleting the contents of '/home/runner/work/vite/vite'
+64	##[group]Determining repository object format
+65	##[endgroup]
+66	##[group]Initializing the repository
+67	[command]/usr/bin/git init /home/runner/work/vite/vite
+68	hint: Using 'master' as the name for the initial branch. This default branch name
+69	hint: will change to "main" in Git 3.0. To configure the initial branch name
+70	hint: to use in all of your new repositories, which will suppress this warning,
+71	hint: call:
+72	hint:
+73	hint: 	git config --global init.defaultBranch <name>
+74	hint:
+75	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+76	hint: 'development'. The just-created branch can be renamed via this command:
+77	hint:
+78	hint: 	git branch -m <name>
+79	hint:
+80	hint: Disable this message with "git config set advice.defaultBranchName false"
+81	Initialized empty Git repository in /home/runner/work/vite/vite/.git/
+82	[command]/usr/bin/git remote add origin https://github.com/vitejs/vite
+83	##[endgroup]
+84	##[group]Disabling automatic garbage collection
+85	[command]/usr/bin/git config --local gc.auto 0
+86	##[endgroup]
+87	##[group]Setting up auth
+88	Removing SSH command configuration
+89	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+90	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+91	Removing HTTP extra header
+92	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+93	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+94	Removing includeIf entries pointing to credentials config files
+95	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+96	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+97	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-d4ad505f-d2a9-46a1-a08e-e65470b758e5.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+98	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/vite/vite/.git.path /home/runner/work/_temp/git-credentials-d4ad505f-d2a9-46a1-a08e-e65470b758e5.config
+99	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/vite/vite/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-d4ad505f-d2a9-46a1-a08e-e65470b758e5.config
+100	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-d4ad505f-d2a9-46a1-a08e-e65470b758e5.config
+101	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-d4ad505f-d2a9-46a1-a08e-e65470b758e5.config
+102	##[endgroup]
+103	##[group]Fetching the repository
+104	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +6236a2d227cb0d869e74ca260f68db67d8506576:refs/remotes/pull/24008/merge
+105	From https://github.com/vitejs/vite
+106	 * [new ref]         6236a2d227cb0d869e74ca260f68db67d8506576 -> pull/24008/merge
+107	##[endgroup]
+108	##[group]Determining the checkout info
+109	##[endgroup]
+110	[command]/usr/bin/git sparse-checkout disable
+111	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+112	##[group]Checking out the ref
+113	[command]/usr/bin/git checkout --progress --force refs/remotes/pull/24008/merge
+114	Note: switching to 'refs/remotes/pull/24008/merge'.
+115
+116	You are in 'detached HEAD' state. You can look around, make experimental
+117	changes and commit them, and you can discard any commits you make in this
+118	state without impacting any branches by switching back to a branch.
+119
+120	If you want to create a new branch to retain commits you create, you may
+121	do so (now or later) by using -c with the switch command. Example:
+122
+123	  git switch -c <new-branch-name>
+124
+125	Or undo this operation with:
+126
+127	  git switch -
+128
+129	Turn off this advice by setting config variable advice.detachedHead to false
+130
+131	HEAD is now at 6236a2d Merge 9902fd337f9d2459d899e91ee8a754de5871eebc into 52ae00d49dfed4435783c44792503f85e5b84f6a
+132	##[endgroup]
+133	[command]/usr/bin/git log -1 --format=%H
+134	6236a2d227cb0d869e74ca260f68db67d8506576
+135	##[group]Removing auth
+136	Removing SSH command configuration
+137	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+138	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+139	Removing HTTP extra header
+140	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+141	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+142	Removing includeIf entries pointing to credentials config files
+143	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+144	includeif.gitdir:/home/runner/work/vite/vite/.git.path
+145	includeif.gitdir:/home/runner/work/vite/vite/.git/worktrees/*.path
+146	includeif.gitdir:/github/workspace/.git.path
+147	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+148	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/vite/vite/.git.path
+149	/home/runner/work/_temp/git-credentials-d4ad505f-d2a9-46a1-a08e-e65470b758e5.config
+150	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/vite/vite/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-d4ad505f\-d2a9\-46a1\-a08e\-e65470b758e5\.config
+151	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/vite/vite/.git/worktrees/*.path
+152	/home/runner/work/_temp/git-credentials-d4ad505f-d2a9-46a1-a08e-e65470b758e5.config
+153	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/vite/vite/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-d4ad505f\-d2a9\-46a1\-a08e\-e65470b758e5\.config
+154	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+155	/github/runner_temp/git-credentials-d4ad505f-d2a9-46a1-a08e-e65470b758e5.config
+156	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-d4ad505f\-d2a9\-46a1\-a08e\-e65470b758e5\.config
+157	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+158	/github/runner_temp/git-credentials-d4ad505f-d2a9-46a1-a08e-e65470b758e5.config
+159	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-d4ad505f\-d2a9\-46a1\-a08e\-e65470b758e5\.config
+160	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+161	Removing credentials config '/home/runner/work/_temp/git-credentials-d4ad505f-d2a9-46a1-a08e-e65470b758e5.config'
+162	##[endgroup]
+163	##[group]Run pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1
+164	with:
+165	  runtime: node@26
+166	  cache: true
+167	  dest: ~/setup-pnpm
+168	  save-cache: true
+169	  working-directory: .
+170	  require-lockfile: false
+171	  install: true
+172	env:
+173	  NODE_OPTIONS: --max-old-space-size=6144
+174	  PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: 1
+175	  VITEST_SEGFAULT_RETRY: 3
+176	##[endgroup]
+177	##[group]Installing pnpm...
+178	Cache hit for: pnpm-binary-linux-x64-12.30.1
+179	Received 26668058 of 26668058 (100.0%), 41.1 MBs/sec
+180	Cache Size: ~25 MB (26668058 B)
+181	[command]/usr/bin/tar -xf /home/runner/work/_temp/ee5cc699-1a1c-4cb7-9f24-ba902ddd7838/cache.tzst -P -C /home/runner/work/vite/vite --use-compress-program unzstd
+182	Cache restored successfully
+183	pnpm restored from cache key: pnpm-binary-linux-x64-12.30.1
+184	##[endgroup]
+185	Installation Completed!
+186	##[group]Restoring cache...
+187	Cache hit for: pnpm-lockfile-verified-Linux-x64-83a947982a67f501c28c46f071eb7bcb9f223d7edbaca507da872d42955b2099
+188	Received 1061 of 1061 (100.0%), 0.0 MBs/sec
+189	Cache Size: ~0 MB (1061 B)
+190	[command]/usr/bin/tar -xf /home/runner/work/_temp/d46d1730-d6c5-4e03-bf22-5f39bedf4191/cache.tzst -P -C /home/runner/work/vite/vite --use-compress-program unzstd
+191	Cache restored successfully
+192	Lockfile verification cache restored from key: pnpm-lockfile-verified-Linux-x64-83a947982a67f501c28c46f071eb7bcb9f223d7edbaca507da872d42955b2099
+193	[command]/home/runner/setup-pnpm/pnpm store path
+194	/home/runner/setup-pnpm/store/v11
+195	Cache hit for restore-key: pnpm-cache-Linux-x64-123baa0095a067166ecdebc24f943d75fd4b1560104291331fed19f26cbee0f8-83a947982a67f501c28c46f071eb7bcb9f223d7edbaca507da872d42955b2099-d481631c06f7e6b4d2b53aff408c272d7e9fe8cf022e12d4ce3259cec6529a2e-50779001192-1-56f67f9a-4d8e-4463-9edd-1935161a4c9a
+196	Received 134217728 of 261333019 (51.4%), 128.0 MBs/sec
+197	Received 261333019 of 261333019 (100.0%), 155.8 MBs/sec
+198	Cache Size: ~249 MB (261333019 B)
+199	[command]/usr/bin/tar -xf /home/runner/work/_temp/1f73de34-7aef-4d1a-95f5-52043074a6fb/cache.tzst -P -C /home/runner/work/vite/vite --use-compress-program unzstd
+200	Cache restored successfully
+201	Cache restored from key: pnpm-cache-Linux-x64-123baa0095a067166ecdebc24f943d75fd4b1560104291331fed19f26cbee0f8-83a947982a67f501c28c46f071eb7bcb9f223d7edbaca507da872d42955b2099-d481631c06f7e6b4d2b53aff408c272d7e9fe8cf022e12d4ce3259cec6529a2e-50779001192-1-56f67f9a-4d8e-4463-9edd-1935161a4c9a
+202	##[endgroup]
+203	##[group]Installing runtime node@26...
+204	.../global/v11/910-18f35a515860df79-0    | Progress: resolved 1, reused 0, downloaded 0, added 0
+205	Downloading node@runtime:26.15.1: 64.16 MB/64.16 MB, done
+206	Packages are hard linked from the content-addressable store to the virtual store.
+207	  Content-addressable store is at: /home/runner/setup-pnpm/store/v11
+208	  Virtual store is at:             ../../../setup-pnpm/store/v11/links
+209	.../global/v11/910-18f35a515860df79-0    | Progress: resolved 1, reused 0, downloaded 1, added 1, done
+210	Packages: +1 (100% downloaded)
+211	↓
+212
+213	dependencies:
+214	+ node 26.15.1
+215
+216	Done in 1.5s using pnpm v12.30.1
+217	##[endgroup]
+218	##[group]Running pnpm install --no-runtime...
+219	[WARN] The following settings in pnpm-workspace.yaml are deprecated and pnpm 13 will not read them: "peerDependencyRules" (use "overrides" with ":peer"), "dedupePeers" (remove it, and set "lockfile.format: v13" if it is true).
+220	Progress: resolved 1, reused 0, downloaded 0, added 0
+221	Packages are hard linked from the content-addressable store to the virtual store.
+222	  Content-addressable store is at: /home/runner/setup-pnpm/store/v11
+223	  Virtual store is at:             node_modules/.pnpm
+224	Progress: resolved 1070, reused 947, downloaded 0, added 1070, done
+225	Packages: +1070 (100% reused)
+226	++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+227	.../node_modules/simple-git-hooks postinstall$ node ./postinstall.js
+228	.../node_modules/simple-git-hooks postinstall: [INFO] Successfully set the pre-commit with command: pnpm exec lint-staged --concurrent false
+229	.../node_modules/playwright-chromium install$ node install.js
+230	.../node_modules/playwright-chromium install: Skipping browsers download because `PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD` env variable is set
+231
+232	✓ Lockfile passes supply-chain policies
+233	✓ 1 project script ran: . postinstall
+234	✓ 3 dependencies were built: @parcel/watcher@2.6.0, playwright-chromium@1.66.1 and simple-git-hooks@2.14.0
+235	✓ 6 dependency builds came from the side-effects cache: chokidar@3.6.0, devframe@1.4.0, dotenv-expand@13.0.0 and 3 more
+236	· Lockfile is up to date, resolution step is skipped
+237
+238	Done in 1.3s using pnpm v12.30.1
+239	##[endgroup]
+240	##[group]Run pnpm run build
+241	pnpm run build
+242	shell: /usr/bin/bash -e {0}
+243	env:
+244	  NODE_OPTIONS: --max-old-space-size=6144
+245	  PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: 1
+246	  VITEST_SEGFAULT_RETRY: 3
+247	  PNPM_HOME: /home/runner/setup-pnpm
+248	  PNPM_CONFIG_GLOBAL_SHIMS: {"node":false}
+249	##[endgroup]
+250	[WARN] The following settings in pnpm-workspace.yaml are deprecated and pnpm 13 will not read them: "peerDependencyRules" (use "overrides" with ":peer"), "dedupePeers" (remove it, and set "lockfile.format: v13" if it is true).
+251	$ pnpm -r --filter='./packages/*' run build
+252	[WARN] The following settings in pnpm-workspace.yaml are deprecated and pnpm 13 will not read them: "peerDependencyRules" (use "overrides" with ":peer"), "dedupePeers" (remove it, and set "lockfile.format: v13" if it is true).
+253	Scope: 3 of 301 workspace projects
+254	packages/create-vite build$ tsdown
+255	packages/vite build$ premove dist && pnpm build-bundle && pnpm build-types
+256	packages/vite build: [WARN] The following settings in pnpm-workspace.yaml are deprecated and pnpm 13 will not read them: "peerDependencyRules" (use "overrides" with ":peer"), "dedupePeers" (remove it, and set "lockfile.format: v13" if it is true).
+257	packages/vite build: $ rolldown --config rolldown.config.ts
+258	packages/create-vite build: ℹ tsdown v0.23.11 powered by rolldown v1.5.1
+259	packages/create-vite build: ℹ config file: /home/runner/work/vite/vite/packages/create-vite/tsdown.config.ts
+260	packages/create-vite build: ℹ entry: src/index.ts
+261	packages/create-vite build: ℹ target: node20
+262	packages/create-vite build: ℹ tsconfig: tsconfig.json
+263	packages/create-vite build: ℹ Build start
+264	packages/vite build: shimmed: postcss-import/index.js
+265	packages/create-vite build: ℹ dist/index.js  44.62 kB │ gzip: 15.95 kB
+266	packages/create-vite build: ℹ 1 files, total: 44.62 kB
+267	packages/create-vite build: ✔ Build complete in 62ms
+268	packages/vite build: shimmed: postcss-import/lib/parse-styles.js
+269	packages/vite build: shimmed: postcss-load-config/src/req.js
+270	packages/create-vite build: Done
+271	packages/vite build: <DIR>/client/env.mjs  chunk │ size: 0.59 kB
+272	packages/vite build: <DIR>/client/client.mjs  chunk │ size: 42.59 kB
+273	packages/vite build: <DIR>/client/bundledDevClient.mjs  chunk │ size: 60.77 kB
+274	packages/vite build: <DIR>/node/internal.js               chunk │ size:     0.10 kB
+275	packages/vite build: <DIR>/node/index.js                  chunk │ size:     1.42 kB
+276	packages/vite build: <DIR>/node/chunks/lib.js             chunk │ size:    11.60 kB
+277	packages/vite build: <DIR>/node/chunks/postcss-import.js  chunk │ size:    18.36 kB
+278	packages/vite build: <DIR>/node/cli.js                    chunk │ size:    38.13 kB
+279	packages/vite build: <DIR>/node/chunks/lexer.js           chunk │ size:    45.33 kB
+280	packages/vite build: <DIR>/node/chunks/lexer.asm.js       chunk │ size:    68.60 kB
+281	packages/vite build: <DIR>/node/chunks/build.js           chunk │ size:   224.47 kB
+282	packages/vite build: <DIR>/node/chunks/dist.js            chunk │ size:   270.47 kB
+283	packages/vite build: <DIR>/node/chunks/node.js            chunk │ size: 1,448.59 kB
+284	packages/vite build: <DIR>/node/module-runner.js  chunk │ size: 77.54 kB
+285	packages/vite build:
+286	packages/vite build: ✔ rolldown v1.5.1 Finished in 183.35 ms
+287	packages/vite build: [WARN] The following settings in pnpm-workspace.yaml are deprecated and pnpm 13 will not read them: "peerDependencyRules" (use "overrides" with ":peer"), "dedupePeers" (remove it, and set "lockfile.format: v13" if it is true).
+288	packages/vite build: $ pnpm build-types-roll && pnpm build-types-check
+289	packages/vite build: [WARN] The following settings in pnpm-workspace.yaml are deprecated and pnpm 13 will not read them: "peerDependencyRules" (use "overrides" with ":peer"), "dedupePeers" (remove it, and set "lockfile.format: v13" if it is true).
+290	packages/vite build: $ rolldown --config rolldown.dts.config.ts
+291	packages/vite build: <DIR>/internal.d.ts              chunk │ size:   0.14 kB
+292	packages/vite build: <DIR>/chunks/trace-mapping.d.ts  chunk │ size:   3.39 kB
+293	packages/vite build: <DIR>/module-runner.d.ts         chunk │ size:  12.68 kB
+294	packages/vite build: <DIR>/index.d.ts                 chunk │ size: 168.51 kB
+295	packages/vite build:
+296	packages/vite build: ✔ rolldown v1.5.1 Finished in 240.52 ms
+297	packages/vite build: [WARN] The following settings in pnpm-workspace.yaml are deprecated and pnpm 13 will not read them: "peerDependencyRules" (use "overrides" with ":peer"), "dedupePeers" (remove it, and set "lockfile.format: v13" if it is true).
+298	packages/vite build: $ tsc --project tsconfig.check.json
+299	packages/vite build: Done
+300	packages/plugin-legacy build$ tsdown
+301	packages/plugin-legacy build: ℹ tsdown v0.23.11 powered by rolldown v1.5.1
+302	packages/plugin-legacy build: ℹ config file: /home/runner/work/vite/vite/packages/plugin-legacy/tsdown.config.ts
+303	packages/plugin-legacy build: ℹ entry: src/index.ts
+304	packages/plugin-legacy build: ℹ target: node20
+305	packages/plugin-legacy build: ℹ tsconfig: tsconfig.json
+306	packages/plugin-legacy build: ℹ Build start
+307	packages/plugin-legacy build: ℹ dist/index.js    31.23 kB │ gzip: 8.77 kB
+308	packages/plugin-legacy build: ℹ dist/index.d.ts   1.28 kB │ gzip: 0.51 kB
+309	packages/plugin-legacy build: ℹ 2 files, total: 32.52 kB
+310	packages/plugin-legacy build: ✔ Build complete in 46ms
+311	packages/plugin-legacy build: Done
+312	##[group]Run pnpm run lint
+313	pnpm run lint
+314	shell: /usr/bin/bash -e {0}
+315	env:
+316	  NODE_OPTIONS: --max-old-space-size=6144
+317	  PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: 1
+318	  VITEST_SEGFAULT_RETRY: 3
+319	  PNPM_HOME: /home/runner/setup-pnpm
+320	  PNPM_CONFIG_GLOBAL_SHIMS: {"node":false}
+321	##[endgroup]
+322	[WARN] The following settings in pnpm-workspace.yaml are deprecated and pnpm 13 will not read them: "peerDependencyRules" (use "overrides" with ":peer"), "dedupePeers" (remove it, and set "lockfile.format: v13" if it is true).
+323	$ oxlint .
+324	##[error]playground/css/__tests__/url-base/css-url-base.spec.ts:54:3: 'test.each' is restricted from being used.
+325
+326	Found 0 warnings and 1 error.
+327	Finished in 2.3s on 1502 files with 226 rules using 4 threads.
+328	[ELIFECYCLE] Command failed with exit code 1.
+329	##[error]Process completed with exit code 1.
+330	Post job cleanup.
+331	##[group]Running pnpm store prune...
+332	[command]/home/runner/setup-pnpm/pnpm store prune
+333	Checking 2 registered project(s) for global virtual store usage
+334	Removed 1 package from global virtual store
+335	Removed all cached metadata files
+336	Removed 320 files (103559705 bytes)
+337	Removed 1 package
+338	##[endgroup]
+339	[command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/vite/vite --files-from manifest.txt --use-compress-program zstdmt
+340	Sent 5865563 of 274301019 (2.1%), 5.6 MBs/sec
+341	Sent 274301019 of 274301019 (100.0%), 142.7 MBs/sec
+342	Cache saved with the key: pnpm-cache-Linux-x64-123baa0095a067166ecdebc24f943d75fd4b1560104291331fed19f26cbee0f8-83a947982a67f501c28c46f071eb7bcb9f223d7edbaca507da872d42955b2099-d481631c06f7e6b4d2b53aff408c272d7e9fe8cf022e12d4ce3259cec6529a2e-50876543919-1-647fef00-148e-41f2-afa4-942e5d35af0d
+343	Post job cleanup.
+344	[command]/usr/bin/git version
+345	git version 2.56.1
+346	Temporarily overriding HOME='/home/runner/work/_temp/32ae8b4d-34fc-400f-83a2-83c7320382f0' before making global git config changes
+347	Adding repository directory to the temporary git global config as a safe directory
+348	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/vite/vite
+349	Removing SSH command configuration
+350	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+351	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+352	Removing HTTP extra header
+353	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+354	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+355	Removing includeIf entries pointing to credentials config files
+356	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+357	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+358	Cleaning up orphan processes

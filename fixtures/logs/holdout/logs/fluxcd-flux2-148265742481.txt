@@ -1,0 +1,407 @@
+0	Process completed with exit code 1.
+1104	[2026-12-09 11:40:24.231][1][debug][misc] [source/server/cgroup_cpu_util.cc:495] Using cgroup v2 mount at /sys/fs/cgroup
+1105	[2026-12-09 11:40:24.231][1][debug][misc] [source/server/cgroup_cpu_util.cc:190] Constructed cgroup path: /sys/fs/cgroup/ (version: v2)
+1106	[2026-12-09 11:40:24.231][1][debug][misc] [source/server/cgroup_cpu_util.cc:232] Using cgroup v2 file at /sys/fs/cgroup/
+1107	[2026-12-09 11:40:24.231][1][debug][misc] [source/server/cgroup_cpu_util.cc:314] cgroup v2 unlimited CPU (quota = max)
+1108	{":authority":"127.0.0.1:8080","bytes_received":0,"bytes_sent":19,"connection_termination_details":null,"downstream_local_address":"127.0.0.1:10080","downstream_remote_address":"127.0.0.1:36080","duration":7,"method":"GET","protocol":"HTTP/1.1","requested_server_name":null,"response_code":404,"response_code_details":"via_upstream","response_flags":"-","route_name":"httproute/flux-system/receiver/rule/0/match/0/*","start_time":"2026-12-09T11:40:52.968Z","upstream_cluster":"httproute/flux-system/receiver/rule/0","upstream_host":"10.244.0.33:9292","upstream_local_address":"10.244.0.47:46606","upstream_transport_failure_reason":null,"user-agent":"curl/8.18.0","x-envoy-origin-path":"/","x-envoy-upstream-service-time":null,"x-forwarded-for":"10.244.0.47","x-request-id":"21aa3c35-5c7b-4ced-a5b9-4cf1501d471e"}
+1109	##[error]Process completed with exit code 1.
+1408	{"level":"info","ts":"2026-12-09T11:39:37.801Z","logger":"controller-runtime.metrics","msg":"Starting metrics server"}
+1409	{"level":"info","ts":"2026-12-09T11:39:37.802Z","logger":"controller-runtime.metrics","msg":"Serving metrics server","bindAddress":":8080","secure":false}
+1410	{"level":"info","ts":"2026-12-09T11:39:37.802Z","msg":"starting server","name":"health probe","addr":"[::]:9440"}
+1411	{"level":"info","ts":"2026-12-09T11:39:37.902Z","logger":"leaderelection","msg":"Attempting to acquire leader lease...","lock":"flux-system/kustomize-controller-leader-election"}
+1412	{"level":"info","ts":"2026-12-09T11:39:48.771Z","logger":"leaderelection","msg":"Successfully acquired lease","lock":"flux-system/kustomize-controller-leader-election"}
+1413	{"level":"info","ts":"2026-12-09T11:39:48.771Z","msg":"Starting EventSource","controller":"kustomization","controllerGroup":"kustomize.toolkit.fluxcd.io","controllerKind":"Kustomization","source":"kind source: *v1.ExternalArtifact"}
+1414	{"level":"info","ts":"2026-12-09T11:39:48.771Z","msg":"Starting EventSource","controller":"kustomization","controllerGroup":"kustomize.toolkit.fluxcd.io","controllerKind":"Kustomization","source":"kind source: *v1.Kustomization"}
+1415	{"level":"info","ts":"2026-12-09T11:39:48.771Z","msg":"Starting EventSource","controller":"kustomization","controllerGroup":"kustomize.toolkit.fluxcd.io","controllerKind":"Kustomization","source":"kind source: *v1.OCIRepository"}
+1416	{"level":"info","ts":"2026-12-09T11:39:48.772Z","msg":"Starting EventSource","controller":"kustomization","controllerGroup":"kustomize.toolkit.fluxcd.io","controllerKind":"Kustomization","source":"kind source: *v1.PartialObjectMetadata[v1 Secret]"}
+1417	{"level":"info","ts":"2026-12-09T11:39:48.772Z","msg":"Starting EventSource","controller":"kustomization","controllerGroup":"kustomize.toolkit.fluxcd.io","controllerKind":"Kustomization","source":"kind source: *v1.GitRepository"}
+1418	{"level":"info","ts":"2026-12-09T11:39:48.772Z","msg":"Starting EventSource","controller":"kustomization","controllerGroup":"kustomize.toolkit.fluxcd.io","controllerKind":"Kustomization","source":"kind source: *v1.Bucket"}
+1419	{"level":"info","ts":"2026-12-09T11:39:48.772Z","msg":"Starting EventSource","controller":"kustomization","controllerGroup":"kustomize.toolkit.fluxcd.io","controllerKind":"Kustomization","source":"kind source: *v1.PartialObjectMetadata[v1 ConfigMap]"}
+1420	{"level":"info","ts":"2026-12-09T11:39:48.972Z","msg":"Starting Controller","controller":"kustomization","controllerGroup":"kustomize.toolkit.fluxcd.io","controllerKind":"Kustomization"}
+1421	{"level":"info","ts":"2026-12-09T11:39:48.972Z","msg":"Starting workers","controller":"kustomization","controllerGroup":"kustomize.toolkit.fluxcd.io","controllerKind":"Kustomization","worker count":4}
+1422	{"level":"info","ts":"2026-12-09T11:40:10.394Z","msg":"metadata.finalizers: \"finalizers.fluxcd.io\": prefer a domain-qualified finalizer name including a path (/) to avoid accidental conflicts with other finalizer writers","controller":"kustomization","controllerGroup":"kustomize.toolkit.fluxcd.io","controllerKind":"Kustomization","Kustomization":{"name":"podinfo","namespace":"flux-system"},"namespace":"flux-system","name":"podinfo","reconcileID":"f46c3ad3-8423-42fe-a8d3-0c5e0398d767"}
+1423	{"level":"info","ts":"2026-12-09T11:40:10.429Z","msg":"metadata.finalizers: \"finalizers.fluxcd.io\": prefer a domain-qualified finalizer name including a path (/) to avoid accidental conflicts with other finalizer writers","controller":"kustomization","controllerGroup":"kustomize.toolkit.fluxcd.io","controllerKind":"Kustomization","Kustomization":{"name":"podinfo-external","namespace":"flux-system"},"namespace":"flux-system","name":"podinfo-external","reconcileID":"74b62c91-e3d1-4f6e-b37a-00e0da3fa7a0"}
+1424	{"level":"info","ts":"2026-12-09T11:40:11.145Z","msg":"Source artifact not found, retrying in 30s","controller":"kustomization","controllerGroup":"kustomize.toolkit.fluxcd.io","controllerKind":"Kustomization","Kustomization":{"name":"podinfo","namespace":"flux-system"},"namespace":"flux-system","name":"podinfo","reconcileID":"ec58dc4e-48fd-4631-8fd0-2b8011bcd6ed"}
+1425	{"level":"info","ts":"2026-12-09T11:40:11.180Z","msg":"Source 'ExternalArtifact/podinfo-split' not found","controller":"kustomization","controllerGroup":"kustomize.toolkit.fluxcd.io","controllerKind":"Kustomization","Kustomization":{"name":"podinfo-external","namespace":"flux-system"},"namespace":"flux-system","name":"podinfo-external","reconcileID":"af0a6c6e-6223-4539-a6ab-77c4966aa022"}
+1426	{"level":"info","ts":"2026-12-09T11:40:14.706Z","msg":"server-side apply completed","controller":"kustomization","controllerGroup":"kustomize.toolkit.fluxcd.io","controllerKind":"Kustomization","Kustomization":{"name":"podinfo","namespace":"flux-system"},"namespace":"flux-system","name":"podinfo","reconcileID":"a7fa628d-45d6-4b41-a30f-4eaefc8f6677","output":{"ConfigMap/default/backup-script":"created","ConfigMap/default/redis-config-bd2fcfgt6k":"created","ConfigMap/default/rollup-script":"created","ConfigMap/default/warm-cache-script":"created","CronJob/default/backup-daily":"created","CronJob/default/rollup-daily":"created","CronJob/default/rollup-weekly":"created","CronJob/default/warm-cache":"created","Deployment/default/backend":"created","Deployment/default/cache":"created","Deployment/default/database-replica":"created","Deployment/default/frontend":"created","HorizontalPodAutoscaler/default/backend":"created","HorizontalPodAutoscaler/default/database-replica":"created","Horizont
+1427	{"level":"info","ts":"2026-12-09T11:40:14.787Z","msg":"server-side apply completed","controller":"kustomization","controllerGroup":"kustomize.toolkit.fluxcd.io","controllerKind":"Kustomization","Kustomization":{"name":"podinfo-external","namespace":"flux-system"},"namespace":"flux-system","name":"podinfo-external","reconcileID":"17550cd7-864b-4d6f-b6a3-1f80c2b3a0b8","output":{"ConfigMap/default/backup-script":"configured","ConfigMap/default/redis-config-bd2fcfgt6k":"configured","ConfigMap/default/rollup-script":"configured","ConfigMap/default/warm-cache-script":"created","CronJob/default/backup-daily":"created","CronJob/default/rollup-daily":"created","CronJob/default/rollup-weekly":"created","CronJob/default/warm-cache":"created","Deployment/default/backend":"created","Deployment/default/cache":"created","Deployment/default/database-replica":"created","Deployment/default/frontend":"created","HorizontalPodAutoscaler/default/backend":"created","HorizontalPodAutoscaler/default/database-r
+1428	{"level":"info","ts":"2026-12-09T11:40:50.092Z","msg":"Reconciliation finished in 36.35374414s, next run in 1m0s","controller":"kustomization","controllerGroup":"kustomize.toolkit.fluxcd.io","controllerKind":"Kustomization","Kustomization":{"name":"podinfo","namespace":"flux-system"},"namespace":"flux-system","name":"podinfo","reconcileID":"a7fa628d-45d6-4b41-a30f-4eaefc8f6677","revision":"7.0.0@sha1:8f30e3ad3bf6e7b49dff35cf5e00bc0fa83233a0"}
+1429	{"level":"info","ts":"2026-12-09T11:40:50.147Z","msg":"Reconciliation finished in 36.252854471s, next run in 1m0s","controller":"kustomization","controllerGroup":"kustomize.toolkit.fluxcd.io","controllerKind":"Kustomization","Kustomization":{"name":"podinfo-external","namespace":"flux-system"},"namespace":"flux-system","name":"podinfo-external","reconcileID":"17550cd7-864b-4d6f-b6a3-1f80c2b3a0b8","revision":"latest@sha256:73ca976fe5d171e5d8d7dcce7b32a58207ca90533ab186458f044a52c127c840"}
+1430	{"level":"info","ts":"2026-12-09T11:40:53.735Z","msg":"server-side apply completed","controller":"kustomization","controllerGroup":"kustomize.toolkit.fluxcd.io","controllerKind":"Kustomization","Kustomization":{"name":"podinfo","namespace":"flux-system"},"namespace":"flux-system","name":"podinfo","reconcileID":"a77a1f6c-816d-4604-9d6e-b881c2de753e","output":{"ConfigMap/default/backup-script":"configured","ConfigMap/default/redis-config-bd2fcfgt6k":"configured","ConfigMap/default/rollup-script":"configured","ConfigMap/default/warm-cache-script":"configured","CronJob/default/backup-daily":"configured","CronJob/default/rollup-daily":"configured","CronJob/default/rollup-weekly":"configured","CronJob/default/warm-cache":"configured","Deployment/default/backend":"configured","Deployment/default/cache":"configured","Deployment/default/database-replica":"configured","Deployment/default/frontend":"configured","HorizontalPodAutoscaler/default/backend":"configured","HorizontalPodAutoscaler/defaul
+1431	{"level":"info","ts":"2026-12-09T11:40:53.879Z","msg":"Reconciliation finished in 719.29783ms, next run in 1m0s","controller":"kustomization","controllerGroup":"kustomize.toolkit.fluxcd.io","controllerKind":"Kustomization","Kustomization":{"name":"podinfo","namespace":"flux-system"},"namespace":"flux-system","name":"podinfo","reconcileID":"a77a1f6c-816d-4604-9d6e-b881c2de753e","revision":"7.0.0@sha1:8f30e3ad3bf6e7b49dff35cf5e00bc0fa83233a0"}
+1432	--- helm-controller ---
+1433	{"level":"info","ts":"2026-12-09T11:39:31.799Z","logger":"setup","msg":"loading feature gate","ExternalArtifact":true}
+1434	{"level":"info","ts":"2026-12-09T11:39:37.859Z","logger":"setup","msg":"artifact fetcher will use inter-controller mTLS via SPIFFE","spiffeIDs":["spiffe://example.org/ns/flux-system/sa/source-controller","spiffe://example.org/ns/flux-system/sa/source-watcher"]}
+1435	{"level":"info","ts":"2026-12-09T11:39:37.859Z","logger":"setup","msg":"event server will use inter-controller mTLS via SPIFFE","spiffeIDs":["spiffe://example.org/ns/flux-system/sa/notification-controller"]}
+1436	{"level":"info","ts":"2026-12-09T11:39:37.859Z","logger":"setup","msg":"starting manager"}
+1437	{"level":"info","ts":"2026-12-09T11:39:37.859Z","logger":"controller-runtime.metrics","msg":"Starting metrics server"}
+1438	{"level":"info","ts":"2026-12-09T11:39:37.859Z","msg":"starting server","name":"health probe","addr":"[::]:9440"}
+1439	{"level":"info","ts":"2026-12-09T11:39:37.859Z","logger":"controller-runtime.metrics","msg":"Serving metrics server","bindAddress":":8080","secure":false}
+1440	{"level":"info","ts":"2026-12-09T11:39:37.960Z","logger":"leaderelection","msg":"Attempting to acquire leader lease...","lock":"flux-system/helm-controller-leader-election"}
+1441	{"level":"info","ts":"2026-12-09T11:39:44.728Z","logger":"leaderelection","msg":"Successfully acquired lease","lock":"flux-system/helm-controller-leader-election"}
+1442	{"level":"info","ts":"2026-12-09T11:39:44.729Z","msg":"Starting EventSource","controller":"helmrelease","controllerGroup":"helm.toolkit.fluxcd.io","controllerKind":"HelmRelease","source":"kind source: *v1.ExternalArtifact"}
+1443	{"level":"info","ts":"2026-12-09T11:39:44.729Z","msg":"Starting EventSource","controller":"helmrelease","controllerGroup":"helm.toolkit.fluxcd.io","controllerKind":"HelmRelease","source":"kind source: *v1.HelmChart"}
+1444	{"level":"info","ts":"2026-12-09T11:39:44.729Z","msg":"Starting EventSource","controller":"helmrelease","controllerGroup":"helm.toolkit.fluxcd.io","controllerKind":"HelmRelease","source":"kind source: *v1.OCIRepository"}
+1445	{"level":"info","ts":"2026-12-09T11:39:44.729Z","msg":"Starting EventSource","controller":"helmrelease","controllerGroup":"helm.toolkit.fluxcd.io","controllerKind":"HelmRelease","source":"kind source: *v1.PartialObjectMetadata[v1 ConfigMap]"}
+1446	{"level":"info","ts":"2026-12-09T11:39:44.729Z","msg":"Starting EventSource","controller":"helmrelease","controllerGroup":"helm.toolkit.fluxcd.io","controllerKind":"HelmRelease","source":"kind source: *v2.HelmRelease"}
+1447	{"level":"info","ts":"2026-12-09T11:39:44.729Z","msg":"Starting EventSource","controller":"helmrelease","controllerGroup":"helm.toolkit.fluxcd.io","controllerKind":"HelmRelease","source":"kind source: *v1.PartialObjectMetadata[v1 Secret]"}
+1448	{"level":"info","ts":"2026-12-09T11:39:44.930Z","msg":"Starting Controller","controller":"helmrelease","controllerGroup":"helm.toolkit.fluxcd.io","controllerKind":"HelmRelease"}
+1449	{"level":"info","ts":"2026-12-09T11:39:44.930Z","msg":"Starting workers","controller":"helmrelease","controllerGroup":"helm.toolkit.fluxcd.io","controllerKind":"HelmRelease","worker count":4}
+1450	{"level":"info","ts":"2026-12-09T11:40:10.410Z","msg":"metadata.finalizers: \"finalizers.fluxcd.io\": prefer a domain-qualified finalizer name including a path (/) to avoid accidental conflicts with other finalizer writers","controller":"helmrelease","controllerGroup":"helm.toolkit.fluxcd.io","controllerKind":"HelmRelease","HelmRelease":{"name":"podinfo","namespace":"flux-system"},"namespace":"flux-system","name":"podinfo","reconcileID":"da107a5f-3b1b-48d3-a4a2-e34c46dda32d"}
+1451	{"level":"info","ts":"2026-12-09T11:40:10.413Z","msg":"metadata.finalizers: \"finalizers.fluxcd.io\": prefer a domain-qualified finalizer name including a path (/) to avoid accidental conflicts with other finalizer writers","controller":"helmrelease","controllerGroup":"helm.toolkit.fluxcd.io","controllerKind":"HelmRelease","HelmRelease":{"name":"podinfo-external","namespace":"flux-system"},"namespace":"flux-system","name":"podinfo-external","reconcileID":"92348360-a3dd-4b0a-af3b-87c346b4b8fe"}
+1452	{"level":"info","ts":"2026-12-09T11:40:11.177Z","msg":"Created HelmChart/flux-system/flux-system-podinfo with SourceRef 'HelmRepository/flux-system/podinfo'","controller":"helmrelease","controllerGroup":"helm.toolkit.fluxcd.io","controllerKind":"HelmRelease","HelmRelease":{"name":"podinfo","namespace":"flux-system"},"namespace":"flux-system","name":"podinfo","reconcileID":"d025574c-cf5b-4d92-addf-9c228f364bfb"}
+1453	{"level":"error","ts":"2026-12-09T11:40:11.189Z","msg":"Reconciler error","controller":"helmrelease","controllerGroup":"helm.toolkit.fluxcd.io","controllerKind":"HelmRelease","HelmRelease":{"name":"podinfo-external","namespace":"flux-system"},"namespace":"flux-system","name":"podinfo-external","reconcileID":"facd6e45-828e-4df0-a764-af7d63afe19c","error":"ExternalArtifact.source.toolkit.fluxcd.io \"podinfo-chart-split\" not found"}
+1454	{"level":"info","ts":"2026-12-09T11:40:11.192Z","msg":"HelmChart 'flux-system/flux-system-podinfo' is not ready: latest generation of object has not been reconciled","controller":"helmrelease","controllerGroup":"helm.toolkit.fluxcd.io","controllerKind":"HelmRelease","HelmRelease":{"name":"podinfo","namespace":"flux-system"},"namespace":"flux-system","name":"podinfo","reconcileID":"d025574c-cf5b-4d92-addf-9c228f364bfb"}
+1455	{"level":"info","ts":"2026-12-09T11:40:11.477Z","msg":"HelmChart/flux-system/flux-system-podinfo with SourceRef 'HelmRepository/flux-system/podinfo' is in-sync","controller":"helmrelease","controllerGroup":"helm.toolkit.fluxcd.io","controllerKind":"HelmRelease","HelmRelease":{"name":"podinfo","namespace":"flux-system"},"namespace":"flux-system","name":"podinfo","reconcileID":"317aec8d-3c51-42f9-b17d-c099d44a6398"}
+1456	{"level":"info","ts":"2026-12-09T11:40:11.486Z","msg":"release not installed: no release in storage for object","controller":"helmrelease","controllerGroup":"helm.toolkit.fluxcd.io","controllerKind":"HelmRelease","HelmRelease":{"name":"podinfo","namespace":"flux-system"},"namespace":"flux-system","name":"podinfo","reconcileID":"317aec8d-3c51-42f9-b17d-c099d44a6398"}
+1457	{"level":"info","ts":"2026-12-09T11:40:11.494Z","msg":"running 'install' action with timeout of 5m0s","controller":"helmrelease","controllerGroup":"helm.toolkit.fluxcd.io","controllerKind":"HelmRelease","HelmRelease":{"name":"podinfo","namespace":"flux-system"},"namespace":"flux-system","name":"podinfo","reconcileID":"317aec8d-3c51-42f9-b17d-c099d44a6398"}
+1458	{"level":"error","ts":"2026-12-09T11:40:12.691Z","msg":"Reconciler error","controller":"helmrelease","controllerGroup":"helm.toolkit.fluxcd.io","controllerKind":"HelmRelease","HelmRelease":{"name":"podinfo-external","namespace":"flux-system"},"namespace":"flux-system","name":"podinfo-external","reconcileID":"b445281f-bc28-48c3-b37e-2c015cabab27","error":"ExternalArtifact.source.toolkit.fluxcd.io \"podinfo-chart-split\" not found"}
+1459	{"level":"info","ts":"2026-12-09T11:40:13.941Z","msg":"release not installed: no release in storage for object","controller":"helmrelease","controllerGroup":"helm.toolkit.fluxcd.io","controllerKind":"HelmRelease","HelmRelease":{"name":"podinfo-external","namespace":"flux-system"},"namespace":"flux-system","name":"podinfo-external","reconcileID":"1647ca5f-b229-4352-b349-c3924ac2ebce"}
+1460	{"level":"info","ts":"2026-12-09T11:40:13.956Z","msg":"running 'install' action with timeout of 5m0s","controller":"helmrelease","controllerGroup":"helm.toolkit.fluxcd.io","controllerKind":"HelmRelease","HelmRelease":{"name":"podinfo-external","namespace":"flux-system"},"namespace":"flux-system","name":"podinfo-external","reconcileID":"1647ca5f-b229-4352-b349-c3924ac2ebce"}
+1461	{"level":"info","ts":"2026-12-09T11:40:19.281Z","msg":"release in-sync with desired state","controller":"helmrelease","controllerGroup":"helm.toolkit.fluxcd.io","controllerKind":"HelmRelease","HelmRelease":{"name":"podinfo-external","namespace":"flux-system"},"namespace":"flux-system","name":"podinfo-external","reconcileID":"1647ca5f-b229-4352-b349-c3924ac2ebce"}
+1462	{"level":"info","ts":"2026-12-09T11:40:21.787Z","msg":"release in-sync with desired state","controller":"helmrelease","controllerGroup":"helm.toolkit.fluxcd.io","controllerKind":"HelmRelease","HelmRelease":{"name":"podinfo","namespace":"flux-system"},"namespace":"flux-system","name":"podinfo","reconcileID":"317aec8d-3c51-42f9-b17d-c099d44a6398"}
+1463	--- notification-controller ---
+1464	{"level":"info","ts":"2026-12-09T11:39:43.402Z","logger":"setup","msg":"event server will use inter-controller mTLS via SPIFFE","spiffeIDs":["spiffe://example.org/ns/flux-system/sa/source-controller","spiffe://example.org/ns/flux-system/sa/kustomize-controller","spiffe://example.org/ns/flux-system/sa/helm-controller","spiffe://example.org/ns/flux-system/sa/source-watcher","spiffe://example.org/ns/flux-system/sa/image-reflector-controller","spiffe://example.org/ns/flux-system/sa/image-automation-controller"]}
+1465	{"level":"info","ts":"2026-12-09T11:39:43.402Z","logger":"setup","msg":"receiver server will use inter-controller mTLS via SPIFFE","spiffeIDs":["spiffe://example.org/ns/envoy-gateway-system/sa/envoy-gateway-proxy"]}
+1466	{"level":"info","ts":"2026-12-09T11:39:43.402Z","logger":"setup","msg":"starting event server","addr":":9090"}
+1467	{"level":"info","ts":"2026-12-09T11:39:43.402Z","logger":"setup","msg":"starting webhook receiver server","addr":":9292"}
+1468	{"level":"info","ts":"2026-12-09T11:39:43.402Z","logger":"setup","msg":"starting manager"}
+1469	{"level":"info","ts":"2026-12-09T11:39:43.402Z","logger":"controller-runtime.metrics","msg":"Starting metrics server"}
+1470	{"level":"info","ts":"2026-12-09T11:39:43.402Z","msg":"starting server","name":"health probe","addr":"[::]:9440"}
+1471	{"level":"info","ts":"2026-12-09T11:39:43.402Z","logger":"controller-runtime.metrics","msg":"Serving metrics server","bindAddress":":8080","secure":false}
+1472	{"level":"info","ts":"2026-12-09T11:39:43.503Z","logger":"leaderelection","msg":"Attempting to acquire leader lease...","lock":"flux-system/notification-controller-leader-election"}
+1473	{"level":"info","ts":"2026-12-09T11:39:50.459Z","logger":"leaderelection","msg":"Successfully acquired lease","lock":"flux-system/notification-controller-leader-election"}
+1474	{"level":"info","ts":"2026-12-09T11:39:50.459Z","msg":"Starting EventSource","controller":"provider","controllerGroup":"notification.toolkit.fluxcd.io","controllerKind":"Provider","source":"kind source: *v1.Provider"}
+1475	{"level":"info","ts":"2026-12-09T11:39:50.460Z","msg":"Starting EventSource","controller":"receiver","controllerGroup":"notification.toolkit.fluxcd.io","controllerKind":"Receiver","source":"kind source: *v1.PartialObjectMetadata[v1 Secret]"}
+1476	{"level":"info","ts":"2026-12-09T11:39:50.460Z","msg":"Starting EventSource","controller":"alert","controllerGroup":"notification.toolkit.fluxcd.io","controllerKind":"Alert","source":"kind source: *v1.Alert"}
+1477	{"level":"info","ts":"2026-12-09T11:39:50.460Z","msg":"Starting EventSource","controller":"receiver","controllerGroup":"notification.toolkit.fluxcd.io","controllerKind":"Receiver","source":"kind source: *v1.Receiver"}
+1478	{"level":"info","ts":"2026-12-09T11:39:50.661Z","msg":"Starting Controller","controller":"receiver","controllerGroup":"notification.toolkit.fluxcd.io","controllerKind":"Receiver"}
+1479	{"level":"info","ts":"2026-12-09T11:39:50.661Z","msg":"Starting workers","controller":"receiver","controllerGroup":"notification.toolkit.fluxcd.io","controllerKind":"Receiver","worker count":4}
+1480	{"level":"info","ts":"2026-12-09T11:39:50.661Z","msg":"Starting Controller","controller":"alert","controllerGroup":"notification.toolkit.fluxcd.io","controllerKind":"Alert"}
+1481	{"level":"info","ts":"2026-12-09T11:39:50.661Z","msg":"Starting workers","controller":"alert","controllerGroup":"notification.toolkit.fluxcd.io","controllerKind":"Alert","worker count":4}
+1482	{"level":"info","ts":"2026-12-09T11:39:50.661Z","msg":"Starting Controller","controller":"provider","controllerGroup":"notification.toolkit.fluxcd.io","controllerKind":"Provider"}
+1483	{"level":"info","ts":"2026-12-09T11:39:50.661Z","msg":"Starting workers","controller":"provider","controllerGroup":"notification.toolkit.fluxcd.io","controllerKind":"Provider","worker count":4}
+1484	{"level":"info","ts":"2026-12-09T11:40:05.304Z","msg":"metadata.finalizers: \"finalizers.fluxcd.io\": prefer a domain-qualified finalizer name including a path (/) to avoid accidental conflicts with other finalizer writers","controller":"provider","controllerGroup":"notification.toolkit.fluxcd.io","controllerKind":"Provider","Provider":{"name":"event-sink","namespace":"flux-system"},"namespace":"flux-system","name":"event-sink","reconcileID":"9c4274a3-5cbe-47b2-844d-c936571ee6d7"}
+1485	{"level":"info","ts":"2026-12-09T11:40:10.446Z","logger":"event-server","msg":"dispatching event","eventInvolvedObject":{"kind":"ArtifactGenerator","namespace":"flux-system","name":"podinfo","uid":"89b0a64e-ad74-4af1-b7c8-84e7605bba2a","apiVersion":"source.extensions.fluxcd.io/v1beta1","resourceVersion":"2413"},"message":"get sources failed: source 'GitRepository/flux-system/podinfo' is not ready"}
+1486	{"level":"info","ts":"2026-12-09T11:40:10.475Z","msg":"metadata.finalizers: \"finalizers.fluxcd.io\": prefer a domain-qualified finalizer name including a path (/) to avoid accidental conflicts with other finalizer writers","controller":"receiver","controllerGroup":"notification.toolkit.fluxcd.io","controllerKind":"Receiver","Receiver":{"name":"spiffe-e2e","namespace":"flux-system"},"namespace":"flux-system","name":"spiffe-e2e","reconcileID":"96bfc891-2ee5-4c27-8902-d4cc7beb0de6"}
+1487	{"level":"info","ts":"2026-12-09T11:40:11.228Z","msg":"Receiver initialized for path: /hook/13eb1a96af444a0380bd66662bf555e5cde36707bd01da73c9f30f3435c98614","controller":"receiver","controllerGroup":"notification.toolkit.fluxcd.io","controllerKind":"Receiver","Receiver":{"name":"spiffe-e2e","namespace":"flux-system"},"namespace":"flux-system","name":"spiffe-e2e","reconcileID":"b21bdf03-135f-4424-beea-f5f0d9272387"}
+1488	{"level":"info","ts":"2026-12-09T11:40:11.239Z","msg":"Reconciliation finished, next run in 10m0s","controller":"receiver","controllerGroup":"notification.toolkit.fluxcd.io","controllerKind":"Receiver","Receiver":{"name":"spiffe-e2e","namespace":"flux-system"},"namespace":"flux-system","name":"spiffe-e2e","reconcileID":"b21bdf03-135f-4424-beea-f5f0d9272387"}
+1489	{"level":"info","ts":"2026-12-09T11:40:11.358Z","logger":"event-server","msg":"dispatching event","eventInvolvedObject":{"kind":"HelmRepository","namespace":"flux-system","name":"podinfo","uid":"e7b63921-85c5-4aab-9a5d-01653af7f0db","apiVersion":"source.toolkit.fluxcd.io/v1","resourceVersion":"2405"},"message":"stored fetched index of size 84.12kB from 'https://stefanprodan.github.io/podinfo'"}
+1490	{"level":"info","ts":"2026-12-09T11:40:11.461Z","logger":"event-server","msg":"dispatching event","eventInvolvedObject":{"kind":"HelmChart","namespace":"flux-system","name":"flux-system-podinfo","uid":"7f7b255c-3f34-43f8-994c-d8439c7b5c71","apiVersion":"source.toolkit.fluxcd.io/v1","resourceVersion":"2435"},"message":"pulled 'podinfo' chart with version '6.3.6'"}
+1491	{"level":"info","ts":"2026-12-09T11:40:11.504Z","logger":"event-server","msg":"dispatching event","eventInvolvedObject":{"kind":"ImageRepository","namespace":"flux-system","name":"podinfo","uid":"bbbe7ed6-90ee-4365-b684-bc6263be1be5","apiVersion":"image.toolkit.fluxcd.io/v1","resourceVersion":"2416"},"message":"successful scan: found 105 tags with checksum sha256:087e59a12858edadeaa95e740e8eb376f28a34d1ee2e30eb3f8b753647dd27ae"}
+1492	{"level":"info","ts":"2026-12-09T11:40:12.438Z","logger":"event-server","msg":"dispatching event","eventInvolvedObject":{"kind":"ImageUpdateAutomation","namespace":"flux-system","name":"spiffe-e2e","uid":"e078cc42-d91d-4ba4-a6e9-0a020bccbc3a","apiVersion":"image.toolkit.fluxcd.io/v1","resourceVersion":"2420"},"message":"repository up-to-date"}
+1493	{"level":"info","ts":"2026-12-09T11:40:13.704Z","logger":"event-server","msg":"dispatching event","eventInvolvedObject":{"kind":"GitRepository","namespace":"flux-system","name":"podinfo","uid":"2069959f-ae41-41a4-9f64-f006c4d37d27","apiVersion":"source.toolkit.fluxcd.io/v1","resourceVersion":"2401"},"message":"stored artifact for commit 'Merge pull request #617 from stefanprodan/release-...'"}
+1494	{"level":"info","ts":"2026-12-09T11:40:13.914Z","logger":"event-server","msg":"dispatching event","eventInvolvedObject":{"kind":"ArtifactGenerator","namespace":"flux-system","name":"podinfo","uid":"89b0a64e-ad74-4af1-b7c8-84e7605bba2a","apiVersion":"source.extensions.fluxcd.io/v1beta1","resourceVersion":"2421"},"message":"external artifacts reconciled: 2"}
+1495	{"level":"info","ts":"2026-12-09T11:40:14.715Z","logger":"event-server","msg":"dispatching event","eventInvolvedObject":{"kind":"Kustomization","namespace":"flux-system","name":"podinfo","uid":"0016fd63-1130-4def-949d-22000f0f0914","apiVersion":"kustomize.toolkit.fluxcd.io/v1","resourceVersion":"2429"},"message":"Namespace/default configured\nServiceAccount/default/database created\nServiceAccount/default/frontend created\nConfigMap/default/backup-script created\nConfigMap/default/redis-config-bd2fcfgt6k created\nConfigMap/default/rollup-script created\nConfigMap/default/warm-cache-script created\nService/default/backend created\nService/default/cache created\nService/default/database-primary created\nService/default/database-replica created\nService/default/frontend created\nDeployment/default/backend created\nDeployment/default/cache created\nDeployment/default/database-replica created\nDeployment/default/frontend created\nStatefulSet/default/database-primary created\nCronJob/default
+1496	{"level":"info","ts":"2026-12-09T11:40:14.790Z","logger":"event-server","msg":"dispatching event","eventInvolvedObject":{"kind":"Kustomization","namespace":"flux-system","name":"podinfo-external","uid":"3aa7accf-43cf-461e-bc4c-5940ad71c691","apiVersion":"kustomize.toolkit.fluxcd.io/v1","resourceVersion":"2438"},"message":"Namespace/default configured\nServiceAccount/default/database configured\nServiceAccount/default/frontend configured\nConfigMap/default/backup-script configured\nConfigMap/default/redis-config-bd2fcfgt6k configured\nConfigMap/default/rollup-script configured\nConfigMap/default/warm-cache-script created\nService/default/backend created\nService/default/cache created\nService/default/database-primary created\nService/default/database-replica created\nService/default/frontend created\nDeployment/default/backend created\nDeployment/default/cache created\nDeployment/default/database-replica created\nDeployment/default/frontend created\nStatefulSet/default/database-primary
+1497	{"level":"info","ts":"2026-12-09T11:40:19.263Z","logger":"event-server","msg":"dispatching event","eventInvolvedObject":{"kind":"HelmRelease","namespace":"flux-system","name":"podinfo-external","uid":"33047316-7e2d-48c1-a94b-0f8d65e2e7ab","apiVersion":"helm.toolkit.fluxcd.io/v2","resourceVersion":"2434"},"message":"Helm install succeeded for release podinfo-external/podinfo-external-podinfo-external.v1 with chart podinfo@7.0.0+369fb4839357"}
+1498	{"level":"info","ts":"2026-12-09T11:40:21.769Z","logger":"event-server","msg":"dispatching event","eventInvolvedObject":{"kind":"HelmRelease","namespace":"flux-system","name":"podinfo","uid":"31b1c770-5d88-480d-a7da-f521fc73d342","apiVersion":"helm.toolkit.fluxcd.io/v2","resourceVersion":"2440"},"message":"Helm install succeeded for release default/default-podinfo.v1 with chart podinfo@6.3.6"}
+1499	{"level":"info","ts":"2026-12-09T11:40:49.999Z","logger":"event-server","msg":"dispatching event","eventInvolvedObject":{"kind":"Kustomization","namespace":"flux-system","name":"podinfo","uid":"0016fd63-1130-4def-949d-22000f0f0914","apiVersion":"kustomize.toolkit.fluxcd.io/v1","resourceVersion":"2429"},"message":"Health check passed in 35.272675713s"}
+1500	{"level":"info","ts":"2026-12-09T11:40:50.094Z","logger":"event-server","msg":"dispatching event","eventInvolvedObject":{"kind":"Kustomization","namespace":"flux-system","name":"podinfo","uid":"0016fd63-1130-4def-949d-22000f0f0914","apiVersion":"kustomize.toolkit.fluxcd.io/v1","resourceVersion":"2429"},"message":"Reconciliation finished in 36.35374414s, next run in 1m0s"}
+1501	{"level":"info","ts":"2026-12-09T11:40:50.105Z","logger":"event-server","msg":"dispatching event","eventInvolvedObject":{"kind":"Kustomization","namespace":"flux-system","name":"podinfo-external","uid":"3aa7accf-43cf-461e-bc4c-5940ad71c691","apiVersion":"kustomize.toolkit.fluxcd.io/v1","resourceVersion":"2438"},"message":"Health check passed in 35.312760043s"}
+1502	{"level":"info","ts":"2026-12-09T11:40:50.148Z","logger":"event-server","msg":"dispatching event","eventInvolvedObject":{"kind":"Kustomization","namespace":"flux-system","name":"podinfo-external","uid":"3aa7accf-43cf-461e-bc4c-5940ad71c691","apiVersion":"kustomize.toolkit.fluxcd.io/v1","resourceVersion":"2438"},"message":"Reconciliation finished in 36.252854471s, next run in 1m0s"}
+1503	{"level":"info","ts":"2026-12-09T11:40:52.987Z","logger":"receiver-server","msg":"handling request: 13eb1a96af444a0380bd66662bf555e5cde36707bd01da73c9f30f3435c98614"}
+1504	{"level":"info","ts":"2026-12-09T11:40:53.160Z","logger":"receiver-server","msg":"resource 'Kustomization/podinfo.flux-system' annotated","reconciler kind":"Receiver","name":"spiffe-e2e","namespace":"flux-system"}
+1505	{"level":"info","ts":"2026-12-09T11:40:53.736Z","logger":"event-server","msg":"dispatching event","eventInvolvedObject":{"kind":"Kustomization","namespace":"flux-system","name":"podinfo","uid":"0016fd63-1130-4def-949d-22000f0f0914","apiVersion":"kustomize.toolkit.fluxcd.io/v1","resourceVersion":"3110"},"message":"Namespace/default configured\nServiceAccount/default/database configured\nServiceAccount/default/frontend configured\nConfigMap/default/backup-script configured\nConfigMap/default/redis-config-bd2fcfgt6k configured\nConfigMap/default/rollup-script configured\nConfigMap/default/warm-cache-script configured\nService/default/backend configured\nService/default/cache configured\nService/default/database-primary configured\nService/default/database-replica configured\nService/default/frontend configured\nDeployment/default/backend configured\nDeployment/default/cache configured\nDeployment/default/database-replica configured\nDeployment/default/frontend configured\nStatefulSet/defa
+1506	{"level":"info","ts":"2026-12-09T11:40:53.880Z","logger":"event-server","msg":"dispatching event","eventInvolvedObject":{"kind":"Kustomization","namespace":"flux-system","name":"podinfo","uid":"0016fd63-1130-4def-949d-22000f0f0914","apiVersion":"kustomize.toolkit.fluxcd.io/v1","resourceVersion":"3110"},"message":"Reconciliation finished in 719.29783ms, next run in 1m0s"}
+1507	--- image-reflector-controller ---
+1508	{"level":"info","ts":"2026-12-09T11:39:42.269Z","logger":"setup","msg":"event server will use inter-controller mTLS via SPIFFE","spiffeIDs":["spiffe://example.org/ns/flux-system/sa/notification-controller"]}
+1509	{"level":"info","ts":"2026-12-09T11:39:42.270Z","logger":"setup","msg":"starting manager"}
+1510	{"level":"info","ts":"2026-12-09T11:39:42.270Z","logger":"controller-runtime.metrics","msg":"Starting metrics server"}
+1511	{"level":"info","ts":"2026-12-09T11:39:42.271Z","logger":"controller-runtime.metrics","msg":"Serving metrics server","bindAddress":":8080","secure":false}
+1512	{"level":"info","ts":"2026-12-09T11:39:42.270Z","msg":"starting server","name":"health probe","addr":"[::]:9440"}
+1513	{"level":"info","ts":"2026-12-09T11:39:42.371Z","logger":"leaderelection","msg":"Attempting to acquire leader lease...","lock":"flux-system/image-reflector-controller-leader-election"}
+1514	{"level":"info","ts":"2026-12-09T11:39:51.396Z","logger":"leaderelection","msg":"Successfully acquired lease","lock":"flux-system/image-reflector-controller-leader-election"}
+1515	{"level":"info","ts":"2026-12-09T11:39:51.396Z","logger":"filesystem-storage-gc","msg":"Starting filesystem storage GC"}
+1516	{"level":"info","ts":"2026-12-09T11:39:51.397Z","msg":"Starting EventSource","controller":"imagepolicy","controllerGroup":"image.toolkit.fluxcd.io","controllerKind":"ImagePolicy","source":"kind source: *v1.ImageRepository"}
+1517	{"level":"info","ts":"2026-12-09T11:39:51.397Z","msg":"Starting EventSource","controller":"imagerepository","controllerGroup":"image.toolkit.fluxcd.io","controllerKind":"ImageRepository","source":"kind source: *v1.ImageRepository"}
+1518	{"level":"info","ts":"2026-12-09T11:39:51.397Z","msg":"Starting EventSource","controller":"imagepolicy","controllerGroup":"image.toolkit.fluxcd.io","controllerKind":"ImagePolicy","source":"kind source: *v1.ImagePolicy"}
+1519	{"level":"info","ts":"2026-12-09T11:39:51.598Z","msg":"Starting Controller","controller":"imagerepository","controllerGroup":"image.toolkit.fluxcd.io","controllerKind":"ImageRepository"}
+1520	{"level":"info","ts":"2026-12-09T11:39:51.598Z","msg":"Starting workers","controller":"imagerepository","controllerGroup":"image.toolkit.fluxcd.io","controllerKind":"ImageRepository","worker count":4}
+1521	{"level":"info","ts":"2026-12-09T11:39:51.598Z","msg":"Starting Controller","controller":"imagepolicy","controllerGroup":"image.toolkit.fluxcd.io","controllerKind":"ImagePolicy"}
+1522	{"level":"info","ts":"2026-12-09T11:39:51.598Z","msg":"Starting workers","controller":"imagepolicy","controllerGroup":"image.toolkit.fluxcd.io","controllerKind":"ImagePolicy","worker count":4}
+1523	{"level":"info","ts":"2026-12-09T11:40:10.443Z","msg":"metadata.finalizers: \"finalizers.fluxcd.io\": prefer a domain-qualified finalizer name including a path (/) to avoid accidental conflicts with other finalizer writers","controller":"imagerepository","controllerGroup":"image.toolkit.fluxcd.io","controllerKind":"ImageRepository","ImageRepository":{"name":"podinfo","namespace":"flux-system"},"namespace":"flux-system","name":"podinfo","reconcileID":"b7f00f46-d698-4758-a986-35cb2d1ec24d"}
+1524	{"level":"info","ts":"2026-12-09T11:40:11.499Z","msg":"successful scan: found 105 tags with checksum sha256:087e59a12858edadeaa95e740e8eb376f28a34d1ee2e30eb3f8b753647dd27ae","controller":"imagerepository","controllerGroup":"image.toolkit.fluxcd.io","controllerKind":"ImageRepository","ImageRepository":{"name":"podinfo","namespace":"flux-system"},"namespace":"flux-system","name":"podinfo","reconcileID":"39101532-17a9-4134-b1d5-a768a02aa911"}
+1525	--- image-automation-controller ---
+1526	{"level":"info","ts":"2026-12-09T11:39:42.756Z","logger":"setup","msg":"event server will use inter-controller mTLS via SPIFFE","spiffeIDs":["spiffe://example.org/ns/flux-system/sa/notification-controller"]}
+1527	{"level":"info","ts":"2026-12-09T11:39:42.757Z","logger":"setup","msg":"starting manager"}
+1528	{"level":"info","ts":"2026-12-09T11:39:42.757Z","logger":"controller-runtime.metrics","msg":"Starting metrics server"}
+1529	{"level":"info","ts":"2026-12-09T11:39:42.757Z","msg":"starting server","name":"health probe","addr":"[::]:9440"}
+1530	{"level":"info","ts":"2026-12-09T11:39:42.757Z","logger":"controller-runtime.metrics","msg":"Serving metrics server","bindAddress":":8080","secure":false}
+1531	{"level":"info","ts":"2026-12-09T11:39:42.857Z","logger":"leaderelection","msg":"Attempting to acquire leader lease...","lock":"flux-system/image-automation-controller-leader-election"}
+1532	{"level":"info","ts":"2026-12-09T11:39:48.980Z","logger":"leaderelection","msg":"Successfully acquired lease","lock":"flux-system/image-automation-controller-leader-election"}
+1533	{"level":"info","ts":"2026-12-09T11:39:48.981Z","msg":"Starting EventSource","controller":"imageupdateautomation","controllerGroup":"image.toolkit.fluxcd.io","controllerKind":"ImageUpdateAutomation","source":"kind source: *v1.ImagePolicy"}
+1534	{"level":"info","ts":"2026-12-09T11:39:48.981Z","msg":"Starting EventSource","controller":"imageupdateautomation","controllerGroup":"image.toolkit.fluxcd.io","controllerKind":"ImageUpdateAutomation","source":"kind source: *v1.ImageUpdateAutomation"}
+1535	{"level":"info","ts":"2026-12-09T11:39:48.981Z","msg":"Starting EventSource","controller":"imageupdateautomation","controllerGroup":"image.toolkit.fluxcd.io","controllerKind":"ImageUpdateAutomation","source":"kind source: *v1.GitRepository"}
+1536	{"level":"info","ts":"2026-12-09T11:39:49.182Z","msg":"Starting Controller","controller":"imageupdateautomation","controllerGroup":"image.toolkit.fluxcd.io","controllerKind":"ImageUpdateAutomation"}
+1537	{"level":"info","ts":"2026-12-09T11:39:49.182Z","msg":"Starting workers","controller":"imageupdateautomation","controllerGroup":"image.toolkit.fluxcd.io","controllerKind":"ImageUpdateAutomation","worker count":4}
+1538	{"level":"info","ts":"2026-12-09T11:40:10.462Z","msg":"metadata.finalizers: \"finalizers.fluxcd.io\": prefer a domain-qualified finalizer name including a path (/) to avoid accidental conflicts with other finalizer writers","controller":"imageupdateautomation","controllerGroup":"image.toolkit.fluxcd.io","controllerKind":"ImageUpdateAutomation","ImageUpdateAutomation":{"name":"spiffe-e2e","namespace":"flux-system"},"namespace":"flux-system","name":"spiffe-e2e","reconcileID":"c8ece171-9dfa-448b-a39d-ab196c8822f2"}
+1539	{"level":"info","ts":"2026-12-09T11:40:12.433Z","msg":"repository up-to-date","controller":"imageupdateautomation","controllerGroup":"image.toolkit.fluxcd.io","controllerKind":"ImageUpdateAutomation","ImageUpdateAutomation":{"name":"spiffe-e2e","namespace":"flux-system"},"namespace":"flux-system","name":"spiffe-e2e","reconcileID":"5fc624bf-7acd-486d-b292-dfbb3af1c75d"}
+1540	{"level":"info","ts":"2026-12-09T11:40:07.815Z","caller":"podinfo/main.go:173","msg":"Starting podinfo","version":"6.16.0","revision":"256d03466ae4277ca1746c212f92c9a1d384d307","port":"8080"}
+1541	{"level":"info","ts":"2026-12-09T11:40:07.817Z","caller":"http/artifact.go:108","msg":"Artifact loaded","path":"./kustomize","digest":"sha256:84ee5da7a5b9057285567212aae17fd52cdd5d629a3c742e24e4cd173e57a3ab","size":1074}
+1542	{"level":"info","ts":"2026-12-09T11:40:07.817Z","caller":"http/server.go:289","msg":"Starting HTTP Server.","addr":":8080"}
+1543	{"level":"debug","ts":"2026-12-09T11:40:08.123Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/readyz","method":"GET","remote":"10.244.0.1:54830","user-agent":"kube-probe/1.36"}
+1544	{"level":"debug","ts":"2026-12-09T11:40:10.462Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/api/echo","method":"POST","remote":"10.244.0.33:57278","user-agent":"Go-http-client/1.1"}
+1545	{"level":"debug","ts":"2026-12-09T11:40:10.463Z","caller":"http/echo.go:119","msg":"payload received","size":500,"payload":{"involvedObject":{"kind":"ArtifactGenerator","namespace":"flux-system","name":"podinfo","uid":"89b0a64e-ad74-4af1-b7c8-84e7605bba2a","apiVersion":"source.extensions.fluxcd.io/v1beta1","resourceVersion":"2413"},"severity":"error","timestamp":"2026-12-09T11:40:10Z","message":"get sources failed: source 'GitRepository/flux-system/podinfo' is not ready","reason":"SourceFetchFailed","action":"ResolveSource","reportingController":"source-watcher","reportingInstance":"source-watcher-69d99f8899-r2t4k"}}
+1546	{"level":"debug","ts":"2026-12-09T11:40:11.368Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/api/echo","method":"POST","remote":"10.244.0.33:57288","user-agent":"Go-http-client/1.1"}
+1547	{"level":"debug","ts":"2026-12-09T11:40:11.368Z","caller":"http/echo.go:119","msg":"payload received","size":589,"payload":{"involvedObject":{"kind":"HelmRepository","namespace":"flux-system","name":"podinfo","uid":"e7b63921-85c5-4aab-9a5d-01653af7f0db","apiVersion":"source.toolkit.fluxcd.io/v1","resourceVersion":"2405"},"severity":"info","timestamp":"2026-12-09T11:40:11Z","message":"stored fetched index of size 84.12kB from 'https://stefanprodan.github.io/podinfo'","reason":"NewArtifact","action":"Reconcile","metadata":{"revision":"sha256:15e5a939e3f05c5f6cb2cecdd23526b7e98ea8c7c096c9363ce1e1de6ac930ea"},"reportingController":"source-controller","reportingInstance":"source-controller-6f5579cc98-nnx7k"}}
+1548	{"level":"debug","ts":"2026-12-09T11:40:11.467Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/api/echo","method":"POST","remote":"10.244.0.33:57290","user-agent":"Go-http-client/1.1"}
+1549	{"level":"debug","ts":"2026-12-09T11:40:11.467Z","caller":"http/echo.go:119","msg":"payload received","size":498,"payload":{"involvedObject":{"kind":"HelmChart","namespace":"flux-system","name":"flux-system-podinfo","uid":"7f7b255c-3f34-43f8-994c-d8439c7b5c71","apiVersion":"source.toolkit.fluxcd.io/v1","resourceVersion":"2435"},"severity":"info","timestamp":"2026-12-09T11:40:11Z","message":"pulled 'podinfo' chart with version '6.3.6'","reason":"ChartPullSucceeded","action":"Reconcile","metadata":{"revision":"6.3.6"},"reportingController":"source-controller","reportingInstance":"source-controller-6f5579cc98-nnx7k"}}
+1550	{"level":"debug","ts":"2026-12-09T11:40:11.519Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/api/echo","method":"POST","remote":"10.244.0.33:57304","user-agent":"Go-http-client/1.1"}
+1551	{"level":"debug","ts":"2026-12-09T11:40:11.519Z","caller":"http/echo.go:119","msg":"payload received","size":537,"payload":{"involvedObject":{"kind":"ImageRepository","namespace":"flux-system","name":"podinfo","uid":"bbbe7ed6-90ee-4365-b684-bc6263be1be5","apiVersion":"image.toolkit.fluxcd.io/v1","resourceVersion":"2416"},"severity":"info","timestamp":"2026-12-09T11:40:11Z","message":"successful scan: found 105 tags with checksum sha256:087e59a12858edadeaa95e740e8eb376f28a34d1ee2e30eb3f8b753647dd27ae","reason":"Succeeded","action":"Scan","reportingController":"image-reflector-controller","reportingInstance":"image-reflector-controller-7885979f46-x7pzn"}}
+1552	{"level":"debug","ts":"2026-12-09T11:40:12.446Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/api/echo","method":"POST","remote":"10.244.0.33:57320","user-agent":"Go-http-client/1.1"}
+1553	{"level":"debug","ts":"2026-12-09T11:40:12.446Z","caller":"http/echo.go:119","msg":"payload received","size":584,"payload":{"involvedObject":{"kind":"ImageUpdateAutomation","namespace":"flux-system","name":"spiffe-e2e","uid":"e078cc42-d91d-4ba4-a6e9-0a020bccbc3a","apiVersion":"image.toolkit.fluxcd.io/v1","resourceVersion":"2420"},"relatedObject":{"kind":"GitRepository","namespace":"flux-system","name":"podinfo","apiVersion":"source.toolkit.fluxcd.io/v1"},"severity":"info","timestamp":"2026-12-09T11:40:12Z","message":"repository up-to-date","reason":"Succeeded","action":"Reconcile","reportingController":"image-automation-controller","reportingInstance":"image-automation-controller-56447b568b-kmrsh"}}
+1554	{"level":"debug","ts":"2026-12-09T11:40:13.710Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/api/echo","method":"POST","remote":"10.244.0.33:57334","user-agent":"Go-http-client/1.1"}
+1555	{"level":"debug","ts":"2026-12-09T11:40:13.710Z","caller":"http/echo.go:119","msg":"payload received","size":568,"payload":{"involvedObject":{"kind":"GitRepository","namespace":"flux-system","name":"podinfo","uid":"2069959f-ae41-41a4-9f64-f006c4d37d27","apiVersion":"source.toolkit.fluxcd.io/v1","resourceVersion":"2401"},"severity":"info","timestamp":"2026-12-09T11:40:13Z","message":"stored artifact for commit 'Merge pull request #617 from stefanprodan/release-...'","reason":"NewArtifact","action":"Reconcile","metadata":{"revision":"7.0.0@sha1:8f30e3ad3bf6e7b49dff35cf5e00bc0fa83233a0"},"reportingController":"source-controller","reportingInstance":"source-controller-6f5579cc98-nnx7k"}}
+1556	{"level":"debug","ts":"2026-12-09T11:40:13.934Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/api/echo","method":"POST","remote":"10.244.0.33:57350","user-agent":"Go-http-client/1.1"}
+1557	{"level":"debug","ts":"2026-12-09T11:40:13.934Z","caller":"http/echo.go:119","msg":"payload received","size":438,"payload":{"involvedObject":{"kind":"ArtifactGenerator","namespace":"flux-system","name":"podinfo","uid":"89b0a64e-ad74-4af1-b7c8-84e7605bba2a","apiVersion":"source.extensions.fluxcd.io/v1beta1","resourceVersion":"2421"},"severity":"info","timestamp":"2026-12-09T11:40:13Z","message":"external artifacts reconciled: 2","reason":"Ready","action":"Publish","reportingController":"source-watcher","reportingInstance":"source-watcher-69d99f8899-r2t4k"}}
+1558	{"level":"debug","ts":"2026-12-09T11:40:14.731Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/api/echo","method":"POST","remote":"10.244.0.33:57352","user-agent":"Go-http-client/1.1"}
+1559	{"level":"debug","ts":"2026-12-09T11:40:14.731Z","caller":"http/echo.go:119","msg":"payload received","size":1719,"payload":{"involvedObject":{"kind":"Kustomization","namespace":"flux-system","name":"podinfo","uid":"0016fd63-1130-4def-949d-22000f0f0914","apiVersion":"kustomize.toolkit.fluxcd.io/v1","resourceVersion":"2429"},"relatedObject":{"kind":"GitRepository","namespace":"flux-system","name":"podinfo","uid":"2069959f-ae41-41a4-9f64-f006c4d37d27","apiVersion":"source.toolkit.fluxcd.io/v1","resourceVersion":"2497"},"severity":"info","timestamp":"2026-12-09T11:40:14Z","message":"Namespace/default configured\nServiceAccount/default/database created\nServiceAccount/default/frontend created\nConfigMap/default/backup-script created\nConfigMap/default/redis-config-bd2fcfgt6k created\nConfigMap/default/rollup-script created\nConfigMap/default/warm-cache-script created\nService/default/backend created\nService/default/cache created\nService/default/database-primary created\nService/default/d
+1560	{"level":"debug","ts":"2026-12-09T11:40:14.809Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/api/echo","method":"POST","remote":"10.244.0.33:57358","user-agent":"Go-http-client/1.1"}
+1561	{"level":"debug","ts":"2026-12-09T11:40:14.810Z","caller":"http/echo.go:119","msg":"payload received","size":1779,"payload":{"involvedObject":{"kind":"Kustomization","namespace":"flux-system","name":"podinfo-external","uid":"3aa7accf-43cf-461e-bc4c-5940ad71c691","apiVersion":"kustomize.toolkit.fluxcd.io/v1","resourceVersion":"2438"},"relatedObject":{"kind":"ExternalArtifact","namespace":"flux-system","name":"podinfo-split","uid":"16de0398-8625-495d-975c-bb1547d9ce2f","apiVersion":"source.toolkit.fluxcd.io/v1","resourceVersion":"2503"},"severity":"info","timestamp":"2026-12-09T11:40:14Z","message":"Namespace/default configured\nServiceAccount/default/database configured\nServiceAccount/default/frontend configured\nConfigMap/default/backup-script configured\nConfigMap/default/redis-config-bd2fcfgt6k configured\nConfigMap/default/rollup-script configured\nConfigMap/default/warm-cache-script created\nService/default/backend created\nService/default/cache created\nService/default/database-p
+1562	{"level":"debug","ts":"2026-12-09T11:40:18.124Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/readyz","method":"GET","remote":"10.244.0.1:34736","user-agent":"kube-probe/1.36"}
+1563	{"level":"debug","ts":"2026-12-09T11:40:19.268Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/api/echo","method":"POST","remote":"10.244.0.33:53616","user-agent":"Go-http-client/1.1"}
+1564	{"level":"debug","ts":"2026-12-09T11:40:19.268Z","caller":"http/echo.go:119","msg":"payload received","size":915,"payload":{"involvedObject":{"kind":"HelmRelease","namespace":"flux-system","name":"podinfo-external","uid":"33047316-7e2d-48c1-a94b-0f8d65e2e7ab","apiVersion":"helm.toolkit.fluxcd.io/v2","resourceVersion":"2434"},"relatedObject":{"kind":"ExternalArtifact","namespace":"flux-system","name":"podinfo-chart-split","uid":"9e3e7fdf-cc15-4933-951e-ffbe69caa5c6","apiVersion":"source.toolkit.fluxcd.io/v1","resourceVersion":"2507"},"severity":"info","timestamp":"2026-12-09T11:40:19Z","message":"Helm install succeeded for release podinfo-external/podinfo-external-podinfo-external.v1 with chart podinfo@7.0.0+369fb4839357","reason":"InstallSucceeded","action":"HelmInstall","metadata":{"app-version":"7.0.0","oci-digest":"latest@sha256:369fb4839357aa5a906736191b877d57c6927202bf8983076054a1b5193d95d1","revision":"7.0.0+369fb4839357"},"reportingController":"helm-controller","reportingInstanc
+1565	{"level":"debug","ts":"2026-12-09T11:40:21.779Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/api/echo","method":"POST","remote":"10.244.0.33:53628","user-agent":"Go-http-client/1.1"}
+1566	{"level":"debug","ts":"2026-12-09T11:40:21.779Z","caller":"http/echo.go:119","msg":"payload received","size":752,"payload":{"involvedObject":{"kind":"HelmRelease","namespace":"flux-system","name":"podinfo","uid":"31b1c770-5d88-480d-a7da-f521fc73d342","apiVersion":"helm.toolkit.fluxcd.io/v2","resourceVersion":"2440"},"relatedObject":{"kind":"HelmChart","namespace":"flux-system","name":"flux-system-podinfo","uid":"7f7b255c-3f34-43f8-994c-d8439c7b5c71","apiVersion":"source.toolkit.fluxcd.io/v1","resourceVersion":"2459"},"severity":"info","timestamp":"2026-12-09T11:40:21Z","message":"Helm install succeeded for release default/default-podinfo.v1 with chart podinfo@6.3.6","reason":"InstallSucceeded","action":"HelmInstall","metadata":{"app-version":"6.3.6","revision":"6.3.6"},"reportingController":"helm-controller","reportingInstance":"helm-controller-6df98c5ff7-h94xb"}}
+1567	{"level":"debug","ts":"2026-12-09T11:40:28.124Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/readyz","method":"GET","remote":"10.244.0.1:52544","user-agent":"kube-probe/1.36"}
+1568	{"level":"debug","ts":"2026-12-09T11:40:38.123Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/readyz","method":"GET","remote":"10.244.0.1:47038","user-agent":"kube-probe/1.36"}
+1569	{"level":"debug","ts":"2026-12-09T11:40:48.124Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/readyz","method":"GET","remote":"10.244.0.1:58274","user-agent":"kube-probe/1.36"}
+1570	{"level":"debug","ts":"2026-12-09T11:40:50.024Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/api/echo","method":"POST","remote":"10.244.0.33:41842","user-agent":"Go-http-client/1.1"}
+1571	{"level":"debug","ts":"2026-12-09T11:40:50.024Z","caller":"http/echo.go:119","msg":"payload received","size":729,"payload":{"involvedObject":{"kind":"Kustomization","namespace":"flux-system","name":"podinfo","uid":"0016fd63-1130-4def-949d-22000f0f0914","apiVersion":"kustomize.toolkit.fluxcd.io/v1","resourceVersion":"2429"},"relatedObject":{"kind":"GitRepository","namespace":"flux-system","name":"podinfo","uid":"2069959f-ae41-41a4-9f64-f006c4d37d27","apiVersion":"source.toolkit.fluxcd.io/v1","resourceVersion":"2497"},"severity":"info","timestamp":"2026-12-09T11:40:49Z","message":"Health check passed in 35.272675713s","reason":"Progressing","action":"HealthCheck","metadata":{"revision":"7.0.0@sha1:8f30e3ad3bf6e7b49dff35cf5e00bc0fa83233a0"},"reportingController":"kustomize-controller","reportingInstance":"kustomize-controller-c7fd65cc4-7k8xp"}}
+1572	{"level":"debug","ts":"2026-12-09T11:40:50.103Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/api/echo","method":"POST","remote":"10.244.0.33:41846","user-agent":"Go-http-client/1.1"}
+1573	{"level":"debug","ts":"2026-12-09T11:40:50.103Z","caller":"http/echo.go:119","msg":"payload received","size":785,"payload":{"involvedObject":{"kind":"Kustomization","namespace":"flux-system","name":"podinfo","uid":"0016fd63-1130-4def-949d-22000f0f0914","apiVersion":"kustomize.toolkit.fluxcd.io/v1","resourceVersion":"2429"},"relatedObject":{"kind":"GitRepository","namespace":"flux-system","name":"podinfo","uid":"2069959f-ae41-41a4-9f64-f006c4d37d27","apiVersion":"source.toolkit.fluxcd.io/v1","resourceVersion":"2497"},"severity":"info","timestamp":"2026-12-09T11:40:50Z","message":"Reconciliation finished in 36.35374414s, next run in 1m0s","reason":"ReconciliationSucceeded","action":"Reconcile","metadata":{"commit_status":"update","revision":"7.0.0@sha1:8f30e3ad3bf6e7b49dff35cf5e00bc0fa83233a0"},"reportingController":"kustomize-controller","reportingInstance":"kustomize-controller-c7fd65cc4-7k8xp"}}
+1574	{"level":"debug","ts":"2026-12-09T11:40:50.117Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/api/echo","method":"POST","remote":"10.244.0.33:41858","user-agent":"Go-http-client/1.1"}
+1575	{"level":"debug","ts":"2026-12-09T11:40:50.117Z","caller":"http/echo.go:119","msg":"payload received","size":774,"payload":{"involvedObject":{"kind":"Kustomization","namespace":"flux-system","name":"podinfo-external","uid":"3aa7accf-43cf-461e-bc4c-5940ad71c691","apiVersion":"kustomize.toolkit.fluxcd.io/v1","resourceVersion":"2438"},"relatedObject":{"kind":"ExternalArtifact","namespace":"flux-system","name":"podinfo-split","uid":"16de0398-8625-495d-975c-bb1547d9ce2f","apiVersion":"source.toolkit.fluxcd.io/v1","resourceVersion":"2503"},"severity":"info","timestamp":"2026-12-09T11:40:50Z","message":"Health check passed in 35.312760043s","reason":"Progressing","action":"HealthCheck","metadata":{"revision":"latest@sha256:73ca976fe5d171e5d8d7dcce7b32a58207ca90533ab186458f044a52c127c840"},"reportingController":"kustomize-controller","reportingInstance":"kustomize-controller-c7fd65cc4-7k8xp"}}
+1576	{"level":"debug","ts":"2026-12-09T11:40:50.156Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/api/echo","method":"POST","remote":"10.244.0.33:41866","user-agent":"Go-http-client/1.1"}
+1577	{"level":"debug","ts":"2026-12-09T11:40:50.156Z","caller":"http/echo.go:119","msg":"payload received","size":831,"payload":{"involvedObject":{"kind":"Kustomization","namespace":"flux-system","name":"podinfo-external","uid":"3aa7accf-43cf-461e-bc4c-5940ad71c691","apiVersion":"kustomize.toolkit.fluxcd.io/v1","resourceVersion":"2438"},"relatedObject":{"kind":"ExternalArtifact","namespace":"flux-system","name":"podinfo-split","uid":"16de0398-8625-495d-975c-bb1547d9ce2f","apiVersion":"source.toolkit.fluxcd.io/v1","resourceVersion":"2503"},"severity":"info","timestamp":"2026-12-09T11:40:50Z","message":"Reconciliation finished in 36.252854471s, next run in 1m0s","reason":"ReconciliationSucceeded","action":"Reconcile","metadata":{"commit_status":"update","revision":"latest@sha256:73ca976fe5d171e5d8d7dcce7b32a58207ca90533ab186458f044a52c127c840"},"reportingController":"kustomize-controller","reportingInstance":"kustomize-controller-c7fd65cc4-7k8xp"}}
+1578	{"level":"debug","ts":"2026-12-09T11:40:53.749Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/api/echo","method":"POST","remote":"10.244.0.33:41882","user-agent":"Go-http-client/1.1"}
+1579	{"level":"debug","ts":"2026-12-09T11:40:53.749Z","caller":"http/echo.go:119","msg":"payload received","size":1791,"payload":{"involvedObject":{"kind":"Kustomization","namespace":"flux-system","name":"podinfo","uid":"0016fd63-1130-4def-949d-22000f0f0914","apiVersion":"kustomize.toolkit.fluxcd.io/v1","resourceVersion":"3110"},"relatedObject":{"kind":"GitRepository","namespace":"flux-system","name":"podinfo","uid":"2069959f-ae41-41a4-9f64-f006c4d37d27","apiVersion":"source.toolkit.fluxcd.io/v1","resourceVersion":"2497"},"severity":"info","timestamp":"2026-12-09T11:40:53Z","message":"Namespace/default configured\nServiceAccount/default/database configured\nServiceAccount/default/frontend configured\nConfigMap/default/backup-script configured\nConfigMap/default/redis-config-bd2fcfgt6k configured\nConfigMap/default/rollup-script configured\nConfigMap/default/warm-cache-script configured\nService/default/backend configured\nService/default/cache configured\nService/default/database-primary co
+1580	{"level":"debug","ts":"2026-12-09T11:40:53.892Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/api/echo","method":"POST","remote":"10.244.0.33:41890","user-agent":"Go-http-client/1.1"}
+1581	{"level":"debug","ts":"2026-12-09T11:40:53.892Z","caller":"http/echo.go:119","msg":"payload received","size":784,"payload":{"involvedObject":{"kind":"Kustomization","namespace":"flux-system","name":"podinfo","uid":"0016fd63-1130-4def-949d-22000f0f0914","apiVersion":"kustomize.toolkit.fluxcd.io/v1","resourceVersion":"3110"},"relatedObject":{"kind":"GitRepository","namespace":"flux-system","name":"podinfo","uid":"2069959f-ae41-41a4-9f64-f006c4d37d27","apiVersion":"source.toolkit.fluxcd.io/v1","resourceVersion":"2497"},"severity":"info","timestamp":"2026-12-09T11:40:53Z","message":"Reconciliation finished in 719.29783ms, next run in 1m0s","reason":"ReconciliationSucceeded","action":"Reconcile","metadata":{"commit_status":"update","revision":"7.0.0@sha1:8f30e3ad3bf6e7b49dff35cf5e00bc0fa83233a0"},"reportingController":"kustomize-controller","reportingInstance":"kustomize-controller-c7fd65cc4-7k8xp"}}
+1582	{"level":"info","ts":"2026-12-09T11:40:09.367Z","caller":"podinfo/main.go:173","msg":"Starting podinfo","version":"6.16.0","revision":"256d03466ae4277ca1746c212f92c9a1d384d307","port":"9898"}
+1583	{"level":"info","ts":"2026-12-09T11:40:09.369Z","caller":"http/artifact.go:108","msg":"Artifact loaded","path":"./kustomize","digest":"sha256:84ee5da7a5b9057285567212aae17fd52cdd5d629a3c742e24e4cd173e57a3ab","size":1074}
+1584	{"level":"info","ts":"2026-12-09T11:40:09.371Z","caller":"http/server.go:289","msg":"Starting HTTP Server.","addr":":9898"}
+1585	{"level":"info","ts":"2026-12-09T11:40:09.371Z","caller":"http/spiffe.go:104","msg":"Waiting for an X.509 SVID from the SPIFFE Workload API","addr":"unix:///spiffe-workload-api/spire-agent.sock"}
+1586	{"level":"debug","ts":"2026-12-09T11:40:09.373Z","logger":"spiffe","caller":"http/spiffe.go:227","msg":"Watching X.509 contexts"}
+1587	{"level":"info","ts":"2026-12-09T11:40:09.380Z","caller":"http/spiffe.go:149","msg":"Starting HTTPS Server with SPIFFE mTLS","addr":":9899","spiffe_id":"spiffe://example.org/ns/flux-system/sa/podinfo-spiffe","authorized_ids":["spiffe://example.org/ns/flux-system/sa/source-watcher"]}
+1588	{"level":"debug","ts":"2026-12-09T11:40:10.129Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/readyz","method":"GET","remote":"10.244.0.1:44156","user-agent":"kube-probe/1.36"}
+1589	{"level":"debug","ts":"2026-12-09T11:40:20.129Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/readyz","method":"GET","remote":"10.244.0.1:39422","user-agent":"kube-probe/1.36"}
+1590	{"level":"debug","ts":"2026-12-09T11:40:30.129Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/readyz","method":"GET","remote":"10.244.0.1:41312","user-agent":"kube-probe/1.36"}
+1591	{"level":"debug","ts":"2026-12-09T11:40:40.129Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/readyz","method":"GET","remote":"10.244.0.1:36064","user-agent":"kube-probe/1.36"}
+1592	{"level":"debug","ts":"2026-12-09T11:40:50.129Z","caller":"http/logging.go:39","msg":"request started","proto":"HTTP/1.1","uri":"/readyz","method":"GET","remote":"10.244.0.1:48448","user-agent":"kube-probe/1.36"}
+1593	apiVersion: v1
+1594	items:
+1595	- apiVersion: spire.spiffe.io/v1alpha1
+1596	  kind: ClusterSPIFFEID
+1597	  metadata:
+1598	    annotations:
+1599	      kubectl.kubernetes.io/last-applied-configuration: |
+1600	        {"apiVersion":"spire.spiffe.io/v1alpha1","kind":"ClusterSPIFFEID","metadata":{"annotations":{},"name":"envoy-gateway-proxy"},"spec":{"className":"spire-system-spire","namespaceSelector":{"matchLabels":{"kubernetes.io/metadata.name":"envoy-gateway-system"}},"podSelector":{"matchLabels":{"spiffe.io/identity":"true"}},"spiffeIDTemplate":"spiffe://example.org/ns/{{ .PodMeta.Namespace }}/sa/{{ .PodSpec.ServiceAccountName }}"}}
+1601	    creationTimestamp: "2026-12-09T11:39:07Z"
+1602	    generation: 1
+1603	    name: envoy-gateway-proxy
+1604	    resourceVersion: "2810"
+1605	    uid: e2663558-7cc3-4a7e-98ff-f1288fb186f1
+1606	  spec:
+1607	    className: spire-system-spire
+1608	    namespaceSelector:
+1609	      matchLabels:
+1610	        kubernetes.io/metadata.name: envoy-gateway-system
+1611	    podSelector:
+1612	      matchLabels:
+1613	        spiffe.io/identity: "true"
+1614	    spiffeIDTemplate: spiffe://example.org/ns/{{ .PodMeta.Namespace }}/sa/{{ .PodSpec.ServiceAccountName
+1615	      }}
+1616	  status:
+1617	    stats:
+1618	      entriesMasked: 0
+1619	      entriesToSet: 1
+1620	      entryFailures: 0
+1621	      namespacesIgnored: 0
+1622	      namespacesSelected: 1
+1623	      podEntryRenderFailures: 0
+1624	      podsSelected: 1
+1625	- apiVersion: spire.spiffe.io/v1alpha1
+1626	  kind: ClusterSPIFFEID
+1627	  metadata:
+1628	    annotations:
+1629	      kubectl.kubernetes.io/last-applied-configuration: |
+1630	        {"apiVersion":"spire.spiffe.io/v1alpha1","kind":"ClusterSPIFFEID","metadata":{"annotations":{},"name":"flux-controllers"},"spec":{"className":"spire-system-spire","namespaceSelector":{"matchLabels":{"kubernetes.io/metadata.name":"flux-system"}},"podSelector":{"matchLabels":{"spiffe.io/identity":"true"}},"spiffeIDTemplate":"spiffe://example.org/ns/{{ .PodMeta.Namespace }}/sa/{{ .PodSpec.ServiceAccountName }}"}}
+1631	    creationTimestamp: "2026-12-09T11:39:07Z"
+1632	    generation: 1
+1633	    name: flux-controllers
+1634	    resourceVersion: "2010"
+1635	    uid: b47e8bec-b511-4267-bbe0-df897735c164
+1636	  spec:
+1637	    className: spire-system-spire
+1638	    namespaceSelector:
+1639	      matchLabels:
+1640	        kubernetes.io/metadata.name: flux-system
+1641	    podSelector:
+1642	      matchLabels:
+1643	        spiffe.io/identity: "true"
+1644	    spiffeIDTemplate: spiffe://example.org/ns/{{ .PodMeta.Namespace }}/sa/{{ .PodSpec.ServiceAccountName
+1645	      }}
+1646	  status:
+1647	    stats:
+1648	      entriesMasked: 0
+1649	      entriesToSet: 7
+1650	      entryFailures: 0
+1651	      namespacesIgnored: 0
+1652	      namespacesSelected: 1
+1653	      podEntryRenderFailures: 0
+1654	      podsSelected: 7
+1655	- apiVersion: spire.spiffe.io/v1alpha1
+1656	  kind: ClusterSPIFFEID
+1657	  metadata:
+1658	    annotations:
+1659	      kubectl.kubernetes.io/last-applied-configuration: |
+1660	        {"apiVersion":"spire.spiffe.io/v1alpha1","kind":"ClusterSPIFFEID","metadata":{"annotations":{},"name":"podinfo-spiffe"},"spec":{"className":"spire-system-spire","namespaceSelector":{"matchLabels":{"kubernetes.io/metadata.name":"flux-system"}},"podSelector":{"matchLabels":{"app.kubernetes.io/name":"podinfo-spiffe"}},"spiffeIDTemplate":"spiffe://example.org/ns/{{ .PodMeta.Namespace }}/sa/{{ .PodSpec.ServiceAccountName }}"}}
+1661	    creationTimestamp: "2026-12-09T11:39:07Z"
+1662	    generation: 1
+1663	    name: podinfo-spiffe
+1664	    resourceVersion: "2351"
+1665	    uid: eaafc803-a774-4ceb-8174-cee115e2c1ab
+1666	  spec:
+1667	    className: spire-system-spire
+1668	    namespaceSelector:
+1669	      matchLabels:
+1670	        kubernetes.io/metadata.name: flux-system
+1671	    podSelector:
+1672	      matchLabels:
+1673	        app.kubernetes.io/name: podinfo-spiffe
+1674	    spiffeIDTemplate: spiffe://example.org/ns/{{ .PodMeta.Namespace }}/sa/{{ .PodSpec.ServiceAccountName
+1675	      }}
+1676	  status:
+1677	    stats:
+1678	      entriesMasked: 0
+1679	      entriesToSet: 1
+1680	      entryFailures: 0
+1681	      namespacesIgnored: 0
+1682	      namespacesSelected: 1
+1683	      podEntryRenderFailures: 0
+1684	      podsSelected: 1
+1685	- apiVersion: spire.spiffe.io/v1alpha1
+1686	  kind: ClusterSPIFFEID
+1687	  metadata:
+1688	    annotations:
+1689	      meta.helm.sh/release-name: spire
+1690	      meta.helm.sh/release-namespace: spire-system
+1691	    creationTimestamp: "2026-12-09T11:38:10Z"
+1692	    generation: 1
+1693	    labels:
+1694	      app.kubernetes.io/managed-by: Helm
+1695	      spire.spiffe.io/class-name: spire-system-spire
+1696	    name: spire-system-spire-oidc-discovery-provider
+1697	    resourceVersion: "653"
+1698	    uid: b966b2fd-a434-4676-b28e-994c4975b673
+1699	  spec:
+1700	    autoPopulateDNSNames: true
+1701	    className: spire-system-spire
+1702	    dnsNameTemplates:
+1703	    - oidc-discovery.{{ .TrustDomain }}
+1704	    hint: oidc-discovery-provider
+1705	    namespaceSelector:
+1706	      matchExpressions:
+1707	      - key: kubernetes.io/metadata.name
+1708	        operator: In
+1709	        values:
+1710	        - spire-system
+1711	        - spire-server
+1712	    podSelector:
+1713	      matchLabels:
+1714	        component: oidc-discovery-provider
+1715	        release: spire
+1716	        release-namespace: spire-system
+1717	    spiffeIDTemplate: spiffe://{{ .TrustDomain }}/ns/{{ .PodMeta.Namespace }}/sa/{{
+1718	      .PodSpec.ServiceAccountName }}
+1719	  status:
+1720	    stats:
+1721	      entriesMasked: 0
+1722	      entriesToSet: 0
+1723	      entryFailures: 0
+1724	      namespacesIgnored: 0
+1725	      namespacesSelected: 2
+1726	      podEntryRenderFailures: 0
+1727	      podsSelected: 0
+1728	- apiVersion: spire.spiffe.io/v1alpha1
+1729	  kind: ClusterSPIFFEID
+1730	  metadata:
+1731	    annotations:
+1732	      meta.helm.sh/release-name: spire
+1733	      meta.helm.sh/release-namespace: spire-system
+1734	    creationTimestamp: "2026-12-09T11:38:10Z"
+1735	    generation: 1
+1736	    labels:
+1737	      app.kubernetes.io/managed-by: Helm
+1738	      spire.spiffe.io/class-name: spire-system-spire
+1739	    name: spire-system-spire-test-keys
+1740	    resourceVersion: "654"
+1741	    uid: 0d5eb8d1-273e-4b76-adb1-fa43d4451962
+1742	  spec:
+1743	    className: spire-system-spire
+1744	    hint: test-keys
+1745	    namespaceSelector:
+1746	      matchExpressions:
+1747	      - key: kubernetes.io/metadata.name
+1748	        operator: In
+1749	        values:
+1750	        - spire-system
+1751	        - spire-server
+1752	    podSelector:
+1753	      matchLabels:
+1754	        component: test-keys
+1755	        release: spire
+1756	        release-namespace: spire-system
+1757	    spiffeIDTemplate: spiffe://{{ .TrustDomain }}/ns/{{ .PodMeta.Namespace }}/sa/{{
+1758	      .PodSpec.ServiceAccountName }}
+1759	  status:
+1760	    stats:
+1761	      entriesMasked: 0
+1762	      entriesToSet: 0
+1763	      entryFailures: 0
+1764	      namespacesIgnored: 0
+1765	      namespacesSelected: 2
+1766	      podEntryRenderFailures: 0
+1767	      podsSelected: 0
+1768	kind: List
+1769	metadata:
+1770	  resourceVersion: ""
+1771	Post job cleanup.
+1772	Error response from daemon: No such container: kind-registry
+1773	Deleting cluster "kind" ...
+1774	Deleted nodes: ["kind-control-plane"]
+1775	Post job cleanup.
+1776	[command]/usr/bin/git version
+1777	git version 2.56.1
+1778	Temporarily overriding HOME='/home/runner/work/_temp/64b14a6b-7f1d-486f-aae3-fee5de3be705' before making global git config changes
+1779	Adding repository directory to the temporary git global config as a safe directory
+1780	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/flux2/flux2
+1781	Removing SSH command configuration
+1782	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+1783	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+1784	Removing HTTP extra header
+1785	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+1786	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+1787	Removing includeIf entries pointing to credentials config files
+1788	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+1789	includeif.gitdir:/home/runner/work/flux2/flux2/.git.path
+1790	includeif.gitdir:/home/runner/work/flux2/flux2/.git/worktrees/*.path
+1791	includeif.gitdir:/github/workspace/.git.path
+1792	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+1793	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/flux2/flux2/.git.path
+1794	/home/runner/work/_temp/git-credentials-96070b3b-585d-4567-bea5-648187d213f9.config
+1795	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/flux2/flux2/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-96070b3b\-585d\-4567\-bea5\-648187d213f9\.config
+1796	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/flux2/flux2/.git/worktrees/*.path
+1797	/home/runner/work/_temp/git-credentials-96070b3b-585d-4567-bea5-648187d213f9.config
+1798	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/flux2/flux2/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-96070b3b\-585d\-4567\-bea5\-648187d213f9\.config
+1799	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+1800	/github/runner_temp/git-credentials-96070b3b-585d-4567-bea5-648187d213f9.config
+1801	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-96070b3b\-585d\-4567\-bea5\-648187d213f9\.config
+1802	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+1803	/github/runner_temp/git-credentials-96070b3b-585d-4567-bea5-648187d213f9.config
+1804	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-96070b3b\-585d\-4567\-bea5\-648187d213f9\.config
+1805	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+1806	Removing credentials config '/home/runner/work/_temp/git-credentials-96070b3b-585d-4567-bea5-648187d213f9.config'
+1807	Cleaning up orphan processes

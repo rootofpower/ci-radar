@@ -3,19 +3,28 @@
 import logging
 import time
 from collections.abc import Callable, Iterator
+from contextlib import contextmanager
 from datetime import UTC, datetime, timedelta
 from types import TracebackType
 from typing import Self
 
 import httpx2
-from pydantic import SecretStr
+from pydantic import SecretStr, TypeAdapter
 
 from ci_radar import __version__
-from ci_radar.github.payloads import JobPage, JobPayload, RepositoryPayload, RunPage, RunPayload
+from ci_radar.github.payloads import (
+    AnnotationPayload,
+    JobPage,
+    JobPayload,
+    RepositoryPayload,
+    RunPage,
+    RunPayload,
+)
 from ci_radar.redact import redact_json
 
 logger = logging.getLogger(__name__)
 
+_ANNOTATIONS = TypeAdapter(list[AnnotationPayload])
 MAX_TRIES = 5
 # GitHub returns at most this many runs for one `created` filter, however many exist.
 SEARCH_LIMIT = 1000
@@ -29,6 +38,14 @@ class GitHubError(Exception):
         self.status = status
 
 
+class RateLimitedError(GitHubError):
+    """The rate limit resets later than this client is willing to wait."""
+
+    def __init__(self, retry_in: float) -> None:
+        super().__init__(f"rate limited for {retry_in:.0f}s")
+        self.retry_in = retry_in
+
+
 class GitHubClient:
     """Synchronous client. `sleep` and `now` are injectable so tests do not wait."""
 
@@ -37,6 +54,7 @@ class GitHubClient:
         token: SecretStr,
         base_url: str = "https://api.github.com",
         *,
+        max_sleep: float = 7200,
         transport: httpx2.BaseTransport | None = None,
         sleep: Callable[[float], None] = time.sleep,
         now: Callable[[], float] = time.time,
@@ -52,6 +70,9 @@ class GitHubClient:
             timeout=30,
             transport=transport,
         )
+        # Logs live on a storage host. A second client makes sure our token never goes there.
+        self._storage = httpx2.Client(timeout=30, transport=transport)
+        self._max_sleep = max_sleep
         self._sleep = sleep
         self._now = now
         self.rate_limit_remaining: int | None = None
@@ -66,6 +87,7 @@ class GitHubClient:
         traceback: TracebackType | None,
     ) -> None:
         self._http.close()
+        self._storage.close()
 
     # --- Endpoints -----------------------------------------------------------
 
@@ -107,6 +129,29 @@ class GitHubClient:
         for following in self._next_pages(response):
             yield from JobPage.model_validate(self._json(following)).jobs
 
+    def annotations(self, full_name: str, job_id: int) -> list[str]:
+        """Messages attached to a job. A job ID is also its check run ID."""
+        response = self._get(
+            f"/repos/{full_name}/check-runs/{job_id}/annotations", {"per_page": "100"}
+        )
+        page = _ANNOTATIONS.validate_python(self._json(response))
+        return [f"{item.title}: {item.message}" if item.title else item.message for item in page]
+
+    @contextmanager
+    def job_log(self, full_name: str, job_id: int) -> Iterator[Iterator[str]]:
+        """Stream the lines of a job log.
+
+        GitHub answers with a link that expires after a minute, so it is followed at once.
+        """
+        response = self._get(f"/repos/{full_name}/actions/jobs/{job_id}/logs", redirect=True)
+        try:
+            with self._storage.stream("GET", response.headers["location"]) as log:
+                if not log.is_success:
+                    raise GitHubError(f"HTTP {log.status_code} for a log", log.status_code)
+                yield log.iter_lines()
+        except httpx2.TransportError as error:
+            raise GitHubError(f"log download failed: {type(error).__name__}") from None
+
     # --- HTTP ----------------------------------------------------------------
 
     @staticmethod
@@ -120,7 +165,9 @@ class GitHubClient:
             response = self._get(url)
             yield response
 
-    def _get(self, url: str, params: dict[str, str] | None = None) -> httpx2.Response:
+    def _get(
+        self, url: str, params: dict[str, str] | None = None, *, redirect: bool = False
+    ) -> httpx2.Response:
         problem = ""
         for attempt in range(MAX_TRIES):
             try:
@@ -132,7 +179,7 @@ class GitHubClient:
                 remaining = response.headers.get("x-ratelimit-remaining")
                 if remaining is not None:
                     self.rate_limit_remaining = int(remaining)
-                if response.is_success:
+                if response.is_success or (redirect and response.has_redirect_location):
                     return response
                 problem = f"HTTP {response.status_code}"
                 wait = self._retry_delay(response, attempt)
@@ -140,6 +187,8 @@ class GitHubClient:
                     raise GitHubError(
                         f"{problem} for {response.request.url.path}", response.status_code
                     )
+                if wait > self._max_sleep:
+                    raise RateLimitedError(wait)
                 delay = wait
             if attempt < MAX_TRIES - 1:
                 logger.warning("GitHub request failed (%s), retrying in %.0fs", problem, delay)

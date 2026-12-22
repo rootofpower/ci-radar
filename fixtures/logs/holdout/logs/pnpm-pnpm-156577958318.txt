@@ -1,0 +1,401 @@
+0	Process completed with exit code 1.
+116	[command]/usr/local/bin/git config --local --name-only --get-regexp core\.sshCommand
+117	[command]/usr/local/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+118	Removing HTTP extra header
+119	[command]/usr/local/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+120	[command]/usr/local/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+121	Removing includeIf entries pointing to credentials config files
+122	[command]/usr/local/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+123	[command]/usr/local/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+124	[command]/usr/local/bin/git config --file /home/runner/_work/_temp/git-credentials-a3ebcfdb-6b55-40c4-8162-d72c3d134c9a.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+125	[command]/usr/local/bin/git config --local includeIf.gitdir:/home/runner/_work/pnpm/pnpm/.git.path /home/runner/_work/_temp/git-credentials-a3ebcfdb-6b55-40c4-8162-d72c3d134c9a.config
+126	[command]/usr/local/bin/git config --local includeIf.gitdir:/home/runner/_work/pnpm/pnpm/.git/worktrees/*.path /home/runner/_work/_temp/git-credentials-a3ebcfdb-6b55-40c4-8162-d72c3d134c9a.config
+127	[command]/usr/local/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-a3ebcfdb-6b55-40c4-8162-d72c3d134c9a.config
+128	[command]/usr/local/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-a3ebcfdb-6b55-40c4-8162-d72c3d134c9a.config
+129	##[endgroup]
+130	##[group]Fetching the repository
+131	[command]/usr/local/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +440f77237379f118ad0839d0e39dac71615f90ec:refs/remotes/origin/main
+132	From https://github.com/pnpm/pnpm
+133	 * [new ref]         440f77237379f118ad0839d0e39dac71615f90ec -> origin/main
+134	[command]/usr/local/bin/git branch --list --remote origin/main
+135	  origin/main
+136	[command]/usr/local/bin/git rev-parse refs/remotes/origin/main
+137	440f77237379f118ad0839d0e39dac71615f90ec
+138	##[endgroup]
+139	##[group]Determining the checkout info
+140	##[endgroup]
+141	[command]/usr/local/bin/git sparse-checkout disable
+142	[command]/usr/local/bin/git config --local --unset-all extensions.worktreeConfig
+143	##[group]Checking out the ref
+144	[command]/usr/local/bin/git checkout --progress --force -B main refs/remotes/origin/main
+145	Switched to a new branch 'main'
+146	branch 'main' set up to track 'origin/main'.
+147	##[endgroup]
+148	[command]/usr/local/bin/git log -1 --format=%H
+149	440f77237379f118ad0839d0e39dac71615f90ec
+150	##[group]Removing auth
+151	Removing SSH command configuration
+152	[command]/usr/local/bin/git config --local --name-only --get-regexp core\.sshCommand
+153	[command]/usr/local/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+154	Removing HTTP extra header
+155	[command]/usr/local/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+156	[command]/usr/local/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+157	Removing includeIf entries pointing to credentials config files
+158	[command]/usr/local/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+159	includeif.gitdir:/home/runner/_work/pnpm/pnpm/.git.path
+160	includeif.gitdir:/home/runner/_work/pnpm/pnpm/.git/worktrees/*.path
+161	includeif.gitdir:/github/workspace/.git.path
+162	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+163	[command]/usr/local/bin/git config --local --get-all includeif.gitdir:/home/runner/_work/pnpm/pnpm/.git.path
+164	/home/runner/_work/_temp/git-credentials-a3ebcfdb-6b55-40c4-8162-d72c3d134c9a.config
+165	[command]/usr/local/bin/git config --local --unset includeif.gitdir:/home/runner/_work/pnpm/pnpm/.git.path \/home\/runner\/_work\/_temp\/git\-credentials\-a3ebcfdb\-6b55\-40c4\-8162\-d72c3d134c9a\.config
+166	[command]/usr/local/bin/git config --local --get-all includeif.gitdir:/home/runner/_work/pnpm/pnpm/.git/worktrees/*.path
+167	/home/runner/_work/_temp/git-credentials-a3ebcfdb-6b55-40c4-8162-d72c3d134c9a.config
+168	[command]/usr/local/bin/git config --local --unset includeif.gitdir:/home/runner/_work/pnpm/pnpm/.git/worktrees/*.path \/home\/runner\/_work\/_temp\/git\-credentials\-a3ebcfdb\-6b55\-40c4\-8162\-d72c3d134c9a\.config
+169	[command]/usr/local/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+170	/github/runner_temp/git-credentials-a3ebcfdb-6b55-40c4-8162-d72c3d134c9a.config
+171	[command]/usr/local/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-a3ebcfdb\-6b55\-40c4\-8162\-d72c3d134c9a\.config
+172	[command]/usr/local/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+173	/github/runner_temp/git-credentials-a3ebcfdb-6b55-40c4-8162-d72c3d134c9a.config
+174	[command]/usr/local/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-a3ebcfdb\-6b55\-40c4\-8162\-d72c3d134c9a\.config
+175	[command]/usr/local/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+176	Removing credentials config '/home/runner/_work/_temp/git-credentials-a3ebcfdb-6b55-40c4-8162-d72c3d134c9a.config'
+177	##[endgroup]
+178	##[group]Run pnpm/pnpm/.github/actions/rustup@440f77237379f118ad0839d0e39dac71615f90ec
+179	with:
+180	  restore-cache: false
+181	  clippy: false
+182	  fmt: false
+183	  docs: false
+184	  save-cache: false
+185	  shared-key: warm
+186	env:
+187	  PNPM_ESM_LOADER_REFRESH_BUNDLE: true
+188	  BLACKSMITH_RUNNER_MESSAGE_WAIT_MS: 72
+189	  BLACKSMITH_RUNNER_ACQUIRE_JOB_MS: 558
+190	  GITHUB_REPO_NAME: pnpm/pnpm
+191	##[endgroup]
+192	##[start-action display=Print Inputs;id=__self.__run]
+193	##[group]Run echo "clippy: $CLIPPY"
+194	echo "clippy: $CLIPPY"
+195	echo "fmt: $FMT"
+196	echo "docs: $DOCS"
+197	echo "restore-cache: $RESTORE_CACHE"
+198	echo "save-cache: $SAVE_CACHE"
+199	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+200	env:
+201	  PNPM_ESM_LOADER_REFRESH_BUNDLE: true
+202	  BLACKSMITH_RUNNER_MESSAGE_WAIT_MS: 72
+203	  BLACKSMITH_RUNNER_ACQUIRE_JOB_MS: 558
+204	  GITHUB_REPO_NAME: pnpm/pnpm
+205	  CLIPPY: false
+206	  FMT: false
+207	  DOCS: false
+208	  RESTORE_CACHE: false
+209	  SAVE_CACHE: false
+210	##[endgroup]
+211	clippy: false
+212	fmt: false
+213	docs: false
+214	restore-cache: false
+215	save-cache: false
+216	##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=11]
+217	##[start-action display=Remove `profile` line on MacOS;id=__self.__run_2]
+218	##[end-action id=__self.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+219	##[start-action display=Remove `profile` line on non-MacOS;id=__self.__run_3]
+220	##[group]Run sed -i '/profile/d' rust-toolchain.toml
+221	sed -i '/profile/d' rust-toolchain.toml
+222	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+223	env:
+224	  PNPM_ESM_LOADER_REFRESH_BUNDLE: true
+225	  BLACKSMITH_RUNNER_MESSAGE_WAIT_MS: 72
+226	  BLACKSMITH_RUNNER_ACQUIRE_JOB_MS: 558
+227	  GITHUB_REPO_NAME: pnpm/pnpm
+228	##[endgroup]
+229	##[end-action id=__self.__run_3;outcome=success;conclusion=success;duration_ms=4]
+230	##[start-action display=Set minimal;id=__self.__run_4]
+231	##[group]Run rustup set profile minimal
+232	rustup set profile minimal
+233	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+234	env:
+235	  PNPM_ESM_LOADER_REFRESH_BUNDLE: true
+236	  BLACKSMITH_RUNNER_MESSAGE_WAIT_MS: 72
+237	  BLACKSMITH_RUNNER_ACQUIRE_JOB_MS: 558
+238	  GITHUB_REPO_NAME: pnpm/pnpm
+239	##[endgroup]
+240	info: profile set to minimal
+241	##[end-action id=__self.__run_4;outcome=success;conclusion=success;duration_ms=24]
+242	##[start-action display=Add Clippy;id=__self.__run_5]
+243	##[end-action id=__self.__run_5;outcome=skipped;conclusion=skipped;duration_ms=0]
+244	##[start-action display=Add Rustfmt;id=__self.__run_6]
+245	##[end-action id=__self.__run_6;outcome=skipped;conclusion=skipped;duration_ms=0]
+246	##[start-action display=Add docs;id=__self.__run_7]
+247	##[end-action id=__self.__run_7;outcome=skipped;conclusion=skipped;duration_ms=0]
+248	##[start-action display=Install;id=__self.__run_8]
+249	##[group]Run rustup show
+250	rustup show
+251	git restore .
+252	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+253	env:
+254	  PNPM_ESM_LOADER_REFRESH_BUNDLE: true
+255	  BLACKSMITH_RUNNER_MESSAGE_WAIT_MS: 72
+256	  BLACKSMITH_RUNNER_ACQUIRE_JOB_MS: 558
+257	  GITHUB_REPO_NAME: pnpm/pnpm
+258	##[endgroup]
+259	Default host: x86_64-unknown-linux-gnu
+260	rustup home:  /home/runner/.rustup
+261
+262	info: syncing channel updates for 1.100.1-x86_64-unknown-linux-gnu
+263	info: latest update on 2026-11-27 for version 1.100.1 (20ddd0171 2026-11-25)
+264	info: downloading 3 components
+265	installed toolchains
+266	--------------------
+267	stable-x86_64-unknown-linux-gnu (default)
+268
+269	active toolchain
+270	----------------
+271	name: 1.100.1-x86_64-unknown-linux-gnu
+272	active because: overridden by '/home/runner/_work/pnpm/pnpm/rust-toolchain.toml'
+273	installed targets:
+274	  x86_64-unknown-linux-gnu
+275	##[end-action id=__self.__run_8;outcome=success;conclusion=success;duration_ms=5682]
+276	##[start-action display=Cache on main;id=__self.__Swatinem_rust-cache]
+277	##[end-action id=__self.__Swatinem_rust-cache;outcome=skipped;conclusion=skipped;duration_ms=0]
+278	##[group]Run pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1
+279	with:
+280	  install: false
+281	  dest: ~/setup-pnpm
+282	  cache: false
+283	  save-cache: true
+284	  working-directory: .
+285	  require-lockfile: false
+286	env:
+287	  PNPM_ESM_LOADER_REFRESH_BUNDLE: true
+288	  BLACKSMITH_RUNNER_MESSAGE_WAIT_MS: 72
+289	  BLACKSMITH_RUNNER_ACQUIRE_JOB_MS: 558
+290	  GITHUB_REPO_NAME: pnpm/pnpm
+291	##[endgroup]
+292	##[group]Installing pnpm...
+293	Downloading pnpm 12.30.1 from https://registry.npmjs.org/
+294	==> Downloading pnpm 12.30.1
+295	##[endgroup]
+296	Installation Completed!
+297	##[group]Restoring cache...
+298	Cache hit for: pnpm-lockfile-verified-Linux-x64-1f51613c5f958bdd57e77ad77f9450189c86d802cd76f91fd0fcf6273ac965a3
+299	Received 809 of 809 (100.0%), 0.1 MBs/sec
+300	Cache Size: ~0 MB (809 B)
+301	[command]/usr/bin/tar -xf /home/runner/_work/_temp/29b76a63-267d-428a-b8bb-e5fbb1cab12a/cache.tzst -P -C /home/runner/_work/pnpm/pnpm --use-compress-program unzstd
+302	Cache restored successfully
+303	Lockfile verification cache restored from key: pnpm-lockfile-verified-Linux-x64-1f51613c5f958bdd57e77ad77f9450189c86d802cd76f91fd0fcf6273ac965a3
+304	##[endgroup]
+305	##[group]Installing runtime node@26.15.1...
+306	.../global/v11/1020-18f33056caf5ab22-0   | Progress: resolved 1, reused 0, downloaded 0, added 0
+307	Downloading node@runtime:26.15.1: 64.16 MB/64.16 MB, done
+308	Packages are hard linked from the content-addressable store to the virtual store.
+309	  Content-addressable store is at: /home/runner/setup-pnpm/store/v11
+310	  Virtual store is at:             ../../../setup-pnpm/store/v11/links
+311	.../global/v11/1020-18f33056caf5ab22-0   | Progress: resolved 1, reused 0, downloaded 1, added 1, done
+312	Packages: +1 (100% downloaded)
+313	↓
+314
+315	dependencies:
+316	+ node 26.15.1
+317
+318	Done in 841ms using pnpm v12.30.1
+319	##[endgroup]
+320	##[group]Run pnpm/update@02b7046c138bf620337ba4cb56f22787b6c37165
+321	with:
+322	  directories: .
+323	.config/tools
+324	.config/creusot-provers
+325
+326	  update-deps: latest
+327	  refresh-lockfile: true
+328	  github-actions: true
+329	  update-pnpm: next-12
+330	  update-pnpm-minimum-release-age: 0
+331	  post-update: pnpm update-manifests
+332	  branch: chore/update-lockfile
+333	  token: [REDACTED]
+334	  commit-message: chore: update dependencies, Node.js, pnpm, and GitHub Actions
+335	  pr-title: chore: update dependencies, Node.js, pnpm, and GitHub Actions
+336	  pr-body: This automated PR bumps the project's dependencies and pinned versions:
+337
+338	- Updates all dependencies to their latest versions and refreshes the lockfile.
+339	- Does the same for the dev tools in `.config/tools`.
+340	- Bumps Node.js to the latest 26.x release, propagated into the CI, release, and benchmark workflows via the meta-updater.
+341	- Bumps pnpm to the latest `next-12` release (`packageManager` and `devEngines.packageManager`), in the root, in `.config/tools`, and in `.config/creusot-provers`.
+342	- Updates the GitHub Actions pinned in the workflow files.
+343
+344	Created by the [pnpm/update](https://github.com/pnpm/update) action.
+345
+346	  base: main
+347	  changesets: true
+348	env:
+349	  PNPM_ESM_LOADER_REFRESH_BUNDLE: true
+350	  BLACKSMITH_RUNNER_MESSAGE_WAIT_MS: 72
+351	  BLACKSMITH_RUNNER_ACQUIRE_JOB_MS: 558
+352	  GITHUB_REPO_NAME: pnpm/pnpm
+353	  PNPM_HOME: /home/runner/setup-pnpm
+354	  PNPM_CONFIG_GLOBAL_SHIMS: {"node":false}
+355	##[endgroup]
+356	##[start-action display=Prepare the update branch;id=__pnpm_update.__run]
+357	##[group]Run set -euo pipefail
+358	set -euo pipefail
+359	git config user.name "github-actions[bot]"
+360	git config user.email "[REDACTED]"
+361	# Base the update on the latest base branch, even when the workflow
+362	# was dispatched from another ref or the checkout is shallow.
+363	git fetch origin "$BASE"
+364	git checkout -B "$BRANCH" FETCH_HEAD
+365	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+366	env:
+367	  PNPM_ESM_LOADER_REFRESH_BUNDLE: true
+368	  BLACKSMITH_RUNNER_MESSAGE_WAIT_MS: 72
+369	  BLACKSMITH_RUNNER_ACQUIRE_JOB_MS: 558
+370	  GITHUB_REPO_NAME: pnpm/pnpm
+371	  PNPM_HOME: /home/runner/setup-pnpm
+372	  PNPM_CONFIG_GLOBAL_SHIMS: {"node":false}
+373	  BRANCH: chore/update-lockfile
+374	  BASE: main
+375	##[endgroup]
+376	From https://github.com/pnpm/pnpm
+377	 * branch            main       -> FETCH_HEAD
+378	Switched to a new branch 'chore/update-lockfile'
+379	##[end-action id=__pnpm_update.__run;outcome=success;conclusion=success;duration_ms=132]
+380	##[start-action display=Update dependencies;id=__pnpm_update.__run_2]
+381	##[group]Run bash "$GITHUB_ACTION_PATH/scripts/update.sh"
+382	bash "$GITHUB_ACTION_PATH/scripts/update.sh"
+383	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+384	env:
+385	  PNPM_ESM_LOADER_REFRESH_BUNDLE: true
+386	  BLACKSMITH_RUNNER_MESSAGE_WAIT_MS: 72
+387	  BLACKSMITH_RUNNER_ACQUIRE_JOB_MS: 558
+388	  GITHUB_REPO_NAME: pnpm/pnpm
+389	  PNPM_HOME: /home/runner/setup-pnpm
+390	  PNPM_CONFIG_GLOBAL_SHIMS: {"node":false}
+391	  DIRECTORIES: .
+392	.config/tools
+393	.config/creusot-provers
+394
+395	  UPDATE_DEPS: latest
+396	  REFRESH_LOCKFILE: true
+397	  EXCLUDE:
+398	  INCLUDE_GITHUB_ACTIONS: true
+399	  CHANGESETS: true
+400	  UPDATE_PNPM: next-12
+401	  UPDATE_PNPM_MINIMUM_RELEASE_AGE: 0
+402	  NODE:
+403	##[endgroup]
+404	##[group]Update .
+405	Checking for updates...
+406	Switching pnpm from v12.30.1 to v12.30.1...
+407	Packages are copied from the content-addressable store to the virtual store.
+408	  Content-addressable store is at: /home/runner/setup-pnpm/store/v11
+409	  Virtual store is at:             ../../../setup-pnpm/global/v11/10a1-18f330572334f0c1-0/node_modules/.pnpm
+410	Downloading @pnpm/exe.linux-x64@12.30.1: 28.38 MB/28.38 MB, done
+411	Progress: resolved 2, reused 0, downloaded 2, added 2, done
+412	Packages: +2 (100% downloaded)
+413	↓↓
+414	The current project is already set to use pnpm v12.30.1
+415	Successfully updated pnpm to v12.30.1
+416	Installing config dependencies...
+417	Installed config dependencies: @pnpm/security-patches@0.1.1
+418	Packages are hard linked from the content-addressable store to the virtual store.
+419	  Content-addressable store is at: /home/runner/setup-pnpm/store/v11
+420	  Virtual store is at:             ../../../setup-pnpm/store/v11/links
+421	Downloading @typescript/typescript-linux-x64@7.1.2: 11.18 MB/11.18 MB, done
+422	Downloading pnpm@11.29.0: 5.87 MB/5.87 MB, done
+423	Progress: resolved 729, reused 0, downloaded 730, added 729, done
+424	Packages: +729 (100% downloaded)
+425	↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓
+426	.../node_modules/.pnpm-9cd18fb8 postinstall$ node install.js
+427	.../node_modules/.pnpm-9cd18fb8 postinstall: Done
+428
+429	✓ Lockfile passes supply-chain policies
+430	✗ 2 packages want Node.js >=22.18.0, not 22.13.0: hashery@3.0.6 and hookified@3.3.0 (see "pnpm audit engines")
+431	· Lockfile is up to date, resolution step is skipped
+432
+433	Done in 1.8s using pnpm v12.30.1
+434	Installing config dependencies...
+435	Installed config dependencies: @pnpm/security-patches@0.1.1
+436	[WARN] Unsupported engine for /home/runner/_work/pnpm/pnpm/pnpm/esm-loader: wanted: {"node":"^24.18.0 || >=26.2.0"} (current: {"node":"22.13.0"})
+437	Installing Rust 1.100.1 (x86_64-unknown-linux-gnu)
+438	[WARN] Not updating crate dashmap: `[patch.crates-io]` in Cargo.toml replaces it
+439	[WARN] Not updating crate deno_task_shell: `[patch.crates-io]` in Cargo.toml replaces it
+440	[WARN] Not updating crate ed25519-dalek 3.0.0: it does not have the features this workspace enables on it: `std`
+441	[WARN] Not updating crate libsql: `[patch.crates-io]` in Cargo.toml replaces it
+442	[WARN] Not updating crate node-semver: `[patch.crates-io]` in Cargo.toml replaces it
+443	[WARN] Not updating crate sha2 0.11.3: it does not have the features this workspace enables on it: `asm`
+444	[WARN] Not updating crate tar: `[patch.crates-io]` in Cargo.toml replaces it
+445	Progress: resolved 0, reused 0, downloaded 1, added 0
+446	Downloading crate:aws-lc-sys@0.48.0: 9.81 MB/9.81 MB, done
+447	Progress: resolved 0, reused 0, downloaded 804, added 0
+448	Downloading crate:windows@0.62.2: 9.36 MB/9.36 MB, done
+449	Packages are hard linked from the content-addressable store to the virtual store.
+450	  Content-addressable store is at: /home/runner/setup-pnpm/store/v11
+451	  Virtual store is at:             ../../../setup-pnpm/store/v11/links
+452	Progress: resolved 0, reused 323, downloaded 1, added 0
+453	Progress: resolved 0, reused 559, downloaded 1, added 0
+454	Progress: resolved 0, reused 680, downloaded 1, added 0
+455	[WARN] pnpm applied the override "minimatch@>=7.0.0 <7.4.7" instead of "minimatch@>=9.0.0 <10.0.0", which match the same dependencies just as specifically, because "minimatch@>=7.0.0 <7.4.7" comes first in "overrides". Change their ranges so that only one of them matches each dependency.
+456	[WARN] 1 override matched no dependency: request
+457	Progress: resolved 2, reused 728, downloaded 1, added 2, done
+458	Packages: +2 (99% reused)
+459	↓+
+460	No changeset was generated because the update did not change the production or peer dependencies of any workspace package
+461
+462	✗ 6 packages are deprecated: glob@7.2.3, glob@8.1.0, inflight@1.0.6 and 3 more (see "pnpm audit deprecations")
+463	✗ 2 packages want Node.js >=22.18.0, not 22.13.0: hashery@3.0.6 and hookified@3.3.0 (see "pnpm audit engines")
+464	· 3 dependencies have newer versions: @types/node, cspell and eslint-plugin-regexp (see "pnpm outdated")
+465
+466	Done in 52.2s using pnpm v12.30.1
+467	##[endgroup]
+468	##[group]Update .config/tools
+469	Checking for updates...
+470	The current project is already set to use pnpm v12.30.1
+471	The currently active pnpm v12.30.1 is already "next-12" and doesn't need an update
+472	No Node.js version pinned in devEngines.runtime; skipping the runtime update.
+473	Error: ERR_PNPM_PACKAGE_MANAGER_UPDATE_RESOLVE_LATEST
+474
+475	  × updating dependencies
+476	  ╰─▶ Failed to resolve the latest version of cargo-deny: Fetching https://api.github.com/repos/aquaproj/aqua-registry/releases?per_page=100&page=1 responded with status 403
+477
+478	##[error]Process completed with exit code 1.
+479	##[end-action id=__pnpm_update.__run_2;outcome=failure;conclusion=failure;duration_ms=55551]
+480	##[start-action display=Run post-update commands;id=__pnpm_update.__run_3]
+481	##[end-action id=__pnpm_update.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+482	##[start-action display=Verify the updated project;id=__pnpm_update.__run_4]
+483	##[end-action id=__pnpm_update.__run_4;outcome=skipped;conclusion=skipped;duration_ms=0]
+484	##[start-action display=Commit, push, and create the pull request;id=__pnpm_update.__run_5]
+485	##[end-action id=__pnpm_update.__run_5;outcome=skipped;conclusion=skipped;duration_ms=0]
+486	Post job cleanup.
+487	Post job cleanup.
+488	Post job cleanup.
+489	[command]/usr/local/bin/git version
+490	git version 2.55.0
+491	Temporarily overriding HOME='/home/runner/_work/_temp/bfc6825e-84c6-48fd-89b7-b8c58df5a408' before making global git config changes
+492	Adding repository directory to the temporary git global config as a safe directory
+493	[command]/usr/local/bin/git config --global --add safe.directory /home/runner/_work/pnpm/pnpm
+494	Removing SSH command configuration
+495	[command]/usr/local/bin/git config --local --name-only --get-regexp core\.sshCommand
+496	[command]/usr/local/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+497	Removing HTTP extra header
+498	[command]/usr/local/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+499	[command]/usr/local/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+500	Removing includeIf entries pointing to credentials config files
+501	[command]/usr/local/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+502	[command]/usr/local/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+503	A job completed hook has been configured by the self-hosted runner administrator
+504	##[group]Run '/job_completed.sh'
+505	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+506	env:
+507	  BLACKSMITH_RUNNER_MESSAGE_WAIT_MS: 72
+508	  BLACKSMITH_RUNNER_ACQUIRE_JOB_MS: 558
+509	  BLACKSMITH_CHECK_RUN_ID: 156577958318
+510	  BLACKSMITH_JOB_DISPLAY_NAME: update-lockfile
+511	  GITHUB_ACTIONS_CACHE_MODE: write
+512	##[endgroup]
+513	Docker container cache not activated, skipping hash computation.
+514	No active SSH sessions detected. Proceeding with shutdown immediately.
+515	Cleaning up orphan processes

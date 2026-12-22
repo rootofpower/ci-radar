@@ -1,0 +1,410 @@
+0	The process '/usr/bin/tar' failed with exit code 2
+0	Failed to run: Error: The process '/usr/bin/tar' failed with exit code 2, Error: The process '/usr/bin/tar' failed with exit code 2
+0	    at ExecState._setResult (/home/runner/work/_actions/golangci/golangci-lint-action/ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a/dist/run/index.js:5758:25)
+0	    at ExecState.CheckComplete (/home/runner/work/_actions/golangci/golangci-lint-action/ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a/dist/run/index.js:5741:18)
+0	    at ChildProcess.<anonymous> (/home/runner/work/_actions/golangci/golangci-lint-action/ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a/dist/run/index.js:5636:27)
+0	    at ChildProcess.emit (node:events:514:28)
+0	    at maybeClose (node:internal/child_process:1172:16)
+0	    at Socket.<anonymous> (node:internal/child_process:527:11)
+0	    at Socket.emit (node:events:514:28)
+0	    at Pipe.<anonymous> (node:net:362:12)
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Contents: read
+24	Metadata: read
+25	##[endgroup]
+26	Secret source: None
+27	Cache mode: write
+28	Prepare workflow directory
+29	Prepare all required actions
+30	Getting action download info
+31	Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+32	Download action repository 'actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5' (SHA:d8cbb8045d7f43706b9177cceb36c1f91a6644d5)
+33	Download action repository 'golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a' (SHA:ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a)
+34	Complete job name: golangci-lint
+35	##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+36	with:
+37	  persist-credentials: false
+38	  repository: prometheus/prometheus
+39	  token: [REDACTED]
+40	  ssh-strict: true
+41	  ssh-user: git
+42	  clean: true
+43	  sparse-checkout-cone-mode: true
+44	  fetch-depth: 1
+45	  fetch-tags: false
+46	  show-progress: true
+47	  lfs: false
+48	  submodules: false
+49	  set-safe-directory: true
+50	  allow-unsafe-pr-checkout: false
+51	##[endgroup]
+52	Syncing repository: prometheus/prometheus
+53	##[group]Getting Git version info
+54	Working directory is '/home/runner/work/prometheus/prometheus'
+55	[command]/usr/bin/git version
+56	git version 2.56.1
+57	##[endgroup]
+58	Temporarily overriding HOME='/home/runner/work/_temp/7e9547e3-a875-47b8-a166-00b0b89bd3ba' before making global git config changes
+59	Adding repository directory to the temporary git global config as a safe directory
+60	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/prometheus/prometheus
+61	Deleting the contents of '/home/runner/work/prometheus/prometheus'
+62	##[group]Determining repository object format
+63	##[endgroup]
+64	##[group]Initializing the repository
+65	[command]/usr/bin/git init /home/runner/work/prometheus/prometheus
+66	hint: Using 'master' as the name for the initial branch. This default branch name
+67	hint: will change to "main" in Git 3.0. To configure the initial branch name
+68	hint: to use in all of your new repositories, which will suppress this warning,
+69	hint: call:
+70	hint:
+71	hint: 	git config --global init.defaultBranch <name>
+72	hint:
+73	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+74	hint: 'development'. The just-created branch can be renamed via this command:
+75	hint:
+76	hint: 	git branch -m <name>
+77	hint:
+78	hint: Disable this message with "git config set advice.defaultBranchName false"
+79	Initialized empty Git repository in /home/runner/work/prometheus/prometheus/.git/
+80	[command]/usr/bin/git remote add origin https://github.com/prometheus/prometheus
+81	##[endgroup]
+82	##[group]Disabling automatic garbage collection
+83	[command]/usr/bin/git config --local gc.auto 0
+84	##[endgroup]
+85	##[group]Setting up auth
+86	Removing SSH command configuration
+87	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+88	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+89	Removing HTTP extra header
+90	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+91	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+92	Removing includeIf entries pointing to credentials config files
+93	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+94	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+95	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-830c2c0a-8514-4fb2-9ce1-db1613c3eb76.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+96	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/prometheus/prometheus/.git.path /home/runner/work/_temp/git-credentials-830c2c0a-8514-4fb2-9ce1-db1613c3eb76.config
+97	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/prometheus/prometheus/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-830c2c0a-8514-4fb2-9ce1-db1613c3eb76.config
+98	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-830c2c0a-8514-4fb2-9ce1-db1613c3eb76.config
+99	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-830c2c0a-8514-4fb2-9ce1-db1613c3eb76.config
+100	##[endgroup]
+101	##[group]Fetching the repository
+102	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +e910761df2d0a52f181736466ef226588acb4da7:refs/remotes/pull/20958/merge
+103	From https://github.com/prometheus/prometheus
+104	 * [new ref]         e910761df2d0a52f181736466ef226588acb4da7 -> pull/20958/merge
+105	##[endgroup]
+106	##[group]Determining the checkout info
+107	##[endgroup]
+108	[command]/usr/bin/git sparse-checkout disable
+109	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+110	##[group]Checking out the ref
+111	[command]/usr/bin/git checkout --progress --force refs/remotes/pull/20958/merge
+112	Note: switching to 'refs/remotes/pull/20958/merge'.
+113
+114	You are in 'detached HEAD' state. You can look around, make experimental
+115	changes and commit them, and you can discard any commits you make in this
+116	state without impacting any branches by switching back to a branch.
+117
+118	If you want to create a new branch to retain commits you create, you may
+119	do so (now or later) by using -c with the switch command. Example:
+120
+121	  git switch -c <new-branch-name>
+122
+123	Or undo this operation with:
+124
+125	  git switch -
+126
+127	Turn off this advice by setting config variable advice.detachedHead to false
+128
+129	HEAD is now at e910761 Merge 8533d8454b08375df1091c829042acfff78e6290 into 032e10b20723050d460ef9c273c4321e5af207b5
+130	##[endgroup]
+131	[command]/usr/bin/git log -1 --format=%H
+132	e910761df2d0a52f181736466ef226588acb4da7
+133	##[group]Removing auth
+134	Removing SSH command configuration
+135	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+136	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+137	Removing HTTP extra header
+138	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+139	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+140	Removing includeIf entries pointing to credentials config files
+141	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+142	includeif.gitdir:/home/runner/work/prometheus/prometheus/.git.path
+143	includeif.gitdir:/home/runner/work/prometheus/prometheus/.git/worktrees/*.path
+144	includeif.gitdir:/github/workspace/.git.path
+145	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+146	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/prometheus/prometheus/.git.path
+147	/home/runner/work/_temp/git-credentials-830c2c0a-8514-4fb2-9ce1-db1613c3eb76.config
+148	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/prometheus/prometheus/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-830c2c0a\-8514\-4fb2\-9ce1\-db1613c3eb76\.config
+149	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/prometheus/prometheus/.git/worktrees/*.path
+150	/home/runner/work/_temp/git-credentials-830c2c0a-8514-4fb2-9ce1-db1613c3eb76.config
+151	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/prometheus/prometheus/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-830c2c0a\-8514\-4fb2\-9ce1\-db1613c3eb76\.config
+152	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+153	/github/runner_temp/git-credentials-830c2c0a-8514-4fb2-9ce1-db1613c3eb76.config
+154	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-830c2c0a\-8514\-4fb2\-9ce1\-db1613c3eb76\.config
+155	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+156	/github/runner_temp/git-credentials-830c2c0a-8514-4fb2-9ce1-db1613c3eb76.config
+157	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-830c2c0a\-8514\-4fb2\-9ce1\-db1613c3eb76\.config
+158	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+159	Removing credentials config '/home/runner/work/_temp/git-credentials-830c2c0a-8514-4fb2-9ce1-db1613c3eb76.config'
+160	##[endgroup]
+161	##[group]Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5
+162	with:
+163	  go-version: 1.27.x
+164	  cache: false
+165	  check-latest: false
+166	  token: [REDACTED]
+167	##[endgroup]
+168	##[group]Installed version
+169	Setup go version spec 1.27.x
+170	Found in cache @ /opt/hostedtoolcache/go/1.27.5/x64
+171	Added go to the path
+172	Successfully set up Go version 1.27.x
+173	##[endgroup]
+174	go version go1.27.5 linux/amd64
+175
+176	##[group]go env
+177	AR='ar'
+178	CC='gcc'
+179	CGO_CFLAGS='-O2 -g'
+180	CGO_CPPFLAGS=''
+181	CGO_CXXFLAGS='-O2 -g'
+182	CGO_ENABLED='1'
+183	CGO_FFLAGS='-O2 -g'
+184	CGO_LDFLAGS='-O2 -g'
+185	CXX='g++'
+186	GCCGO='gccgo'
+187	GO111MODULE=''
+188	GOAMD64='v1'
+189	GOARCH='amd64'
+190	GOAUTH='netrc'
+191	GOBIN='/home/runner/go/bin'
+192	GOCACHE='/home/runner/.cache/go-build'
+193	GOCACHEPROG=''
+194	GODEBUG=''
+195	GOENV='/home/runner/.config/go/env'
+196	GOEXE=''
+197	GOEXPERIMENT=''
+198	GOFIPS140='off'
+199	GOFLAGS=''
+200	GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build214807889=/tmp/go-build -gno-record-gcc-switches'
+201	GOHOSTARCH='amd64'
+202	GOHOSTOS='linux'
+203	GOINSECURE=''
+204	GOMOD='/home/runner/work/prometheus/prometheus/go.mod'
+205	GOMODCACHE='/home/runner/go/pkg/mod'
+206	GONOPROXY=''
+207	GONOSUMDB=''
+208	GOOS='linux'
+209	GOPACKAGESDRIVER=''
+210	GOPATH='/home/runner/go'
+211	GOPRIVATE=''
+212	GOPROXY='https://proxy.golang.org,direct'
+213	GOROOT='/opt/hostedtoolcache/go/1.27.5/x64'
+214	GOSUMDB='sum.golang.org'
+215	GOTELEMETRY='local'
+216	GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+217	GOTMPDIR=''
+218	GOTOOLCHAIN='local'
+219	GOTOOLDIR='/opt/hostedtoolcache/go/1.27.5/x64/pkg/tool/linux_amd64'
+220	GOVCS=''
+221	GOVERSION='go1.27.5'
+222	GOWORK='/home/runner/work/prometheus/prometheus/go.work'
+223	PKG_CONFIG='pkg-config'
+224
+225	##[endgroup]
+226	##[group]Run echo "version=$(make print-golangci-lint-version)" >> $GITHUB_OUTPUT
+227	echo "version=$(make print-golangci-lint-version)" >> $GITHUB_OUTPUT
+228	shell: /usr/bin/bash -e {0}
+229	env:
+230	  GOTOOLCHAIN: local
+231	##[endgroup]
+232	##[group]Run golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a
+233	with:
+234	  args: --verbose
+235	  version: v2.16.0
+236	  install-mode: binary
+237	  install-only: false
+238	  github-token: [REDACTED]
+239	  verify: true
+240	  only-new-issues: false
+241	  skip-cache: false
+242	  skip-save-cache: false
+243	  cache-invalidation-interval: 7
+244	  problem-matchers: false
+245	env:
+246	  GOTOOLCHAIN: local
+247	##[endgroup]
+248	##[group]Restore cache
+249	Checking for go.mod: go.mod
+250	Cache not found for input keys: golangci-lint.cache-Linux-2972-a4309968f5ba439a9c223f01faf0dae00b17933d, golangci-lint.cache-Linux-2972-
+251	##[endgroup]
+252	##[group]Install
+253	Finding needed golangci-lint version...
+254	Installation mode: binary
+255	Installing golangci-lint binary v2.16.0...
+256	Downloading binary https://github.com/golangci/golangci-lint/releases/download/v2.16.0/golangci-lint-2.16.0-linux-amd64.tar.gz ...
+257	[command]/usr/bin/tar xz --overwrite --warning=no-unknown-keyword --overwrite -C /home/runner -f /home/runner/work/_temp/ed670df1-fa2f-43b7-a455-8465496c9b08
+258	Installed golangci-lint into /home/runner/golangci-lint-2.16.0-linux-amd64/golangci-lint in 479ms
+259	##[endgroup]
+260	##[group]run golangci-lint
+261	Running [/home/runner/golangci-lint-2.16.0-linux-amd64/golangci-lint config path] in [/home/runner/work/prometheus/prometheus] ...
+262	Running [/home/runner/golangci-lint-2.16.0-linux-amd64/golangci-lint config verify] in [/home/runner/work/prometheus/prometheus] ...
+263	Running [/home/runner/golangci-lint-2.16.0-linux-amd64/golangci-lint run  --verbose] in [/home/runner/work/prometheus/prometheus] ...
+264	level=info msg="golangci-lint has version 2.16.0 built with go1.27.4 from 4142a21e on 2026-12-09T12:11:09Z"
+265	level=info msg="[config_reader] Config search paths: [./ /home/runner/work/prometheus/prometheus /home/runner/work/prometheus /home/runner/work /home/runner /home /]"
+266	level=info msg="[config_reader] Used config file .golangci.yml"
+267	level=info msg="[config_reader] Module name \"github.com/prometheus/prometheus\""
+268	level=info msg="[goenv] Read go env for 3.743212ms: map[string]string{\"GOCACHE\":\"/home/runner/.cache/go-build\", \"GOROOT\":\"/opt/hostedtoolcache/go/1.27.5/x64\"}"
+269	level=info msg="[lintersdb] Active 26 linters: [depguard errcheck errorlint exptostd fatcontext gci gocritic godot gofumpt goimports govet ineffassign loggercheck misspell modernize nilnesserr perfsprint predeclared revive sloglint staticcheck testifylint unconvert unused usestdlibvars whitespace]"
+270	level=info msg="[loader] Go packages loading at mode 8767 (name|types_sizes|compiled_files|deps|exports_file|files|imports) took 5m55.654705094s"
+271	level=info msg="[runner/filename_unadjuster] Pre-built 0 adjustments in 260.26803ms"
+272	level=info msg="[linters_context/goanalysis] analyzers took 8m22.843335256s with top 10 stages: buildir: 1m17.099365711s, goimports: 49.632457393s, revive: 44.621469092s, gocritic: 37.852544901s, gofumpt: 35.879407581s, gci: 34.27534938s, nilness: 24.923840041s, unused: 20.598273797s, S1038: 16.939884341s, buildssa: 15.712453778s"
+273	level=info msg="[runner/exclusion_paths] Skipped 803 issues by pattern \"^.*\\\\.(l|pb|y)\\\\.go$\""
+274	level=info msg="[runner/exclusion_rules] Skipped 458 issues by rules: [Text: \"Error return value of .((os\\\\.)?std(out|err)\\\\..*|.*Close|.*Flush|os\\\\.Remove(All)?|.*print(f|ln)?|os\\\\.(Un)?Setenv). is not checked\", Linters: \"errcheck\"]"
+275	level=info msg="[runner/exclusion_rules] Skipped 29 issues by rules: [Text: \"stdmethods: method Seek.* should have signature Seek\", Linters: \"govet\"]"
+276	level=info msg="[runner/exclusion_rules] Skipped 672 issues by rules: [Text: \"exported (.+) should have comment( \\\\(or a comment on this block\\\\))? or be unexported\", Linters: \"revive\"]"
+277	level=info msg="[runner/exclusion_rules] Skipped 269 issues by rules: [Path: \"_test.go\", Linters: \"errcheck\"]"
+278	level=info msg="[runner/exclusion_rules] Skipped 2 issues by rules: [Path: \"tsdb/head_wal.go\", Linters: \"errorlint\"]"
+279	level=info msg="[runner/exclusion_rules] Skipped 59 issues by rules: [Source: \"^// ===\", Linters: \"godot\"]"
+280	level=info msg="[runner/exclusion_rules] Skipped 139 issues by rules: [Text: \"(labels.MetricName|v1\\\\.(Endpoints|EndpointSubset|EndpointPort|EndpointAddress)) is deprecated: .*\", Linters: \"staticcheck\"]"
+281	level=info msg="[runner] Issues before processing: 2548, after processing: 0"
+282	level=info msg="[runner] Processors filtering stat (in/out): invalid_issue: 2548/2548, exclusion_paths: 2548/1745, generated_file_filter: 1745/1745, filename_unadjuster: 2548/2548, path_relativity: 2548/2548, exclusion_rules: 1745/117, nolint_filter: 117/0, path_absoluter: 2548/2548, cgo: 2548/2548"
+283	level=info msg="[runner] processing took 72.864575ms with stages: nolint_filter: 57.358798ms, generated_file_filter: 6.375527ms, exclusion_rules: 5.93369ms, path_relativity: 1.516732ms, exclusion_paths: 1.448695ms, cgo: 81.743µs, invalid_issue: 75.282µs, path_absoluter: 41.928µs, filename_unadjuster: 26.77µs, sort_results: 1.783µs, max_same_issues: 1.243µs, fixer: 591ns, diff: 400ns, uniq_by_line: 341ns, max_from_linter: 250ns, path_prettifier: 221ns, severity-rules: 170ns, source_code: 141ns, path_shortener: 140ns, max_per_file_from_linter: 130ns"
+284	level=info msg="[runner] linters took 55.299178446s with stages: goanalysis_metalinter: 55.226222198s"
+285	level=info msg="File cache stats: 2 entries of total size 130.9KiB"
+286	level=info msg="Memory: 4067 samples, avg is 374.5MB, max is 5590.8MB"
+287	level=info msg="Execution took 6m51.223494794s"
+288
+289	golangci-lint found no issues
+290	Ran golangci-lint in 411836ms
+291	##[endgroup]
+292	##[group]Run golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a
+293	with:
+294	  args: --verbose --build-tags=slicelabels
+295	  version: v2.16.0
+296	  install-mode: binary
+297	  install-only: false
+298	  github-token: [REDACTED]
+299	  verify: true
+300	  only-new-issues: false
+301	  skip-cache: false
+302	  skip-save-cache: false
+303	  cache-invalidation-interval: 7
+304	  problem-matchers: false
+305	env:
+306	  GOTOOLCHAIN: local
+307	##[endgroup]
+308	##[group]Restore cache
+309	Checking for go.mod: go.mod
+310	Cache not found for input keys: golangci-lint.cache-Linux-2972-a4309968f5ba439a9c223f01faf0dae00b17933d, golangci-lint.cache-Linux-2972-
+311	##[endgroup]
+312	##[group]Install
+313	Finding needed golangci-lint version...
+314	Installation mode: binary
+315	Installing golangci-lint binary v2.16.0...
+316	Downloading binary https://github.com/golangci/golangci-lint/releases/download/v2.16.0/golangci-lint-2.16.0-linux-amd64.tar.gz ...
+317	[command]/usr/bin/tar xz --overwrite --warning=no-unknown-keyword --overwrite -C /home/runner -f /home/runner/work/_temp/ad281eb7-0d9a-4a2e-8954-31c3506e2fc6
+318	Installed golangci-lint into /home/runner/golangci-lint-2.16.0-linux-amd64/golangci-lint in 481ms
+319	##[endgroup]
+320	##[group]run golangci-lint
+321	Running [/home/runner/golangci-lint-2.16.0-linux-amd64/golangci-lint config path] in [/home/runner/work/prometheus/prometheus] ...
+322	Running [/home/runner/golangci-lint-2.16.0-linux-amd64/golangci-lint config verify] in [/home/runner/work/prometheus/prometheus] ...
+323	Running [/home/runner/golangci-lint-2.16.0-linux-amd64/golangci-lint run  --verbose --build-tags=slicelabels] in [/home/runner/work/prometheus/prometheus] ...
+324	level=info msg="golangci-lint has version 2.16.0 built with go1.27.4 from 4142a21e on 2026-12-09T12:11:09Z"
+325	level=info msg="[config_reader] Config search paths: [./ /home/runner/work/prometheus/prometheus /home/runner/work/prometheus /home/runner/work /home/runner /home /]"
+326	level=info msg="[config_reader] Used config file .golangci.yml"
+327	level=info msg="[config_reader] Module name \"github.com/prometheus/prometheus\""
+328	level=info msg="[goenv] Read go env for 3.703007ms: map[string]string{\"GOCACHE\":\"/home/runner/.cache/go-build\", \"GOROOT\":\"/opt/hostedtoolcache/go/1.27.5/x64\"}"
+329	level=info msg="[lintersdb] Active 26 linters: [depguard errcheck errorlint exptostd fatcontext gci gocritic godot gofumpt goimports govet ineffassign loggercheck misspell modernize nilnesserr perfsprint predeclared revive sloglint staticcheck testifylint unconvert unused usestdlibvars whitespace]"
+330	level=info msg="[loader] Using build tags: [slicelabels]"
+331	level=info msg="[loader] Go packages loading at mode 8767 (files|imports|types_sizes|exports_file|name|compiled_files|deps) took 55.1343154s"
+332	level=info msg="[runner/filename_unadjuster] Pre-built 0 adjustments in 254.628919ms"
+333	level=info msg="[linters_context/goanalysis] analyzers took 8m58.735469733s with top 10 stages: buildir: 1m20.293674552s, goimports: 52.643027291s, revive: 45.181056452s, gocritic: 39.769486087s, gci: 38.534826298s, gofumpt: 37.554397406s, nilness: 29.373107542s, unused: 20.784478862s, S1038: 19.262996509s, buildssa: 16.598769396s"
+334	level=info msg="[runner/exclusion_paths] Skipped 803 issues by pattern \"^.*\\\\.(l|pb|y)\\\\.go$\""
+335	level=info msg="[runner/exclusion_rules] Skipped 59 issues by rules: [Source: \"^// ===\", Linters: \"godot\"]"
+336	level=info msg="[runner/exclusion_rules] Skipped 139 issues by rules: [Text: \"(labels.MetricName|v1\\\\.(Endpoints|EndpointSubset|EndpointPort|EndpointAddress)) is deprecated: .*\", Linters: \"staticcheck\"]"
+337	level=info msg="[runner/exclusion_rules] Skipped 458 issues by rules: [Text: \"Error return value of .((os\\\\.)?std(out|err)\\\\..*|.*Close|.*Flush|os\\\\.Remove(All)?|.*print(f|ln)?|os\\\\.(Un)?Setenv). is not checked\", Linters: \"errcheck\"]"
+338	level=info msg="[runner/exclusion_rules] Skipped 29 issues by rules: [Text: \"stdmethods: method Seek.* should have signature Seek\", Linters: \"govet\"]"
+339	level=info msg="[runner/exclusion_rules] Skipped 672 issues by rules: [Text: \"exported (.+) should have comment( \\\\(or a comment on this block\\\\))? or be unexported\", Linters: \"revive\"]"
+340	level=info msg="[runner/exclusion_rules] Skipped 269 issues by rules: [Path: \"_test.go\", Linters: \"errcheck\"]"
+341	level=info msg="[runner/exclusion_rules] Skipped 2 issues by rules: [Path: \"tsdb/head_wal.go\", Linters: \"errorlint\"]"
+342	level=info msg="[runner] Issues before processing: 2548, after processing: 0"
+343	level=info msg="[runner] Processors filtering stat (in/out): path_absoluter: 2548/2548, generated_file_filter: 1745/1745, nolint_filter: 117/0, path_relativity: 2548/2548, exclusion_paths: 2548/1745, cgo: 2548/2548, filename_unadjuster: 2548/2548, exclusion_rules: 1745/117, invalid_issue: 2548/2548"
+344	level=info msg="[runner] processing took 75.645795ms with stages: nolint_filter: 56.151717ms, generated_file_filter: 7.910607ms, exclusion_rules: 6.055913ms, path_relativity: 2.844428ms, exclusion_paths: 2.426135ms, invalid_issue: 92.201µs, cgo: 90.881µs, path_absoluter: 39.875µs, filename_unadjuster: 28.733µs, sort_results: 1.444µs, max_same_issues: 1.132µs, diff: 602ns, fixer: 501ns, max_from_linter: 331ns, source_code: 291ns, uniq_by_line: 261ns, path_prettifier: 221ns, severity-rules: 210ns, path_shortener: 160ns, max_per_file_from_linter: 152ns"
+345	level=info msg="[runner] linters took 57.617852648s with stages: goanalysis_metalinter: 57.542114795s"
+346	level=info msg="File cache stats: 2 entries of total size 130.9KiB"
+347	level=info msg="Memory: 1095 samples, avg is 1531.0MB, max is 6031.6MB"
+348	level=info msg="Execution took 1m53.016414906s"
+349
+350	golangci-lint found no issues
+351	Ran golangci-lint in 113136ms
+352	##[endgroup]
+353	##[group]Run golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a
+354	with:
+355	  args: --verbose --build-tags=dedupelabels
+356	  version: v2.16.0
+357	  install-mode: binary
+358	  install-only: false
+359	  github-token: [REDACTED]
+360	  verify: true
+361	  only-new-issues: false
+362	  skip-cache: false
+363	  skip-save-cache: false
+364	  cache-invalidation-interval: 7
+365	  problem-matchers: false
+366	env:
+367	  GOTOOLCHAIN: local
+368	##[endgroup]
+369	##[group]Restore cache
+370	Checking for go.mod: go.mod
+371	Cache not found for input keys: golangci-lint.cache-Linux-2972-a4309968f5ba439a9c223f01faf0dae00b17933d, golangci-lint.cache-Linux-2972-
+372	##[endgroup]
+373	##[group]Install
+374	Finding needed golangci-lint version...
+375	Installation mode: binary
+376	Installing golangci-lint binary v2.16.0...
+377	Downloading binary https://github.com/golangci/golangci-lint/releases/download/v2.16.0/golangci-lint-2.16.0-linux-amd64.tar.gz ...
+378	[command]/usr/bin/tar xz --overwrite --warning=no-unknown-keyword --overwrite -C /home/runner -f /home/runner/work/_temp/032962b2-99d4-4427-940d-718342a32647
+379	/usr/bin/tar: golangci-lint-2.16.0-linux-amd64/golangci-lint: Cannot open: Text file busy
+380	/usr/bin/tar: Exiting with failure status due to previous errors
+381	##[endgroup]
+382	##[error]Failed to run: Error: The process '/usr/bin/tar' failed with exit code 2, Error: The process '/usr/bin/tar' failed with exit code 2
+383	    at ExecState._setResult (/home/runner/work/_actions/golangci/golangci-lint-action/ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a/dist/run/index.js:5758:25)
+384	    at ExecState.CheckComplete (/home/runner/work/_actions/golangci/golangci-lint-action/ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a/dist/run/index.js:5741:18)
+385	    at ChildProcess.<anonymous> (/home/runner/work/_actions/golangci/golangci-lint-action/ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a/dist/run/index.js:5636:27)
+386	    at ChildProcess.emit (node:events:514:28)
+387	    at maybeClose (node:internal/child_process:1172:16)
+388	    at Socket.<anonymous> (node:internal/child_process:527:11)
+389	    at Socket.emit (node:events:514:28)
+390	    at Pipe.<anonymous> (node:net:362:12)
+391	##[error]The process '/usr/bin/tar' failed with exit code 2
+392	Post job cleanup.
+393	[command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/prometheus/prometheus --files-from manifest.txt --use-compress-program zstdmt
+394	Sent 4705004 of 4705004 (100.0%), 4.7 MBs/sec
+395	Saved cache for golangci-lint from paths '/home/runner/.cache/golangci-lint' in 2061ms
+396	Post job cleanup.
+397	[command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/prometheus/prometheus --files-from manifest.txt --use-compress-program zstdmt
+398	Failed to save: Unable to reserve cache with key golangci-lint.cache-Linux-2972-a4309968f5ba439a9c223f01faf0dae00b17933d, another job may be creating this cache.
+399	Saved cache for golangci-lint from paths '/home/runner/.cache/golangci-lint' in 750ms
+400	Post job cleanup.
+401	[command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/prometheus/prometheus --files-from manifest.txt --use-compress-program zstdmt
+402	Failed to save: Unable to reserve cache with key golangci-lint.cache-Linux-2972-a4309968f5ba439a9c223f01faf0dae00b17933d, another job may be creating this cache.
+403	Saved cache for golangci-lint from paths '/home/runner/.cache/golangci-lint' in 771ms
+404	Post job cleanup.
+405	[command]/usr/bin/git version
+406	git version 2.56.1
+407	Temporarily overriding HOME='/home/runner/work/_temp/e382568c-0c3e-4d80-8ac9-951afd81a8d6' before making global git config changes
+408	Adding repository directory to the temporary git global config as a safe directory
+409	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/prometheus/prometheus
+410	Removing SSH command configuration
+411	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+412	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+413	Removing HTTP extra header
+414	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+415	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+416	Removing includeIf entries pointing to credentials config files
+417	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+418	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+419	Cleaning up orphan processes

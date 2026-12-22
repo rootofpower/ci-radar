@@ -1,0 +1,404 @@
+0	Process completed with exit code 1.
+0	The 'defaults' channel might have been added implicitly. If this is intentional, add 'defaults' to the 'channels' list. Otherwise, consider setting 'conda-remove-defaults' to 'true'.
+0	warning  libmamba Security Warning: This transaction includes executing package scripts (pre/post-link/unlink) if present. These scripts can contain arbitrary code. Please ensure you trust the package sources.
+0
+2329	ssssssssssss                                                             [  4%]
+2330	callback/tests/test_scoring_monitor.py ·ssssssssssssssss··s···ss·······s [  4%]
+2331	ssssssssssss············ssssssssssss············ssssssssssss············ [  4%]
+2332	ssssssssssss··············s······s···.············.                      [  4%]
+2333	callback/tests/test_transport.py .............                           [  4%]
+2334	cluster/_hdbscan/tests/test_reachibility.py ········                     [  5%]
+2335	cluster/tests/test_affinity_propagation.py ····························· [  5%]
+2336	·····                                                                    [  5%]
+2337	cluster/tests/test_bicluster.py ··································       [  5%]
+2338	cluster/tests/test_birch.py ·······················                      [  5%]
+2339	cluster/tests/test_bisect_k_means.py ·························           [  5%]
+2340	cluster/tests/test_dbscan.py ································            [  5%]
+2341	cluster/tests/test_feature_agglomeration.py ··                           [  5%]
+2342	cluster/tests/test_hdbscan.py ·········································· [  5%]
+2343	········································································ [  5%]
+2344	···································                                      [  5%]
+2345	cluster/tests/test_hierarchical.py ····································· [  5%]
+2346	·····································                                    [  5%]
+2347	cluster/tests/test_k_means.py ·········································· [  5%]
+2348	··············································....·········..··········· [  5%]
+2349	········································································ [  6%]
+2350	··············································.························· [  6%]
+2351	····················································                     [  6%]
+2352	cluster/tests/test_mean_shift.py ········..············                  [  6%]
+2353	cluster/tests/test_optics.py ··········································· [  6%]
+2354	········································································ [  6%]
+2355	····                                                                     [  6%]
+2356	cluster/tests/test_spectral.py ································...·.     [  6%]
+2357	compose/tests/test_column_transformer.py ······sss·s·s·s·s·s··s·····ssss [  6%]
+2358	····s····s···········s·····sssssssss············..............··s·····ss [  6%]
+2359	ssssssssssss·ssssssssss·······ss··s·ssssssssssssssssssssssssssssssssssss [  6%]
+2360	sssssssssssssssssssssssssssssssssssssssss·ssss.s·················        [  6%]
+2361	compose/tests/test_target.py ······················                      [  7%]
+2362	covariance/tests/test_covariance.py ···········sssssssssssssssssssssssss [  7%]
+2363	ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [  7%]
+2364	ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [  7%]
+2365	ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [  7%]
+2366	sssssssssssssssssssssssssssss                                            [  7%]
+2367	covariance/tests/test_elliptic_envelope.py ··                            [  7%]
+2368	covariance/tests/test_graphical_lasso.py ···········...·············     [  7%]
+2369	covariance/tests/test_robust_covariance.py ·········                     [  7%]
+2370	cross_decomposition/tests/test_pls.py ·································· [  7%]
+2371	··························ssss··                                         [  7%]
+2372	datasets/tests/test_20news.py sssssss                                    [  7%]
+2373	datasets/tests/test_arff_parser.py sss·ssssssss                          [  7%]
+2374	datasets/tests/test_base.py ...····..··················ssssss····.·..... [  7%]
+2375	...........                                                              [  7%]
+2376	datasets/tests/test_california_housing.py sss                            [  7%]
+2377	datasets/tests/test_common.py sssssssss······ssssssssssssssss······      [  7%]
+2378	datasets/tests/test_covtype.py sss                                       [  7%]
+2379	datasets/tests/test_kddcup99.py sssssssssssssss                          [  7%]
+2380	datasets/tests/test_lfw.py ·ss·ss                                        [  7%]
+2381	datasets/tests/test_olivetti_faces.py s                                  [  7%]
+2382	datasets/tests/test_openml.py ssssssssssssssssssssssssssssssssssssssssss [  8%]
+2383	ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [  8%]
+2384	ssssssssssssss......ssssss....ssss....ssss..ss..ssssssssssssssssss····.. [  8%]
+2385	....s........ssss....ssssssss...sssss                                    [  8%]
+2386	datasets/tests/test_rcv1.py s                                            [  8%]
+2387	datasets/tests/test_samples_generator.py ······························· [  8%]
+2388	····························                                             [  8%]
+2389	datasets/tests/test_svmlight_format.py ············s···················· [  8%]
+2390	·························································...             [  8%]
+2391	decomposition/tests/test_dict_learning.py .····················..······· [  8%]
+2392	···································.···································· [  8%]
+2393	········································································ [  8%]
+2394	························.                                                [  9%]
+2395	decomposition/tests/test_factor_analysis.py ·                            [  9%]
+2396	decomposition/tests/test_fastica.py ···································· [  9%]
+2397	········                                                                 [  9%]
+2398	decomposition/tests/test_incremental_pca.py ···························  [  9%]
+2399	decomposition/tests/test_kernel_pca.py ································· [  9%]
+2400	·····s                                                                   [  9%]
+2401	decomposition/tests/test_nmf.py ········································ [  9%]
+2402	········································································ [  9%]
+2403	········································································ [  9%]
+2404	········································································ [  9%]
+2405	····························                                             [  9%]
+2406	decomposition/tests/test_online_lda.py ···············......············ [  9%]
+2407	······..........········                                                 [  9%]
+2408	decomposition/tests/test_pca.py ········································ [  9%]
+2409	········································································ [ 10%]
+2410	········································································ [ 10%]
+2411	········································································ [ 10%]
+2412	········································································ [ 10%]
+2413	········································································ [ 10%]
+2414	··········ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 10%]
+2415	ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 10%]
+2416	ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss           [ 10%]
+2417	decomposition/tests/test_sparse_pca.py ··.······························ [ 10%]
+2418	·······                                                                  [ 10%]
+2419	decomposition/tests/test_truncated_svd.py ······························ [ 11%]
+2420	················                                                         [ 11%]
+2421	ensemble/_hist_gradient_boosting/tests/test_binning.py ················· [ 11%]
+2422	·················································                        [ 11%]
+2423	ensemble/_hist_gradient_boosting/tests/test_compare_lightgbm.py ssssssss [ 11%]
+2424	ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 11%]
+2425	ssssssssssssssssssss                                                     [ 11%]
+2426	ensemble/_hist_gradient_boosting/tests/test_gradient_boosting.py ······· [ 11%]
+2427	········································································ [ 11%]
+2428	·.···························ss··········ss··········s··········ssssssss [ 11%]
+2429	ss··s···············........................··                           [ 11%]
+2430	ensemble/_hist_gradient_boosting/tests/test_grower.py ·················· [ 11%]
+2431	···························                                              [ 11%]
+2432	ensemble/_hist_gradient_boosting/tests/test_histogram.py ··············· [ 11%]
+2433	··············                                                           [ 11%]
+2434	ensemble/_hist_gradient_boosting/tests/test_monotonic_constraints.py ··· [ 11%]
+2435	······s··s·                                                              [ 11%]
+2436	ensemble/_hist_gradient_boosting/tests/test_predictor.py ··········      [ 11%]
+2437	ensemble/_hist_gradient_boosting/tests/test_splitting.py ··············· [ 11%]
+2438	····················                                                     [ 11%]
+2439	ensemble/_hist_gradient_boosting/tests/test_warm_start.py ·············· [ 11%]
+2440	······                                                                   [ 11%]
+2441	ensemble/tests/test_bagging.py ········································· [ 12%]
+2442	····································..·.································ [ 12%]
+2443	·············                                                            [ 12%]
+2444	ensemble/tests/test_base.py ··                                           [ 12%]
+2445	ensemble/tests/test_bootstrap.py ········                                [ 12%]
+2446	ensemble/tests/test_common.py ···················                        [ 12%]
+2447	ensemble/tests/test_forest.py ·········································· [ 12%]
+2448	········································································ [ 12%]
+2449	········································································ [ 12%]
+2450	········································································ [ 12%]
+2451	······.·····················..·········································· [ 12%]
+2452	······ssssssss·······························                            [ 12%]
+2453	ensemble/tests/test_gradient_boosting.py ························s······ [ 13%]
+2454	·················..····················································· [ 13%]
+2455	····································ss······                             [ 13%]
+2456	ensemble/tests/test_iforest.py ·················....···s········         [ 13%]
+2457	ensemble/tests/test_stacking.py ········································ [ 13%]
+2458	··········································                               [ 13%]
+2459	ensemble/tests/test_voting.py ·························..··············  [ 13%]
+2460	ensemble/tests/test_weight_boosting.py ································· [ 13%]
+2461	··········                                                               [ 13%]
+2462	experimental/tests/test_enable_hist_gradient_boosting.py .               [ 13%]
+2463	experimental/tests/test_enable_iterative_imputer.py .                    [ 13%]
+2464	experimental/tests/test_enable_successive_halving.py .                   [ 13%]
+2465	feature_extraction/tests/test_dict_vectorizer.py ······················· [ 13%]
+2466	···············                                                          [ 13%]
+2467	feature_extraction/tests/test_feature_hasher.py ·············            [ 13%]
+2468	feature_extraction/tests/test_image.py ···ssssssssss····sssss·s·s        [ 13%]
+2469	feature_extraction/tests/test_text.py ·····················.············ [ 13%]
+2470	······························································...······· [ 13%]
+2471	·························                                                [ 13%]
+2472	feature_selection/tests/test_base.py ·······sss                          [ 13%]
+2473	feature_selection/tests/test_chi2.py ········                            [ 13%]
+2474	feature_selection/tests/test_feature_select.py ························· [ 14%]
+2475	································s····                                    [ 14%]
+2476	feature_selection/tests/test_from_model.py ····························· [ 14%]
+2477	·············sss···                                                      [ 14%]
+2478	feature_selection/tests/test_mutual_info.py ······················       [ 14%]
+2479	feature_selection/tests/test_rfe.py ···································· [ 14%]
+2480	·······················ssss                                              [ 14%]
+2481	feature_selection/tests/test_sequential.py ····························· [ 14%]
+2482	·············································                            [ 14%]
+2483	feature_selection/tests/test_variance_threshold.py ····················· [ 14%]
+2484	····ss                                                                   [ 14%]
+2485	frozen/tests/test_frozen.py ············································ [ 14%]
+2486	··                                                                       [ 14%]
+2487	gaussian_process/tests/test_gpc.py ···················XXXXXXXXXXXXXXXXXX [ 14%]
+2488	XXXXXXXXXXXXxxxxxxxxx····················                                [ 14%]
+2489	gaussian_process/tests/test_gpr.py ··································XXX [ 14%]
+2490	xxXXXxxXXXxxXXXxxXXXxxXXXxxXXXxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx·········· [ 14%]
+2491	········································································ [ 15%]
+2492	Timeout (0:10:00)!
+2493	Thread 0x00007f156affe6c0 [Thread-33539 (c] (most recent call first):
+2494	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/parallel.py", line 1822 in _retrieve
+2495	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/parallel.py", line 1704 in _get_outputs
+2496	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/parallel.py", line 2098 in __call__
+2497	  File "/home/runner/work/scikit-learn/scikit-learn/sklearn/utils/parallel.py", line 93 in __call__
+2498	  File "/home/runner/work/scikit-learn/scikit-learn/sklearn/gaussian_process/_gpr.py", line 334 in fit
+2499	  File "/home/runner/work/scikit-learn/scikit-learn/sklearn/base.py", line 1403 in wrapper
+2500	  File "/home/runner/work/scikit-learn/scikit-learn/sklearn/gaussian_process/tests/test_gpr.py", line 890 in test_n_jobs_parallel
+2501	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/pytest_run_parallel/plugin.py", line 83 in closure
+2502	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1025 in run
+2503	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1083 in _bootstrap_inner
+2504	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1045 in _bootstrap
+2505
+2506	Thread 0x00007f15711786c0 [Thread-33538 (c] (most recent call first):
+2507	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/parallel.py", line 1861 in _retrieve
+2508	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/parallel.py", line 1704 in _get_outputs
+2509	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/parallel.py", line 2098 in __call__
+2510	  File "/home/runner/work/scikit-learn/scikit-learn/sklearn/utils/parallel.py", line 93 in __call__
+2511	  File "/home/runner/work/scikit-learn/scikit-learn/sklearn/gaussian_process/_gpr.py", line 334 in fit
+2512	  File "/home/runner/work/scikit-learn/scikit-learn/sklearn/base.py", line 1403 in wrapper
+2513	  File "/home/runner/work/scikit-learn/scikit-learn/sklearn/gaussian_process/tests/test_gpr.py", line 890 in test_n_jobs_parallel
+2514	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/pytest_run_parallel/plugin.py", line 83 in closure
+2515	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1025 in run
+2516	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1083 in _bootstrap_inner
+2517	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1045 in _bootstrap
+2518
+2519	Thread 0x00007f15721796c0 [Thread-33537 (c] (most recent call first):
+2520	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/parallel.py", line 1822 in _retrieve
+2521	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/parallel.py", line 1704 in _get_outputs
+2522	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/parallel.py", line 2098 in __call__
+2523	  File "/home/runner/work/scikit-learn/scikit-learn/sklearn/utils/parallel.py", line 93 in __call__
+2524	  File "/home/runner/work/scikit-learn/scikit-learn/sklearn/gaussian_process/_gpr.py", line 334 in fit
+2525	  File "/home/runner/work/scikit-learn/scikit-learn/sklearn/base.py", line 1403 in wrapper
+2526	  File "/home/runner/work/scikit-learn/scikit-learn/sklearn/gaussian_process/tests/test_gpr.py", line 890 in test_n_jobs_parallel
+2527	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/pytest_run_parallel/plugin.py", line 83 in closure
+2528	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1025 in run
+2529	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1083 in _bootstrap_inner
+2530	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1045 in _bootstrap
+2531
+2532	Thread 0x00007f1557fff6c0 [Thread-33536 (c] (most recent call first):
+2533	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1134 in join
+2534	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/externals/loky/process_executor.py", line 1345 in shutdown
+2535	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/externals/loky/reusable_executor.py", line 212 in get_reusable_executor
+2536	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/executor.py", line 59 in get_memmapping_executor
+2537	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/executor.py", line 18 in get_memmapping_executor
+2538	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/_parallel_backends.py", line 639 in configure
+2539	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/parallel.py", line 1401 in _initialize_backend
+2540	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/parallel.py", line 2003 in __call__
+2541	  File "/home/runner/work/scikit-learn/scikit-learn/sklearn/utils/parallel.py", line 93 in __call__
+2542	  File "/home/runner/work/scikit-learn/scikit-learn/sklearn/gaussian_process/_gpr.py", line 334 in fit
+2543	  File "/home/runner/work/scikit-learn/scikit-learn/sklearn/base.py", line 1403 in wrapper
+2544	  File "/home/runner/work/scikit-learn/scikit-learn/sklearn/gaussian_process/tests/test_gpr.py", line 893 in test_n_jobs_parallel
+2545	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/pytest_run_parallel/plugin.py", line 83 in closure
+2546	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1025 in run
+2547	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1083 in _bootstrap_inner
+2548	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1045 in _bootstrap
+2549
+2550	Thread 0x00007f14edffd6c0 [QueueFeederThre] (most recent call first):
+2551	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 369 in wait
+2552	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/externals/loky/backend/queues.py", line 147 in _feed
+2553	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1025 in run
+2554	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1083 in _bootstrap_inner
+2555	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1045 in _bootstrap
+2556
+2557	Thread 0x00007f14eeffe6c0 [ExecutorManager] (most recent call first):
+2558	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/externals/loky/reusable_executor.py", line 231 in submit
+2559	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/_parallel_backends.py", line 693 in submit
+2560	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/parallel.py", line 1459 in _dispatch
+2561	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/parallel.py", line 1562 in dispatch_one_batch
+2562	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/parallel.py", line 1475 in dispatch_next
+2563	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/parallel.py", line 869 in _dispatch_new
+2564	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/parallel.py", line 855 in __call__
+2565	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/externals/loky/_base.py", line 26 in _invoke_callbacks
+2566	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/concurrent/futures/_base.py", line 549 in set_result
+2567	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/externals/loky/process_executor.py", line 804 in process_result_item
+2568	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/joblib/externals/loky/process_executor.py", line 629 in run
+2569	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1083 in _bootstrap_inner
+2570	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1045 in _bootstrap
+2571
+2572	Thread 0x00007f158a24c6c0 [sklearn_callbac] (most recent call first):
+2573	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/socket.py", line 298 in accept
+2574	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/multiprocessing/connection.py", line 669 in accept
+2575	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/multiprocessing/connection.py", line 514 in accept
+2576	  File "/home/runner/work/scikit-learn/scikit-learn/sklearn/callback/_transport.py", line 234 in _accept
+2577	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1025 in run
+2578	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1083 in _bootstrap_inner
+2579	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1045 in _bootstrap
+2580
+2581	Thread 0x00007f158b24d6c0 [sklearn_callbac] (most recent call first):
+2582	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/socket.py", line 298 in accept
+2583	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/multiprocessing/connection.py", line 669 in accept
+2584	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/multiprocessing/connection.py", line 514 in accept
+2585	  File "/home/runner/work/scikit-learn/scikit-learn/sklearn/callback/_transport.py", line 234 in _accept
+2586	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1025 in run
+2587	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1083 in _bootstrap_inner
+2588	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1045 in _bootstrap
+2589
+2590	Thread 0x00007f158c24e6c0 [sklearn_callbac] (most recent call first):
+2591	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/socket.py", line 298 in accept
+2592	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/multiprocessing/connection.py", line 669 in accept
+2593	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/multiprocessing/connection.py", line 514 in accept
+2594	  File "/home/runner/work/scikit-learn/scikit-learn/sklearn/callback/_transport.py", line 234 in _accept
+2595	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1025 in run
+2596	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1083 in _bootstrap_inner
+2597	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1045 in _bootstrap
+2598
+2599	Thread 0x00007f15b60fb780 [python] (most recent call first):
+2600	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/threading.py", line 1134 in join
+2601	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/pytest_run_parallel/plugin.py", line 115 in inner
+2602	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/_pytest/python.py", line 187 in pytest_pyfunc_call
+2603	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/pluggy/_execution.py", line 147 in _multicall
+2604	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/pluggy/_manager.py", line 183 in _hookexec
+2605	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/pluggy/_caller.py", line 197 in __call__
+2606	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/_pytest/python.py", line 1798 in runtest
+2607	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/_pytest/runner.py", line 184 in pytest_runtest_call
+2608	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/pluggy/_execution.py", line 147 in _multicall
+2609	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/pluggy/_manager.py", line 183 in _hookexec
+2610	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/pluggy/_caller.py", line 197 in __call__
+2611	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/_pytest/runner.py", line 250 in <lambda>
+2612	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/_pytest/runner.py", line 361 in from_call
+2613	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/_pytest/runner.py", line 249 in call_and_report
+2614	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/_pytest/runner.py", line 139 in runtestprotocol
+2615	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/_pytest/runner.py", line 118 in pytest_runtest_protocol
+2616	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/pluggy/_execution.py", line 147 in _multicall
+2617	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/pluggy/_manager.py", line 183 in _hookexec
+2618	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/pluggy/_caller.py", line 197 in __call__
+2619	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/_pytest/main.py", line 411 in pytest_runtestloop
+2620	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/pluggy/_execution.py", line 147 in _multicall
+2621	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/pluggy/_manager.py", line 183 in _hookexec
+2622	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/pluggy/_caller.py", line 197 in __call__
+2623	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/_pytest/main.py", line 387 in _main
+2624	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/_pytest/main.py", line 333 in wrap_session
+2625	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/_pytest/main.py", line 380 in pytest_cmdline_main
+2626	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/pluggy/_execution.py", line 147 in _multicall
+2627	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/pluggy/_manager.py", line 183 in _hookexec
+2628	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/pluggy/_caller.py", line 197 in __call__
+2629	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/_pytest/config/__init__.py", line 262 in _main
+2630	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/_pytest/config/__init__.py", line 286 in _console_main
+2631	  File "/home/runner/miniconda3/envs/testvenv/lib/python3.14t/site-packages/pytest/__main__.py", line 9 in <module>
+2632	  File "<frozen runpy>", line 88 in _run_code
+2633	  File "<frozen runpy>", line 203 in _run_module_as_main
+2634	··············
+2635	##[error]Process completed with exit code 1.
+2636	##[group]Run set -ex
+2637	set -ex
+2638
+2639	pip install defusedxml PyGithub
+2640	python maint_tools/update_tracking_issue.py \
+2641	  "$BOT_GITHUB_TOKEN" \
+2642	  "$GITHUB_WORKFLOW $JOB_NAME" \
+2643	  "$GITHUB_REPOSITORY" \
+2644	  https://github.com/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID \
+2645	  --junit-file $TEST_DIR/$JUNITXML \
+2646	  --auto-close false \
+2647	  --job-name "$JOB_NAME"
+2648	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2649	env:
+2650	  VIRTUALENV: testvenv
+2651	  TEST_DIR: /home/runner/work/scikit-learn/scikit-learn/tmp_folder
+2652	  CCACHE_DIR: /home/runner/work/scikit-learn/scikit-learn/ccache
+2653	  COVERAGE: false
+2654	  JUNITXML: test-data.xml
+2655	  USE_PYTEST_RUN_PARALLEL: 1
+2656	  DISTRIB: conda-free-threaded
+2657	  LOCK_FILE: build_tools/github/pylatest_free_threaded_linux-64_conda.lock
+2658	  PYTEST_XDIST_VERSION: none
+2659	  JOB_NAME: Linux x86-64 pylatest_free_threaded
+2660	  INPUT_RUN_POST: true
+2661	  CONDA: /home/runner/miniconda3
+2662	  SKLEARN_TESTS_GLOBAL_RANDOM_SEED: 8
+2663	  SKLEARN_RUN_FLOAT32_TESTS: 1
+2664	  BOT_GITHUB_TOKEN: [REDACTED]
+2665	##[endgroup]
+2666	+ pip install defusedxml PyGithub
+2667	Defaulting to user installation because normal site-packages is not writeable
+2668	Collecting defusedxml
+2669	  Downloading defusedxml-0.7.1-py2.py3-none-any.whl.metadata (32 kB)
+2670	Collecting PyGithub
+2671	  Downloading pygithub-2.11.0-py3-none-any.whl.metadata (3.9 kB)
+2672	Collecting pynacl>=1.4.0 (from PyGithub)
+2673	  Downloading pynacl-1.6.2-cp38-abi3-manylinux_2_34_x86_64.whl.metadata (10.0 kB)
+2674	Requirement already satisfied: requests>=2.14.0 in /usr/lib/python3/dist-packages (from PyGithub) (2.32.5)
+2675	Requirement already satisfied: pyjwt>=2.4.0 in /usr/lib/python3/dist-packages (from pyjwt[crypto]>=2.4.0->PyGithub) (2.10.1)
+2676	Requirement already satisfied: urllib3>=1.26.0 in /usr/lib/python3/dist-packages (from PyGithub) (2.6.3)
+2677	Requirement already satisfied: cryptography>=3.4.0 in /usr/lib/python3/dist-packages (from pyjwt[crypto]>=2.4.0->PyGithub) (46.0.5)
+2678	Collecting cffi>=2.0.0 (from pynacl>=1.4.0->PyGithub)
+2679	  Downloading cffi-2.1.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+2680	Collecting pycparser (from cffi>=2.0.0->pynacl>=1.4.0->PyGithub)
+2681	  Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+2682	Requirement already satisfied: chardet>=3.0.2 in /usr/lib/python3/dist-packages (from requests>=2.14.0->PyGithub) (5.2.0)
+2683	Requirement already satisfied: idna<4,>=2.5 in /usr/lib/python3/dist-packages (from requests>=2.14.0->PyGithub) (3.11)
+2684	Requirement already satisfied: certifi>=2017.4.17 in /usr/lib/python3/dist-packages (from requests>=2.14.0->PyGithub) (2026.1.4)
+2685	Downloading defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)
+2686	Downloading pygithub-2.11.0-py3-none-any.whl (473 kB)
+2687	Downloading pynacl-1.6.2-cp38-abi3-manylinux_2_34_x86_64.whl (1.4 MB)
+2688	   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 178.7 MB/s eta 0:00:00
+2689	Downloading cffi-2.1.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (221 kB)
+2690	Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+2691	Installing collected packages: pycparser, defusedxml, cffi, pynacl, PyGithub
+2692
+2693	Successfully installed PyGithub-2.11.0 cffi-2.1.1 defusedxml-0.7.1 pycparser-3.12 pynacl-1.6.2
+2694	+ python maint_tools/update_tracking_issue.py *** 'Unit tests Linux x86-64 pylatest_free_threaded' scikit-learn/scikit-learn https://github.com/scikit-learn/scikit-learn/actions/runs/50571070920 --junit-file /home/runner/work/scikit-learn/scikit-learn/tmp_folder/test-data.xml --auto-close false --job-name 'Linux x86-64 pylatest_free_threaded'
+2695	Created issue in scikit-learn/scikit-learn#35805
+2696	Post job cleanup.
+2697	[command]/usr/bin/git version
+2698	git version 2.56.1
+2699	Temporarily overriding HOME='/home/runner/work/_temp/9e77dae4-5d92-49ae-9ccb-5273c4a09aa8' before making global git config changes
+2700	Adding repository directory to the temporary git global config as a safe directory
+2701	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/scikit-learn/scikit-learn
+2702	Removing SSH command configuration
+2703	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2704	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2705	Removing HTTP extra header
+2706	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2707	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2708	Removing includeIf entries pointing to credentials config files
+2709	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2710	includeif.gitdir:/home/runner/work/scikit-learn/scikit-learn/.git.path
+2711	includeif.gitdir:/home/runner/work/scikit-learn/scikit-learn/.git/worktrees/*.path
+2712	includeif.gitdir:/github/workspace/.git.path
+2713	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2714	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/scikit-learn/scikit-learn/.git.path
+2715	/home/runner/work/_temp/git-credentials-35202e8a-d89a-4e9d-9930-94e74d4c92b0.config
+2716	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/scikit-learn/scikit-learn/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-35202e8a\-d89a\-4e9d\-9930\-94e74d4c92b0\.config
+2717	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/scikit-learn/scikit-learn/.git/worktrees/*.path
+2718	/home/runner/work/_temp/git-credentials-35202e8a-d89a-4e9d-9930-94e74d4c92b0.config
+2719	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/scikit-learn/scikit-learn/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-35202e8a\-d89a\-4e9d\-9930\-94e74d4c92b0\.config
+2720	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2721	/github/runner_temp/git-credentials-35202e8a-d89a-4e9d-9930-94e74d4c92b0.config
+2722	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-35202e8a\-d89a\-4e9d\-9930\-94e74d4c92b0\.config
+2723	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2724	/github/runner_temp/git-credentials-35202e8a-d89a-4e9d-9930-94e74d4c92b0.config
+2725	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-35202e8a\-d89a\-4e9d\-9930\-94e74d4c92b0\.config
+2726	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2727	Removing credentials config '/home/runner/work/_temp/git-credentials-35202e8a-d89a-4e9d-9930-94e74d4c92b0.config'
+2728	Cleaning up orphan processes

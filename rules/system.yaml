@@ -1,0 +1,13 @@
+# The CI infrastructure failed, not the code.
+# `component` feeds the metric cicd_system_errors_total (Milestone 4).
+rules:
+  - id: job-timeout
+    class: system
+    priority: 50
+    component: agent
+    description: The job ran longer than its `timeout-minutes`.
+    match:
+      log: "^The job (running on runner .+ )?has exceeded the maximum execution time of "
+    examples:
+      - The job has exceeded the maximum execution time of 30m0s
+      - The job running on runner GitHub Actions 7 has exceeded the maximum execution time of 1 minutes.

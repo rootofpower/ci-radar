@@ -1,0 +1,401 @@
+0	Process completed with exit code 1.
+2922	#13 6.257 go: downloading github.com/kkHAIKE/contextcheck v1.1.6
+2923	#13 6.258 go: downloading github.com/karamaru-alpha/copyloopvar v1.2.2
+2924	#13 6.258 go: downloading github.com/bkielbasa/cyclop v1.2.3
+2925	#13 6.275 go: downloading gitlab.com/bosi/decorder v0.4.2
+2926	#13 6.283 go: downloading github.com/OpenPeeDeeP/depguard/v2 v2.2.1
+2927	#13 6.283 go: downloading github.com/golangci/dupl v0.0.0-20260401084720-c99c5cf5c202
+2928	#13 6.283 go: downloading github.com/Abirdcfly/dupword v0.1.8
+2929	#13 6.302 go: downloading github.com/charithe/durationcheck v0.0.11
+2930	#13 6.310 go: downloading github.com/manuelarte/embeddedstructfieldcheck v0.4.0
+2931	#13 6.310 go: downloading github.com/Djarvur/go-err113 v0.1.1
+2932	#13 6.311 go: downloading github.com/kisielk/errcheck v1.30.0
+2933	#13 6.326 go: downloading github.com/breml/errchkjson v0.4.1
+2934	#13 6.335 go: downloading github.com/Antonboom/errname v1.1.2
+2935	#13 6.338 go: downloading codeberg.org/polyfloyd/go-errorlint v1.9.0
+2936	#13 6.339 go: downloading github.com/nishanths/exhaustive v0.15.0
+2937	#13 6.361 go: downloading dev.gaijin.team/go/exhaustruct/v4 v4.0.0
+2938	#13 6.366 go: downloading dev.gaijin.team/go/exhaustruct/v5 v5.2.0
+2939	#13 6.366 go: downloading github.com/ldez/exptostd v0.4.5
+2940	#13 6.367 go: downloading golang.org/x/exp v0.0.0-20261014143641-f0251eb4aa3e
+2941	#13 6.390 go: downloading go.augendre.info/fatcontext v0.10.1
+2942	#13 6.392 go: downloading github.com/ashanbrown/forbidigo/v2 v2.3.1
+2943	#13 6.398 go: downloading github.com/gostaticanalysis/forcetypeassert v0.2.0
+2944	#13 6.416 go: downloading github.com/manuelarte/funcorder v0.6.0
+2945	#13 6.419 go: downloading github.com/ultraware/funlen v0.2.0
+2946	#13 6.423 go: downloading github.com/nunnatsa/ginkgolinter v0.24.0
+2947	#13 6.445 go: downloading 4d63.com/gocheckcompilerdirectives v1.4.0
+2948	#13 6.460 go: downloading 4d63.com/gochecknoglobals v0.2.2
+2949	#13 6.460 go: downloading github.com/alecthomas/go-check-sumtype v0.5.1-0.20260828200218-ae6904d28606
+2950	#13 6.470 go: downloading github.com/uudashr/gocognit v1.3.0
+2951	#13 6.477 go: downloading github.com/jgautheron/goconst v1.11.0
+2952	#13 6.488 go: downloading github.com/go-critic/go-critic v0.15.0
+2953	#13 6.496 go: downloading github.com/quasilyte/go-ruleguard/dsl v0.3.23
+2954	#13 6.504 go: downloading github.com/fzipp/gocyclo v0.6.0
+2955	#13 6.521 go: downloading github.com/quasilyte/go-ruleguard v0.4.5
+2956	#13 6.530 go: downloading github.com/godoc-lint/godoc-lint v0.11.4
+2957	#13 6.574 go: downloading github.com/tetafro/godot v1.5.6
+2958	#13 6.588 go: downloading github.com/matoous/godox v1.1.0
+2959	#13 6.588 go: downloading github.com/denis-tingaikin/go-header v0.5.0
+2960	#13 6.588 go: downloading github.com/ldez/gomoddirectives v0.10.0
+2961	#13 6.601 go: downloading github.com/ryancurrah/gomodguard/v2 v2.1.3
+2962	#13 6.613 go: downloading github.com/golangci/go-printf-func-name v0.1.1
+2963	#13 6.614 go: downloading github.com/securego/gosec/v2 v2.29.0
+2964	#13 6.679 go: downloading github.com/xen0n/gosmopolitan v1.3.0
+2965	#13 6.679 go: downloading github.com/leonklingele/grouper v1.1.2
+2966	#13 6.679 go: downloading github.com/uudashr/iface v1.5.3
+2967	#13 6.717 go: downloading github.com/julz/importas v0.2.0
+2968	#13 6.717 go: downloading github.com/macabu/inamedparam v0.2.0
+2969	#13 6.717 go: downloading github.com/gordonklaus/ineffassign v0.2.0
+2970	#13 6.718 go: downloading github.com/sashamelentyev/interfacebloat v1.1.0
+2971	#13 6.742 go: downloading github.com/ckaznocha/intrange v0.3.1
+2972	#13 6.743 go: downloading github.com/AdminBenni/iota-mixing v1.0.0
+2973	#13 6.744 go: downloading github.com/butuzov/ireturn v0.4.1
+2974	#13 6.769 go: downloading github.com/timonwong/loggercheck v0.13.0
+2975	#13 6.770 go: downloading github.com/yagipy/maintidx v1.0.0
+2976	#13 6.770 go: downloading github.com/ashanbrown/makezero/v2 v2.2.1
+2977	#13 6.771 go: downloading github.com/butuzov/mirror v1.3.3
+2978	#13 6.795 go: downloading github.com/golangci/misspell v0.8.0
+2979	#13 6.796 go: downloading github.com/tommy-muehle/go-mnd/v2 v2.5.1
+2980	#13 6.799 go: downloading go-simpler.org/musttag v0.14.0
+2981	#13 6.801 go: downloading github.com/alexkohler/nakedret/v2 v2.0.6
+2982	#13 6.825 go: downloading github.com/nakabonne/nestif v0.3.1
+2983	#13 6.827 go: downloading github.com/gostaticanalysis/nilerr v0.1.2
+2984	#13 6.839 go: downloading github.com/alingse/nilnesserr v0.2.0
+2985	#13 6.839 go: downloading github.com/Antonboom/nilnil v1.1.2
+2986	#13 6.850 go: downloading github.com/ssgreg/nlreturn/v2 v2.2.1
+2987	#13 6.850 go: downloading github.com/sonatard/noctx v0.5.1
+2988	#13 6.865 go: downloading github.com/AlwxSin/noinlineerr v1.0.6
+2989	#13 6.866 go: downloading github.com/firefart/nonamedreturns v1.0.8
+2990	#13 6.875 go: downloading github.com/stbenjam/no-sprintf-host-port v0.3.1
+2991	#13 6.877 go: downloading github.com/kunwardeep/paralleltest v1.0.16
+2992	#13 6.889 go: downloading github.com/catenacyber/perfsprint v0.10.1
+2993	#13 6.892 go: downloading github.com/alexkohler/prealloc v1.1.0
+2994	#13 6.900 go: downloading github.com/nishanths/predeclared v0.3.0
+2995	#13 6.902 go: downloading github.com/yeya24/promlinter v0.3.0
+2996	#13 6.918 go: downloading github.com/ghostiam/protogetter v1.0.1
+2997	#13 6.920 go: downloading github.com/curioswitch/go-reassign v0.3.0
+2998	#13 6.927 go: downloading github.com/raeperd/recvcheck v0.3.1
+2999	#13 6.942 go: downloading github.com/mgechev/revive v1.17.1
+3000	#13 6.959 go: downloading github.com/golangci/rowserrcheck v0.0.0-20261005233414-e0740d52dee8
+3001	#13 6.986 go: downloading go-simpler.org/sloglint v0.12.0
+3002	#13 7.010 go: downloading github.com/jjti/go-spancheck v0.6.5
+3003	#13 7.010 go: downloading github.com/ryanrolds/sqlclosecheck v0.6.0
+3004	#13 7.010 go: downloading github.com/4meepo/tagalign v1.4.4
+3005	#13 7.014 go: downloading github.com/ldez/tagliatelle v0.8.0
+3006	#13 7.036 go: downloading github.com/maratori/testableexamples v1.0.1
+3007	#13 7.037 go: downloading github.com/Antonboom/testifylint v1.6.4
+3008	#13 7.037 go: downloading github.com/maratori/testpackage v1.1.2
+3009	#13 7.039 go: downloading github.com/kulti/thelper v0.7.1
+3010	#13 7.061 go: downloading github.com/moricho/tparallel v0.3.2
+3011	#13 7.066 go: downloading github.com/golangci/unconvert v0.0.0-20250410112200-a129a6e6413e
+3012	#13 7.069 go: downloading mvdan.cc/unparam v0.0.0-20260823230713-2fa3d841b0c8
+3013	#13 7.077 go: downloading github.com/MirrexOne/unqueryvet v1.5.4
+3014	#13 7.090 go: downloading github.com/sashamelentyev/usestdlibvars v1.29.0
+3015	#13 7.095 go: downloading github.com/ldez/usetesting v0.5.0
+3016	#13 7.121 go: downloading github.com/blizzy78/varnamelen v0.8.0
+3017	#13 7.126 go: downloading github.com/sanposhiho/wastedassign/v2 v2.1.0
+3018	#13 7.152 go: downloading github.com/ultraware/whitespace v0.2.0
+3019	#13 7.152 go: downloading github.com/tomarrell/wrapcheck/v2 v2.13.0
+3020	#13 7.175 go: downloading github.com/bombsimon/wsl/v4 v4.7.0
+3021	#13 7.187 go: downloading github.com/bombsimon/wsl/v5 v5.9.0
+3022	#13 7.207 go: downloading github.com/ykadowak/zerologlint v0.1.5
+3023	#13 7.223 go: downloading github.com/sourcegraph/conc v0.3.0
+3024	#13 7.231 go: downloading github.com/frankban/quicktest v1.14.6
+3025	#13 7.250 go: downloading github.com/subosito/gotenv v1.6.0
+3026	#13 7.276 go: downloading k8s.io/klog/v2 v2.130.1
+3027	#13 7.282 go: downloading github.com/weppos/publicsuffix-go v0.30.3-0.20240510084413-5f1d03393b3d
+3028	#13 7.312 go: downloading github.com/hexops/gotextdiff v1.0.3
+3029	#13 7.339 go: downloading github.com/go-quicktest/qt v1.102.0
+3030	#13 7.339 go: downloading github.com/dave/dst v0.28.0
+3031	#13 7.378 go: downloading github.com/gostaticanalysis/analysisutil v0.7.1
+3032	#13 7.392 go: downloading github.com/go-toolsmith/astcast v1.1.0
+3033	#13 7.404 go: downloading github.com/gostaticanalysis/testutil v0.5.0
+3034	#13 7.417 go: downloading github.com/gobwas/glob v0.2.3
+3035	#13 7.448 go: downloading dev.gaijin.team/go/golib v0.8.1
+3036	#13 7.482 go: downloading github.com/go-toolsmith/astcopy v1.1.0
+3037	#13 7.482 go: downloading github.com/go-toolsmith/astequal v1.2.0
+3038	#13 7.505 go: downloading github.com/go-toolsmith/astfmt v1.1.0
+3039	#13 7.505 go: downloading github.com/go-toolsmith/astp v1.1.0
+3040	#13 7.528 go: downloading github.com/go-toolsmith/strparse v1.1.0
+3041	#13 7.529 go: downloading github.com/go-toolsmith/typep v1.1.0
+3042	#13 7.552 go: downloading github.com/quasilyte/regex/syntax v0.0.0-20210819130434-b3f0c404a727
+3043	#13 7.553 go: downloading github.com/onsi/ginkgo/v2 v2.32.1
+3044	#13 7.576 go: downloading github.com/onsi/gomega v1.42.1
+3045	#13 7.656 go: downloading github.com/ccojocar/zxcvbn-go v1.0.4
+3046	#13 7.674 go: downloading go-simpler.org/assert v0.9.0
+3047	#13 7.679 go: downloading github.com/gostaticanalysis/comment v1.5.0
+3048	#13 7.707 go: downloading github.com/fatih/structtag v1.2.0
+3049	#13 7.709 go: downloading github.com/ettle/strcase v0.2.0
+3050	#13 7.721 go: downloading github.com/alfatraining/structtag v1.0.0
+3051	#13 7.721 go: downloading github.com/hashicorp/go-immutable-radix/v2 v2.1.0
+3052	#13 7.730 go: downloading github.com/matryer/is v1.4.0
+3053	#13 7.734 go: downloading github.com/dlclark/regexp2/v2 v2.2.1
+3054	#13 7.744 go: downloading github.com/alecthomas/assert/v2 v2.11.0
+3055	#13 7.746 go: downloading github.com/alecthomas/repr v0.5.2
+3056	#13 7.756 go: downloading github.com/sergi/go-diff v1.3.1
+3057	#13 7.793 go: downloading github.com/ldez/structtags v0.6.1
+3058	#13 7.793 go: downloading github.com/otiai10/copy v1.14.0
+3059	#13 7.827 go: downloading github.com/tenntenn/modver v1.0.1
+3060	#13 7.851 go: downloading github.com/tenntenn/text/transform v0.0.0-20200319021203-7eef512accb3
+3061	#13 7.853 go: downloading github.com/quasilyte/gogrep v0.5.0
+3062	#13 7.876 go: downloading github.com/quasilyte/stdinfo v0.0.0-20220114132959-f7386bf02567
+3063	#13 7.880 go: downloading github.com/go-toolsmith/pkgload v1.2.2
+3064	#13 7.882 go: downloading codeberg.org/chavacava/garif v0.2.1
+3065	#13 7.896 go: downloading github.com/hashicorp/golang-lru/v2 v2.0.7
+3066	#13 7.899 go: downloading github.com/hashicorp/go-uuid v1.0.3
+3067	#13 7.907 go: downloading github.com/dave/jennifer v1.7.1
+3068	#13 7.922 go: downloading github.com/go-task/slim-sprig/v3 v3.0.0
+3069	#13 7.930 go: downloading github.com/google/pprof v0.0.0-20260802141513-ef3492d7dac3
+3070	#13 8.256 go: downloading github.com/GoogleCloudPlatform/testgrid v0.0.178
+3071	#13 8.256 go: downloading github.com/google/go-github/v60 v60.0.0
+3072	#13 8.517 go: downloading github.com/google/go-querystring v1.1.0
+3073	#13 8.547 go: downloading gonum.org/v1/plot v0.17.0
+3074	#13 8.936 go: downloading golang.org/x/image v0.43.0
+3075	#13 9.155 go: downloading git.sr.ht/~sbinet/gg v0.8.0
+3076	#13 9.158 go: downloading codeberg.org/go-fonts/liberation v0.6.0
+3077	#13 9.282 go: downloading codeberg.org/go-latex/latex v0.3.0
+3078	#13 9.354 go: downloading codeberg.org/go-pdf/fpdf v0.12.0
+3079	#13 9.354 go: downloading github.com/ajstarks/svgo v0.0.0-20211024235047-1546f124cd8b
+3080	#13 9.453 go: downloading codeberg.org/go-fonts/latin-modern v0.5.0
+3081	#13 9.453 go: downloading rsc.io/pdf v0.1.1
+3082	#13 9.487 go: downloading github.com/golang/freetype v0.0.0-20170609003504-e2365dfdc4a0
+3083	#13 9.506 go: downloading git.sr.ht/~sbinet/cmpimg v0.1.0
+3084	#13 9.535 go: downloading codeberg.org/go-fonts/dejavu v0.4.0
+3085	#13 9.979 go: downloading github.com/antithesishq/antithesis-sdk-go v0.9.0
+3086	#13 10.25 go: downloading github.com/anishathalye/porcupine v1.3.1
+3087	#13 10.26 go: downloading github.com/bgentry/speakeasy v0.2.0
+3088	#13 10.26 go: downloading github.com/cheggaaa/pb/v3 v3.3.0
+3089	#13 10.42 go: downloading github.com/VividCortex/ewma v1.2.0
+3090	#13 DONE 14.5s
+3091
+3092	#14 [build  8/11] WORKDIR /build/tests
+3093	#14 DONE 0.3s
+3094
+3095	#15 [build  9/11] RUN go build -o /opt/antithesis/entrypoint/entrypoint -race ./antithesis/test-template/entrypoint/main.go
+3096	#15 0.122 go: downloading github.com/grpc-ecosystem/grpc-gateway v1.16.0
+3097	#15 0.122 go: downloading google.golang.org/genproto v0.0.0-20240123012728-ef4313101c80
+3098	#15 DONE 20.4s
+3099
+3100	#16 [build 10/11] RUN go build -o /opt/antithesis/test/v1/robustness/singleton_driver_traffic -race ./antithesis/test-template/robustness/traffic/main.go
+3101	#16 0.170 go: downloading github.com/grpc-ecosystem/go-grpc-middleware v1.4.0
+3102	#16 DONE 18.5s
+3103
+3104	#17 [build 11/11] RUN go build -o /opt/antithesis/test/v1/robustness/finally_validation -race ./antithesis/test-template/robustness/finally/main.go
+3105	#17 DONE 1.7s
+3106
+3107	#18 [stage-1 2/2] COPY --from=build /opt/ /opt/
+3108	#18 DONE 0.5s
+3109
+3110	#19 exporting to image
+3111	#19 exporting layers
+3112	#19 exporting layers 2.6s done
+3113	#19 exporting manifest sha256:39254000cd1bbea53b429a7afd0ccd6364b1db3a577a9fd0efecc66d8df6288c done
+3114	#19 exporting config sha256:e87f3136679704aa8d419069c9aee00030f061b9a96f129a752c3def794df5a2 done
+3115	#19 exporting attestation manifest sha256:bb6a86b2cbfb4123d67ab0f110d369a779120a6eb385219ae6b1f864de1d8b43 done
+3116	#19 exporting manifest list sha256:413dfd3c3af68018250d94e91bf66c5e5ec2bd562b7e72a0451e51c3aba3097d done
+3117	#19 naming to docker.io/library/etcd-client:latest done
+3118	#19 unpacking to docker.io/library/etcd-client:latest
+3119	#19 unpacking to docker.io/library/etcd-client:latest 0.3s done
+3120	#19 DONE 2.9s
+3121
+3122	 1 warning found (use docker --debug to expand):
+3123	 - InvalidDefaultArgInFrom: Default value for ARG golang:$GO_IMAGE_TAG results in empty or invalid base image name (line 4)
+3124	make: Leaving directory '/home/runner/work/etcd/etcd/tests/antithesis'
+3125	##[group]Run make antithesis-docker-compose-up CFG_NODE_COUNT=3 &
+3126	make antithesis-docker-compose-up CFG_NODE_COUNT=3 &
+3127	shell: /usr/bin/bash -e {0}
+3128	##[endgroup]
+3129	export USER_ID=1001 && export GROUP_ID=1001 && \
+3130		docker compose -f config/docker-compose-3-node.yml up
+3131	 Image docker.io/library/ubuntu:latest Pulling
+3132	 96aae9022e0e Pulling fs layer 0B
+3133	 517b871c26ea Pulling fs layer 0B
+3134	 96aae9022e0e Download complete 0B
+3135	 517b871c26ea Downloading 27.26MB
+3136	 e211d985152c Downloading 3.747MB
+3137	 517b871c26ea Downloading 42.17MB
+3138	 e211d985152c Downloading 3.747MB
+3139	 517b871c26ea Downloading 42.17MB
+3140	 517b871c26ea Download complete 0B
+3141	 e211d985152c Download complete 0B
+3142	 517b871c26ea Extracting 1B
+3143	 517b871c26ea Extracting 1B
+3144	 517b871c26ea Extracting 1B
+3145	 517b871c26ea Extracting 1B
+3146	 517b871c26ea Extracting 1B
+3147	 517b871c26ea Extracting 1B
+3148	 517b871c26ea Extracting 1B
+3149	 517b871c26ea Extracting 1B
+3150	 96aae9022e0e Pull complete 0B
+3151	 517b871c26ea Pull complete 0B
+3152	 Image docker.io/library/ubuntu:latest Pulled
+3153	 Network config_default Creating
+3154	 Network config_default Created
+3155	 Container config-init-1 Creating
+3156	 Container config-init-1 Created
+3157	 Container etcd1 Creating
+3158	 Container etcd0 Creating
+3159	 Container etcd2 Creating
+3160	 Container etcd0 Created
+3161	 Container etcd1 Created
+3162	 Container etcd2 Created
+3163	 Container client Creating
+3164	 Container client Created
+3165	Attaching to client, init-1, etcd0, etcd1, etcd2
+3166	 Container config-init-1 Starting
+3167	 Container config-init-1 Started
+3168	 Container config-init-1 Waiting
+3169	 Container config-init-1 Waiting
+3170	 Container config-init-1 Waiting
+3171
+3172	init-1 exited with code 0
+3173	 Container config-init-1 Exited
+3174	 Container etcd1 Starting
+3175	 Container config-init-1 Exited
+3176	 Container etcd2 Starting
+3177	 Container config-init-1 Exited
+3178	 Container etcd0 Starting
+3179	##[group]Run timeout=120
+3180	timeout=120
+3181	interval=10
+3182	end_time=$(( $(date +%s) + timeout ))
+3183
+3184	while [ $(date +%s) -lt $end_time ]; do
+3185	  # The client container might not be running yet, so ignore errors from docker compose logs
+3186	  if docker compose -f config/docker-compose-3-node.yml logs client 2>/dev/null | grep -q "Client \[entrypoint\]: cluster is healthy!"; then
+3187	    echo "Cluster is healthy!"
+3188	    exit 0
+3189	  fi
+3190	  echo "Waiting for cluster to become healthy..."
+3191	  sleep $interval
+3192	done
+3193
+3194	echo "Cluster did not become healthy in ${timeout} seconds."
+3195	docker compose -f config/docker-compose-3-node.yml logs
+3196	exit 1
+3197	shell: /usr/bin/bash -e {0}
+3198	##[endgroup]
+3199	Waiting for cluster to become healthy...
+3200	Waiting for cluster to become healthy...
+3201	Waiting for cluster to become healthy...
+3202	Waiting for cluster to become healthy...
+3203	Waiting for cluster to become healthy...
+3204	Waiting for cluster to become healthy...
+3205	Waiting for cluster to become healthy...
+3206	Waiting for cluster to become healthy...
+3207	Waiting for cluster to become healthy...
+3208	Waiting for cluster to become healthy...
+3209	Waiting for cluster to become healthy...
+3210	Waiting for cluster to become healthy...
+3211	Cluster did not become healthy in 120 seconds.
+3212	etcd2  | {"level":"info","ts":"2026-11-25T05:57:03.645157Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_ADVERTISE_CLIENT_URLS","variable-value":"http://etcd2.etcd:2379"}
+3213	etcd2  | {"level":"info","ts":"2026-11-25T05:57:03.645261Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_COMPACTION_BATCH_LIMIT","variable-value":"10"}
+3214	etcd2  | {"level":"info","ts":"2026-11-25T05:57:03.645273Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_DATA_DIR","variable-value":"/var/etcd/data"}
+3215	etcd2  | {"level":"info","ts":"2026-11-25T05:57:03.645317Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_INITIAL_ADVERTISE_PEER_URLS","variable-value":"http://etcd2:2380"}
+3216	etcd2  | {"level":"info","ts":"2026-11-25T05:57:03.645323Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_INITIAL_CLUSTER","variable-value":"etcd0=http://etcd0:2380,etcd1=http://etcd1:2380,etcd2=http://etcd2:2380"}
+3217	etcd2  | {"level":"info","ts":"2026-11-25T05:57:03.645330Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_INITIAL_CLUSTER_STATE","variable-value":"new"}
+3218	etcd2  | {"level":"info","ts":"2026-11-25T05:57:03.645336Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_INITIAL_CLUSTER_TOKEN","variable-value":"etcd-cluster-1"}
+3219	etcd2  | {"level":"info","ts":"2026-11-25T05:57:03.645347Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_LISTEN_CLIENT_URLS","variable-value":"http://0.0.0.0:2379"}
+3220	etcd2  | {"level":"info","ts":"2026-11-25T05:57:03.645356Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_LISTEN_PEER_URLS","variable-value":"http://0.0.0.0:2380"}
+3221	etcd2  | {"level":"info","ts":"2026-11-25T05:57:03.645371Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_NAME","variable-value":"etcd2"}
+3222	etcd2  | {"level":"info","ts":"2026-11-25T05:57:03.645392Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_SNAPSHOT_CATCHUP_ENTRIES","variable-value":"100"}
+3223	etcd2  | {"level":"info","ts":"2026-11-25T05:57:03.645398Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_SNAPSHOT_COUNT","variable-value":"50"}
+3224	etcd2  | {"level":"warn","ts":"2026-11-25T05:57:03.645416Z","caller":"flags/flag.go:94","msg":"unrecognized environment variable","environment-variable":"ETCD_VERIFY=all"}
+3225	etcd2  | {"level":"info","ts":"2026-11-25T05:57:03.645780Z","caller":"etcdmain/etcd.go:63","msg":"Running: ","args":["/etcd/customer/bin/etcd"]}
+3226	etcd2  | {"level":"warn","ts":"2026-11-25T05:57:03.645807Z","caller":"etcdmain/etcd.go:65","msg":"failed to verify flags","error":"invalid value \"RaftAsyncStorageWrites=true\" for ETCD_FEATURE_GATES: unrecognized feature gate: RaftAsyncStorageWrites"}
+3227	etcd1  | {"level":"info","ts":"2026-11-25T05:57:03.672853Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_ADVERTISE_CLIENT_URLS","variable-value":"http://etcd1.etcd:2379"}
+3228	etcd1  | {"level":"info","ts":"2026-11-25T05:57:03.672999Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_COMPACTION_BATCH_LIMIT","variable-value":"10"}
+3229	etcd1  | {"level":"info","ts":"2026-11-25T05:57:03.673021Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_DATA_DIR","variable-value":"/var/etcd/data"}
+3230	etcd1  | {"level":"info","ts":"2026-11-25T05:57:03.673121Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_INITIAL_ADVERTISE_PEER_URLS","variable-value":"http://etcd1:2380"}
+3231	etcd1  | {"level":"info","ts":"2026-11-25T05:57:03.673134Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_INITIAL_CLUSTER","variable-value":"etcd0=http://etcd0:2380,etcd1=http://etcd1:2380,etcd2=http://etcd2:2380"}
+3232	etcd1  | {"level":"info","ts":"2026-11-25T05:57:03.673142Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_INITIAL_CLUSTER_STATE","variable-value":"new"}
+3233	etcd1  | {"level":"info","ts":"2026-11-25T05:57:03.673159Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_INITIAL_CLUSTER_TOKEN","variable-value":"etcd-cluster-1"}
+3234	etcd1  | {"level":"info","ts":"2026-11-25T05:57:03.673184Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_LISTEN_CLIENT_URLS","variable-value":"http://0.0.0.0:2379"}
+3235	etcd1  | {"level":"info","ts":"2026-11-25T05:57:03.673203Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_LISTEN_PEER_URLS","variable-value":"http://0.0.0.0:2380"}
+3236	etcd1  | {"level":"info","ts":"2026-11-25T05:57:03.673236Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_NAME","variable-value":"etcd1"}
+3237	etcd1  | {"level":"info","ts":"2026-11-25T05:57:03.673288Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_SNAPSHOT_CATCHUP_ENTRIES","variable-value":"100"}
+3238	etcd1  | {"level":"info","ts":"2026-11-25T05:57:03.673294Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_SNAPSHOT_COUNT","variable-value":"50"}
+3239	etcd1  | {"level":"warn","ts":"2026-11-25T05:57:03.673340Z","caller":"flags/flag.go:94","msg":"unrecognized environment variable","environment-variable":"ETCD_VERIFY=all"}
+3240	etcd1  | {"level":"info","ts":"2026-11-25T05:57:03.673607Z","caller":"etcdmain/etcd.go:63","msg":"Running: ","args":["/etcd/customer/bin/etcd"]}
+3241	etcd1  | {"level":"warn","ts":"2026-11-25T05:57:03.673634Z","caller":"etcdmain/etcd.go:65","msg":"failed to verify flags","error":"invalid value \"RaftAsyncStorageWrites=true\" for ETCD_FEATURE_GATES: unrecognized feature gate: RaftAsyncStorageWrites"}
+3242	etcd0  | {"level":"info","ts":"2026-11-25T05:57:03.611944Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_ADVERTISE_CLIENT_URLS","variable-value":"http://etcd0.etcd:2379"}
+3243	etcd0  | {"level":"info","ts":"2026-11-25T05:57:03.612193Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_COMPACTION_BATCH_LIMIT","variable-value":"10"}
+3244	etcd0  | {"level":"info","ts":"2026-11-25T05:57:03.612237Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_DATA_DIR","variable-value":"/var/etcd/data"}
+3245	etcd0  | {"level":"info","ts":"2026-11-25T05:57:03.612312Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_INITIAL_ADVERTISE_PEER_URLS","variable-value":"http://etcd0:2380"}
+3246	etcd0  | {"level":"info","ts":"2026-11-25T05:57:03.612346Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_INITIAL_CLUSTER","variable-value":"etcd0=http://etcd0:2380,etcd1=http://etcd1:2380,etcd2=http://etcd2:2380"}
+3247	etcd0  | {"level":"info","ts":"2026-11-25T05:57:03.612376Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_INITIAL_CLUSTER_STATE","variable-value":"new"}
+3248	etcd0  | {"level":"info","ts":"2026-11-25T05:57:03.612405Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_INITIAL_CLUSTER_TOKEN","variable-value":"etcd-cluster-1"}
+3249	etcd0  | {"level":"info","ts":"2026-11-25T05:57:03.612457Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_LISTEN_CLIENT_URLS","variable-value":"http://0.0.0.0:2379"}
+3250	etcd0  | {"level":"info","ts":"2026-11-25T05:57:03.612493Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_LISTEN_PEER_URLS","variable-value":"http://0.0.0.0:2380"}
+3251	etcd0  | {"level":"info","ts":"2026-11-25T05:57:03.612531Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_NAME","variable-value":"etcd0"}
+3252	etcd0  | {"level":"info","ts":"2026-11-25T05:57:03.612574Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_SNAPSHOT_CATCHUP_ENTRIES","variable-value":"100"}
+3253	etcd0  | {"level":"info","ts":"2026-11-25T05:57:03.612608Z","caller":"flags/flag.go:114","msg":"recognized and used environment variable","variable-name":"ETCD_SNAPSHOT_COUNT","variable-value":"50"}
+3254	etcd0  | {"level":"warn","ts":"2026-11-25T05:57:03.612650Z","caller":"flags/flag.go:94","msg":"unrecognized environment variable","environment-variable":"ETCD_VERIFY=all"}
+3255	etcd0  | {"level":"info","ts":"2026-11-25T05:57:03.612948Z","caller":"etcdmain/etcd.go:63","msg":"Running: ","args":["/etcd/customer/bin/etcd"]}
+3256	etcd0  | {"level":"warn","ts":"2026-11-25T05:57:03.613002Z","caller":"etcdmain/etcd.go:65","msg":"failed to verify flags","error":"invalid value \"RaftAsyncStorageWrites=true\" for ETCD_FEATURE_GATES: unrecognized feature gate: RaftAsyncStorageWrites"}
+3257	client  | Client [entrypoint]: starting...
+3258	client  | Client [entrypoint]: checking cluster health...
+3259	##[error]Process completed with exit code 1.
+3260	##[group]Run make antithesis-clean CFG_NODE_COUNT=3
+3261	make antithesis-clean CFG_NODE_COUNT=3
+3262	shell: /usr/bin/bash -e {0}
+3263	##[endgroup]
+3264	export USER_ID=1001 && export GROUP_ID=1001 && \
+3265		docker compose -f config/docker-compose-3-node.yml down --remove-orphans
+3266	 Container client Stopping
+3267	 Container client Stopped
+3268	 Container client Removing
+3269	 Container client Removed
+3270	 Container etcd2 Stopping
+3271	 Container etcd1 Stopping
+3272	 Container etcd0 Stopping
+3273	 Container etcd2 Stopped
+3274	 Container etcd0 Stopped
+3275	 Container etcd0 Removing
+3276	 Container etcd2 Removing
+3277	 Container etcd1 Stopped
+3278	 Container etcd1 Removing
+3279	 Container etcd0 Removed
+3280	 Container etcd1 Removed
+3281	 Container etcd2 Removed
+3282	 Container config-init-1 Stopping
+3283	 Container config-init-1 Stopped
+3284	 Container config-init-1 Removing
+3285	 Container config-init-1 Removed
+3286	 Network config_default Removing
+3287	 Network config_default Removed
+3288	rm -rf /tmp/etcddata0 /tmp/etcddata1 /tmp/etcddata2 /tmp/etcdreport
+3289	Post job cleanup.
+3290	[command]/usr/bin/git version
+3291	git version 2.56.1
+3292	Temporarily overriding HOME='/home/runner/work/_temp/f811ca51-fc83-4779-ba09-7032e8a8083f' before making global git config changes
+3293	Adding repository directory to the temporary git global config as a safe directory
+3294	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/etcd/etcd
+3295	Removing SSH command configuration
+3296	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+3297	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+3298	Removing HTTP extra header
+3299	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+3300	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+3301	Removing includeIf entries pointing to credentials config files
+3302	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+3303	includeif.gitdir:/home/runner/work/etcd/etcd/.git.path
+3304	includeif.gitdir:/home/runner/work/etcd/etcd/.git/worktrees/*.path
+3305	includeif.gitdir:/github/workspace/.git.path
+3306	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+3307	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/etcd/etcd/.git.path
+3308	/home/runner/work/_temp/git-credentials-a02975a4-1969-4478-9b22-c8fcb93cd620.config
+3309	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/etcd/etcd/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-a02975a4\-1969\-4478\-9b22\-c8fcb93cd620\.config
+3310	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/etcd/etcd/.git/worktrees/*.path
+3311	/home/runner/work/_temp/git-credentials-a02975a4-1969-4478-9b22-c8fcb93cd620.config
+3312	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/etcd/etcd/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-a02975a4\-1969\-4478\-9b22\-c8fcb93cd620\.config
+3313	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+3314	/github/runner_temp/git-credentials-a02975a4-1969-4478-9b22-c8fcb93cd620.config
+3315	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-a02975a4\-1969\-4478\-9b22\-c8fcb93cd620\.config
+3316	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+3317	/github/runner_temp/git-credentials-a02975a4-1969-4478-9b22-c8fcb93cd620.config
+3318	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-a02975a4\-1969\-4478\-9b22\-c8fcb93cd620\.config
+3319	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+3320	Removing credentials config '/home/runner/work/_temp/git-credentials-a02975a4-1969-4478-9b22-c8fcb93cd620.config'
+3321	Cleaning up orphan processes

@@ -1,0 +1,225 @@
+0	Process completed with exit code 1.
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261207.648
+5	Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+6	Build Date: 2026-12-07T12:11:09Z
+7	Worker ID: {a83e4b2f-0c3f-4651-991a-9e148afab32d}
+8	Region: eastus
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	26.04.1
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-26.04
+18	Version: 20261214.36.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Contents: read
+24	Metadata: read
+25	##[endgroup]
+26	Secret source: None
+27	Cache mode: write
+28	Prepare workflow directory
+29	Prepare all required actions
+30	Getting action download info
+31	Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+32	Complete job name: check-commit-suffix
+33	##[group]Run actions/checkout@v7
+34	with:
+35	  persist-credentials: false
+36	  repository: django/django
+37	  token: [REDACTED]
+38	  ssh-strict: true
+39	  ssh-user: git
+40	  clean: true
+41	  sparse-checkout-cone-mode: true
+42	  fetch-depth: 1
+43	  fetch-tags: false
+44	  show-progress: true
+45	  lfs: false
+46	  submodules: false
+47	  set-safe-directory: true
+48	  allow-unsafe-pr-checkout: false
+49	##[endgroup]
+50	Syncing repository: django/django
+51	##[group]Getting Git version info
+52	Working directory is '/home/runner/work/django/django'
+53	[command]/usr/bin/git version
+54	git version 2.56.1
+55	##[endgroup]
+56	Temporarily overriding HOME='/home/runner/work/_temp/f6b50352-bc93-4910-971d-5498b079ccf3' before making global git config changes
+57	Adding repository directory to the temporary git global config as a safe directory
+58	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/django/django
+59	Deleting the contents of '/home/runner/work/django/django'
+60	##[group]Determining repository object format
+61	##[endgroup]
+62	##[group]Initializing the repository
+63	[command]/usr/bin/git init /home/runner/work/django/django
+64	hint: Using 'master' as the name for the initial branch. This default branch name
+65	hint: will change to "main" in Git 3.0. To configure the initial branch name
+66	hint: to use in all of your new repositories, which will suppress this warning,
+67	hint: call:
+68	hint:
+69	hint: 	git config --global init.defaultBranch <name>
+70	hint:
+71	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+72	hint: 'development'. The just-created branch can be renamed via this command:
+73	hint:
+74	hint: 	git branch -m <name>
+75	hint:
+76	hint: Disable this message with "git config set advice.defaultBranchName false"
+77	Initialized empty Git repository in /home/runner/work/django/django/.git/
+78	[command]/usr/bin/git remote add origin https://github.com/django/django
+79	##[endgroup]
+80	##[group]Disabling automatic garbage collection
+81	[command]/usr/bin/git config --local gc.auto 0
+82	##[endgroup]
+83	##[group]Setting up auth
+84	Removing SSH command configuration
+85	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+86	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+87	Removing HTTP extra header
+88	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+89	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+90	Removing includeIf entries pointing to credentials config files
+91	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+92	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+93	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-27795a9a-58c2-4feb-85a5-57f461d497d1.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+94	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/django/django/.git.path /home/runner/work/_temp/git-credentials-27795a9a-58c2-4feb-85a5-57f461d497d1.config
+95	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/django/django/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-27795a9a-58c2-4feb-85a5-57f461d497d1.config
+96	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-27795a9a-58c2-4feb-85a5-57f461d497d1.config
+97	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-27795a9a-58c2-4feb-85a5-57f461d497d1.config
+98	##[endgroup]
+99	##[group]Fetching the repository
+100	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +c97c59d214b2ae475570395c8c9c0eb94eff922f:refs/remotes/pull/22490/merge
+101	From https://github.com/django/django
+102	 * [new ref]         c97c59d214b2ae475570395c8c9c0eb94eff922f -> pull/22490/merge
+103	##[endgroup]
+104	##[group]Determining the checkout info
+105	##[endgroup]
+106	[command]/usr/bin/git sparse-checkout disable
+107	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+108	##[group]Checking out the ref
+109	[command]/usr/bin/git checkout --progress --force refs/remotes/pull/22490/merge
+110	Note: switching to 'refs/remotes/pull/22490/merge'.
+111
+112	You are in 'detached HEAD' state. You can look around, make experimental
+113	changes and commit them, and you can discard any commits you make in this
+114	state without impacting any branches by switching back to a branch.
+115
+116	If you want to create a new branch to retain commits you create, you may
+117	do so (now or later) by using -c with the switch command. Example:
+118
+119	  git switch -c <new-branch-name>
+120
+121	Or undo this operation with:
+122
+123	  git switch -
+124
+125	Turn off this advice by setting config variable advice.detachedHead to false
+126
+127	HEAD is now at c97c59d Merge 87685b3291c11328a329efeb542ccae34a8750b3 into 75c356457b9c742933124e6dc2eb7422135c5c30
+128	##[endgroup]
+129	[command]/usr/bin/git log -1 --format=%H
+130	c97c59d214b2ae475570395c8c9c0eb94eff922f
+131	##[group]Removing auth
+132	Removing SSH command configuration
+133	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+134	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+135	Removing HTTP extra header
+136	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+137	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+138	Removing includeIf entries pointing to credentials config files
+139	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+140	includeif.gitdir:/home/runner/work/django/django/.git.path
+141	includeif.gitdir:/home/runner/work/django/django/.git/worktrees/*.path
+142	includeif.gitdir:/github/workspace/.git.path
+143	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+144	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/django/django/.git.path
+145	/home/runner/work/_temp/git-credentials-27795a9a-58c2-4feb-85a5-57f461d497d1.config
+146	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/django/django/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-27795a9a\-58c2\-4feb\-85a5\-57f461d497d1\.config
+147	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/django/django/.git/worktrees/*.path
+148	/home/runner/work/_temp/git-credentials-27795a9a-58c2-4feb-85a5-57f461d497d1.config
+149	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/django/django/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-27795a9a\-58c2\-4feb\-85a5\-57f461d497d1\.config
+150	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+151	/github/runner_temp/git-credentials-27795a9a-58c2-4feb-85a5-57f461d497d1.config
+152	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-27795a9a\-58c2\-4feb\-85a5\-57f461d497d1\.config
+153	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+154	/github/runner_temp/git-credentials-27795a9a-58c2-4feb-85a5-57f461d497d1.config
+155	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-27795a9a\-58c2\-4feb\-85a5\-57f461d497d1\.config
+156	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+157	Removing credentials config '/home/runner/work/_temp/git-credentials-27795a9a-58c2-4feb-85a5-57f461d497d1.config'
+158	##[endgroup]
+159	##[group]Run echo "BASE=$BASE" >> $GITHUB_ENV
+160	echo "BASE=$BASE" >> $GITHUB_ENV
+161	shell: /usr/bin/bash -e {0}
+162	env:
+163	  BASE: main
+164	##[endgroup]
+165	##[group]Run git fetch origin $BASE:base --depth=1
+166	git fetch origin $BASE:base --depth=1
+167	git fetch origin pull/22490/head:pr --depth=1
+168	shell: /usr/bin/bash -e {0}
+169	env:
+170	  BASE: main
+171	##[endgroup]
+172	From https://github.com/django/django
+173	 * [new branch]      main       -> base
+174	 * [new branch]      main       -> origin/main
+175	From https://github.com/django/django
+176	 * [new ref]         refs/pull/22490/head -> pr
+177	##[group]Run COMMITS=$(git rev-list base..pr)
+178	COMMITS=$(git rev-list base..pr)
+179	echo "Checking commit messages for trailing period"
+180	FAIL=0
+181	for SHA in $COMMITS; do
+182	  MSG=$(git log -1 --pretty=%s $SHA)
+183	  echo "Checking commit $SHA: $MSG"
+184	  if [[ "$MSG" != *. && "$MSG" != *.\" ]]; then
+185	    echo "❌ Commit $SHA must end with a period."
+186	    echo "Refer to the guidelines linked in the PR checklist for commit message format."
+187	    echo "For how to rewrite commit messages, see https://docs.djangoproject.com/en/dev/internals/contributing/writing-code/working-with-git/#editing-commit-messages"
+188	    FAIL=1
+189	  fi
+190	done
+191
+192	if [[ $FAIL -eq 1 ]]; then
+193	  echo "One or more commit messages are missing a trailing period."
+194	  exit 1
+195	fi
+196
+197	echo "✅ All commits have the required trailing period."
+198	shell: /usr/bin/bash -e {0}
+199	env:
+200	  BASE: main
+201	##[endgroup]
+202	Checking commit messages for trailing period
+203	Checking commit 87685b3291c11328a329efeb542ccae34a8750b3: Merge branch 'django:main' into ticket_37593
+204	❌ Commit 87685b3291c11328a329efeb542ccae34a8750b3 must end with a period.
+205	Refer to the guidelines linked in the PR checklist for commit message format.
+206	For how to rewrite commit messages, see https://docs.djangoproject.com/en/dev/internals/contributing/writing-code/working-with-git/#editing-commit-messages
+207	One or more commit messages are missing a trailing period.
+208	##[error]Process completed with exit code 1.
+209	Post job cleanup.
+210	[command]/usr/bin/git version
+211	git version 2.56.1
+212	Temporarily overriding HOME='/home/runner/work/_temp/5d853170-ecf9-4d16-a7e8-21ffe2a75672' before making global git config changes
+213	Adding repository directory to the temporary git global config as a safe directory
+214	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/django/django
+215	Removing SSH command configuration
+216	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+217	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+218	Removing HTTP extra header
+219	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+220	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+221	Removing includeIf entries pointing to credentials config files
+222	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+223	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+224	Cleaning up orphan processes

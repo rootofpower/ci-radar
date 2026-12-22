@@ -12,7 +12,9 @@ repos:
         exclude: ^deploy/helm/  # Helm templates are not plain YAML
       - id: detect-private-key
       - id: end-of-file-fixer
+        exclude: ^fixtures/logs/  # hashed in the manifest, must not be changed
       - id: trailing-whitespace
+        exclude: ^fixtures/logs/
 
   - repo: https://github.com/gitleaks/gitleaks
     rev: 83d9cd684c87d95d656c1458ef04895a7f1cbd8e  # frozen: v8.30.1

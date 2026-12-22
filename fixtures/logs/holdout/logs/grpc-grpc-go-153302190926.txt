@@ -1,0 +1,101 @@
+0	Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/github-script@v6. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+0	This PR must be associated with a milestone.
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261111.635
+5	Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+6	Build Date: 2026-11-11T01:49:01Z
+7	Worker ID: {e7281657-ccbe-4a80-a094-03788dd69e5f}
+8	Region: westus3
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	26.04.1
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-26.04
+18	Version: 20261129.15.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Contents: read
+24	Metadata: read
+25	##[endgroup]
+26	Secret source: None
+27	Cache mode: write
+28	Prepare workflow directory
+29	Prepare all required actions
+30	Getting action download info
+31	Download action repository 'actions/github-script@v6' (SHA:d7906e4ad0b1822421a7e6a35d5ca353c962f410)
+32	Complete job name: Validate PR
+33	##[group]Run actions/github-script@v6
+34	with:
+35	  script: const body = context.payload.pull_request.body;
+36	const requiredRegex = new RegExp('^RELEASE NOTES:\\s*([Nn][Oo][Nn][Ee]|[Nn]/[Aa]|\\n(\\*|-)\\s*.+)$', 'm');
+37	if (!requiredRegex.test(body)) {
+38	  core.setFailed(`
+39	    The PR description must include a RELEASE NOTES section.
+40	    It should be in one of the following formats:
+41	    - "RELEASE NOTES: none" (case-insensitive)
+42	    - "RELEASE NOTES: N/A" (case-insensitive)
+43	    - A bulleted list under "RELEASE NOTES:", for example:
+44	      RELEASE NOTES:
+45	      * my_package: Fix bug causing crash...
+46	  `);
+47	}
+48
+49	  github-token: [REDACTED]
+50	  debug: false
+51	  user-agent: actions/github-script
+52	  result-encoding: json
+53	  retries: 0
+54	  retry-exempt-status-codes: 400,401,403,404,422
+55	##[endgroup]
+56	(node:2005) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+57	(Use `node --trace-deprecation ...` to show where the warning was created)
+58	##[group]Run actions/github-script@v6
+59	with:
+60	  script: const labels = context.payload.pull_request.labels.map(label => label.name);
+61	const requiredRegex = new RegExp('^Type:');
+62	const hasRequiredLabel = labels.some(label => requiredRegex.test(label));
+63	if (!hasRequiredLabel) {
+64	  core.setFailed("This PR must have a label starting with 'Type:'.");
+65	}
+66
+67	  github-token: [REDACTED]
+68	  debug: false
+69	  user-agent: actions/github-script
+70	  result-encoding: json
+71	  retries: 0
+72	  retry-exempt-status-codes: 400,401,403,404,422
+73	##[endgroup]
+74	(node:2013) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+75	(Use `node --trace-deprecation ...` to show where the warning was created)
+76	##[group]Run actions/github-script@v6
+77	with:
+78	  script: const milestone = context.payload.pull_request.milestone;
+79	if (!milestone) {
+80	  core.setFailed("This PR must be associated with a milestone.");
+81	} else {
+82	  const requiredRegex = new RegExp('Release$');
+83	  if (!requiredRegex.test(milestone.title)) {
+84	    core.setFailed("The milestone for this PR must end with 'Release'.");
+85	  }
+86	}
+87
+88	  github-token: [REDACTED]
+89	  debug: false
+90	  user-agent: actions/github-script
+91	  result-encoding: json
+92	  retries: 0
+93	  retry-exempt-status-codes: 400,401,403,404,422
+94	##[endgroup]
+95	##[error]This PR must be associated with a milestone.
+96	(node:2022) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+97	(Use `node --trace-deprecation ...` to show where the warning was created)
+98	Cleaning up orphan processes
+99	##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/github-script@v6. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

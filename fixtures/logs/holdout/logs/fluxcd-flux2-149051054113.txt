@@ -1,0 +1,404 @@
+0	Process completed with exit code 1.
+0	Process completed with exit code 2.
+0	expected statement, found '<<'
+0	"The ubuntu-latest label will migrate to Ubuntu 26 beginning December 3, 2026. For more information see https://github.com/actions/runner-images/issues/14748"
+310	 • Ensuring node image (ghcr.io/fluxcd/kindest/node:v1.35.2-amd64) 🖼  ...
+311	 ✓ Ensuring node image (ghcr.io/fluxcd/kindest/node:v1.35.2-amd64) 🖼
+312	 • Preparing nodes 📦 📦 📦   ...
+313	 ✓ Preparing nodes 📦 📦 📦
+314	 • Writing configuration 📜  ...
+315	 ✓ Writing configuration 📜
+316	 • Starting control-plane 🕹️  ...
+317	 ✓ Starting control-plane 🕹️
+318	 • Installing StorageClass 💾  ...
+319	 ✓ Installing StorageClass 💾
+320	 • Joining worker nodes 🚜  ...
+321	 ✓ Joining worker nodes 🚜
+322	 • Waiting ≤ 5s for control-plane = Ready ⏳  ...
+323	 ✗ Waiting ≤ 5s for control-plane = Ready ⏳
+324	 • WARNING: Timed out waiting for Ready ⚠️
+325	Set kubectl context to "kind-kind"
+326	You can now use your cluster with:
+327
+328	kubectl cluster-info --context kind-kind
+329
+330	Have a nice day! 👋
+331	##[group]Run kubectl apply -f https://raw.githubusercontent.com/projectcalico/calico/v3.32.0/manifests/calico.yaml
+332	kubectl apply -f https://raw.githubusercontent.com/projectcalico/calico/v3.32.0/manifests/calico.yaml
+333	shell: /usr/bin/bash -e {0}
+334	env:
+335	  GO_VERSION: 1.27.x
+336	  KIND_VERSION: v0.32.0
+337	  GOTOOLCHAIN: local
+338	##[endgroup]
+339	poddisruptionbudget.policy/calico-kube-controllers created
+340	serviceaccount/calico-kube-controllers created
+341	serviceaccount/calico-node created
+342	serviceaccount/calico-cni-plugin created
+343	configmap/calico-config created
+344	customresourcedefinition.apiextensions.k8s.io/bgpconfigurations.crd.projectcalico.org created
+345	customresourcedefinition.apiextensions.k8s.io/bgpfilters.crd.projectcalico.org created
+346	customresourcedefinition.apiextensions.k8s.io/bgppeers.crd.projectcalico.org created
+347	customresourcedefinition.apiextensions.k8s.io/blockaffinities.crd.projectcalico.org created
+348	customresourcedefinition.apiextensions.k8s.io/caliconodestatuses.crd.projectcalico.org created
+349	customresourcedefinition.apiextensions.k8s.io/clusterinformations.crd.projectcalico.org created
+350	customresourcedefinition.apiextensions.k8s.io/felixconfigurations.crd.projectcalico.org created
+351	customresourcedefinition.apiextensions.k8s.io/globalnetworkpolicies.crd.projectcalico.org created
+352	customresourcedefinition.apiextensions.k8s.io/globalnetworksets.crd.projectcalico.org created
+353	customresourcedefinition.apiextensions.k8s.io/hostendpoints.crd.projectcalico.org created
+354	customresourcedefinition.apiextensions.k8s.io/ipamblocks.crd.projectcalico.org created
+355	customresourcedefinition.apiextensions.k8s.io/ipamconfigs.crd.projectcalico.org created
+356	customresourcedefinition.apiextensions.k8s.io/ipamhandles.crd.projectcalico.org created
+357	customresourcedefinition.apiextensions.k8s.io/ippools.crd.projectcalico.org created
+358	customresourcedefinition.apiextensions.k8s.io/ipreservations.crd.projectcalico.org created
+359	customresourcedefinition.apiextensions.k8s.io/kubecontrollersconfigurations.crd.projectcalico.org created
+360	customresourcedefinition.apiextensions.k8s.io/networkpolicies.crd.projectcalico.org created
+361	customresourcedefinition.apiextensions.k8s.io/networksets.crd.projectcalico.org created
+362	customresourcedefinition.apiextensions.k8s.io/stagedglobalnetworkpolicies.crd.projectcalico.org created
+363	customresourcedefinition.apiextensions.k8s.io/stagedkubernetesnetworkpolicies.crd.projectcalico.org created
+364	customresourcedefinition.apiextensions.k8s.io/stagednetworkpolicies.crd.projectcalico.org created
+365	customresourcedefinition.apiextensions.k8s.io/tiers.crd.projectcalico.org created
+366	customresourcedefinition.apiextensions.k8s.io/clusternetworkpolicies.policy.networking.k8s.io created
+367	clusterrole.rbac.authorization.k8s.io/calico-kube-controllers created
+368	clusterrole.rbac.authorization.k8s.io/calico-node created
+369	clusterrole.rbac.authorization.k8s.io/calico-cni-plugin created
+370	clusterrole.rbac.authorization.k8s.io/calico-tier-getter created
+371	clusterrolebinding.rbac.authorization.k8s.io/calico-kube-controllers created
+372	clusterrolebinding.rbac.authorization.k8s.io/calico-node created
+373	clusterrolebinding.rbac.authorization.k8s.io/calico-cni-plugin created
+374	clusterrolebinding.rbac.authorization.k8s.io/calico-tier-getter created
+375	daemonset.apps/calico-node created
+376	deployment.apps/calico-kube-controllers created
+377	##[group]Run fluxcd/pkg/actions/kustomize@fc29ca0375323410da6588eb84a304444943f898
+378	with:
+379	  version: 5.3.0
+380	env:
+381	  GO_VERSION: 1.27.x
+382	  KIND_VERSION: v0.32.0
+383	  GOTOOLCHAIN: local
+384	##[endgroup]
+385	##[start-action display=Download the binary to the runner's cache dir;id=__fluxcd_pkg.__run]
+386	##[group]Run VERSION=5.3.0
+387	VERSION=5.3.0
+388	if [[ -z "$VERSION" ]] || [[ "$VERSION" == "latest" ]]; then
+389	  VERSION=$(curl -fsSL -H "Authorization: token ***" https://api.github.com/repos/kubernetes-sigs/kustomize/releases/latest | grep tag_name | cut -d '"' -f 4)
+390	fi
+391	if [[ -z "$VERSION" ]]; then
+392	  echo "Unable to determine Kustomize version"
+393	exit 1
+394	fi
+395	if [[ ! $VERSION = v* ]]; then
+396	  VERSION="v${VERSION}"
+397	fi
+398
+399	OS=$(echo "${RUNNER_OS}" | tr '[:upper:]' '[:lower:]')
+400	if [[ "$OS" == "macos" ]]; then
+401	  OS="darwin"
+402	fi
+403
+404	ARCH=$(echo "${RUNNER_ARCH}" | tr '[:upper:]' '[:lower:]')
+405	if [[ "$ARCH" == "x64" ]]; then
+406	  ARCH="amd64"
+407	fi
+408
+409	KUSTOMIZE_EXEC_FILE="kustomize"
+410	if [[ "$OS" == "windows" ]]; then
+411	    KUSTOMIZE_EXEC_FILE="${KUSTOMIZE_EXEC_FILE}.exe"
+412	fi
+413
+414	KUSTOMIZE_TOOL_DIR="${RUNNER_TOOL_CACHE}/kustomize/${VERSION}/${OS}/${ARCH}"
+415	if [[ ! -x "$KUSTOMIZE_TOOL_DIR/$KUSTOMIZE_EXEC_FILE" ]]; then
+416	  DL_DIR="$(mktemp -dt kustomize-XXXXXX)"
+417	  trap 'rm -rf $DL_DIR' EXIT
+418
+419	  echo "Downloading kustomize ${VERSION} for ${OS}/${ARCH}"
+420	  KUSTOMIZE_TARGET_FILE="kustomize_${VERSION}_${OS}_${ARCH}.tar.gz"
+421	  if [[ "$OS" == "windows" ]]; then
+422	    KUSTOMIZE_TARGET_FILE="kustomize_${VERSION}_${OS}_${ARCH}.zip"
+423	  fi
+424
+425	  KUSTOMIZE_CHECKSUMS_FILE="checksums.txt"
+426
+427	  KUSTOMIZE_DOWNLOAD_URL="https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2F${VERSION}/"
+428
+429	  curl -fsSL -o "$DL_DIR/$KUSTOMIZE_TARGET_FILE" "$KUSTOMIZE_DOWNLOAD_URL/$KUSTOMIZE_TARGET_FILE"
+430	  curl -fsSL -o "$DL_DIR/$KUSTOMIZE_CHECKSUMS_FILE" "$KUSTOMIZE_DOWNLOAD_URL/$KUSTOMIZE_CHECKSUMS_FILE"
+431
+432	  echo "Verifying checksum"
+433	  sum=$(openssl sha1 -sha256 "$DL_DIR/$KUSTOMIZE_TARGET_FILE" | awk '{print $2}')
+434	  expected_sum=$(grep " $KUSTOMIZE_TARGET_FILE\$" "$DL_DIR/$KUSTOMIZE_CHECKSUMS_FILE" | awk '{print $1}')
+435	  if [ "$sum" != "$expected_sum" ]; then
+436	    echo "SHA sum of ${KUSTOMIZE_TARGET_FILE} does not match. Aborting."
+437	    exit 1
+438	  fi
+439
+440	  echo "Installing kustomize to ${KUSTOMIZE_TOOL_DIR}"
+441	  mkdir -p "$KUSTOMIZE_TOOL_DIR"
+442	  if [[ "$OS" == "windows" ]]; then
+443	    unzip "$DL_DIR/$KUSTOMIZE_TARGET_FILE" "$KUSTOMIZE_EXEC_FILE" -d "$KUSTOMIZE_TOOL_DIR"
+444	  else
+445	    tar xzf "$DL_DIR/$KUSTOMIZE_TARGET_FILE" -C "$KUSTOMIZE_TOOL_DIR" $KUSTOMIZE_EXEC_FILE
+446	  fi
+447	  chmod +x "$KUSTOMIZE_TOOL_DIR/$KUSTOMIZE_EXEC_FILE"
+448	fi
+449
+450	echo "Adding kustomize to path"
+451	echo "$KUSTOMIZE_TOOL_DIR" >> "$GITHUB_PATH"
+452	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+453	env:
+454	  GO_VERSION: 1.27.x
+455	  KIND_VERSION: v0.32.0
+456	  GOTOOLCHAIN: local
+457	##[endgroup]
+458	Downloading kustomize v5.3.0 for linux/amd64
+459	Verifying checksum
+460	Installing kustomize to /opt/hostedtoolcache/kustomize/v5.3.0/linux/amd64
+461	Adding kustomize to path
+462	##[end-action id=__fluxcd_pkg.__run;outcome=success;conclusion=success;duration_ms=275]
+463	##[start-action display=Print installed kustomize version;id=__fluxcd_pkg.__run_2]
+464	##[group]Run kustomize version
+465	kustomize version
+466	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+467	env:
+468	  GO_VERSION: 1.27.x
+469	  KIND_VERSION: v0.32.0
+470	  GOTOOLCHAIN: local
+471	##[endgroup]
+472	v5.3.0
+473	##[end-action id=__fluxcd_pkg.__run_2;outcome=success;conclusion=success;duration_ms=14]
+474	##[group]Run make test
+475	make test
+476	shell: /usr/bin/bash -e {0}
+477	env:
+478	  GO_VERSION: 1.27.x
+479	  KIND_VERSION: v0.32.0
+480	  GOTOOLCHAIN: local
+481	##[endgroup]
+482	./manifests/scripts/bundle.sh
+483	[INFO]  using kustomize v5.3.0
+484	[INFO]  building helm-controller.yaml
+485	[INFO]  building image-automation-controller.yaml
+486	[INFO]  building image-reflector-controller.yaml
+487	[INFO]  building kustomize-controller.yaml
+488	[INFO]  building notification-controller.yaml
+489	[INFO]  building source-controller.yaml
+490	[INFO]  building source-watcher.yaml
+491	[INFO]  building rbac.yaml
+492	[INFO]  building policies.yaml
+493	touch cmd/flux/.manifests.done
+494	go mod tidy -compat=1.27
+495	go: downloading github.com/distribution/distribution/v3 v3.1.2
+496	go: downloading github.com/fluxcd/pkg/apis/event v0.32.0
+497	go: downloading github.com/mattn/go-shellwords v1.0.16
+498	go: downloading github.com/phayes/freeport v0.0.0-20220201140144-74d24b5ae9f5
+499	go: downloading github.com/inconshreveable/mousetrap v1.1.0
+500	go: downloading github.com/stretchr/testify v1.12.1
+501	go: downloading github.com/onsi/ginkgo/v2 v2.32.0
+502	go: downloading github.com/onsi/ginkgo v1.16.5
+503	go: downloading github.com/go-logr/zapr v1.3.0
+504	go: downloading go.uber.org/zap v1.28.0
+505	go: downloading github.com/hashicorp/go-hclog v1.6.3
+506	go: downloading github.com/otiai10/copy v1.14.1
+507	go: downloading github.com/go-git/go-git-fixtures/v4 v4.3.2-0.20231010084843-55a94097c399
+508	go: downloading gopkg.in/check.v1 v1.0.0-20201130134442-10cb98267c6c
+509	go: downloading github.com/gorilla/mux v1.8.1
+510	go: downloading github.com/elazarl/goproxy v1.9.2
+511	go: downloading github.com/fluxcd/gitkit v0.6.0
+512	go: downloading github.com/fluxcd/pkg/gittestserver v0.33.0
+513	go: downloading github.com/creack/pty v1.1.18
+514	go: downloading go.uber.org/goleak v1.3.0
+515	go: downloading github.com/davidmz/go-pageant v1.0.2
+516	go: downloading github.com/coreos/go-oidc/v3 v3.21.0
+517	go: downloading github.com/AdaLogics/go-fuzz-headers v0.0.0-20240806141605-e8a1dd7889d6
+518	go: downloading github.com/Azure/azure-sdk-for-go/sdk/azidentity/cache v0.4.0
+519	go: downloading github.com/go-openapi/testify/v2 v2.8.0
+520	go: downloading github.com/docker/go-metrics v0.1.0
+521	go: downloading github.com/gorilla/handlers v1.5.2
+522	go: downloading github.com/kr/pretty v0.3.1
+523	go: downloading github.com/otiai10/mint v1.6.3
+524	go: downloading github.com/armon/go-socks5 v0.0.0-20160902184237-e75332964ef5
+525	go: downloading github.com/gliderlabs/ssh v0.3.8
+526	go: downloading github.com/Azure/go-ansiterm v0.0.0-20250102033503-faa5f7b0171c
+527	go: downloading github.com/stretchr/objx v0.5.3
+528	go: downloading go.uber.org/multierr v1.11.0
+529	go: downloading github.com/gofrs/uuid v4.2.0+incompatible
+530	go: downloading gotest.tools/v3 v3.5.2
+531	go: downloading github.com/chzyer/test v1.0.0
+532	go: downloading github.com/google/gofuzz v1.2.0
+533	go: downloading github.com/docker/go-events v0.0.0-20250808211157-605354379745
+534	go: downloading github.com/distribution/reference v0.6.0
+535	go: downloading github.com/redis/go-redis/extra/redisotel/v9 v9.0.5
+536	go: downloading github.com/redis/go-redis/v9 v9.7.3
+537	go: downloading github.com/coreos/go-systemd/v22 v22.7.0
+538	go: downloading go.opentelemetry.io/contrib/exporters/autoexport v0.72.0
+539	go: downloading go.opentelemetry.io/otel/exporters/stdout/stdouttrace v1.47.0
+540	go: downloading go.opentelemetry.io/otel/sdk v1.47.0
+541	go: downloading github.com/AzureAD/microsoft-authentication-extensions-for-go/cache v0.1.1
+542	go: downloading go.opentelemetry.io/otel/sdk/metric v1.47.0
+543	go: downloading github.com/Microsoft/go-winio v0.6.4
+544	go: downloading github.com/kr/text v0.2.0
+545	go: downloading github.com/rogpeppe/go-internal v1.14.1
+546	go: downloading github.com/anmitsu/go-shlex v0.0.0-20200514113438-38f4b401e2be
+547	go: downloading github.com/nxadm/tail v1.4.11
+548	go: downloading github.com/chzyer/logex v1.2.1
+549	go: downloading github.com/hashicorp/golang-lru/arc/v2 v2.0.5
+550	go: downloading github.com/alicebob/miniredis/v2 v2.35.0
+551	go: downloading github.com/redis/go-redis/extra/rediscmd/v9 v9.0.5
+552	go: downloading go.opentelemetry.io/contrib/bridges/prometheus v0.72.0
+553	go: downloading go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploghttp v0.23.0
+554	go: downloading go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc v0.23.0
+555	go: downloading go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetricgrpc v1.47.0
+556	go: downloading go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp v1.47.0
+557	go: downloading go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc v1.47.0
+558	go: downloading go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp v1.47.0
+559	go: downloading go.opentelemetry.io/otel/exporters/prometheus v0.69.0
+560	go: downloading go.opentelemetry.io/otel/exporters/stdout/stdoutlog v0.23.0
+561	go: downloading go.opentelemetry.io/otel/exporters/stdout/stdoutmetric v1.47.0
+562	go: downloading go.opentelemetry.io/otel/sdk/log v1.47.0
+563	go: downloading go.opentelemetry.io/otel/exporters/otlp/otlptrace v1.47.0
+564	go: downloading go.opentelemetry.io/proto/otlp v1.11.1
+565	go: downloading github.com/go-openapi/swag/jsonutils/fixtures_test v0.29.2
+566	go: downloading github.com/go-openapi/testify/enable/yaml/v2 v2.7.0
+567	go: downloading go.opentelemetry.io/otel/metric/x v0.69.0
+568	go: downloading github.com/golang/protobuf v1.5.4
+569	go: downloading github.com/dgryski/go-rendezvous v0.0.0-20200823014737-9f7001d12a5f
+570	go: downloading github.com/bsm/ginkgo/v2 v2.12.0
+571	go: downloading github.com/bsm/gomega v1.27.10
+572	go: downloading github.com/alexbrainman/sspi v0.0.0-20231016080023-1a75b4708caa
+573	go: downloading github.com/jcmturner/gokrb5/v8 v8.4.4
+574	go: downloading github.com/keybase/go-keychain v0.0.1
+575	go: downloading golang.org/x/tools v0.51.0
+576	go: downloading github.com/go-task/slim-sprig/v3 v3.0.0
+577	go: downloading github.com/hashicorp/golang-lru/v2 v2.0.5
+578	go: downloading gopkg.in/tomb.v1 v1.0.0-20141024135613-dd632973f1e7
+579	go: downloading go.opentelemetry.io/otel/sdk/log/logtest v0.23.0
+580	go: downloading github.com/grpc-ecosystem/grpc-gateway/v2 v2.31.0
+581	go: downloading google.golang.org/genproto/googleapis/api v0.0.0-20260928230214-8a89bd6388cc
+582	go: downloading google.golang.org/genproto v0.0.0-20260715232425-e75dac1f907d
+583	go: downloading github.com/prometheus/otlptranslator v1.0.0
+584	go: downloading github.com/yuin/gopher-lua v1.1.1
+585	go: downloading github.com/google/pprof v0.0.0-20260402051712-545e8a4df936
+586	go: downloading github.com/jcmturner/dnsutils/v2 v2.0.0
+587	go: downloading github.com/jcmturner/gofork v1.7.6
+588	go: downloading github.com/hashicorp/go-uuid v1.0.3
+589	go: downloading github.com/jcmturner/goidentity/v6 v6.0.1
+590	go: downloading github.com/cenkalti/backoff/v5 v5.0.3
+591	go: downloading gonum.org/v1/gonum v0.17.0
+592	go: downloading github.com/jcmturner/aescts/v2 v2.0.0
+593	go: downloading github.com/jcmturner/rpc/v2 v2.0.3
+594	go: downloading golang.org/x/mod v0.42.0
+595	cd tests/integration && go mod tidy -compat=1.27
+596	go: downloading github.com/fluxcd/kustomize-controller/api v1.10.0
+597	go: downloading github.com/fluxcd/image-automation-controller/api v1.3.0
+598	go: downloading github.com/chainguard-dev/git-urls v1.0.2
+599	go: downloading github.com/Azure/azure-sdk-for-go/sdk/messaging/azeventhubs/v2 v2.0.2
+600	go: downloading github.com/fluxcd/helm-controller/api v1.7.0
+601	go: downloading github.com/fluxcd/image-reflector-controller/api v1.3.0
+602	go: downloading github.com/fluxcd/notification-controller/api v1.10.0
+603	go: downloading github.com/fluxcd/source-controller/api v1.10.0
+604	go: downloading cloud.google.com/go/pubsub/v2 v2.8.0
+605	go: downloading github.com/fluxcd/test-infra/tftestenv v0.0.0-20260419142339-c6535d1fff77
+606	go: downloading github.com/hashicorp/terraform-exec v0.25.3
+607	go: downloading github.com/hashicorp/terraform-json v0.29.0
+608	go: downloading github.com/microsoft/azure-devops-go-api/azuredevops v1.0.0-b5
+609	go: downloading cloud.google.com/go v0.123.0
+610	go: downloading github.com/Azure/go-amqp v1.5.0
+611	go: downloading github.com/hashicorp/hc-install v0.9.5
+612	go: downloading github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/eventhub/armeventhub v1.3.0
+613	go: downloading github.com/Azure/azure-sdk-for-go/sdk/storage/azblob v1.6.3
+614	go: downloading github.com/coder/websocket v1.8.14
+615	go: downloading github.com/zclconf/go-cty v1.18.1
+616	go: downloading github.com/golang/mock v1.6.0
+617	go: downloading go.opencensus.io v0.24.0
+618	go: downloading github.com/joho/godotenv v1.5.1
+619	go: downloading github.com/fortytw2/leaktest v1.3.0
+620	go: downloading cloud.google.com/go/iam v1.12.0
+621	go: downloading go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc v0.71.0
+622	go: downloading github.com/apparentlymart/go-textseg/v15 v15.0.0
+623	go: downloading github.com/envoyproxy/go-control-plane/envoy v1.37.0
+624	go: downloading github.com/envoyproxy/go-control-plane v0.14.0
+625	go: downloading github.com/envoyproxy/protoc-gen-validate v1.3.3
+626	go: downloading github.com/planetscale/vtprotobuf v0.6.1-0.20240319094008-0393e58bdf10
+627	go: downloading github.com/cncf/xds/go v0.0.0-20260202195803-dba9d589def2
+628	go fmt ./...
+629	##[error]internal/build/diff.go:366:1: expected statement, found '<<'
+630	exit status 2
+631	make: *** [Makefile:25: fmt] Error 1
+632	##[error]Process completed with exit code 2.
+633	##[group]Run kubectl version --client
+634	kubectl version --client
+635	kubectl -n flux-system get all
+636	kubectl -n flux-system describe pods
+637	kubectl -n flux-system get kustomizations -oyaml
+638	kubectl -n flux-system logs deploy/source-controller
+639	kubectl -n flux-system logs deploy/kustomize-controller
+640	shell: /usr/bin/bash -e {0}
+641	env:
+642	  GO_VERSION: 1.27.x
+643	  KIND_VERSION: v0.32.0
+644	  GOTOOLCHAIN: local
+645	##[endgroup]
+646	Client Version: v1.35.0
+647	Kustomize Version: v5.7.1
+648	No resources found in flux-system namespace.
+649	No resources found in flux-system namespace.
+650	error: the server doesn't have a resource type "kustomizations"
+651	##[error]Process completed with exit code 1.
+652	Post job cleanup.
+653	Error response from daemon: No such container: kind-registry
+654	Deleting cluster "kind" ...
+655	Deleted nodes: ["kind-worker" "kind-worker2" "kind-control-plane"]
+656	Post job cleanup.
+657	[command]/usr/bin/git version
+658	git version 2.56.1
+659	Temporarily overriding HOME='/home/runner/work/_temp/8295f6e3-a6f7-4a72-ba40-21fd99f6da45' before making global git config changes
+660	Adding repository directory to the temporary git global config as a safe directory
+661	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/flux2/flux2
+662	Removing SSH command configuration
+663	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+664	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+665	Removing HTTP extra header
+666	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+667	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+668	Removing includeIf entries pointing to credentials config files
+669	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+670	includeif.gitdir:/home/runner/work/flux2/flux2/.git.path
+671	includeif.gitdir:/home/runner/work/flux2/flux2/.git/worktrees/*.path
+672	includeif.gitdir:/github/workspace/.git.path
+673	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+674	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/flux2/flux2/.git.path
+675	/home/runner/work/_temp/git-credentials-9f61bb71-9d3d-4575-a273-2402a9c09db2.config
+676	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/flux2/flux2/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-9f61bb71\-9d3d\-4575\-a273\-2402a9c09db2\.config
+677	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/flux2/flux2/.git/worktrees/*.path
+678	/home/runner/work/_temp/git-credentials-9f61bb71-9d3d-4575-a273-2402a9c09db2.config
+679	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/flux2/flux2/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-9f61bb71\-9d3d\-4575\-a273\-2402a9c09db2\.config
+680	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+681	/github/runner_temp/git-credentials-9f61bb71-9d3d-4575-a273-2402a9c09db2.config
+682	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-9f61bb71\-9d3d\-4575\-a273\-2402a9c09db2\.config
+683	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+684	/github/runner_temp/git-credentials-9f61bb71-9d3d-4575-a273-2402a9c09db2.config
+685	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-9f61bb71\-9d3d\-4575\-a273\-2402a9c09db2\.config
+686	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+687	Removing credentials config '/home/runner/work/_temp/git-credentials-9f61bb71-9d3d-4575-a273-2402a9c09db2.config'
+688	Print service container logs: 3e1f28d1050647c9b0d93b8ca6a08444_registry3_318e0e
+689	##[command]/usr/bin/docker logs --details ebbf8e7926dafefb55b1a7f523adf6cc02b2fc6e13ab4bed0409a7b824006373
+690	 time="2026-12-10T09:43:12.903402803Z" level=debug msg="using \"text\" logging formatter"
+691	 time="2026-12-10T09:43:12.904117865Z" level=warning msg="No HTTP secret provided - generated random secret. This may cause problems with uploads if multiple registries are behind a load-balancer. To provide a shared secret, fill in http.secret in the configuration file or set the REGISTRY_HTTP_SECRET environment variable." environment=development go.version=go1.26.12 instance.id=01a25f55-df07-72eb-a205-85387171db72 service=registry version=3.1.4
+692	 time="2026-12-10T09:43:12.904132527Z" level=info msg="redis not configured" environment=development go.version=go1.26.12 instance.id=01a25f55-df07-72eb-a205-85387171db72 service=registry version=3.1.4
+693	 time="2026-12-10T09:43:12.904152898Z" level=info msg="using inmemory blob descriptor cache" environment=development go.version=go1.26.12 instance.id=01a25f55-df07-72eb-a205-85387171db72 service=registry version=3.1.4
+694	 time="2026-12-10T09:43:12.904249623Z" level=info msg="providing prometheus metrics on /metrics"
+695	 time="2026-12-10T09:43:12.904260419Z" level=info msg="Starting upload purge in 30m0s" environment=development go.version=go1.26.12 instance.id=01a25f55-df07-72eb-a205-85387171db72 service=registry version=3.1.4
+696	 time="2026-12-10T09:43:12.904290239Z" level=info msg="debug server listening :5001"
+697	 time="2026-12-10T09:43:12.904496072Z" level=info msg="listening on [::]:5000" environment=development go.version=go1.26.12 instance.id=01a25f55-df07-72eb-a205-85387171db72 service=registry version=3.1.4
+698	 time="2026-12-10T09:43:27.91297297Z" level=debug msg="{\"Name\":\"Stat\",\"SpanContext\":{\"TraceID\":\"47b1dd725d6e5d55449faf873ed21409\",\"SpanID\":\"695171cdf4866dbc\",\"TraceFlags\":\"01\",\"TraceState\":\"\",\"Remote\":false},\"Parent\":{\"TraceID\":\"00000000000000000000000000000000\",\"SpanID\":\"0000000000000000\",\"TraceFlags\":\"00\",\"TraceState\":\"\",\"Remote\":false},\"SpanKind\":1,\"StartTime\":\"2026-12-10T09:43:22.908667101Z\",\"EndTime\":\"2026-12-10T09:43:22.908735173Z\",\"Attributes\":[{\"Key\":\"io.cncf.distribution.storage.driver.name\",\"Value\":{\"Type\":\"STRING\",\"Value\":\"filesystem\"}},{\"Key\":\"io.cncf.distribution.storage.path\",\"Value\":{\"Type\":\"STRING\",\"Value\":\"/\"}}],\"Events\":null,\"Links\":null,\"Status\":{\"Code\":\"Unset\",\"Description\":\"\"},\"DroppedAttributes\":0,\"DroppedEvents\":0,\"DroppedLinks\":0,\"ChildSpanCount\":0,\"Resource\":[{\"Key\":\"service.name\",\"Value\":{\"Type\":\"STRING\",\"Value\":\"distribution\"}},{\"Key\":\"
+699	 time="2026-12-10T09:43:32.913015843Z" level=debug msg="{\"Name\":\"Stat\",\"SpanContext\":{\"TraceID\":\"e630b2b6c210d75458886df86959715a\",\"SpanID\":\"ab9fe9d88920b8a7\",\"TraceFlags\":\"01\",\"TraceState\":\"\",\"Remote\":false},\"Parent\":{\"TraceID\":\"00000000000000000000000000000000\",\"SpanID\":\"0000000000000000\",\"TraceFlags\":\"00\",\"TraceState\":\"\",\"Remote\":false},\"SpanKind\":1,\"StartTime\":\"2026-12-10T09:43:32.908735088Z\",\"EndTime\":\"2026-12-10T09:43:32.908778694Z\",\"Attributes\":[{\"Key\":\"io.cncf.distribution.storage.driver.name\",\"Value\":{\"Type\":\"STRING\",\"Value\":\"filesystem\"}},{\"Key\":\"io.cncf.distribution.storage.path\",\"Value\":{\"Type\":\"STRING\",\"Value\":\"/\"}}],\"Events\":null,\"Links\":null,\"Status\":{\"Code\":\"Unset\",\"Description\":\"\"},\"DroppedAttributes\":0,\"DroppedEvents\":0,\"DroppedLinks\":0,\"ChildSpanCount\":0,\"Resource\":[{\"Key\":\"service.name\",\"Value\":{\"Type\":\"STRING\",\"Value\":\"distribution\"}},{\"Key\":\
+700	 time="2026-12-10T09:43:42.917290338Z" level=debug msg="{\"Name\":\"Stat\",\"SpanContext\":{\"TraceID\":\"bb6ab5ce9877150e0c8f36c9f1dc9ef1\",\"SpanID\":\"1c03749d7fb13ee1\",\"TraceFlags\":\"01\",\"TraceState\":\"\",\"Remote\":false},\"Parent\":{\"TraceID\":\"00000000000000000000000000000000\",\"SpanID\":\"0000000000000000\",\"TraceFlags\":\"00\",\"TraceState\":\"\",\"Remote\":false},\"SpanKind\":1,\"StartTime\":\"2026-12-10T09:43:42.907033813Z\",\"EndTime\":\"2026-12-10T09:43:42.90707845Z\",\"Attributes\":[{\"Key\":\"io.cncf.distribution.storage.driver.name\",\"Value\":{\"Type\":\"STRING\",\"Value\":\"filesystem\"}},{\"Key\":\"io.cncf.distribution.storage.path\",\"Value\":{\"Type\":\"STRING\",\"Value\":\"/\"}}],\"Events\":null,\"Links\":null,\"Status\":{\"Code\":\"Unset\",\"Description\":\"\"},\"DroppedAttributes\":0,\"DroppedEvents\":0,\"DroppedLinks\":0,\"ChildSpanCount\":0,\"Resource\":[{\"Key\":\"service.name\",\"Value\":{\"Type\":\"STRING\",\"Value\":\"distribution\"}},{\"Key\":\"
+701	 time="2026-12-10T09:43:52.917650372Z" level=debug msg="{\"Name\":\"Stat\",\"SpanContext\":{\"TraceID\":\"7caf8722a9594e57d2760d275fd9066e\",\"SpanID\":\"0d5e9390d1428ffe\",\"TraceFlags\":\"01\",\"TraceState\":\"\",\"Remote\":false},\"Parent\":{\"TraceID\":\"00000000000000000000000000000000\",\"SpanID\":\"0000000000000000\",\"TraceFlags\":\"00\",\"TraceState\":\"\",\"Remote\":false},\"SpanKind\":1,\"StartTime\":\"2026-12-10T09:43:52.908439104Z\",\"EndTime\":\"2026-12-10T09:43:52.908482842Z\",\"Attributes\":[{\"Key\":\"io.cncf.distribution.storage.driver.name\",\"Value\":{\"Type\":\"STRING\",\"Value\":\"filesystem\"}},{\"Key\":\"io.cncf.distribution.storage.path\",\"Value\":{\"Type\":\"STRING\",\"Value\":\"/\"}}],\"Events\":null,\"Links\":null,\"Status\":{\"Code\":\"Unset\",\"Description\":\"\"},\"DroppedAttributes\":0,\"DroppedEvents\":0,\"DroppedLinks\":0,\"ChildSpanCount\":0,\"Resource\":[{\"Key\":\"service.name\",\"Value\":{\"Type\":\"STRING\",\"Value\":\"distribution\"}},{\"Key\":\
+702	 time="2026-12-10T09:44:02.92107632Z" level=debug msg="{\"Name\":\"Stat\",\"SpanContext\":{\"TraceID\":\"32a0c7906c9a4aa704f5390803812ac0\",\"SpanID\":\"5bf9ff0732f561a8\",\"TraceFlags\":\"01\",\"TraceState\":\"\",\"Remote\":false},\"Parent\":{\"TraceID\":\"00000000000000000000000000000000\",\"SpanID\":\"0000000000000000\",\"TraceFlags\":\"00\",\"TraceState\":\"\",\"Remote\":false},\"SpanKind\":1,\"StartTime\":\"2026-12-10T09:44:02.908849525Z\",\"EndTime\":\"2026-12-10T09:44:02.908890327Z\",\"Attributes\":[{\"Key\":\"io.cncf.distribution.storage.driver.name\",\"Value\":{\"Type\":\"STRING\",\"Value\":\"filesystem\"}},{\"Key\":\"io.cncf.distribution.storage.path\",\"Value\":{\"Type\":\"STRING\",\"Value\":\"/\"}}],\"Events\":null,\"Links\":null,\"Status\":{\"Code\":\"Unset\",\"Description\":\"\"},\"DroppedAttributes\":0,\"DroppedEvents\":0,\"DroppedLinks\":0,\"ChildSpanCount\":0,\"Resource\":[{\"Key\":\"service.name\",\"Value\":{\"Type\":\"STRING\",\"Value\":\"distribution\"}},{\"Key\":\"
+703	Stop and remove container: 3e1f28d1050647c9b0d93b8ca6a08444_registry3_318e0e
+704	##[command]/usr/bin/docker rm --force ebbf8e7926dafefb55b1a7f523adf6cc02b2fc6e13ab4bed0409a7b824006373
+705	ebbf8e7926dafefb55b1a7f523adf6cc02b2fc6e13ab4bed0409a7b824006373
+706	Remove container network: github_network_42ea578ca68249b19a213e4bc8ceb7b5
+707	##[command]/usr/bin/docker network rm github_network_42ea578ca68249b19a213e4bc8ceb7b5
+708	github_network_42ea578ca68249b19a213e4bc8ceb7b5
+709	Cleaning up orphan processes

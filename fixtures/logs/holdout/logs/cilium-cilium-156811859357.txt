@@ -1,0 +1,408 @@
+0	No files were found with the provided path: ./features-tested-*.json. No artifacts will be uploaded.
+0	Process completed with exit code 1.
+8063	  🟥 client-egress-l7-tls-headers-port-range/pod-to-world-with-tls-intercept:https-to-one.one.one.one.-2: cilium-test-1/client3-8644c5f569-j8gbf (10.244.3.185) -> one.one.one.one.-https (one.one.one.one.:443): command "curl --silent --fail --show-error --connect-timeout 2 --max-time 10 -H Host: one.one.one.one -w %{local_ip}:%{local_port} -> %{remote_ip}:%{remote_port} = %{response_code}\n --output /dev/null --cacert /tmp/test-ca.crt -H X-Very-Secret-Token: [REDACTED] --retry 5 --retry-delay 0 --retry-all-errors https://one.one.one.one.:443" failed: command failed (pod=cilium-test-1/client3-8644c5f569-j8gbf, container=client3): command terminated with exit code 22
+8064	    ⛑️ The following owners are responsible for reliability of the testsuite:
+8065	        - @cilium/proxy (pod-to-world-with-tls-intercept)
+8066	        - @cilium/ipsec (.github/workflows/tests-ipsec-upgrade.yaml)
+8067	        - @cilium/ci-structure (.github/workflows/tests-ipsec-upgrade.yaml)
+8068	##[error]Process completed with exit code 1.
+8346	🔍 Collecting Cilium cluster-wide network policies
+8347	🔍 Collecting Cilium local redirect policies
+8348	🔍 Collecting Cilium endpoints
+8349	🔍 Collecting Cilium endpoint slices
+8350	I1221 14:15:09.089273    7092 warnings.go:107] "Warning: v1 Endpoints is deprecated in v1.33+; use discovery.k8s.io/v1 EndpointSlice"
+8351	🔍 Collecting Cilium identities
+8352	🔍 Collecting Cilium nodes
+8353	🔍 Collecting Cilium Node Configs
+8354	🔍 Collecting Ingresses
+8355	🔍 Collecting IngressClasses
+8356	🔍 Collecting Cilium L2 Announcement Policies
+8357	🔍 Collecting the Cilium configuration
+8358	🔍 Collecting the Cilium daemonset(s)
+8359	🔍 Collecting the Cilium Node Init daemonset
+8360	🔍 Checking if cilium-etcd-secrets exists in kube-system namespace
+8361	🔍 Collecting the Cilium Envoy configuration
+8362	🔍 Collecting the Hubble Relay configuration
+8363	🔍 Collecting the Hubble Relay deployment
+8364	🔍 Collecting the Cilium Envoy daemonset
+8365	🔍 Collecting the Hubble daemonset
+8366	⚠️ Daemonset "cilium-node-init" not found in namespace "kube-system" - this is expected if Node Init DaemonSet is not enabled
+8367	⚠️ Deployment with label "k8s-app=hubble-relay" not found in namespace "kube-system" - this is expected if Hubble is not enabled
+8368	🔍 Collecting the Hubble generate certs pod logs
+8369	🔍 Collecting the Hubble generate certs cronjob
+8370	🔍 Collecting the Hubble cert-manager certificates
+8371	🔍 Collecting the Cilium operator metrics
+8372	⚠️ cronjob "hubble-generate-certs" not found in namespace "kube-system" - this is expected if auto TLS is not enabled or if not using hubble.auto.tls.method=cronjob
+8373	🔍 Collecting the Cilium operator deployment
+8374	🔍 Collecting the Hubble UI deployment
+8375	🔍 Collecting the Cilium operator debug information
+8376	⚠️ Deployment with label "k8s-app=hubble-ui" not found in namespace "kube-system" - this is expected if Hubble UI is not enabled
+8377	🔍 Collecting the clustermesh debug information, metrics and gops stats
+8378	Secret "cilium-etcd-secrets" not found in namespace "kube-system" - this is expected when using the CRD KVStore
+8379	I1221 14:15:10.276238    7092 request.go:754] "Waited before sending request" delay="1.062959389s" reason="client-side throttling, not priority and fairness" verb="GET" URL="https://0.0.0.0:6443/api/v1/namespaces/kube-system/pods?labelSelector=k8s-app%3Dhubble-generate-certs"
+8380	🔍 Collecting the Cluster Mesh certgen cronjob
+8381	🔍 Collecting the 'clustermesh-apiserver' deployment
+8382	🔍 Collecting the Cluster Mesh cert-manager certificates
+8383	🔍 Collecting the Cluster Mesh certgen logs
+8384	🔍 Collecting the CNI configuration files from Cilium pods
+8385	🔍 Collecting the CNI configmap
+8386	🔍 Collecting gops stats from Cilium pods
+8387	🔍 Collecting gops stats from Cilium-operator pods
+8388	⚠️ Deployment "clustermesh-apiserver" not found in namespace "kube-system" - this is expected if 'clustermesh-apiserver' isn't enabled
+8389	⚠️ cronjob "clustermesh-apiserver-generate-certs" not found in namespace "kube-system" - this is expected if Cluster Mesh is not enabled, or certificates are not generated via certgen
+8390	🔍 Collecting gops stats from Hubble pods
+8391	🔍 Collecting gops stats from Hubble Relay pods
+8392	🔍 Collecting bugtool output from Cilium pods
+8393	🔍 Collecting profiling data from Cilium Operator pods
+8394	🔍 Collecting logs from Cilium pods
+8395	🔍 Collecting logs from crashing Cilium pods
+8396	🔍 Collecting logs from Cilium Envoy pods
+8397	🔍 Collecting logs from Cilium Node Init pods
+8398	🔍 Collecting logs from Cilium operator pods
+8399	🔍 Collecting logs from 'clustermesh-apiserver' pods
+8400	🔍 Collecting logs from Hubble pods
+8401	🔍 Collecting logs from Hubble Relay pods
+8402	🔍 Collecting logs from Hubble UI pods
+8403	🔍 Collecting platform-specific data
+8404	🔍 Collecting kvstore data
+8405	🔍 Collecting Cilium Pod IP Pools
+8406	🔍 Collecting Cilium LoadBalancer IP Pools
+8407	🔍 Collecting Hubble flows from Cilium pods
+8408	🔍 Collecting Cilium CIDR Groups
+8409	🔍 Collecting logs from Tetragon pods
+8410	🔍 Collecting logs from Tetragon operator pods
+8411	🔍 Collecting bugtool output from Tetragon pods
+8412	🔍 Collecting Tetragon PodInfo custom resources
+8413	🔍 Collecting Tetragon configmap
+8414	🔍 Collecting Tetragon namespaced tracing policies
+8415	🔍 Collecting Tetragon tracing policies
+8416	🔍 Collecting Helm metadata from the Cilium release
+8417	🔍 Collecting Helm metadata from the Tetragon release
+8418	🔍 Collecting Helm values from the Cilium release
+8419	🔍 Collecting Helm values from the Tetragon release
+8420	E1221 14:15:24.881915    7092 v2.go:151] "Copying stdout failed" err="write /tmp/1612734291/cilium-sysdump-ipsec-1/hubble-flows-cilium-qxdn9-20261221-141437.json: file already closed" logger="UnhandledError"
+8421	⚠️ The following tasks failed, the sysdump may be incomplete:
+8422	⚠️ [12] Collecting Kubernetes nodes memory/cpu usage: failed to collect Kubernetes nodes memory/cpu usage: the server could not find the requested resource
+8423	⚠️ [14] Collecting Kubernetes pods memory/cpu usage: failed to collect Kubernetes pods memory/cpu usage: the server could not find the requested resource
+8424	⚠️ [18] Collecting Cilium Egress Gateway policies: failed to collect Cilium Egress Gateway policies: the server could not find the requested resource (get ciliumegressgatewaypolicies.cilium.io)
+8425	⚠️ [19] Collecting Cilium local redirect policies: failed to collect Cilium local redirect policies: the server could not find the requested resource (get ciliumlocalredirectpolicies.cilium.io)
+8426	⚠️ [21] Collecting Cilium endpoint slices: failed to collect Cilium endpoint slices: the server could not find the requested resource (get ciliumendpointslices.cilium.io)
+8427	⚠️ [35] Collecting the Hubble Relay configuration: failed to collect the Hubble Relay configuration: configmaps "hubble-relay-config" not found
+8428	⚠️ [40] Collecting the Hubble cert-manager certificates: failed to collect certificates (v1): the server could not find the requested resource
+8429	⚠️ cilium-operator-5cdbbb5c87-2djfg-cilium-operator-troubleshoot-clustermesh-<ts>.txt: failed to collect troubleshoot-clustermesh information from kube-system/cilium-operator-5cdbbb5c87-2djfg (cilium-operator): command failed (pod=kube-system/cilium-operator-5cdbbb5c87-2djfg, container=cilium-operator): command terminated with exit code 1: time=2026-12-21T14:15:09.872529163Z level=debug msg="Skipped reading configuration file" error="Config File \"cilium-operators\" Not Found in \"[/]\""
+8430	⚠️ Could not connect to the Cilium's API and retrieve the local cluster name
+8431
+8432	⚠️ cilium-operator-5cdbbb5c87-9xnfw-cilium-operator-troubleshoot-clustermesh-<ts>.txt: failed to collect troubleshoot-clustermesh information from kube-system/cilium-operator-5cdbbb5c87-9xnfw (cilium-operator): command failed (pod=kube-system/cilium-operator-5cdbbb5c87-9xnfw, container=cilium-operator): command terminated with exit code 1: time=2026-12-21T14:15:09.907900777Z level=debug msg="Skipped reading configuration file" error="Config File \"cilium-operators\" Not Found in \"[/]\""
+8433	⚠️ Could not connect to the Cilium's API and retrieve the local cluster name
+8434
+8435	⚠️ [48] Collecting the Cluster Mesh cert-manager certificates: failed to collect certificates (v1): the server could not find the requested resource
+8436	⚠️ hubble-flows-cilium-79hj8: failed to collect hubble flows for "cilium-79hj8" in namespace "kube-system": command failed (pod=kube-system/cilium-79hj8, container=cilium-agent): context deadline exceeded
+8437	⚠️ hubble-flows-cilium-qxdn9: failed to collect hubble flows for "cilium-qxdn9" in namespace "kube-system": command failed (pod=kube-system/cilium-qxdn9, container=cilium-agent): context deadline exceeded
+8438	⚠️ hubble-flows-cilium-zthpn: failed to collect hubble flows for "cilium-zthpn" in namespace "kube-system": command failed (pod=kube-system/cilium-zthpn, container=cilium-agent): context deadline exceeded
+8439	⚠️ [76] Collecting Tetragon PodInfo custom resources: failed to collect podinfo (v1alpha1): the server could not find the requested resource
+8440	⚠️ [77] Collecting Tetragon tracing policies: failed to collect tracingpolicies (v1alpha1): the server could not find the requested resource
+8441	⚠️ [78] Collecting Tetragon namespaced tracing policies: failed to collect tracingpoliciesnamespaced (v1alpha1): the server could not find the requested resource
+8442	⚠️ [80] Collecting Helm metadata from the Tetragon release: failed to get the helm metadata from the release: unable to retrieve helm meta from release tetragon: release: not found
+8443	⚠️ [82] Collecting Helm values from the Tetragon release: failed to get the helm values from the release: unable to retrieve helm value from release tetragon: release: not found
+8444	⚠️ Please note that depending on your Cilium version and installation options, this may be expected
+8445	🗳 Compiling sysdump
+8446	✅ The sysdump has been saved to cilium-sysdump-ipsec-1.zip
+8447	##[end-action id=__self_18.__run;outcome=success;conclusion=success;duration_ms=70465]
+8448	##[start-action display=Upload artifacts;id=__self_18.upload_sysdumps]
+8449	##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+8450	with:
+8451	  name: cilium-sysdumps-ipsec-1
+8452	  path: cilium-sysdump-*.zip
+8453	  if-no-files-found: warn
+8454	  compression-level: 6
+8455	  overwrite: false
+8456	  include-hidden-files: false
+8457	  archive: true
+8458	env:
+8459	  test_concurrency: 5
+8460	  job_name: Setup & Test
+8461	  REGISTRY: quay.io
+8462	  REGISTRY_DEV: quay.io
+8463	  BACKUP_REGISTRY: docker.io
+8464	  ORGANIZATION: cilium
+8465	  ORGANIZATION_DEV: cilium
+8466	  CHARTS_ORGANIZATION_DEV: cilium-charts-dev
+8467	  EGRESS_GATEWAY_HELM_VALUES: --helm-set=egressGateway.enabled=true
+8468	  BGP_CONTROL_PLANE_HELM_VALUES: --helm-set=bgpControlPlane.enabled=true
+8469	  CILIUM_CLI_RELEASE_REPO: cilium/cilium-cli
+8470	  CILIUM_CLI_VERSION: v0.20.3
+8471	  CILIUM_CLI_IMAGE_REPO: quay.io/cilium/cilium-cli-ci
+8472	  CILIUM_CLI_SKIP_BUILD: true
+8473	  CILIUM_CLI_CODE_OWNERS_PATHS: CODEOWNERS,TESTOWNERS
+8474	  CILIUM_CLI_EXCLUDE_OWNERS: @cilium/github-sec
+8475	  PUSH_TO_DOCKER_HUB: true
+8476	  GCP_PERF_RESULTS_BUCKET: gs://cilium-scale-results
+8477	  CILIUM_RUNTIME_IMAGE_PREFIX: quay.io/cilium/
+8478	  KIND_FAKE_EXTERNAL_TARGET_IMAGE: docker.io/library/nginx:1.31.11-alpine-slim@sha256:16e1ee2677b0d3bd86f318c5d92e53e77fd84ee60a51313f712b805367059865
+8479	  KIND_VERSION: v0.33.0
+8480	  KIND_K8S_IMAGE: quay.io/cilium/kindest-node:v1.33.4@sha256:59b665b0dc14d1fed52a9e172e4877bf00da1720aa2252128f91007544b0039d
+8481	  KIND_K8S_VERSION: v1.33.4
+8482	  GOPROXY: https://proxy.golang.org|https://proxy.golang.org/|direct
+8483	##[endgroup]
+8484	With the provided path, there will be 13 files uploaded
+8485	Artifact name is valid!
+8486	Root directory input is valid!
+8487	Uploading artifact: cilium-sysdumps-ipsec-1.zip
+8488	Beginning upload of artifact content to blob storage
+8489	Uploaded bytes 8388608
+8490	Uploaded bytes 16777216
+8491	Uploaded bytes 25165824
+8492	Uploaded bytes 33554432
+8493	Uploaded bytes 41943040
+8494	Uploaded bytes 50331648
+8495	Uploaded bytes 58720256
+8496	Uploaded bytes 67108864
+8497	Uploaded bytes 75497472
+8498	Uploaded bytes 83886080
+8499	Uploaded bytes 92274688
+8500	Uploaded bytes 100663296
+8501	Uploaded bytes 109051904
+8502	Uploaded bytes 117440512
+8503	Uploaded bytes 125829120
+8504	Uploaded bytes 134217728
+8505	Uploaded bytes 142606336
+8506	Uploaded bytes 150994944
+8507	Uploaded bytes 159383552
+8508	Uploaded bytes 167772160
+8509	Uploaded bytes 176160768
+8510	Uploaded bytes 184549376
+8511	Uploaded bytes 192937984
+8512	Uploaded bytes 201326592
+8513	Uploaded bytes 209715200
+8514	Uploaded bytes 218103808
+8515	Uploaded bytes 226492416
+8516	Uploaded bytes 234881024
+8517	Uploaded bytes 243269632
+8518	Uploaded bytes 251658240
+8519	Uploaded bytes 260046848
+8520	Uploaded bytes 268435456
+8521	Uploaded bytes 276824064
+8522	Uploaded bytes 283380670
+8523	Finished uploading artifact content to blob storage!
+8524	SHA256 digest of uploaded artifact is 81ab28bdbe06c94aaba59d29d9828e86516831e76d6c32984acd42a096c3f6df
+8525	Finalizing artifact upload
+8526	Artifact cilium-sysdumps-ipsec-1 successfully finalized. Artifact ID 17445347417
+8527	Artifact cilium-sysdumps-ipsec-1 has been successfully uploaded! Final size is 283380670 bytes. Artifact ID is 17445347417
+8528	Artifact download URL: https://github.com/cilium/cilium/actions/runs/50811837456/artifacts/17445347417
+8529	##[end-action id=__self_18.upload_sysdumps;outcome=success;conclusion=success;duration_ms=13250]
+8530	##[start-action display=Upload JUnits [junit%5D;id=__self_18.upload_junits]
+8531	##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+8532	with:
+8533	  name: cilium-junits-ipsec-1
+8534	  path: cilium-junits/*.xml
+8535	  if-no-files-found: warn
+8536	  compression-level: 6
+8537	  overwrite: false
+8538	  include-hidden-files: false
+8539	  archive: true
+8540	env:
+8541	  test_concurrency: 5
+8542	  job_name: Setup & Test
+8543	  REGISTRY: quay.io
+8544	  REGISTRY_DEV: quay.io
+8545	  BACKUP_REGISTRY: docker.io
+8546	  ORGANIZATION: cilium
+8547	  ORGANIZATION_DEV: cilium
+8548	  CHARTS_ORGANIZATION_DEV: cilium-charts-dev
+8549	  EGRESS_GATEWAY_HELM_VALUES: --helm-set=egressGateway.enabled=true
+8550	  BGP_CONTROL_PLANE_HELM_VALUES: --helm-set=bgpControlPlane.enabled=true
+8551	  CILIUM_CLI_RELEASE_REPO: cilium/cilium-cli
+8552	  CILIUM_CLI_VERSION: v0.20.3
+8553	  CILIUM_CLI_IMAGE_REPO: quay.io/cilium/cilium-cli-ci
+8554	  CILIUM_CLI_SKIP_BUILD: true
+8555	  CILIUM_CLI_CODE_OWNERS_PATHS: CODEOWNERS,TESTOWNERS
+8556	  CILIUM_CLI_EXCLUDE_OWNERS: @cilium/github-sec
+8557	  PUSH_TO_DOCKER_HUB: true
+8558	  GCP_PERF_RESULTS_BUCKET: gs://cilium-scale-results
+8559	  CILIUM_RUNTIME_IMAGE_PREFIX: quay.io/cilium/
+8560	  KIND_FAKE_EXTERNAL_TARGET_IMAGE: docker.io/library/nginx:1.31.11-alpine-slim@sha256:16e1ee2677b0d3bd86f318c5d92e53e77fd84ee60a51313f712b805367059865
+8561	  KIND_VERSION: v0.33.0
+8562	  KIND_K8S_IMAGE: quay.io/cilium/kindest-node:v1.33.4@sha256:59b665b0dc14d1fed52a9e172e4877bf00da1720aa2252128f91007544b0039d
+8563	  KIND_K8S_VERSION: v1.33.4
+8564	  GOPROXY: https://proxy.golang.org|https://proxy.golang.org/|direct
+8565	##[endgroup]
+8566	With the provided path, there will be 3 files uploaded
+8567	Artifact name is valid!
+8568	Root directory input is valid!
+8569	Uploading artifact: cilium-junits-ipsec-1.zip
+8570	Beginning upload of artifact content to blob storage
+8571	Uploaded bytes 9788
+8572	Finished uploading artifact content to blob storage!
+8573	SHA256 digest of uploaded artifact is 51cab0a8aab65006d9c62ff76dac581c5242547356d7fbaeb8a21d9197ea5584
+8574	Finalizing artifact upload
+8575	Artifact cilium-junits-ipsec-1 successfully finalized. Artifact ID 17444054573
+8576	Artifact cilium-junits-ipsec-1 has been successfully uploaded! Final size is 9788 bytes. Artifact ID is 17444054573
+8577	Artifact download URL: https://github.com/cilium/cilium/actions/runs/50811837456/artifacts/17444054573
+8578	##[end-action id=__self_18.upload_junits;outcome=success;conclusion=success;duration_ms=1331]
+8579	##[start-action display=Upload features tested;id=__self_18.upload_features]
+8580	##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+8581	with:
+8582	  name: features-tested-ipsec-1
+8583	  path: ./features-tested-*.json
+8584	  if-no-files-found: warn
+8585	  compression-level: 6
+8586	  overwrite: false
+8587	  include-hidden-files: false
+8588	  archive: true
+8589	env:
+8590	  test_concurrency: 5
+8591	  job_name: Setup & Test
+8592	  REGISTRY: quay.io
+8593	  REGISTRY_DEV: quay.io
+8594	  BACKUP_REGISTRY: docker.io
+8595	  ORGANIZATION: cilium
+8596	  ORGANIZATION_DEV: cilium
+8597	  CHARTS_ORGANIZATION_DEV: cilium-charts-dev
+8598	  EGRESS_GATEWAY_HELM_VALUES: --helm-set=egressGateway.enabled=true
+8599	  BGP_CONTROL_PLANE_HELM_VALUES: --helm-set=bgpControlPlane.enabled=true
+8600	  CILIUM_CLI_RELEASE_REPO: cilium/cilium-cli
+8601	  CILIUM_CLI_VERSION: v0.20.3
+8602	  CILIUM_CLI_IMAGE_REPO: quay.io/cilium/cilium-cli-ci
+8603	  CILIUM_CLI_SKIP_BUILD: true
+8604	  CILIUM_CLI_CODE_OWNERS_PATHS: CODEOWNERS,TESTOWNERS
+8605	  CILIUM_CLI_EXCLUDE_OWNERS: @cilium/github-sec
+8606	  PUSH_TO_DOCKER_HUB: true
+8607	  GCP_PERF_RESULTS_BUCKET: gs://cilium-scale-results
+8608	  CILIUM_RUNTIME_IMAGE_PREFIX: quay.io/cilium/
+8609	  KIND_FAKE_EXTERNAL_TARGET_IMAGE: docker.io/library/nginx:1.31.11-alpine-slim@sha256:16e1ee2677b0d3bd86f318c5d92e53e77fd84ee60a51313f712b805367059865
+8610	  KIND_VERSION: v0.33.0
+8611	  KIND_K8S_IMAGE: quay.io/cilium/kindest-node:v1.33.4@sha256:59b665b0dc14d1fed52a9e172e4877bf00da1720aa2252128f91007544b0039d
+8612	  KIND_K8S_VERSION: v1.33.4
+8613	  GOPROXY: https://proxy.golang.org|https://proxy.golang.org/|direct
+8614	##[endgroup]
+8615	##[warning]No files were found with the provided path: ./features-tested-*.json. No artifacts will be uploaded.
+8616	##[end-action id=__self_18.upload_features;outcome=success;conclusion=success;duration_ms=210]
+8617	##[start-action display=Publish Test Results As GitHub Summary;id=__self_18.publish_results]
+8618	##[group]Run aanm/junit2md@332ebf0fddd34e91b03a832cfafaa826306558f9
+8619	with:
+8620	  junit-directory: cilium-junits
+8621	env:
+8622	  test_concurrency: 5
+8623	  job_name: Setup & Test
+8624	  REGISTRY: quay.io
+8625	  REGISTRY_DEV: quay.io
+8626	  BACKUP_REGISTRY: docker.io
+8627	  ORGANIZATION: cilium
+8628	  ORGANIZATION_DEV: cilium
+8629	  CHARTS_ORGANIZATION_DEV: cilium-charts-dev
+8630	  EGRESS_GATEWAY_HELM_VALUES: --helm-set=egressGateway.enabled=true
+8631	  BGP_CONTROL_PLANE_HELM_VALUES: --helm-set=bgpControlPlane.enabled=true
+8632	  CILIUM_CLI_RELEASE_REPO: cilium/cilium-cli
+8633	  CILIUM_CLI_VERSION: v0.20.3
+8634	  CILIUM_CLI_IMAGE_REPO: quay.io/cilium/cilium-cli-ci
+8635	  CILIUM_CLI_SKIP_BUILD: true
+8636	  CILIUM_CLI_CODE_OWNERS_PATHS: CODEOWNERS,TESTOWNERS
+8637	  CILIUM_CLI_EXCLUDE_OWNERS: @cilium/github-sec
+8638	  PUSH_TO_DOCKER_HUB: true
+8639	  GCP_PERF_RESULTS_BUCKET: gs://cilium-scale-results
+8640	  CILIUM_RUNTIME_IMAGE_PREFIX: quay.io/cilium/
+8641	  KIND_FAKE_EXTERNAL_TARGET_IMAGE: docker.io/library/nginx:1.31.11-alpine-slim@sha256:16e1ee2677b0d3bd86f318c5d92e53e77fd84ee60a51313f712b805367059865
+8642	  KIND_VERSION: v0.33.0
+8643	  KIND_K8S_IMAGE: quay.io/cilium/kindest-node:v1.33.4@sha256:59b665b0dc14d1fed52a9e172e4877bf00da1720aa2252128f91007544b0039d
+8644	  KIND_K8S_VERSION: v1.33.4
+8645	  GOPROXY: https://proxy.golang.org|https://proxy.golang.org/|direct
+8646	##[endgroup]
+8647	##[command]/usr/bin/docker run --name da450a7dc0b8cfc554a8789d2aad634097ae7_f7a6f3 --label 2da450 --workdir /github/workspace --rm -e "test_concurrency" -e "job_name" -e "REGISTRY" -e "REGISTRY_DEV" -e "BACKUP_REGISTRY" -e "ORGANIZATION" -e "ORGANIZATION_DEV" -e "CHARTS_ORGANIZATION_DEV" -e "EGRESS_GATEWAY_HELM_VALUES" -e "BGP_CONTROL_PLANE_HELM_VALUES" -e "CILIUM_CLI_RELEASE_REPO" -e "CILIUM_CLI_VERSION" -e "CILIUM_CLI_IMAGE_REPO" -e "CILIUM_CLI_SKIP_BUILD" -e "CILIUM_CLI_CODE_OWNERS_PATHS" -e "CILIUM_CLI_EXCLUDE_OWNERS" -e "PUSH_TO_DOCKER_HUB" -e "GCP_PERF_RESULTS_BUCKET" -e "CILIUM_RUNTIME_IMAGE_PREFIX" -e "KIND_FAKE_EXTERNAL_TARGET_IMAGE" -e "KIND_VERSION" -e "KIND_K8S_IMAGE" -e "KIND_K8S_VERSION" -e "GOPROXY" -e "INPUT_JUNIT-DIRECTORY" -e "HOME" -e "GITHUB_JOB" -e "GITHUB_REF" -e "GITHUB_SHA" -e "GITHUB_REPOSITORY" -e "GITHUB_REPOSITORY_OWNER" -e "GITHUB_REPOSITORY_OWNER_ID" -e "GITHUB_RUN_ID" -e "GITHUB_RUN_NUMBER" -e "GITHUB_RETENTION_DAYS" -e "GITHUB_RUN_ATTEMPT" -e "GITHUB_ACT
+8648	##[end-action id=__self_18.publish_results;outcome=success;conclusion=success;duration_ms=386]
+8649	##[start-action display=Warn on tolerated post-step failure;id=__self_18.__run_2]
+8650	##[end-action id=__self_18.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+8651	Post job cleanup.
+8652	Post job cleanup.
+8653	##[start-action display=Start bpftrace in background;id=__ebcafcbf-2cff-4a87-8828-e46afe94f4de.run]
+8654	Post job cleanup.
+8655	##[end-action id=__ebcafcbf-2cff-4a87-8828-e46afe94f4de.run;outcome=success;conclusion=success;duration_ms=32]
+8656	##[start-action display=Install bpftrace if not already present;id=__ebcafcbf-2cff-4a87-8828-e46afe94f4de.__cilium_little-vm-helper]
+8657	Post job cleanup.
+8658	##[end-action id=__ebcafcbf-2cff-4a87-8828-e46afe94f4de.__cilium_little-vm-helper;outcome=success;conclusion=success;duration_ms=30]
+8659	Post job cleanup.
+8660	[command]/usr/bin/git version
+8661	git version 2.56.1
+8662	Temporarily overriding HOME='/home/runner/work/_temp/7af25e42-6120-47b4-9d0e-b1fd8e4293b5' before making global git config changes
+8663	Adding repository directory to the temporary git global config as a safe directory
+8664	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/cilium/cilium/untrusted/cilium-downgrade
+8665	Removing SSH command configuration
+8666	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+8667	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+8668	Removing HTTP extra header
+8669	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+8670	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+8671	Removing includeIf entries pointing to credentials config files
+8672	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+8673	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+8674	Post job cleanup.
+8675	[command]/usr/bin/git version
+8676	git version 2.56.1
+8677	Temporarily overriding HOME='/home/runner/work/_temp/3d0eec56-66c5-498e-8f1d-0e37462ff3ed' before making global git config changes
+8678	Adding repository directory to the temporary git global config as a safe directory
+8679	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/cilium/cilium/untrusted/cilium-newest
+8680	Removing SSH command configuration
+8681	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+8682	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+8683	Removing HTTP extra header
+8684	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+8685	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+8686	Removing includeIf entries pointing to credentials config files
+8687	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+8688	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+8689	Post job cleanup.
+8690	Post job cleanup.
+8691	Post job cleanup.
+8692	##[start-action display=Create K8s cluster;id=__9655bfc3-75de-44d2-94b6-48065d02de7e.__cilium_little-vm-helper_2]
+8693	Post job cleanup.
+8694	##[end-action id=__9655bfc3-75de-44d2-94b6-48065d02de7e.__cilium_little-vm-helper_2;outcome=success;conclusion=success;duration_ms=27]
+8695	##[start-action display=Provision LVH VMs;id=__9655bfc3-75de-44d2-94b6-48065d02de7e.__cilium_little-vm-helper]
+8696	Post job cleanup.
+8697	##[start-action display=Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9;id=__9655bfc3-75de-44d2-94b6-48065d02de7e.__cilium_little-vm-helper.cache-lvh-image]
+8698	##[end-action id=__9655bfc3-75de-44d2-94b6-48065d02de7e.__cilium_little-vm-helper.cache-lvh-image;outcome=skipped;conclusion=skipped;duration_ms=0]
+8699	##[start-action display=Load install packages from GitHub cache;id=__9655bfc3-75de-44d2-94b6-48065d02de7e.__cilium_little-vm-helper.package-cache]
+8700	##[end-action id=__9655bfc3-75de-44d2-94b6-48065d02de7e.__cilium_little-vm-helper.package-cache;outcome=skipped;conclusion=skipped;duration_ms=0]
+8701	##[end-action id=__9655bfc3-75de-44d2-94b6-48065d02de7e.__cilium_little-vm-helper;outcome=success;conclusion=success;duration_ms=26]
+8702	Post job cleanup.
+8703	Post job cleanup.
+8704	Post job cleanup.
+8705	[command]/usr/bin/git version
+8706	git version 2.56.1
+8707	Temporarily overriding HOME='/home/runner/work/_temp/3bb65f11-a03f-4b83-928e-7e79b75a615f' before making global git config changes
+8708	Adding repository directory to the temporary git global config as a safe directory
+8709	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/cilium/cilium
+8710	Removing SSH command configuration
+8711	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+8712	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+8713	Removing HTTP extra header
+8714	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+8715	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+8716	Removing includeIf entries pointing to credentials config files
+8717	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+8718	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+8719	Post job cleanup.
+8720	[command]/usr/bin/git version
+8721	git version 2.56.1
+8722	Temporarily overriding HOME='/home/runner/work/_temp/5e829038-6582-4c9f-b914-6e58f33cc1a9' before making global git config changes
+8723	Adding repository directory to the temporary git global config as a safe directory
+8724	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/cilium/cilium
+8725	Removing SSH command configuration
+8726	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+8727	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+8728	Removing HTTP extra header
+8729	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+8730	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+8731	Removing includeIf entries pointing to credentials config files
+8732	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+8733	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+8734	Post job cleanup.
+8735	[Workflow Telemetry] Finishing ...
+8736	(node:7667) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+8737	(Use `node --trace-deprecation ...` to show where the warning was created)
+8738	[Workflow Telemetry] Finishing step tracer ...
+8739	[Workflow Telemetry] Finished step tracer
+8740	[Workflow Telemetry] Reporting step tracer result ...
+8741	[Workflow Telemetry] Reported step tracer result
+8742	[Workflow Telemetry] Reporting all content ...
+8743	[Workflow Telemetry] Reporting all content completed
+8744	[Workflow Telemetry] Finish completed
+8745	Cleaning up orphan processes

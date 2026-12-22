@@ -1,0 +1,401 @@
+0	Process completed with exit code 1.
+27186	 -/ /_/ / /_/ / __ |/ , _/ ,< / /_/ /\ \
+27187	--\___\_\____/_/ |_/_/|_/_/|_|\____/___/
+27188	2026-12-18 14:01:18,694 INFO  [io.quarkus.grpc.runtime.GrpcServerRecorder] (Quarkus Main Thread) Enabling gRPC server
+27189	2026-12-18 14:01:18,845 INFO  [io.quarkus] (Quarkus Main Thread) quarkus-integration-test-devmode 999-SNAPSHOT on JVM (powered by Quarkus 999-SNAPSHOT) started in 7.041s. Listening on: http://localhost:8080
+27190	2026-12-18 14:01:18,846 INFO  [io.quarkus] (Quarkus Main Thread) Profile dev activated. Live Coding activated.
+27191	2026-12-18 14:01:18,846 INFO  [io.quarkus] (Quarkus Main Thread) Installed features: [agroal, cache, cdi, grpc-client, grpc-server, hibernate-accessor, hibernate-orm, hibernate-reactive, jdbc-h2, kafka-client, messaging, narayana-jta, oidc, qute, reactive-pg-client, rest, rest-qute, scheduler, security, smallrye-context-propagation, vertx]
+27192	2026-12-18 14:01:18,987 INFO  [io.quarkus.scheduler.runtime.dev.ui.SchedulerJsonRPCService] (vert.x-eventloop-thread-0) Invoked scheduled method io.quarkus.test.devui.DevUISchedulerJsonRPCTest$Jobs#run via Dev UI
+27193	2026-12-18 14:01:19,049 INFO  [io.quarkus.vertx.netty-cleanup] (Quarkus Main Thread) Cleaning up Netty InternalThreadLocalMap
+27194	2026-12-18 14:01:19,049 INFO  [io.quarkus] (Quarkus Main Thread) quarkus-integration-test-devmode stopped in 0.047s
+27195	Tests paused
+27196	2026-12-18 14:01:19,232 INFO  [org.eclipse.aether.internal.impl.filter.PrefixesRemoteRepositoryFilterSource] (main) Loaded 24935 auto-discovered prefixes for remote repository google-maven-central (prefixes-google-maven-central.txt)
+27197	2026-12-18 14:01:23,522 WARN  [io.quarkus.arc.deployment.SplitPackageProcessor] (build-8) Detected a split package usage which is considered a bad practice and should be avoided. Following packages were detected in multiple archives:
+27198	- "io.smallrye.common.annotation" found in [io.quarkus:quarkus-grpc-protoc-plugin:shaded:999-SNAPSHOT, io.smallrye.common:smallrye-common-annotation:2.20.0]
+27199	- "io.quarkus.cache" found in [io.quarkus:quarkus-cache-api:999-SNAPSHOT, io.quarkus:quarkus-cache:999-SNAPSHOT]
+27200	2026-12-18 14:01:23,553 INFO  [io.quarkus.maven.dependency] (build-3) Artifact io.quarkus:quarkus-integration-test-devmode does not have a defined module name; using computed name io.quarkus.integration.test.devmode
+27201	2026-12-18 14:01:23,959 WARN  [io.quarkus.reactive.datasource.deployment.component.DataSourceDefinitionReactiveProcessor] (build-9) The Datasource Reactive dependency is present but no Reactive datasources have been defined.
+27202	2026-12-18 14:01:23,959 WARN  [io.quarkus.agroal.deployment.component.DataSourceDefinitionBlockingProcessor] (build-5) The Agroal dependency is present but no JDBC datasources have been defined.
+27203	__  ____  __  _____   ___  __ ____  ______
+27204	 --/ __ \/ / / / _ | / _ \/ //_/ / / / __/
+27205	 -/ /_/ / /_/ / __ |/ , _/ ,< / /_/ /\ \
+27206	--\___\_\____/_/ |_/_/|_/_/|_|\____/___/
+27207	2026-12-18 14:01:27,827 INFO  [io.quarkus.grpc.runtime.GrpcServerRecorder] (Quarkus Main Thread) Enabling gRPC server
+27208	2026-12-18 14:01:28,030 INFO  [io.quarkus] (Quarkus Main Thread) quarkus-integration-test-devmode 999-SNAPSHOT on JVM (powered by Quarkus 999-SNAPSHOT) started in 7.082s. Listening on: http://localhost:8080
+27209	2026-12-18 14:01:28,031 INFO  [io.quarkus] (Quarkus Main Thread) Profile dev activated. Live Coding activated.
+27210	2026-12-18 14:01:28,031 INFO  [io.quarkus] (Quarkus Main Thread) Installed features: [agroal, cache, cdi, grpc-client, grpc-server, hibernate-accessor, hibernate-orm, hibernate-reactive, jdbc-h2, kafka-client, messaging, narayana-jta, oidc, qute, reactive-pg-client, rest, rest-qute, scheduler, security, smallrye-context-propagation, vertx]
+27211	2026-12-18 14:01:28,253 INFO  [io.quarkus.vertx.netty-cleanup] (Quarkus Main Thread) Cleaning up Netty InternalThreadLocalMap
+27212	2026-12-18 14:01:28,254 INFO  [io.quarkus] (Quarkus Main Thread) quarkus-integration-test-devmode stopped in 0.050s
+27213	[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 18.29 s -- in io.quarkus.test.devui.DevUISchedulerJsonRPCTest
+27214	[INFO]
+27215	[INFO] Results:
+27216	[INFO]
+27217	[INFO] Tests run: 37, Failures: 0, Errors: 0, Skipped: 0
+27218	[INFO]
+27219	[INFO] ------------------------------------------------------------------------
+27220	[INFO] Reactor Summary for Quarkus - Integration Tests - Maven tooling 999-SNAPSHOT:
+27221	[INFO]
+27222	[INFO] Quarkus - Integration Tests - Dev Mode ............. SUCCESS [10:28 min]
+27223	[ERROR] Quarkus - Integration Tests - Maven tooling ........ FAILURE [  01:20 h]
+27224	[INFO] ------------------------------------------------------------------------
+27225	[ERROR] BUILD FAILURE
+27226	[INFO] ------------------------------------------------------------------------
+27227	[INFO] Total time:  01:31 h
+27228	[INFO] Finished at: 2026-12-18T14:01:28Z
+27229	[INFO] ------------------------------------------------------------------------
+27230	[INFO] Njord session closed
+27231	[INFO] 30 goals, 26 executed, 4 from cache
+27232	[ERROR] Failed to execute goal org.apache.maven.plugins:maven-failsafe-plugin:3.5.6:verify (default) on project quarkus-integration-test-maven: There are test failures.
+27233	[ERROR]
+27234	[ERROR] See D:\a\quarkus\quarkus\integration-tests\maven\target\failsafe-reports for the individual test results.
+27235	[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+27236	[ERROR] -> [Help 1]
+27237	org.apache.maven.lifecycle.LifecycleExecutionException: Failed to execute goal org.apache.maven.plugins:maven-failsafe-plugin:3.5.6:verify (default) on project quarkus-integration-test-maven: There are test failures.
+27238
+27239	See D:\a\quarkus\quarkus\integration-tests\maven\target\failsafe-reports for the individual test results.
+27240	See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+27241	    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute2 (MojoExecutor.java:352)
+27242	    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute (MojoExecutor.java:326)
+27243	    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:222)
+27244	    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:183)
+27245	    at org.apache.maven.lifecycle.internal.MojoExecutor.access$000 (MojoExecutor.java:81)
+27246	    at org.apache.maven.lifecycle.internal.MojoExecutor$1.run (MojoExecutor.java:171)
+27247	    at org.apache.maven.plugin.DefaultMojosExecutionStrategy.execute (DefaultMojosExecutionStrategy.java:39)
+27248	    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:168)
+27249	    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:106)
+27250	    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:74)
+27251	    at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build (SingleThreadedBuilder.java:56)
+27252	    at org.apache.maven.lifecycle.internal.LifecycleStarter.execute (LifecycleStarter.java:121)
+27253	    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:267)
+27254	    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:179)
+27255	    at org.apache.maven.DefaultMaven.execute (DefaultMaven.java:105)
+27256	    at org.apache.maven.cli.MavenCli.execute (MavenCli.java:1089)
+27257	    at org.apache.maven.cli.MavenCli.doMain (MavenCli.java:299)
+27258	    at org.apache.maven.cli.MavenCli.main (MavenCli.java:224)
+27259	    at jdk.internal.reflect.DirectMethodHandleAccessor.invoke (DirectMethodHandleAccessor.java:103)
+27260	    at java.lang.reflect.Method.invoke (Method.java:580)
+27261	    at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced (Launcher.java:255)
+27262	    at org.codehaus.plexus.classworlds.launcher.Launcher.launch (Launcher.java:201)
+27263	    at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode (Launcher.java:362)
+27264	    at org.codehaus.plexus.classworlds.launcher.Launcher.main (Launcher.java:314)
+27265	Caused by: org.apache.maven.plugin.MojoFailureException: There are test failures.
+27266
+27267	See D:\a\quarkus\quarkus\integration-tests\maven\target\failsafe-reports for the individual test results.
+27268	See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+27269	    at org.apache.maven.plugin.surefire.SurefireHelper.throwException (SurefireHelper.java:247)
+27270	    at org.apache.maven.plugin.surefire.SurefireHelper.reportExecution (SurefireHelper.java:159)
+27271	    at org.apache.maven.plugin.failsafe.VerifyMojo.execute (VerifyMojo.java:185)
+27272	    at jdk.internal.reflect.DirectMethodHandleAccessor.invoke (DirectMethodHandleAccessor.java:103)
+27273	    at java.lang.reflect.Method.invoke (Method.java:580)
+27274	    at com.gradle.maven.cache.extension.c.n.a (SourceFile:53)
+27275	    at com.gradle.maven.cache.extension.c.d.a (SourceFile:27)
+27276	    at com.gradle.maven.cache.extension.c.q.a (SourceFile:23)
+27277	    at com.gradle.maven.cache.extension.c.j.a (SourceFile:28)
+27278	    at com.gradle.maven.cache.extension.c.p.a (SourceFile:27)
+27279	    at com.gradle.maven.cache.extension.c.b.c (SourceFile:118)
+27280	    at com.gradle.maven.cache.extension.c.b.a (SourceFile:62)
+27281	    at com.gradle.maven.cache.extension.c.g.a (SourceFile:27)
+27282	    at com.gradle.maven.cache.extension.c.a.a (SourceFile:46)
+27283	    at com.gradle.maven.cache.extension.c.o.a (SourceFile:18)
+27284	    at com.gradle.maven.cache.extension.c.a.a (SourceFile:46)
+27285	    at com.gradle.maven.cache.extension.c.c.a (SourceFile:26)
+27286	    at com.gradle.maven.cache.extension.c.h$1.run (SourceFile:35)
+27287	    at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute (SourceFile:30)
+27288	    at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute (SourceFile:27)
+27289	    at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute (SourceFile:67)
+27290	    at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute (SourceFile:60)
+27291	    at org.gradle.internal.operations.DefaultBuildOperationRunner.execute (SourceFile:167)
+27292	    at org.gradle.internal.operations.DefaultBuildOperationRunner.execute (SourceFile:60)
+27293	    at org.gradle.internal.operations.DefaultBuildOperationRunner.run (SourceFile:48)
+27294	    at com.gradle.maven.cache.extension.c.h.a (SourceFile:31)
+27295	    at com.gradle.maven.cache.extension.c.m.a (SourceFile:80)
+27296	    at com.gradle.maven.cache.extension.g.b.lambda$createProxy$0 (SourceFile:77)
+27297	    at jdk.proxy14.$Proxy99.execute (Unknown Source)
+27298	    at com.gradle.maven.scan.extension.internal.e.b.executeMojo (SourceFile:116)
+27299	    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute2 (MojoExecutor.java:342)
+27300	    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute (MojoExecutor.java:326)
+27301	    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:222)
+27302	    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:183)
+27303	    at org.apache.maven.lifecycle.internal.MojoExecutor.access$000 (MojoExecutor.java:81)
+27304	    at org.apache.maven.lifecycle.internal.MojoExecutor$1.run (MojoExecutor.java:171)
+27305	    at org.apache.maven.plugin.DefaultMojosExecutionStrategy.execute (DefaultMojosExecutionStrategy.java:39)
+27306	    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:168)
+27307	    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:106)
+27308	    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:74)
+27309	    at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build (SingleThreadedBuilder.java:56)
+27310	    at org.apache.maven.lifecycle.internal.LifecycleStarter.execute (LifecycleStarter.java:121)
+27311	    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:267)
+27312	    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:179)
+27313	    at org.apache.maven.DefaultMaven.execute (DefaultMaven.java:105)
+27314	    at org.apache.maven.cli.MavenCli.execute (MavenCli.java:1089)
+27315	    at org.apache.maven.cli.MavenCli.doMain (MavenCli.java:299)
+27316	    at org.apache.maven.cli.MavenCli.main (MavenCli.java:224)
+27317	    at jdk.internal.reflect.DirectMethodHandleAccessor.invoke (DirectMethodHandleAccessor.java:103)
+27318	    at java.lang.reflect.Method.invoke (Method.java:580)
+27319	    at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced (Launcher.java:255)
+27320	    at org.codehaus.plexus.classworlds.launcher.Launcher.launch (Launcher.java:201)
+27321	    at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode (Launcher.java:362)
+27322	    at org.codehaus.plexus.classworlds.launcher.Launcher.main (Launcher.java:314)
+27323	[ERROR]
+27324	[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+27325	[ERROR]
+27326	[ERROR] For more information about the errors and possible solutions, please read the following articles:
+27327	[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+27328	[INFO] Found unpublished build scan 1797602489342-4bc9cca2-bf10-4e52-aeb9-82b90c112d4f
+27329	##[error]Process completed with exit code 1.
+27330	##[group]Run find . -name '*-reports' -type d -o -name '*.log' | tar -czf test-reports.tgz -T -
+27331	find . -name '*-reports' -type d -o -name '*.log' | tar -czf test-reports.tgz -T -
+27332	shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+27333	env:
+27334	  LANG: en_US.UTF-8
+27335	  COMMON_MAVEN_ARGS: -e -B --settings .github/mvn-settings.xml --fail-at-end
+27336	  COMMON_TEST_MAVEN_ARGS: -Dformat.skip -Denforcer.skip -DskipDocs -Dforbiddenapis.skip -DskipExtensionValidation -DskipCodestartValidation -Dscalpel.enabled=false
+27337	  NATIVE_TEST_MAVEN_ARGS: -Dtest-containers -Dstart-containers -Dquarkus.native.native-image-xmx=6g -Dnative -Dnative.surefire.skip -Dno-descriptor-tests clean install -DskipDocs
+27338	  JVM_TEST_MAVEN_ARGS: -Dtest-containers -Dstart-containers -Dquarkus.test.hang-detection-timeout=300
+27339	  PTS_MAVEN_ARGS:
+27340	  PULL_REQUEST_NUMBER: 58221
+27341	  MVNW_REPOURL: https://maven-central.storage-download.googleapis.com/maven2
+27342	  MAVEN_OPTS: -Xmx2g -XX:MaxMetaspaceSize=1g -Dmaven.ext.class.path=D:\a\_actions\gradle\develocity-actions\b8f7a85ff7bd4e08e804f3e5331e5c48b2e6eb17\dist\maven-build-scan-capture-extension\maven-build-scan-capture-extension.jar
+27343	  RUNS_ON_ENABLED: false
+27344	  GE_TAGS: jdk-21 Windows,distribution-temurin
+27345	  GE_CUSTOM_VALUES: gh-job-name=Maven Tests - JDK 21 Windows
+27346	  JAVA_HOME: C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\21.0.13-100000002.0\x64
+27347	  JAVA_HOME_21_X64: C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\21.0.13-100000002.0\x64
+27348	  MAVEN_ARGS: -ntp
+27349	  INPUT_CAPTURE_STRATEGY: ON_DEMAND
+27350	  INPUT_CAPTURE_UNPUBLISHED_BUILD_SCANS: true
+27351	  INPUT_CAPTURE_BUILD_SCAN_LINKS: true
+27352	  INPUT_JOB_NAME: Maven Tests - JDK 21 Windows
+27353	  SETUP_WORKFLOW_NAME: Quarkus CI
+27354	  PR_NUMBER: 58221
+27355	  BUILD_SCAN_DATA_DIR: C:\Users\runneradmin\.m2\.develocity\build-scan-data
+27356	  BUILD_SCAN_DATA_COPY_DIR: D:\a\_temp\maven-build-scan-data\build-scan-data
+27357	  BUILD_SCAN_METADATA_DIR: C:\Users\runneradmin\.m2\.develocity\build-scan-metadata
+27358	  BUILD_SCAN_METADATA_COPY_DIR: D:\a\_temp\maven-build-scan-data\build-scan-metadata
+27359	##[endgroup]
+27360	##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+27361	with:
+27362	  name: test-reports-maven-java21 Windows
+27363	  path: test-reports.tgz
+27364	  retention-days: 7
+27365	  if-no-files-found: warn
+27366	  compression-level: 6
+27367	  overwrite: false
+27368	  include-hidden-files: false
+27369	  archive: true
+27370	env:
+27371	  LANG: en_US.UTF-8
+27372	  COMMON_MAVEN_ARGS: -e -B --settings .github/mvn-settings.xml --fail-at-end
+27373	  COMMON_TEST_MAVEN_ARGS: -Dformat.skip -Denforcer.skip -DskipDocs -Dforbiddenapis.skip -DskipExtensionValidation -DskipCodestartValidation -Dscalpel.enabled=false
+27374	  NATIVE_TEST_MAVEN_ARGS: -Dtest-containers -Dstart-containers -Dquarkus.native.native-image-xmx=6g -Dnative -Dnative.surefire.skip -Dno-descriptor-tests clean install -DskipDocs
+27375	  JVM_TEST_MAVEN_ARGS: -Dtest-containers -Dstart-containers -Dquarkus.test.hang-detection-timeout=300
+27376	  PTS_MAVEN_ARGS:
+27377	  PULL_REQUEST_NUMBER: 58221
+27378	  MVNW_REPOURL: https://maven-central.storage-download.googleapis.com/maven2
+27379	  MAVEN_OPTS: -Xmx2g -XX:MaxMetaspaceSize=1g -Dmaven.ext.class.path=D:\a\_actions\gradle\develocity-actions\b8f7a85ff7bd4e08e804f3e5331e5c48b2e6eb17\dist\maven-build-scan-capture-extension\maven-build-scan-capture-extension.jar
+27380	  RUNS_ON_ENABLED: false
+27381	  GE_TAGS: jdk-21 Windows,distribution-temurin
+27382	  GE_CUSTOM_VALUES: gh-job-name=Maven Tests - JDK 21 Windows
+27383	  JAVA_HOME: C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\21.0.13-100000002.0\x64
+27384	  JAVA_HOME_21_X64: C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\21.0.13-100000002.0\x64
+27385	  MAVEN_ARGS: -ntp
+27386	  INPUT_CAPTURE_STRATEGY: ON_DEMAND
+27387	  INPUT_CAPTURE_UNPUBLISHED_BUILD_SCANS: true
+27388	  INPUT_CAPTURE_BUILD_SCAN_LINKS: true
+27389	  INPUT_JOB_NAME: Maven Tests - JDK 21 Windows
+27390	  SETUP_WORKFLOW_NAME: Quarkus CI
+27391	  PR_NUMBER: 58221
+27392	  BUILD_SCAN_DATA_DIR: C:\Users\runneradmin\.m2\.develocity\build-scan-data
+27393	  BUILD_SCAN_DATA_COPY_DIR: D:\a\_temp\maven-build-scan-data\build-scan-data
+27394	  BUILD_SCAN_METADATA_DIR: C:\Users\runneradmin\.m2\.develocity\build-scan-metadata
+27395	  BUILD_SCAN_METADATA_COPY_DIR: D:\a\_temp\maven-build-scan-data\build-scan-metadata
+27396	##[endgroup]
+27397	With the provided path, there will be 1 file uploaded
+27398	Artifact name is valid!
+27399	Root directory input is valid!
+27400	Uploading artifact: test-reports-maven-java21 Windows.zip
+27401	Beginning upload of artifact content to blob storage
+27402	Uploaded bytes 1297224
+27403	Finished uploading artifact content to blob storage!
+27404	SHA256 digest of uploaded artifact is df108115674a06940cd4322ae078d3d6a7b8ca81ce26c9536122d414c6881db6
+27405	Finalizing artifact upload
+27406	Artifact test-reports-maven-java21 Windows successfully finalized. Artifact ID 17233291543
+27407	Artifact test-reports-maven-java21 Windows has been successfully uploaded! Final size is 1297224 bytes. Artifact ID is 17233291543
+27408	Artifact download URL: https://github.com/quarkusio/quarkus/actions/runs/50291182498/artifacts/17233291543
+27409	##[group]Run if [ -d 'integration-tests/maven/target/test-classes/projects/qit?fast?jar' ]; then mv 'integration-tests/maven/target/test-classes/projects/qit?fast?jar' 'integration-tests/maven/target/test-classes/projects/qit--fast--jar'; fi
+27410	if [ -d 'integration-tests/maven/target/test-classes/projects/qit?fast?jar' ]; then mv 'integration-tests/maven/target/test-classes/projects/qit?fast?jar' 'integration-tests/maven/target/test-classes/projects/qit--fast--jar'; fi
+27411	if [ -d 'integration-tests/maven/target/test-classes/projects/qit?legacy?jar' ]; then mv 'integration-tests/maven/target/test-classes/projects/qit?legacy?jar' 'integration-tests/maven/target/test-classes/projects/qit--legacy--jar'; fi
+27412	if [ -d 'integration-tests/maven/target/test-classes/projects/qit?uber?jar' ]; then mv 'integration-tests/maven/target/test-classes/projects/qit?uber?jar' 'integration-tests/maven/target/test-classes/projects/qit--uber--jar'; fi
+27413	shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+27414	env:
+27415	  LANG: en_US.UTF-8
+27416	  COMMON_MAVEN_ARGS: -e -B --settings .github/mvn-settings.xml --fail-at-end
+27417	  COMMON_TEST_MAVEN_ARGS: -Dformat.skip -Denforcer.skip -DskipDocs -Dforbiddenapis.skip -DskipExtensionValidation -DskipCodestartValidation -Dscalpel.enabled=false
+27418	  NATIVE_TEST_MAVEN_ARGS: -Dtest-containers -Dstart-containers -Dquarkus.native.native-image-xmx=6g -Dnative -Dnative.surefire.skip -Dno-descriptor-tests clean install -DskipDocs
+27419	  JVM_TEST_MAVEN_ARGS: -Dtest-containers -Dstart-containers -Dquarkus.test.hang-detection-timeout=300
+27420	  PTS_MAVEN_ARGS:
+27421	  PULL_REQUEST_NUMBER: 58221
+27422	  MVNW_REPOURL: https://maven-central.storage-download.googleapis.com/maven2
+27423	  MAVEN_OPTS: -Xmx2g -XX:MaxMetaspaceSize=1g -Dmaven.ext.class.path=D:\a\_actions\gradle\develocity-actions\b8f7a85ff7bd4e08e804f3e5331e5c48b2e6eb17\dist\maven-build-scan-capture-extension\maven-build-scan-capture-extension.jar
+27424	  RUNS_ON_ENABLED: false
+27425	  GE_TAGS: jdk-21 Windows,distribution-temurin
+27426	  GE_CUSTOM_VALUES: gh-job-name=Maven Tests - JDK 21 Windows
+27427	  JAVA_HOME: C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\21.0.13-100000002.0\x64
+27428	  JAVA_HOME_21_X64: C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\21.0.13-100000002.0\x64
+27429	  MAVEN_ARGS: -ntp
+27430	  INPUT_CAPTURE_STRATEGY: ON_DEMAND
+27431	  INPUT_CAPTURE_UNPUBLISHED_BUILD_SCANS: true
+27432	  INPUT_CAPTURE_BUILD_SCAN_LINKS: true
+27433	  INPUT_JOB_NAME: Maven Tests - JDK 21 Windows
+27434	  SETUP_WORKFLOW_NAME: Quarkus CI
+27435	  PR_NUMBER: 58221
+27436	  BUILD_SCAN_DATA_DIR: C:\Users\runneradmin\.m2\.develocity\build-scan-data
+27437	  BUILD_SCAN_DATA_COPY_DIR: D:\a\_temp\maven-build-scan-data\build-scan-data
+27438	  BUILD_SCAN_METADATA_DIR: C:\Users\runneradmin\.m2\.develocity\build-scan-metadata
+27439	  BUILD_SCAN_METADATA_COPY_DIR: D:\a\_temp\maven-build-scan-data\build-scan-metadata
+27440	##[endgroup]
+27441	##[group]Run 7z a -tzip build-reports.zip -r \
+27442	7z a -tzip build-reports.zip -r \
+27443	    '**/target/*-reports/TEST-*.xml' \
+27444	    'target/build-report.json' \
+27445	    'target/gradle-build-scan-url.txt' \
+27446	    LICENSE
+27447	shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+27448	env:
+27449	  LANG: en_US.UTF-8
+27450	  COMMON_MAVEN_ARGS: -e -B --settings .github/mvn-settings.xml --fail-at-end
+27451	  COMMON_TEST_MAVEN_ARGS: -Dformat.skip -Denforcer.skip -DskipDocs -Dforbiddenapis.skip -DskipExtensionValidation -DskipCodestartValidation -Dscalpel.enabled=false
+27452	  NATIVE_TEST_MAVEN_ARGS: -Dtest-containers -Dstart-containers -Dquarkus.native.native-image-xmx=6g -Dnative -Dnative.surefire.skip -Dno-descriptor-tests clean install -DskipDocs
+27453	  JVM_TEST_MAVEN_ARGS: -Dtest-containers -Dstart-containers -Dquarkus.test.hang-detection-timeout=300
+27454	  PTS_MAVEN_ARGS:
+27455	  PULL_REQUEST_NUMBER: 58221
+27456	  MVNW_REPOURL: https://maven-central.storage-download.googleapis.com/maven2
+27457	  MAVEN_OPTS: -Xmx2g -XX:MaxMetaspaceSize=1g -Dmaven.ext.class.path=D:\a\_actions\gradle\develocity-actions\b8f7a85ff7bd4e08e804f3e5331e5c48b2e6eb17\dist\maven-build-scan-capture-extension\maven-build-scan-capture-extension.jar
+27458	  RUNS_ON_ENABLED: false
+27459	  GE_TAGS: jdk-21 Windows,distribution-temurin
+27460	  GE_CUSTOM_VALUES: gh-job-name=Maven Tests - JDK 21 Windows
+27461	  JAVA_HOME: C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\21.0.13-100000002.0\x64
+27462	  JAVA_HOME_21_X64: C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\21.0.13-100000002.0\x64
+27463	  MAVEN_ARGS: -ntp
+27464	  INPUT_CAPTURE_STRATEGY: ON_DEMAND
+27465	  INPUT_CAPTURE_UNPUBLISHED_BUILD_SCANS: true
+27466	  INPUT_CAPTURE_BUILD_SCAN_LINKS: true
+27467	  INPUT_JOB_NAME: Maven Tests - JDK 21 Windows
+27468	  SETUP_WORKFLOW_NAME: Quarkus CI
+27469	  PR_NUMBER: 58221
+27470	  BUILD_SCAN_DATA_DIR: C:\Users\runneradmin\.m2\.develocity\build-scan-data
+27471	  BUILD_SCAN_DATA_COPY_DIR: D:\a\_temp\maven-build-scan-data\build-scan-data
+27472	  BUILD_SCAN_METADATA_DIR: C:\Users\runneradmin\.m2\.develocity\build-scan-metadata
+27473	  BUILD_SCAN_METADATA_COPY_DIR: D:\a\_temp\maven-build-scan-data\build-scan-metadata
+27474	##[endgroup]
+27475
+27476	7-Zip 26.06 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-11-06
+27477
+27478	Scanning the drive:
+27479	120 files, 10545033 bytes (11 MiB)
+27480
+27481	Creating archive: build-reports.zip
+27482
+27483	Add new data to archive: 120 files, 10545033 bytes (11 MiB)
+27484
+27485
+27486	Files read from disk: 120
+27487	Archive size: 1463017 bytes (1429 KiB)
+27488	Everything is Ok
+27489	##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+27490	with:
+27491	  name: build-reports-1-Maven Tests - JDK 21 Windows
+27492	  path: build-reports.zip
+27493
+27494	  retention-days: 7
+27495	  if-no-files-found: warn
+27496	  compression-level: 6
+27497	  overwrite: false
+27498	  include-hidden-files: false
+27499	  archive: true
+27500	env:
+27501	  LANG: en_US.UTF-8
+27502	  COMMON_MAVEN_ARGS: -e -B --settings .github/mvn-settings.xml --fail-at-end
+27503	  COMMON_TEST_MAVEN_ARGS: -Dformat.skip -Denforcer.skip -DskipDocs -Dforbiddenapis.skip -DskipExtensionValidation -DskipCodestartValidation -Dscalpel.enabled=false
+27504	  NATIVE_TEST_MAVEN_ARGS: -Dtest-containers -Dstart-containers -Dquarkus.native.native-image-xmx=6g -Dnative -Dnative.surefire.skip -Dno-descriptor-tests clean install -DskipDocs
+27505	  JVM_TEST_MAVEN_ARGS: -Dtest-containers -Dstart-containers -Dquarkus.test.hang-detection-timeout=300
+27506	  PTS_MAVEN_ARGS:
+27507	  PULL_REQUEST_NUMBER: 58221
+27508	  MVNW_REPOURL: https://maven-central.storage-download.googleapis.com/maven2
+27509	  MAVEN_OPTS: -Xmx2g -XX:MaxMetaspaceSize=1g -Dmaven.ext.class.path=D:\a\_actions\gradle\develocity-actions\b8f7a85ff7bd4e08e804f3e5331e5c48b2e6eb17\dist\maven-build-scan-capture-extension\maven-build-scan-capture-extension.jar
+27510	  RUNS_ON_ENABLED: false
+27511	  GE_TAGS: jdk-21 Windows,distribution-temurin
+27512	  GE_CUSTOM_VALUES: gh-job-name=Maven Tests - JDK 21 Windows
+27513	  JAVA_HOME: C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\21.0.13-100000002.0\x64
+27514	  JAVA_HOME_21_X64: C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\21.0.13-100000002.0\x64
+27515	  MAVEN_ARGS: -ntp
+27516	  INPUT_CAPTURE_STRATEGY: ON_DEMAND
+27517	  INPUT_CAPTURE_UNPUBLISHED_BUILD_SCANS: true
+27518	  INPUT_CAPTURE_BUILD_SCAN_LINKS: true
+27519	  INPUT_JOB_NAME: Maven Tests - JDK 21 Windows
+27520	  SETUP_WORKFLOW_NAME: Quarkus CI
+27521	  PR_NUMBER: 58221
+27522	  BUILD_SCAN_DATA_DIR: C:\Users\runneradmin\.m2\.develocity\build-scan-data
+27523	  BUILD_SCAN_DATA_COPY_DIR: D:\a\_temp\maven-build-scan-data\build-scan-data
+27524	  BUILD_SCAN_METADATA_DIR: C:\Users\runneradmin\.m2\.develocity\build-scan-metadata
+27525	  BUILD_SCAN_METADATA_COPY_DIR: D:\a\_temp\maven-build-scan-data\build-scan-metadata
+27526	##[endgroup]
+27527	With the provided path, there will be 1 file uploaded
+27528	Artifact name is valid!
+27529	Root directory input is valid!
+27530	Uploading artifact: build-reports-1-Maven Tests - JDK 21 Windows.zip
+27531	Beginning upload of artifact content to blob storage
+27532	Uploaded bytes 1306073
+27533	Finished uploading artifact content to blob storage!
+27534	SHA256 digest of uploaded artifact is 615efc2e7284dda099485debae90102fcff63a0dfc37cfafa2bc686ea4e4fd22
+27535	Finalizing artifact upload
+27536	Artifact build-reports-1-Maven Tests - JDK 21 Windows successfully finalized. Artifact ID 17232054084
+27537	Artifact build-reports-1-Maven Tests - JDK 21 Windows has been successfully uploaded! Final size is 1306073 bytes. Artifact ID is 17232054084
+27538	Artifact download URL: https://github.com/quarkusio/quarkus/actions/runs/50291182498/artifacts/17232054084
+27539	Post job cleanup.
+27540	Artifact name is valid!
+27541	Root directory input is valid!
+27542	Uploading artifact: maven-build-scan-data-Quarkus-CI-Maven-Tests---JDK-21-Windows-74162.zip
+27543	Beginning upload of artifact content to blob storage
+27544	Uploaded bytes 614573
+27545	Finished uploading artifact content to blob storage!
+27546	SHA256 digest of uploaded artifact is 23a44db533d915e87f46e405aae62ac2fc8a83fd1fa8b7fb4ee2111278c5e32f
+27547	Finalizing artifact upload
+27548	Artifact maven-build-scan-data-Quarkus-CI-Maven-Tests---JDK-21-Windows-74162 successfully finalized. Artifact ID 17233665093
+27549	Post job cleanup.
+27550	Post job cleanup.
+27551	[command]"C:\Program Files\Git\bin\git.exe" version
+27552	git version 2.56.1.windows.2
+27553	Copying 'C:\Users\runneradmin\.gitconfig' to 'D:\a\_temp\d1bc2772-5bd7-46cb-b018-31108184f4ab\.gitconfig'
+27554	Temporarily overriding HOME='D:\a\_temp\d1bc2772-5bd7-46cb-b018-31108184f4ab' before making global git config changes
+27555	Adding repository directory to the temporary git global config as a safe directory
+27556	[command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\quarkus\quarkus
+27557	Removing SSH command configuration
+27558	[command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+27559	[command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+27560	Removing HTTP extra header
+27561	[command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+27562	[command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+27563	Removing includeIf entries pointing to credentials config files
+27564	[command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+27565	includeif.gitdir:D:/a/quarkus/quarkus/.git.path
+27566	includeif.gitdir:D:/a/quarkus/quarkus/.git/worktrees/*.path
+27567	includeif.gitdir:/github/workspace/.git.path
+27568	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+27569	[command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:D:/a/quarkus/quarkus/.git.path
+27570	D:\a\_temp\git-credentials-b9193a6d-e97b-453e-ad34-ebe21559e843.config
+27571	[command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:D:/a/quarkus/quarkus/.git.path D\:\\a\\_temp\\git\-credentials\-b9193a6d\-e97b\-453e\-ad34\-ebe21559e843\.config
+27572	[command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:D:/a/quarkus/quarkus/.git/worktrees/*.path
+27573	D:\a\_temp\git-credentials-b9193a6d-e97b-453e-ad34-ebe21559e843.config
+27574	[command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:D:/a/quarkus/quarkus/.git/worktrees/*.path D\:\\a\\_temp\\git\-credentials\-b9193a6d\-e97b\-453e\-ad34\-ebe21559e843\.config
+27575	[command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:/github/workspace/.git.path
+27576	/github/runner_temp/git-credentials-b9193a6d-e97b-453e-ad34-ebe21559e843.config
+27577	[command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-b9193a6d\-e97b\-453e\-ad34\-ebe21559e843\.config
+27578	[command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+27579	/github/runner_temp/git-credentials-b9193a6d-e97b-453e-ad34-ebe21559e843.config
+27580	[command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-b9193a6d\-e97b\-453e\-ad34\-ebe21559e843\.config
+27581	[command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+27582	Removing credentials config 'D:\a\_temp\git-credentials-b9193a6d-e97b-453e-ad34-ebe21559e843.config'
+27583	Post job cleanup.
+27584	This action is only meant to be run on RunsOn (https://runs-on.com) runners, skipping all operations
+27585	Cleaning up orphan processes

@@ -1,0 +1,187 @@
+0	Process completed with exit code 1.
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261207.648
+5	Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+6	Build Date: 2026-12-07T12:11:09Z
+7	Worker ID: {0f53910a-60e0-4e1f-acd4-bad2f0c7f0fe}
+8	Region: us-east-1
+9	Cloud: AWS
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	26.04.1
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-26.04
+18	Version: 20261214.36.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Contents: read
+24	Metadata: read
+25	##[endgroup]
+26	Secret source: None
+27	Cache mode: write
+28	Prepare workflow directory
+29	Prepare all required actions
+30	Getting action download info
+31	Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+32	Complete job name: check
+33	##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+34	with:
+35	  persist-credentials: false
+36	  repository: psf/black
+37	  token: [REDACTED]
+38	  ssh-strict: true
+39	  ssh-user: git
+40	  clean: true
+41	  sparse-checkout-cone-mode: true
+42	  fetch-depth: 1
+43	  fetch-tags: false
+44	  show-progress: true
+45	  lfs: false
+46	  submodules: false
+47	  set-safe-directory: true
+48	  allow-unsafe-pr-checkout: false
+49	env:
+50	  PIP_UPLOADED_PRIOR_TO: P2D
+51	##[endgroup]
+52	Syncing repository: psf/black
+53	##[group]Getting Git version info
+54	Working directory is '/home/runner/work/black/black'
+55	[command]/usr/bin/git version
+56	git version 2.56.1
+57	##[endgroup]
+58	Temporarily overriding HOME='/home/runner/work/_temp/5c7c2e59-d833-4129-9911-62a82708c9c8' before making global git config changes
+59	Adding repository directory to the temporary git global config as a safe directory
+60	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/black/black
+61	Deleting the contents of '/home/runner/work/black/black'
+62	##[group]Determining repository object format
+63	##[endgroup]
+64	##[group]Initializing the repository
+65	[command]/usr/bin/git init /home/runner/work/black/black
+66	hint: Using 'master' as the name for the initial branch. This default branch name
+67	hint: will change to "main" in Git 3.0. To configure the initial branch name
+68	hint: to use in all of your new repositories, which will suppress this warning,
+69	hint: call:
+70	hint:
+71	hint: 	git config --global init.defaultBranch <name>
+72	hint:
+73	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+74	hint: 'development'. The just-created branch can be renamed via this command:
+75	hint:
+76	hint: 	git branch -m <name>
+77	hint:
+78	hint: Disable this message with "git config set advice.defaultBranchName false"
+79	Initialized empty Git repository in /home/runner/work/black/black/.git/
+80	[command]/usr/bin/git remote add origin https://github.com/psf/black
+81	##[endgroup]
+82	##[group]Disabling automatic garbage collection
+83	[command]/usr/bin/git config --local gc.auto 0
+84	##[endgroup]
+85	##[group]Setting up auth
+86	Removing SSH command configuration
+87	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+88	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+89	Removing HTTP extra header
+90	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+91	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+92	Removing includeIf entries pointing to credentials config files
+93	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+94	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+95	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-297fc644-a606-4581-a099-c937a1d81243.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+96	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/black/black/.git.path /home/runner/work/_temp/git-credentials-297fc644-a606-4581-a099-c937a1d81243.config
+97	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/black/black/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-297fc644-a606-4581-a099-c937a1d81243.config
+98	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-297fc644-a606-4581-a099-c937a1d81243.config
+99	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-297fc644-a606-4581-a099-c937a1d81243.config
+100	##[endgroup]
+101	##[group]Fetching the repository
+102	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +555dc64f2fd1b073f139df889253754cb21c90cd:refs/remotes/pull/5906/merge
+103	From https://github.com/psf/black
+104	 * [new ref]         555dc64f2fd1b073f139df889253754cb21c90cd -> pull/5906/merge
+105	##[endgroup]
+106	##[group]Determining the checkout info
+107	##[endgroup]
+108	[command]/usr/bin/git sparse-checkout disable
+109	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+110	##[group]Checking out the ref
+111	[command]/usr/bin/git checkout --progress --force refs/remotes/pull/5906/merge
+112	Note: switching to 'refs/remotes/pull/5906/merge'.
+113
+114	You are in 'detached HEAD' state. You can look around, make experimental
+115	changes and commit them, and you can discard any commits you make in this
+116	state without impacting any branches by switching back to a branch.
+117
+118	If you want to create a new branch to retain commits you create, you may
+119	do so (now or later) by using -c with the switch command. Example:
+120
+121	  git switch -c <new-branch-name>
+122
+123	Or undo this operation with:
+124
+125	  git switch -
+126
+127	Turn off this advice by setting config variable advice.detachedHead to false
+128
+129	HEAD is now at 555dc64 Merge 13ad19af9154acc21a34d2de3c4c6760b0f56658 into 40e3ab1a50d85129b7d455bb2f77ae9998c422d1
+130	##[endgroup]
+131	[command]/usr/bin/git log -1 --format=%H
+132	555dc64f2fd1b073f139df889253754cb21c90cd
+133	##[group]Removing auth
+134	Removing SSH command configuration
+135	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+136	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+137	Removing HTTP extra header
+138	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+139	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+140	Removing includeIf entries pointing to credentials config files
+141	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+142	includeif.gitdir:/home/runner/work/black/black/.git.path
+143	includeif.gitdir:/home/runner/work/black/black/.git/worktrees/*.path
+144	includeif.gitdir:/github/workspace/.git.path
+145	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+146	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/black/black/.git.path
+147	/home/runner/work/_temp/git-credentials-297fc644-a606-4581-a099-c937a1d81243.config
+148	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/black/black/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-297fc644\-a606\-4581\-a099\-c937a1d81243\.config
+149	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/black/black/.git/worktrees/*.path
+150	/home/runner/work/_temp/git-credentials-297fc644-a606-4581-a099-c937a1d81243.config
+151	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/black/black/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-297fc644\-a606\-4581\-a099\-c937a1d81243\.config
+152	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+153	/github/runner_temp/git-credentials-297fc644-a606-4581-a099-c937a1d81243.config
+154	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-297fc644\-a606\-4581\-a099\-c937a1d81243\.config
+155	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+156	/github/runner_temp/git-credentials-297fc644-a606-4581-a099-c937a1d81243.config
+157	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-297fc644\-a606\-4581\-a099\-c937a1d81243\.config
+158	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+159	Removing credentials config '/home/runner/work/_temp/git-credentials-297fc644-a606-4581-a099-c937a1d81243.config'
+160	##[endgroup]
+161	##[group]Run grep -P '\((#\d+,\s+)*#5906(,\s+#\d+)*\)$' CHANGES.md || \
+162	grep -P '\((#\d+,\s+)*#5906(,\s+#\d+)*\)$' CHANGES.md || \
+163	(echo "Please add '(#5906)' change line to CHANGES.md (or if appropriate, ask a maintainer to add the 'ci: skip news' label)" && \
+164	exit 1)
+165	shell: /usr/bin/bash -e {0}
+166	env:
+167	  PIP_UPLOADED_PRIOR_TO: P2D
+168	##[endgroup]
+169	Please add '(#5906)' change line to CHANGES.md (or if appropriate, ask a maintainer to add the 'ci: skip news' label)
+170	##[error]Process completed with exit code 1.
+171	Post job cleanup.
+172	[command]/usr/bin/git version
+173	git version 2.56.1
+174	Temporarily overriding HOME='/home/runner/work/_temp/6564d602-6cbc-4dfc-8891-8bdc7908cc8d' before making global git config changes
+175	Adding repository directory to the temporary git global config as a safe directory
+176	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/black/black
+177	Removing SSH command configuration
+178	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+179	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+180	Removing HTTP extra header
+181	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+182	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+183	Removing includeIf entries pointing to credentials config files
+184	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+185	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+186	Cleaning up orphan processes

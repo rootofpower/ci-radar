@@ -1,0 +1,374 @@
+0	Build run: https://github.com/strimzi/strimzi-kafka-operator/actions/runs/50313352065
+0	❌ Build workflow failed with conclusion: action_required
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261207.648
+5	Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+6	Build Date: 2026-12-07T12:11:09Z
+7	Worker ID: {a4338b81-ba88-4bb0-99a9-ba5a4702a23f}
+8	Region: centralus
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	26.04.1
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-26.04
+18	Version: 20261214.36.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Contents: read
+24	Metadata: read
+25	PullRequests: write
+26	##[endgroup]
+27	Secret source: Actions
+28	Cache mode: read
+29	Prepare workflow directory
+30	Prepare all required actions
+31	Getting action download info
+32	Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+33	Complete job name: check-build
+34	##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+35	with:
+36	  ref: refs/pull/13501/merge
+37	  repository: strimzi/strimzi-kafka-operator
+38	  token: [REDACTED]
+39	  ssh-strict: true
+40	  ssh-user: git
+41	  persist-credentials: true
+42	  clean: true
+43	  sparse-checkout-cone-mode: true
+44	  fetch-depth: 1
+45	  fetch-tags: false
+46	  show-progress: true
+47	  lfs: false
+48	  submodules: false
+49	  set-safe-directory: true
+50	  allow-unsafe-pr-checkout: false
+51	##[endgroup]
+52	Syncing repository: strimzi/strimzi-kafka-operator
+53	##[group]Getting Git version info
+54	Working directory is '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator'
+55	[command]/usr/bin/git version
+56	git version 2.56.1
+57	##[endgroup]
+58	Temporarily overriding HOME='/home/runner/work/_temp/3c47936e-3b43-461e-bb64-02f1d9deeb3a' before making global git config changes
+59	Adding repository directory to the temporary git global config as a safe directory
+60	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator
+61	Deleting the contents of '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator'
+62	##[group]Determining repository object format
+63	##[endgroup]
+64	##[group]Initializing the repository
+65	[command]/usr/bin/git init /home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator
+66	hint: Using 'master' as the name for the initial branch. This default branch name
+67	hint: will change to "main" in Git 3.0. To configure the initial branch name
+68	hint: to use in all of your new repositories, which will suppress this warning,
+69	hint: call:
+70	hint:
+71	hint: 	git config --global init.defaultBranch <name>
+72	hint:
+73	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+74	hint: 'development'. The just-created branch can be renamed via this command:
+75	hint:
+76	hint: 	git branch -m <name>
+77	hint:
+78	hint: Disable this message with "git config set advice.defaultBranchName false"
+79	Initialized empty Git repository in /home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/.git/
+80	[command]/usr/bin/git remote add origin https://github.com/strimzi/strimzi-kafka-operator
+81	##[endgroup]
+82	##[group]Disabling automatic garbage collection
+83	[command]/usr/bin/git config --local gc.auto 0
+84	##[endgroup]
+85	##[group]Setting up auth
+86	Removing SSH command configuration
+87	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+88	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+89	Removing HTTP extra header
+90	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+91	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+92	Removing includeIf entries pointing to credentials config files
+93	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+94	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+95	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-a478056e-d818-4afb-8d47-8950422efb9f.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+96	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/.git.path /home/runner/work/_temp/git-credentials-a478056e-d818-4afb-8d47-8950422efb9f.config
+97	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-a478056e-d818-4afb-8d47-8950422efb9f.config
+98	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-a478056e-d818-4afb-8d47-8950422efb9f.config
+99	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-a478056e-d818-4afb-8d47-8950422efb9f.config
+100	##[endgroup]
+101	##[group]Fetching the repository
+102	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +refs/pull/13501/merge:refs/remotes/pull/13501/merge
+103	From https://github.com/strimzi/strimzi-kafka-operator
+104	 * [new ref]         refs/pull/13501/merge -> pull/13501/merge
+105	##[endgroup]
+106	##[group]Determining the checkout info
+107	##[endgroup]
+108	[command]/usr/bin/git sparse-checkout disable
+109	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+110	##[group]Checking out the ref
+111	[command]/usr/bin/git checkout --progress --force refs/remotes/pull/13501/merge
+112	Note: switching to 'refs/remotes/pull/13501/merge'.
+113
+114	You are in 'detached HEAD' state. You can look around, make experimental
+115	changes and commit them, and you can discard any commits you make in this
+116	state without impacting any branches by switching back to a branch.
+117
+118	If you want to create a new branch to retain commits you create, you may
+119	do so (now or later) by using -c with the switch command. Example:
+120
+121	  git switch -c <new-branch-name>
+122
+123	Or undo this operation with:
+124
+125	  git switch -
+126
+127	Turn off this advice by setting config variable advice.detachedHead to false
+128
+129	HEAD is now at a91c022 Merge c9c006d3b055524d07da3fe89375ec2ea5eea199 into cb36229d4182c9e0b86836b9ec073bc0c6db6bdf
+130	##[endgroup]
+131	[command]/usr/bin/git log -1 --format=%H
+132	a91c022fa22fb1a85051b30021242bd52fbf3aab
+133	Prepare all required actions
+134	Getting action download info
+135	Download action repository 'actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3' (SHA:3a2844b7e9c422d3c10d287c895573f7108da1b3)
+136	##[group]Run ./.github/actions/utils/add-comment
+137	with:
+138	  commentMessage: :hourglass_flowing_sand: System test verification started: [link](https://github.com/strimzi/strimzi-kafka-operator/actions/runs/50472517936)
+139	Waiting for build to finish...
+140	##[endgroup]
+141	##[start-action display=Add comment;id=initial-comment.comment-and-check]
+142	##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+143	with:
+144	  script: const {owner, repo} = context.repo;
+145
+146	const msg       = process.env.MESSAGE
+147	const commentId = process.env.COMMENT_ID
+148	let   sha       = undefined
+149	let   prNumber  = undefined;
+150
+151	//------------------------------------------------------------------
+152	// 1) Work out PR number & HEAD SHA
+153	//------------------------------------------------------------------
+154	if (context.payload.pull_request) {
+155	  prNumber = context.payload.pull_request.number;
+156	  sha    ||= context.payload.pull_request.head.sha;
+157	} else if (context.payload.issue?.pull_request) {
+158	  prNumber = context.payload.issue.number;
+159	  if (!sha) {
+160	    const pr = await github.request(
+161	      context.payload.issue.pull_request.url);
+162	    sha = pr.data.head.sha;
+163	  }
+164	} else {
+165	  sha ||= context.sha;
+166	}
+167
+168	core.info(`Going to put a comment to PR "${prNumber}" ("${sha}") - "${msg}"`);
+169
+170	//------------------------------------------------------------------
+171	// 2) Add / update PR comment
+172	//------------------------------------------------------------------
+173	if (prNumber) {
+174	  // Update existing comment if commentId provided
+175	  if (commentId) {
+176	    core.info(`Updating existing comment ${commentId}`);
+177	    await github.rest.issues.updateComment({
+178	      owner,
+179	      repo,
+180	      comment_id: commentId,
+181	      body: msg
+182	    });
+183	    core.setOutput('comment-id', commentId);
+184	  } else {
+185	    // Create new comment
+186	    core.info(`Creating new comment`);
+187	    const comment = await github.rest.issues.createComment({
+188	      owner, repo, issue_number: prNumber, body: msg
+189	    });
+190	    core.setOutput('comment-id', comment.data.id);
+191	  }
+192	}
+193
+194	  github-token: [REDACTED]
+195	  debug: false
+196	  user-agent: actions/github-script
+197	  result-encoding: json
+198	  retries: 0
+199	  retry-exempt-status-codes: 400,401,403,404,422
+200	env:
+201	  MESSAGE: :hourglass_flowing_sand: System test verification started: [link](https://github.com/strimzi/strimzi-kafka-operator/actions/runs/50472517936)
+202	Waiting for build to finish...
+203	  COMMENT_ID:
+204	##[endgroup]
+205	Going to put a comment to PR "13501" ("c9c006d3b055524d07da3fe89375ec2ea5eea199") - ":hourglass_flowing_sand: System test verification started: [link](https://github.com/strimzi/strimzi-kafka-operator/actions/runs/50472517936)
+206	Waiting for build to finish..."
+207	Creating new comment
+208	##[end-action id=initial-comment.comment-and-check;outcome=success;conclusion=success;duration_ms=1394]
+209	##[group]Run echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+210	echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+211	shell: /usr/bin/bash -e {0}
+212	##[endgroup]
+213	Prepare all required actions
+214	Getting action download info
+215	Download action repository 'actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333' (SHA:9000827ccba6bdab643e8b6fd33ac0654aef8333)
+216	##[group]Run ./.github/actions/utils/compare-merge-commit
+217	with:
+218	  waitForBuild: true
+219	  maxWaitMinutes: 80
+220	  mergeCommitSha: a91c022fa22fb1a85051b30021242bd52fbf3aab
+221	  commitSha: c9c006d3b055524d07da3fe89375ec2ea5eea199
+222	##[endgroup]
+223	##[start-action display=Find Build Workflow Run;id=verify.find-build]
+224	##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+225	with:
+226	  script: const {owner, repo} = context.repo;
+227	const buildWorkflowName = 'build.yml';
+228	const sha = process.env.INPUT_SHA;
+229	const waitForBuild = process.env.WAIT_FOR_BUILD === 'true';
+230	const maxWaitMinutes = parseInt(process.env.MAX_WAIT_MINUTES);
+231
+232	core.info(`🔍 Looking for Build workflow run for commit: ${sha}`);
+233
+234	const maxWaitSeconds = maxWaitMinutes * 60;
+235	const startTime = Date.now();
+236
+237	// Function to find build run
+238	async function findBuildRun() {
+239	  const runs = await github.rest.actions.listWorkflowRuns({
+240	    owner,
+241	    repo,
+242	    workflow_id: buildWorkflowName,
+243	    head_sha: sha,
+244	    per_page: 1
+245	  });
+246	  return runs.data.workflow_runs[0];
+247	}
+248
+249	// Initial attempt to find build
+250	let buildRun = await findBuildRun();
+251
+252	if (!buildRun) {
+253	  if (waitForBuild) {
+254	    core.info('⏳ No build found yet. Waiting for build workflow to start...');
+255
+256	    // Wait for build to appear
+257	    while (!buildRun) {
+258	      const elapsed = Math.floor((Date.now() - startTime) / 1000);
+259
+260	      if (elapsed >= maxWaitSeconds) {
+261	        core.setFailed(`❌ Timeout: No build workflow found after waiting ${maxWaitMinutes} minutes`);
+262	        core.setFailed(`Please ensure the Build workflow has been triggered for commit ${sha}`);
+263	        return;
+264	      }
+265
+266	      core.info(`Waiting... (${elapsed}s elapsed, max: ${maxWaitSeconds}s)`);
+267	      await new Promise(resolve => setTimeout(resolve, 30000)); // Sleep 30 seconds
+268	      buildRun = await findBuildRun();
+269	    }
+270	  } else {
+271	    core.setFailed(`❌ No build workflow run found for commit ${sha}`);
+272	    core.setFailed('Please trigger the Build workflow first or enable waitForBuild');
+273	    return;
+274	  }
+275	}
+276
+277	core.info(`✅ Found Build workflow run: #${buildRun.id}`);
+278	core.info(`📊 Status: ${buildRun.status}, Conclusion: ${buildRun.conclusion}`);
+279
+280	// Wait for build to complete if it's still running
+281	if (buildRun.status !== 'completed' && waitForBuild) {
+282	  core.info('⏳ Build is still running. Waiting for completion...');
+283
+284	  while (buildRun.status !== 'completed') {
+285	    const elapsed = Math.floor((Date.now() - startTime) / 1000);
+286
+287	    if (elapsed >= maxWaitSeconds) {
+288	      core.setFailed(`❌ Timeout: Build did not complete within ${maxWaitMinutes} minutes`);
+289	      core.setFailed(`Build run: ${context.serverUrl}/${owner}/${repo}/actions/runs/${buildRun.id}`);
+290	      return;
+291	    }
+292
+293	    core.info(`Build still running... (${elapsed}s elapsed, max: ${maxWaitSeconds}s)`);
+294	    await new Promise(resolve => setTimeout(resolve, 60000)); // Sleep 60 seconds
+295
+296	    buildRun = await findBuildRun();
+297	  }
+298
+299	  core.info(`✅ Build completed with status: ${buildRun.conclusion}`);
+300	}
+301
+302	// Check if build was successful
+303	if (buildRun.status === 'completed' && buildRun.conclusion !== 'success') {
+304	  core.setFailed(`❌ Build workflow failed with conclusion: ${buildRun.conclusion}`);
+305	  core.setFailed(`Build run: ${context.serverUrl}/${owner}/${repo}/actions/runs/${buildRun.id}`);
+306	  return;
+307	}
+308
+309	// Output results
+310	core.setOutput('run_id', buildRun.id.toString());
+311	core.setOutput('status', buildRun.status);
+312	core.setOutput('conclusion', buildRun.conclusion || '');
+313
+314	core.info(`🎯 Build workflow run #${buildRun.id} is ready`);
+315	core.info(`Build URL: ${context.serverUrl}/${owner}/${repo}/actions/runs/${buildRun.id}`);
+316
+317	  github-token: [REDACTED]
+318	  debug: false
+319	  user-agent: actions/github-script
+320	  result-encoding: json
+321	  retries: 0
+322	  retry-exempt-status-codes: 400,401,403,404,422
+323	env:
+324	  INPUT_SHA: c9c006d3b055524d07da3fe89375ec2ea5eea199
+325	  WAIT_FOR_BUILD: true
+326	  MAX_WAIT_MINUTES: 80
+327	##[endgroup]
+328	🔍 Looking for Build workflow run for commit: c9c006d3b055524d07da3fe89375ec2ea5eea199
+329	✅ Found Build workflow run: #50313352065
+330	📊 Status: completed, Conclusion: action_required
+331	##[error]❌ Build workflow failed with conclusion: action_required
+332	##[error]Build run: https://github.com/strimzi/strimzi-kafka-operator/actions/runs/50313352065
+333	##[end-action id=verify.find-build;outcome=failure;conclusion=failure;duration_ms=385]
+334	##[start-action display=Download build metadata;id=verify.download-metadata]
+335	##[end-action id=verify.download-metadata;outcome=skipped;conclusion=skipped;duration_ms=0]
+336	##[start-action display=Compare commit SHA;id=verify.compare-sha]
+337	##[end-action id=verify.compare-sha;outcome=skipped;conclusion=skipped;duration_ms=0]
+338	Post job cleanup.
+339	[command]/usr/bin/git version
+340	git version 2.56.1
+341	Temporarily overriding HOME='/home/runner/work/_temp/d6cfe8fa-5676-4b94-9965-21039a19e7e2' before making global git config changes
+342	Adding repository directory to the temporary git global config as a safe directory
+343	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator
+344	Removing SSH command configuration
+345	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+346	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+347	Removing HTTP extra header
+348	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+349	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+350	Removing includeIf entries pointing to credentials config files
+351	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+352	includeif.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/.git.path
+353	includeif.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/.git/worktrees/*.path
+354	includeif.gitdir:/github/workspace/.git.path
+355	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+356	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/.git.path
+357	/home/runner/work/_temp/git-credentials-a478056e-d818-4afb-8d47-8950422efb9f.config
+358	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-a478056e\-d818\-4afb\-8d47\-8950422efb9f\.config
+359	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/.git/worktrees/*.path
+360	/home/runner/work/_temp/git-credentials-a478056e-d818-4afb-8d47-8950422efb9f.config
+361	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-a478056e\-d818\-4afb\-8d47\-8950422efb9f\.config
+362	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+363	/github/runner_temp/git-credentials-a478056e-d818-4afb-8d47-8950422efb9f.config
+364	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-a478056e\-d818\-4afb\-8d47\-8950422efb9f\.config
+365	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+366	/github/runner_temp/git-credentials-a478056e-d818-4afb-8d47-8950422efb9f.config
+367	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-a478056e\-d818\-4afb\-8d47\-8950422efb9f\.config
+368	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+369	Removing credentials config '/home/runner/work/_temp/git-credentials-a478056e-d818-4afb-8d47-8950422efb9f.config'
+370	Evaluate and set job outputs
+371	Set output 'commentId'
+372	Cleaning up orphan processes

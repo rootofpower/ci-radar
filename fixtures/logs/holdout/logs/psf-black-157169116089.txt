@@ -1,0 +1,402 @@
+0	Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/cache@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+0	Process completed with exit code 1.
+49	  submodules: false
+50	  set-safe-directory: true
+51	  allow-unsafe-pr-checkout: false
+52	env:
+53	  PIP_UPLOADED_PRIOR_TO: P2D
+54	##[endgroup]
+55	Syncing repository: psf/black
+56	##[group]Getting Git version info
+57	Working directory is '/home/runner/work/black/black'
+58	[command]/usr/bin/git version
+59	git version 2.56.1
+60	##[endgroup]
+61	Temporarily overriding HOME='/home/runner/work/_temp/f2be2697-d46c-4a8d-969d-7aae289af080' before making global git config changes
+62	Adding repository directory to the temporary git global config as a safe directory
+63	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/black/black
+64	Deleting the contents of '/home/runner/work/black/black'
+65	##[group]Determining repository object format
+66	##[endgroup]
+67	##[group]Initializing the repository
+68	[command]/usr/bin/git init /home/runner/work/black/black
+69	hint: Using 'master' as the name for the initial branch. This default branch name
+70	hint: will change to "main" in Git 3.0. To configure the initial branch name
+71	hint: to use in all of your new repositories, which will suppress this warning,
+72	hint: call:
+73	hint:
+74	hint: 	git config --global init.defaultBranch <name>
+75	hint:
+76	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+77	hint: 'development'. The just-created branch can be renamed via this command:
+78	hint:
+79	hint: 	git branch -m <name>
+80	hint:
+81	hint: Disable this message with "git config set advice.defaultBranchName false"
+82	Initialized empty Git repository in /home/runner/work/black/black/.git/
+83	[command]/usr/bin/git remote add origin https://github.com/psf/black
+84	##[endgroup]
+85	##[group]Disabling automatic garbage collection
+86	[command]/usr/bin/git config --local gc.auto 0
+87	##[endgroup]
+88	##[group]Setting up auth
+89	Removing SSH command configuration
+90	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+91	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+92	Removing HTTP extra header
+93	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+94	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+95	Removing includeIf entries pointing to credentials config files
+96	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+97	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+98	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-7117301b-9cfe-42a6-94ad-e355fc4c9165.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+99	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/black/black/.git.path /home/runner/work/_temp/git-credentials-7117301b-9cfe-42a6-94ad-e355fc4c9165.config
+100	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/black/black/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-7117301b-9cfe-42a6-94ad-e355fc4c9165.config
+101	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-7117301b-9cfe-42a6-94ad-e355fc4c9165.config
+102	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-7117301b-9cfe-42a6-94ad-e355fc4c9165.config
+103	##[endgroup]
+104	##[group]Fetching the repository
+105	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +506034deb2b3ffe17d4cacde24b4444d4a26394d:refs/remotes/origin/pre-commit-ci-update-config
+106	From https://github.com/psf/black
+107	 * [new ref]         506034deb2b3ffe17d4cacde24b4444d4a26394d -> origin/pre-commit-ci-update-config
+108	[command]/usr/bin/git branch --list --remote origin/pre-commit-ci-update-config
+109	  origin/pre-commit-ci-update-config
+110	[command]/usr/bin/git rev-parse refs/remotes/origin/pre-commit-ci-update-config
+111	506034deb2b3ffe17d4cacde24b4444d4a26394d
+112	##[endgroup]
+113	##[group]Determining the checkout info
+114	##[endgroup]
+115	[command]/usr/bin/git sparse-checkout disable
+116	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+117	##[group]Checking out the ref
+118	[command]/usr/bin/git checkout --progress --force -B pre-commit-ci-update-config refs/remotes/origin/pre-commit-ci-update-config
+119	Switched to a new branch 'pre-commit-ci-update-config'
+120	branch 'pre-commit-ci-update-config' set up to track 'origin/pre-commit-ci-update-config'.
+121	##[endgroup]
+122	[command]/usr/bin/git log -1 --format=%H
+123	506034deb2b3ffe17d4cacde24b4444d4a26394d
+124	##[group]Removing auth
+125	Removing SSH command configuration
+126	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+127	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+128	Removing HTTP extra header
+129	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+130	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+131	Removing includeIf entries pointing to credentials config files
+132	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+133	includeif.gitdir:/home/runner/work/black/black/.git.path
+134	includeif.gitdir:/home/runner/work/black/black/.git/worktrees/*.path
+135	includeif.gitdir:/github/workspace/.git.path
+136	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+137	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/black/black/.git.path
+138	/home/runner/work/_temp/git-credentials-7117301b-9cfe-42a6-94ad-e355fc4c9165.config
+139	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/black/black/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-7117301b\-9cfe\-42a6\-94ad\-e355fc4c9165\.config
+140	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/black/black/.git/worktrees/*.path
+141	/home/runner/work/_temp/git-credentials-7117301b-9cfe-42a6-94ad-e355fc4c9165.config
+142	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/black/black/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-7117301b\-9cfe\-42a6\-94ad\-e355fc4c9165\.config
+143	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+144	/github/runner_temp/git-credentials-7117301b-9cfe-42a6-94ad-e355fc4c9165.config
+145	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-7117301b\-9cfe\-42a6\-94ad\-e355fc4c9165\.config
+146	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+147	/github/runner_temp/git-credentials-7117301b-9cfe-42a6-94ad-e355fc4c9165.config
+148	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-7117301b\-9cfe\-42a6\-94ad\-e355fc4c9165\.config
+149	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+150	Removing credentials config '/home/runner/work/_temp/git-credentials-7117301b-9cfe-42a6-94ad-e355fc4c9165.config'
+151	##[endgroup]
+152	##[group]Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+153	with:
+154	  python-version: 3.15
+155	  allow-prereleases: true
+156	  check-latest: false
+157	  token: [REDACTED]
+158	  mirror: https://raw.githubusercontent.com/actions/python-versions/main
+159	  update-environment: true
+160	  freethreaded: false
+161	env:
+162	  PIP_UPLOADED_PRIOR_TO: P2D
+163	##[endgroup]
+164	##[group]Installed versions
+165	Successfully set up CPython (3.15.3)
+166	##[endgroup]
+167	##[group]Run python -m pip install -e . --group tox
+168	python -m pip install -e . --group tox
+169	shell: /usr/bin/bash -e {0}
+170	env:
+171	  PIP_UPLOADED_PRIOR_TO: P2D
+172	  pythonLocation: /opt/hostedtoolcache/Python/3.15.3/x64
+173	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.15.3/x64/lib/pkgconfig
+174	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.3/x64
+175	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.3/x64
+176	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.3/x64
+177	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.15.3/x64/lib
+178	##[endgroup]
+179	Obtaining file:///home/runner/work/black/black
+180	  Installing build dependencies: started
+181	  Installing build dependencies: finished with status 'done'
+182	  Checking if build backend supports build_editable: started
+183	  Checking if build backend supports build_editable: finished with status 'done'
+184	  Getting requirements to build editable: started
+185	  Getting requirements to build editable: finished with status 'done'
+186	  Installing backend dependencies: started
+187	  Installing backend dependencies: finished with status 'done'
+188	  Preparing editable metadata (pyproject.toml): started
+189	  Preparing editable metadata (pyproject.toml): finished with status 'done'
+190	  /tmp/pip-build-env-3fkzhi_o/overlay/lib/python3.15/site-packages/vcs_versioning/_backends/_git.py:709: BuildBackendWarning: "/home/runner/work/black/black" is shallow and may cause errors
+191	    pre_parse(wd)
+192	Collecting tox>=4.22
+193	  Downloading tox-4.71.1-py3-none-any.whl.metadata (4.0 kB)
+194	Collecting click>=8.0.0 (from black==0.1.dev1+g506034deb)
+195	  Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+196	Collecting mypy-extensions>=0.4.3 (from black==0.1.dev1+g506034deb)
+197	  Downloading mypy_extensions-1.2.0-py3-none-any.whl.metadata (1.1 kB)
+198	Collecting packaging>=22.0 (from black==0.1.dev1+g506034deb)
+199	  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+200	Collecting pathspec>=1.0.0 (from black==0.1.dev1+g506034deb)
+201	  Using cached pathspec-1.1.1-py3-none-any.whl.metadata (14 kB)
+202	Collecting platformdirs>=2 (from black==0.1.dev1+g506034deb)
+203	  Downloading platformdirs-4.16.0-py3-none-any.whl.metadata (5.7 kB)
+204	Collecting pytokens~=0.4.0 (from black==0.1.dev1+g506034deb)
+205	  Downloading pytokens-0.4.1-py3-none-any.whl.metadata (3.8 kB)
+206	Collecting cachetools>=7.0.3 (from tox>=4.22)
+207	  Downloading cachetools-8.0.5-py3-none-any.whl.metadata (5.6 kB)
+208	Collecting colorama>=0.4.6 (from tox>=4.22)
+209	  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+210	Collecting filelock>=3.25 (from tox>=4.22)
+211	  Downloading filelock-4.7.0-py3-none-any.whl.metadata (2.3 kB)
+212	Collecting pluggy>=1.6 (from tox>=4.22)
+213	  Using cached pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+214	Collecting pyproject-api>=1.12 (from tox>=4.22)
+215	  Downloading pyproject_api-1.14.2-py3-none-any.whl.metadata (2.3 kB)
+216	Collecting python-discovery>=1.9 (from tox>=4.22)
+217	  Downloading python_discovery-1.9.15-py3-none-any.whl.metadata (4.2 kB)
+218	Collecting tomli-w>=1.2 (from tox>=4.22)
+219	  Downloading tomli_w-1.2.0-py3-none-any.whl.metadata (5.7 kB)
+220	Collecting virtualenv>=21.1 (from tox>=4.22)
+221	  Downloading virtualenv-21.19.0-py3-none-any.whl.metadata (3.9 kB)
+222	Collecting distlib<1,>=0.4.3 (from virtualenv>=21.1->tox>=4.22)
+223	  Downloading distlib-0.4.5-py2.py3-none-any.whl.metadata (5.3 kB)
+224	Downloading pytokens-0.4.1-py3-none-any.whl (13 kB)
+225	Downloading tox-4.71.1-py3-none-any.whl (430 kB)
+226	Downloading cachetools-8.0.5-py3-none-any.whl (19 kB)
+227	Downloading click-8.5.1-py3-none-any.whl (126 kB)
+228	Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+229	Downloading filelock-4.7.0-py3-none-any.whl (250 kB)
+230	Downloading mypy_extensions-1.2.0-py3-none-any.whl (5.1 kB)
+231	Using cached packaging-26.4-py3-none-any.whl (140 kB)
+232	Using cached pathspec-1.1.1-py3-none-any.whl (57 kB)
+233	Downloading platformdirs-4.16.0-py3-none-any.whl (95 kB)
+234	Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+235	Downloading pyproject_api-1.14.2-py3-none-any.whl (69 kB)
+236	Downloading python_discovery-1.9.15-py3-none-any.whl (101 kB)
+237	Downloading tomli_w-1.2.0-py3-none-any.whl (6.7 kB)
+238	Downloading virtualenv-21.19.0-py3-none-any.whl (3.0 MB)
+239	   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 329.2 MB/s  0:00:00
+240	Downloading distlib-0.4.5-py2.py3-none-any.whl (474 kB)
+241	Building wheels for collected packages: black
+242	  Building editable for black (pyproject.toml): started
+243	  Building editable for black (pyproject.toml): finished with status 'done'
+244	  Created wheel for black: filename=black-0.1.dev1+g506034deb-py3-none-any.whl size=43852 sha256=99378071cb405b3ca5992f3c955e04891283be16941d8b8b1b6d201681267270
+245	  Stored in directory: /tmp/pip-ephem-wheel-cache-33dq4zhu/wheels/de/44/e1/a42a87661b8a1da986828ebcb6ce4d65fb0521e84dc74a5490
+246	Successfully built black
+247	Installing collected packages: distlib, tomli-w, pytokens, pluggy, platformdirs, pathspec, packaging, mypy-extensions, filelock, colorama, click, cachetools, python-discovery, pyproject-api, black, virtualenv, tox
+248
+249	Successfully installed black-0.1.dev1+g506034deb cachetools-8.0.5 click-8.5.1 colorama-0.4.6 distlib-0.4.5 filelock-4.7.0 mypy-extensions-1.2.0 packaging-26.4 pathspec-1.1.1 platformdirs-4.16.0 pluggy-1.7.0 pyproject-api-1.14.2 python-discovery-1.9.15 pytokens-0.4.1 tomli-w-1.2.0 tox-4.71.1 virtualenv-21.19.0
+250	##[group]Run pre-commit/action@2c7b3805fd2a0fd8c1884dcaebf91fc102a13ecd
+251	with:
+252	  extra_args: --all-files
+253	env:
+254	  PIP_UPLOADED_PRIOR_TO: P2D
+255	  pythonLocation: /opt/hostedtoolcache/Python/3.15.3/x64
+256	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.15.3/x64/lib/pkgconfig
+257	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.3/x64
+258	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.3/x64
+259	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.3/x64
+260	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.15.3/x64/lib
+261	##[endgroup]
+262	##[start-action display=Run python -m pip install pre-commit;id=__pre-commit_action.__run]
+263	##[group]Run python -m pip install pre-commit
+264	python -m pip install pre-commit
+265	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+266	env:
+267	  PIP_UPLOADED_PRIOR_TO: P2D
+268	  pythonLocation: /opt/hostedtoolcache/Python/3.15.3/x64
+269	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.15.3/x64/lib/pkgconfig
+270	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.3/x64
+271	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.3/x64
+272	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.3/x64
+273	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.15.3/x64/lib
+274	##[endgroup]
+275	Collecting pre-commit
+276	  Downloading pre_commit-4.7.0-py2.py3-none-any.whl.metadata (1.2 kB)
+277	Collecting cfgv>=2.0.0 (from pre-commit)
+278	  Downloading cfgv-3.5.0-py2.py3-none-any.whl.metadata (8.9 kB)
+279	Collecting identify>=1.0.0 (from pre-commit)
+280	  Downloading identify-2.6.20-py2.py3-none-any.whl.metadata (4.4 kB)
+281	Collecting nodeenv>=0.11.1 (from pre-commit)
+282	  Downloading nodeenv-1.12.0-py3-none-any.whl.metadata (49 kB)
+283	Collecting pyyaml>=5.1 (from pre-commit)
+284	  Downloading pyyaml-6.0.5-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+285	Requirement already satisfied: virtualenv>=20.10.0 in /opt/hostedtoolcache/Python/3.15.3/x64/lib/python3.15/site-packages (from pre-commit) (21.19.0)
+286	Requirement already satisfied: distlib<1,>=0.4.3 in /opt/hostedtoolcache/Python/3.15.3/x64/lib/python3.15/site-packages (from virtualenv>=20.10.0->pre-commit) (0.4.5)
+287	Requirement already satisfied: filelock<5,>=3.24.2 in /opt/hostedtoolcache/Python/3.15.3/x64/lib/python3.15/site-packages (from virtualenv>=20.10.0->pre-commit) (4.7.0)
+288	Requirement already satisfied: packaging>=26.3 in /opt/hostedtoolcache/Python/3.15.3/x64/lib/python3.15/site-packages (from virtualenv>=20.10.0->pre-commit) (26.4)
+289	Requirement already satisfied: platformdirs<5,>=4.4 in /opt/hostedtoolcache/Python/3.15.3/x64/lib/python3.15/site-packages (from virtualenv>=20.10.0->pre-commit) (4.16.0)
+290	Requirement already satisfied: python-discovery>=1.9.2 in /opt/hostedtoolcache/Python/3.15.3/x64/lib/python3.15/site-packages (from virtualenv>=20.10.0->pre-commit) (1.9.15)
+291	Downloading pre_commit-4.7.0-py2.py3-none-any.whl (226 kB)
+292	Downloading cfgv-3.5.0-py2.py3-none-any.whl (7.4 kB)
+293	Downloading identify-2.6.20-py2.py3-none-any.whl (99 kB)
+294	Downloading nodeenv-1.12.0-py3-none-any.whl (39 kB)
+295	Downloading pyyaml-6.0.5-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (834 kB)
+296	   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 834.2/834.2 kB 128.4 MB/s  0:00:00
+297	Installing collected packages: pyyaml, nodeenv, identify, cfgv, pre-commit
+298
+299	Successfully installed cfgv-3.5.0 identify-2.6.20 nodeenv-1.12.0 pre-commit-4.7.0 pyyaml-6.0.5
+300	##[end-action id=__pre-commit_action.__run;outcome=success;conclusion=success;duration_ms=973]
+301	##[start-action display=Run python -m pip freeze --local;id=__pre-commit_action.__run_2]
+302	##[group]Run python -m pip freeze --local
+303	python -m pip freeze --local
+304	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+305	env:
+306	  PIP_UPLOADED_PRIOR_TO: P2D
+307	  pythonLocation: /opt/hostedtoolcache/Python/3.15.3/x64
+308	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.15.3/x64/lib/pkgconfig
+309	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.3/x64
+310	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.3/x64
+311	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.3/x64
+312	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.15.3/x64/lib
+313	##[endgroup]
+314	-e git+https://github.com/psf/black@506034deb2b3ffe17d4cacde24b4444d4a26394d#egg=black
+315	cachetools==8.0.5
+316	cfgv==3.5.0
+317	click==8.5.1
+318	colorama==0.4.6
+319	distlib==0.4.5
+320	filelock==4.7.0
+321	identify==2.6.20
+322	mypy_extensions==1.2.0
+323	nodeenv==1.12.0
+324	packaging==26.4
+325	pathspec==1.1.1
+326	platformdirs==4.16.0
+327	pluggy==1.7.0
+328	pre_commit==4.7.0
+329	pyproject-api==1.14.2
+330	python-discovery==1.9.15
+331	pytokens==0.4.1
+332	PyYAML==6.0.5
+333	tomli_w==1.2.0
+334	tox==4.71.1
+335	virtualenv==21.19.0
+336	##[end-action id=__pre-commit_action.__run_2;outcome=success;conclusion=success;duration_ms=288]
+337	##[start-action display=Run actions/cache@v4;id=__pre-commit_action.__actions_cache]
+338	##[group]Run actions/cache@v4
+339	with:
+340	  path: ~/.cache/pre-commit
+341	  key: pre-commit-3|/opt/hostedtoolcache/Python/3.15.3/x64|3ca644a398e168e349bd209e094dd54e010d88b456cbdef0b7ab323dd6357427
+342	  enableCrossOsArchive: false
+343	  fail-on-cache-miss: false
+344	  lookup-only: false
+345	  save-always: false
+346	env:
+347	  PIP_UPLOADED_PRIOR_TO: P2D
+348	  pythonLocation: /opt/hostedtoolcache/Python/3.15.3/x64
+349	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.15.3/x64/lib/pkgconfig
+350	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.3/x64
+351	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.3/x64
+352	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.3/x64
+353	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.15.3/x64/lib
+354	##[endgroup]
+355	(node:2563) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+356	(Use `node --trace-deprecation ...` to show where the warning was created)
+357	Cache not found for input keys: pre-commit-3|/opt/hostedtoolcache/Python/3.15.3/x64|3ca644a398e168e349bd209e094dd54e010d88b456cbdef0b7ab323dd6357427
+358	##[end-action id=__pre-commit_action.__actions_cache;outcome=success;conclusion=success;duration_ms=310]
+359	##[start-action display=Run pre-commit run --show-diff-on-failure --color=always --all-files;id=__pre-commit_action.__run_3]
+360	##[group]Run pre-commit run --show-diff-on-failure --color=always --all-files
+361	pre-commit run --show-diff-on-failure --color=always --all-files
+362	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+363	env:
+364	  PIP_UPLOADED_PRIOR_TO: P2D
+365	  pythonLocation: /opt/hostedtoolcache/Python/3.15.3/x64
+366	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.15.3/x64/lib/pkgconfig
+367	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.3/x64
+368	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.3/x64
+369	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.3/x64
+370	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.15.3/x64/lib
+371	##[endgroup]
+372	[INFO] Initializing environment for https://github.com/pycqa/isort.
+373	[INFO] Initializing environment for https://github.com/pycqa/flake8.
+374	[INFO] Initializing environment for https://github.com/pycqa/flake8:flake8-bugbear,flake8-comprehensions,flake8-simplify.
+375	[INFO] Initializing environment for https://github.com/pre-commit/mirrors-mypy.
+376	[INFO] Initializing environment for https://github.com/pre-commit/mirrors-mypy:click>=8.0.0,packaging>=22.0,platformdirs>=2,pytokens~=0.4.0,uvloop>=0.15.2; sys_platform != 'win32',winloop>=0.5.0; sys_platform == 'win32',aiohttp>=3.10,pytest>=7.4.3,hypothesis,hypothesmith,types-atheris,urllib3.
+377	[INFO] Initializing environment for https://github.com/rbubley/mirrors-prettier.
+378	[INFO] Initializing environment for https://github.com/rbubley/mirrors-prettier:prettier@3.10.3.
+379	[INFO] Initializing environment for https://github.com/pre-commit/pre-commit-hooks.
+380	[INFO] Installing environment for https://github.com/pycqa/isort.
+381	[INFO] Once installed this environment will be reused.
+382	[INFO] This may take a few minutes...
+383	[INFO] Installing environment for https://github.com/pycqa/flake8.
+384	[INFO] Once installed this environment will be reused.
+385	[INFO] This may take a few minutes...
+386	[INFO] Installing environment for https://github.com/pre-commit/mirrors-mypy.
+387	[INFO] Once installed this environment will be reused.
+388	[INFO] This may take a few minutes...
+389	[INFO] Installing environment for https://github.com/rbubley/mirrors-prettier.
+390	[INFO] Once installed this environment will be reused.
+391	[INFO] This may take a few minutes...
+392	[INFO] Installing environment for https://github.com/pre-commit/pre-commit-hooks.
+393	[INFO] Once installed this environment will be reused.
+394	[INFO] This may take a few minutes...
+395	isort....................................................................Failed
+396	- hook id: isort
+397	- files were modified by this hook
+398
+399	Fixing /home/runner/work/black/black/src/black/__init__.py
+400
+401	flake8...................................................................Passed
+402	mypy.....................................................................Passed
+403	prettier.................................................................Passed
+404	fix end of files.........................................................Passed
+405	trim trailing whitespace.................................................Passed
+406	pre-commit hook(s) made changes.
+407	If you are seeing this message in CI, reproduce locally with: `pre-commit run --all-files`.
+408	To run `pre-commit` as part of git workflow, use `pre-commit install`.
+409	All changes made by hooks:
+410	diff --git a/src/black/__init__.py b/src/black/__init__.py
+411	index 2d426e9..4131719 100644
+412	--- a/src/black/__init__.py
+413	+++ b/src/black/__init__.py
+414	@@ -66,9 +66,11 @@
+415	     UNSTABLE_FEATURES,
+416	     VERSION_TO_FEATURES,
+417	     Feature,
+418	+    Preview,
+419	+    TargetVersion,
+420	+    supports_feature,
+421	 )
+422	 from black.mode import Mode as Mode  # re-exported
+423	-from black.mode import Preview, TargetVersion, supports_feature
+424	 from black.nodes import STARS, is_simple_decorator_expression, syms
+425	 from black.output import color_diff, diff, dump_to_file, err, ipynb_diff, out
+426	 from black.parsing import (  # noqa F401
+427	##[error]Process completed with exit code 1.
+428	##[end-action id=__pre-commit_action.__run_3;outcome=failure;conclusion=failure;duration_ms=39731]
+429	Post job cleanup.
+430	##[start-action display=Run actions/cache@v4;id=__8dddf471-bbe1-436a-b897-7b96c4fd9648.__actions_cache]
+431	##[end-action id=__8dddf471-bbe1-436a-b897-7b96c4fd9648.__actions_cache;outcome=skipped;conclusion=skipped;duration_ms=0]
+432	Post job cleanup.
+433	[command]/usr/bin/git version
+434	git version 2.56.1
+435	Temporarily overriding HOME='/home/runner/work/_temp/4262a42f-79aa-43b0-ae12-189390a19baf' before making global git config changes
+436	Adding repository directory to the temporary git global config as a safe directory
+437	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/black/black
+438	Removing SSH command configuration
+439	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+440	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+441	Removing HTTP extra header
+442	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+443	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+444	Removing includeIf entries pointing to credentials config files
+445	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+446	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+447	Cleaning up orphan processes
+448	##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/cache@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

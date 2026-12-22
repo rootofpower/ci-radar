@@ -1,0 +1,401 @@
+0	Process completed with exit code 1.
+1643	> Task :module:spring-boot-micrometer-metrics-test:legalResources
+1644	> Task :module:spring-boot-micrometer-metrics-test:jar
+1645	> Task :module:spring-boot-micrometer-tracing:classes
+1646	> Task :module:spring-boot-micrometer-tracing:legalResources
+1647	> Task :module:spring-boot-micrometer-tracing:jar
+1648	> Task :module:spring-boot-micrometer-tracing-brave:classes
+1649	> Task :module:spring-boot-micrometer-tracing-brave:legalResources
+1650	> Task :module:spring-boot-micrometer-tracing-brave:jar
+1651	> Task :module:spring-boot-micrometer-tracing-opentelemetry:classes
+1652	> Task :module:spring-boot-micrometer-tracing-opentelemetry:legalResources
+1653	> Task :module:spring-boot-micrometer-tracing-opentelemetry:jar
+1654	> Task :module:spring-boot-micrometer-tracing-test:processResources
+1655	> Task :module:spring-boot-micrometer-tracing-test:classes
+1656	> Task :module:spring-boot-micrometer-tracing-test:legalResources
+1657	> Task :module:spring-boot-micrometer-tracing-test:jar
+1658	> Task :module:spring-boot-mongodb:classes
+1659	> Task :module:spring-boot-mongodb:legalResources
+1660	> Task :module:spring-boot-mongodb:jar
+1661	> Task :module:spring-boot-mustache:classes
+1662	> Task :module:spring-boot-mustache:legalResources
+1663	> Task :module:spring-boot-mustache:jar
+1664	> Task :module:spring-boot-neo4j:classes
+1665	> Task :module:spring-boot-neo4j:legalResources
+1666	> Task :module:spring-boot-neo4j:jar
+1667	> Task :module:spring-boot-opentelemetry:classes
+1668	> Task :module:spring-boot-opentelemetry:legalResources
+1669	> Task :module:spring-boot-opentelemetry:jar
+1670	> Task :module:spring-boot-pulsar:classes
+1671	> Task :module:spring-boot-pulsar:legalResources
+1672	> Task :module:spring-boot-pulsar:jar
+1673	> Task :module:spring-boot-r2dbc:classes
+1674	> Task :module:spring-boot-r2dbc:legalResources
+1675	> Task :module:spring-boot-r2dbc:jar
+1676	> Task :module:spring-boot-rabbitmq:classes
+1677	> Task :module:spring-boot-rabbitmq:legalResources
+1678	> Task :module:spring-boot-rabbitmq:jar
+1679	> Task :module:spring-boot-reactor:classes
+1680	> Task :module:spring-boot-reactor:legalResources
+1681	> Task :module:spring-boot-reactor:jar
+1682	> Task :module:spring-boot-restclient:processResources
+1683	> Task :module:spring-boot-restclient:classes
+1684	> Task :module:spring-boot-restclient:legalResources
+1685	> Task :module:spring-boot-restclient:jar
+1686	> Task :module:spring-boot-restclient-test:processResources
+1687	> Task :module:spring-boot-restclient-test:classes
+1688	> Task :module:spring-boot-restclient-test:legalResources
+1689	> Task :module:spring-boot-restclient-test:jar
+1690	> Task :module:spring-boot-restdocs:classes
+1691	> Task :module:spring-boot-restdocs:legalResources
+1692	> Task :module:spring-boot-restdocs:jar
+1693	> Task :module:spring-boot-resttestclient:processResources
+1694	> Task :module:spring-boot-resttestclient:classes
+1695	> Task :module:spring-boot-resttestclient:legalResources
+1696	> Task :module:spring-boot-resttestclient:jar
+1697	> Task :module:spring-boot-rsocket:classes
+1698	> Task :module:spring-boot-rsocket:legalResources
+1699	> Task :module:spring-boot-rsocket:jar
+1700	> Task :module:spring-boot-rsocket-test:processResources NO-SOURCE
+1701	> Task :module:spring-boot-rsocket-test:classes UP-TO-DATE
+1702	> Task :module:spring-boot-rsocket-test:legalResources
+1703	> Task :module:spring-boot-rsocket-test:jar
+1704	> Task :module:spring-boot-security:classes
+1705	> Task :module:spring-boot-security:legalResources
+1706	> Task :module:spring-boot-security:jar
+1707	> Task :module:spring-boot-security-oauth2-authorization-server:classes
+1708	> Task :module:spring-boot-security-oauth2-authorization-server:legalResources
+1709	> Task :module:spring-boot-security-oauth2-authorization-server:jar
+1710	> Task :module:spring-boot-security-oauth2-client:classes
+1711	> Task :module:spring-boot-security-oauth2-client:legalResources
+1712	> Task :module:spring-boot-security-oauth2-client:jar
+1713	> Task :module:spring-boot-security-oauth2-resource-server:classes
+1714	> Task :module:spring-boot-security-oauth2-resource-server:legalResources
+1715	> Task :module:spring-boot-security-oauth2-resource-server:jar
+1716	> Task :module:spring-boot-security-saml2:classes
+1717	> Task :module:spring-boot-security-saml2:legalResources
+1718	> Task :module:spring-boot-security-saml2:jar
+1719	> Task :module:spring-boot-security-test:processResources
+1720	> Task :module:spring-boot-security-test:classes
+1721	> Task :module:spring-boot-security-test:legalResources
+1722	> Task :module:spring-boot-security-test:jar
+1723	> Task :module:spring-boot-sendgrid:classes
+1724	> Task :module:spring-boot-sendgrid:legalResources
+1725	> Task :module:spring-boot-sendgrid:jar
+1726	> Task :module:spring-boot-session-data-redis:classes
+1727	> Task :module:spring-boot-session-data-redis:legalResources
+1728	> Task :module:spring-boot-session-data-redis:jar
+1729	> Task :module:spring-boot-session-jdbc:classes
+1730	> Task :module:spring-boot-session-jdbc:legalResources
+1731	> Task :module:spring-boot-session-jdbc:jar
+1732	> Task :module:spring-boot-test-classic-modules:processResources NO-SOURCE
+1733	> Task :module:spring-boot-test-classic-modules:classes UP-TO-DATE
+1734	> Task :module:spring-boot-test-classic-modules:legalResources
+1735	> Task :module:spring-boot-test-classic-modules:jar
+1736	> Task :module:spring-boot-thymeleaf:classes
+1737	> Task :module:spring-boot-thymeleaf:legalResources
+1738	> Task :module:spring-boot-thymeleaf:jar
+1739	> Task :module:spring-boot-validation:classes
+1740	> Task :module:spring-boot-validation:legalResources
+1741	> Task :module:spring-boot-validation:jar
+1742	> Task :module:spring-boot-web-server-test:processResources NO-SOURCE
+1743	> Task :module:spring-boot-web-server-test:classes UP-TO-DATE
+1744	> Task :module:spring-boot-web-server-test:legalResources
+1745	> Task :module:spring-boot-web-server-test:jar
+1746	> Task :module:spring-boot-webclient:processResources
+1747	> Task :module:spring-boot-webclient:classes
+1748	> Task :module:spring-boot-webclient:legalResources
+1749	> Task :module:spring-boot-webclient:jar
+1750	> Task :module:spring-boot-webclient-test:processResources
+1751	> Task :module:spring-boot-webclient-test:classes
+1752	> Task :module:spring-boot-webclient-test:legalResources
+1753	> Task :module:spring-boot-webclient-test:jar
+1754	> Task :module:spring-boot-webflux-test:processResources
+1755	> Task :module:spring-boot-webflux-test:classes
+1756	> Task :module:spring-boot-webflux-test:legalResources
+1757	> Task :module:spring-boot-webflux-test:jar
+1758	> Task :module:spring-boot-webmvc-test:classes
+1759	> Task :module:spring-boot-webmvc-test:legalResources
+1760	> Task :module:spring-boot-webmvc-test:jar
+1761	> Task :module:spring-boot-webservices:classes
+1762	> Task :module:spring-boot-webservices:legalResources
+1763	> Task :module:spring-boot-webservices:jar
+1764	> Task :module:spring-boot-webservices-test:classes
+1765	> Task :module:spring-boot-webservices-test:legalResources
+1766	> Task :module:spring-boot-webservices-test:jar
+1767	> Task :module:spring-boot-websocket:classes
+1768	> Task :module:spring-boot-websocket:legalResources
+1769	> Task :module:spring-boot-websocket:jar
+1770	> Task :module:spring-boot-webtestclient:processResources
+1771	> Task :module:spring-boot-webtestclient:classes
+1772	> Task :module:spring-boot-webtestclient:legalResources
+1773	> Task :module:spring-boot-webtestclient:jar
+1774	> Task :module:spring-boot-zipkin:classes
+1775	> Task :module:spring-boot-zipkin:legalResources
+1776	> Task :module:spring-boot-zipkin:jar
+1777	node:events:505
+1778
+1779	    throw er; // Unhandled 'error' event
+1780	> Task :build-plugin:spring-boot-gradle-plugin:antora
+1781	    ^
+1782
+1783	Error: unexpected EOF
+1784	    at D:\a\spring-boot\spring-boot\build-plugin\spring-boot-gradle-plugin\build\.gradle\nodeproject\node_modules\yauzl\index.js:912:23
+1785	    at D:\a\spring-boot\spring-boot\build-plugin\spring-boot-gradle-plugin\build\.gradle\nodeproject\node_modules\yauzl\fd-slicer.js:28:7
+1786	    at FSReqCallback.wrapper [as oncomplete] (node:fs:935:5)
+1787	Emitted 'error' event on ZipFile instance at:
+1788	    at emitError (D:\a\spring-boot\spring-boot\build-plugin\spring-boot-gradle-plugin\build\.gradle\nodeproject\node_modules\yauzl\index.js:275:8)
+1789	    at emitErrorAndAutoClose (D:\a\spring-boot\spring-boot\build-plugin\spring-boot-gradle-plugin\build\.gradle\nodeproject\node_modules\yauzl\index.js:270:3)
+1790	    at D:\a\spring-boot\spring-boot\build-plugin\spring-boot-gradle-plugin\build\.gradle\nodeproject\node_modules\yauzl\index.js:296:21
+1791	    at D:\a\spring-boot\spring-boot\build-plugin\spring-boot-gradle-plugin\build\.gradle\nodeproject\node_modules\yauzl\index.js:912:14
+1792	    at D:\a\spring-boot\spring-boot\build-plugin\spring-boot-gradle-plugin\build\.gradle\nodeproject\node_modules\yauzl\fd-slicer.js:28:7
+1793	    at FSReqCallback.wrapper [as oncomplete] (node:fs:935:5)
+1794
+1795	Node.js v26.15.0
+1796	node:events:505
+1797
+1798	    throw er; // Unhandled 'error' event
+1799	> Task :build-plugin:spring-boot-gradle-plugin:antora FAILED
+1800	    ^
+1801
+1802
+1803	> Task :documentation:spring-boot-actuator-docs:antora FAILED
+1804	Error: unexpected EOF
+1805	    at D:\a\spring-boot\spring-boot\documentation\spring-boot-actuator-docs\build\.gradle\nodeproject\node_modules\yauzl\index.js:912:23
+1806	    at D:\a\spring-boot\spring-boot\documentation\spring-boot-actuator-docs\build\.gradle\nodeproject\node_modules\yauzl\fd-slicer.js:28:7
+1807	    at FSReqCallback.wrapper [as oncomplete] (node:fs:935:5)
+1808	Emitted 'error' event on ZipFile instance at:
+1809	    at emitError (D:\a\spring-boot\spring-boot\documentation\spring-boot-actuator-docs\build\.gradle\nodeproject\node_modules\yauzl\index.js:275:8)
+1810	    at emitErrorAndAutoClose (D:\a\spring-boot\spring-boot\documentation\spring-boot-actuator-docs\build\.gradle\nodeproject\node_modules\yauzl\index.js:270:3)
+1811	    at D:\a\spring-boot\spring-boot\documentation\spring-boot-actuator-docs\build\.gradle\nodeproject\node_modules\yauzl\index.js:296:21
+1812	    at D:\a\spring-boot\spring-boot\documentation\spring-boot-actuator-docs\build\.gradle\nodeproject\node_modules\yauzl\index.js:912:14
+1813	    at D:\a\spring-boot\spring-boot\documentation\spring-boot-actuator-docs\build\.gradle\nodeproject\node_modules\yauzl\fd-slicer.js:28:7
+1814	    at FSReqCallback.wrapper [as oncomplete] (node:fs:935:5)
+1815
+1816	Node.js v26.15.0
+1817
+1818	> Task :documentation:spring-boot-docs:checkAntoraJavadocMacros
+1819	> Task :build-plugin:spring-boot-maven-plugin:antora
+1820
+1821	gradle/actions: Writing build results to D:\a\_temp\.gradle-actions\build-results\build-1797427355328.json
+1822
+1823	FAILURE: Build completed with 2 failures.
+1824
+1825	1: Task failed with an exception.
+1826	-----------
+1827	* What went wrong:
+1828	Execution failed for task ':documentation:spring-boot-actuator-docs:antora' (registered by plugin class 'org.antora.gradle.AntoraPlugin').
+1829	> Process 'command 'D:\a\spring-boot\spring-boot\documentation\spring-boot-actuator-docs\build\.gradle\nodejs\node-v26.15.0-win-x64\npx.cmd'' finished with non-zero exit value 1
+1830
+1831	* Try:
+1832	> Run with --stacktrace option to get the stack trace.
+1833	> Run with --info or --debug option to get more log output.
+1834	> Get more help at https://help.gradle.org.
+1835	==============================================================================
+1836
+1837	2: Task failed with an exception.
+1838	-----------
+1839	* What went wrong:
+1840	Execution failed for task ':build-plugin:spring-boot-gradle-plugin:antora' (registered by plugin class 'org.antora.gradle.AntoraPlugin').
+1841	> Process 'command 'D:\a\spring-boot\spring-boot\build-plugin\spring-boot-gradle-plugin\build\.gradle\nodejs\node-v26.15.0-win-x64\npx.cmd'' finished with non-zero exit value 1
+1842
+1843	* Try:
+1844	> Run with --stacktrace option to get the stack trace.
+1845	[Incubating] Problems report is available at: file:///D:/a/spring-boot/spring-boot/build/reports/problems/problems-report.html
+1846	> Run with --info or --debug option to get more log output.
+1847	> Get more help at https://help.gradle.org.
+1848	==============================================================================
+1849
+1850	BUILD FAILED in 2m 7s
+1851
+1852	Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+1853
+1854	You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+1855
+1856	For more on this, please refer to https://docs.gradle.org/9.9.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+1857	1028 actionable tasks: 718 executed, 310 from cache
+1858
+1859	Publishing Build Scan to Develocity...
+1860	gradle/actions: Writing build results to D:\a\_temp\.gradle-actions\build-scans\build-1797427355328.json
+1861	https://ge.spring.io/s/7opnftgs444je
+1862
+1863	##[error]Process completed with exit code 1.
+1864	##[end-action id=build.build;outcome=failure;conclusion=failure;duration_ms=129831]
+1865	##[start-action display=Publish;id=build.publish]
+1866	##[end-action id=build.publish;outcome=skipped;conclusion=skipped;duration_ms=0]
+1867	##[start-action display=Read Version From gradle.properties;id=build.read-version]
+1868	##[end-action id=build.read-version;outcome=skipped;conclusion=skipped;duration_ms=0]
+1869	Prepare all required actions
+1870	##[group]Run ./.github/actions/send-notification
+1871	with:
+1872	  build-scan-url: https://ge.spring.io/s/7opnftgs444je
+1873	  run-name: 4.2.x | Windows | Java 25
+1874	  status: failure
+1875	  webhook-url: ***
+1876	env:
+1877	  JAVA_HOME: C:\hostedtoolcache\windows\Java_Liberica_jdk\25.0.5-1.5\x64
+1878	  JAVA_HOME_25_X64: C:\hostedtoolcache\windows\Java_Liberica_jdk\25.0.5-1.5\x64
+1879	  MAVEN_ARGS: -ntp
+1880	  GRADLE_ACTION_ID: gradle/actions/setup-gradle
+1881	  GRADLE_USER_HOME: D:\a\.gradle
+1882	  GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+1883	  DEVELOCITY_ACCESS_KEY: ***
+1884	  GRADLE_ENTERPRISE_ACCESS_KEY: ***
+1885	  DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+1886	  DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+1887	  GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+1888	##[endgroup]
+1889	##[start-action display=Prepare Variables;id=__self.__run]
+1890	##[group]Run echo "BUILD_SCAN= [<https://ge.spring.io/s/7opnftgs444je|Build Scan>]" >> "$GITHUB_ENV"
+1891	echo "BUILD_SCAN= [<https://ge.spring.io/s/7opnftgs444je|Build Scan>]" >> "$GITHUB_ENV"
+1892	echo "RUN_URL=https://github.com/spring-projects/spring-boot/actions/runs/49806457537" >> "$GITHUB_ENV"
+1893	shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+1894	env:
+1895	  JAVA_HOME: C:\hostedtoolcache\windows\Java_Liberica_jdk\25.0.5-1.5\x64
+1896	  JAVA_HOME_25_X64: C:\hostedtoolcache\windows\Java_Liberica_jdk\25.0.5-1.5\x64
+1897	  MAVEN_ARGS: -ntp
+1898	  GRADLE_ACTION_ID: gradle/actions/setup-gradle
+1899	  GRADLE_USER_HOME: D:\a\.gradle
+1900	  GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+1901	  DEVELOCITY_ACCESS_KEY: ***
+1902	  GRADLE_ENTERPRISE_ACCESS_KEY: ***
+1903	  DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+1904	  DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+1905	  GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+1906	##[endgroup]
+1907	##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=63]
+1908	##[start-action display=Success Notification;id=__self.__run_2]
+1909	##[end-action id=__self.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+1910	##[start-action display=Failure Notification;id=__self.__run_3]
+1911	##[group]Run curl -X POST '***' -H 'Content-Type: application/json' -d '{ text: "<users/all> *<https://github.com/spring-projects/spring-boot/actions/runs/49806457537|4.2.x | Windows | Java 25> failed*  [<https://ge.spring.io/s/7opnftgs444je|Build Scan>]"}' || true
+1912	curl -X POST '***' -H 'Content-Type: application/json' -d '{ text: "<users/all> *<https://github.com/spring-projects/spring-boot/actions/runs/49806457537|4.2.x | Windows | Java 25> failed*  [<https://ge.spring.io/s/7opnftgs444je|Build Scan>]"}' || true
+1913	shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+1914	env:
+1915	  JAVA_HOME: C:\hostedtoolcache\windows\Java_Liberica_jdk\25.0.5-1.5\x64
+1916	  JAVA_HOME_25_X64: C:\hostedtoolcache\windows\Java_Liberica_jdk\25.0.5-1.5\x64
+1917	  MAVEN_ARGS: -ntp
+1918	  GRADLE_ACTION_ID: gradle/actions/setup-gradle
+1919	  GRADLE_USER_HOME: D:\a\.gradle
+1920	  GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+1921	  DEVELOCITY_ACCESS_KEY: ***
+1922	  GRADLE_ENTERPRISE_ACCESS_KEY: ***
+1923	  DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+1924	  DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+1925	  GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+1926	  BUILD_SCAN:  [<https://ge.spring.io/s/7opnftgs444je|Build Scan>]
+1927	  RUN_URL: https://github.com/spring-projects/spring-boot/actions/runs/49806457537
+1928	##[endgroup]
+1929	  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+1930	                                 Dload  Upload  Total   Spent   Left   Speed
+1931
+1932	  0      0   0      0   0      0      0      0                              0
+1933	100    592   0    408 100    184    708    319                              0
+1934	100    592   0    408 100    184    708    319                              0
+1935	100    592   0    408 100    184    708    319                              0
+1936	{
+1937	  "name": "spaces/AAAAuk_dnXc/messages/Vuz0J-tCoeM.Vuz0J-tCoeM",
+1938	  "text": "\u003cusers/all\u003e *\u003chttps://github.com/spring-projects/spring-boot/actions/runs/49806457537|4.2.x | Windows | Java 25\u003e failed*  [\u003chttps://ge.spring.io/s/7opnftgs444je|Build Scan\u003e]",
+1939	  "thread": {
+1940	    "name": "spaces/AAAAuk_dnXc/threads/Vuz0J-tCoeM"
+1941	  },
+1942	  "space": {
+1943	    "name": "spaces/AAAAuk_dnXc"
+1944	  }
+1945	}
+1946	##[end-action id=__self.__run_3;outcome=success;conclusion=success;duration_ms=698]
+1947	##[start-action display=Cancel Notification;id=__self.__run_4]
+1948	##[end-action id=__self.__run_4;outcome=skipped;conclusion=skipped;duration_ms=0]
+1949	Post job cleanup.
+1950	##[start-action display=Set Up Gradle;id=__758282d7-8bb2-447b-b89b-01e0b7e52264.__gradle_actions_2]
+1951	Post job cleanup.
+1952	Gradle setup post-action only performed for first gradle/actions step in workflow.
+1953	##[end-action id=__758282d7-8bb2-447b-b89b-01e0b7e52264.__gradle_actions_2;outcome=success;conclusion=success;duration_ms=353]
+1954	##[start-action display=Set Up Gradle With Read/Write Cache;id=__758282d7-8bb2-447b-b89b-01e0b7e52264.__gradle_actions]
+1955	Post job cleanup.
+1956	In post-action step
+1957	Basic Caching: This build uses the basic open-source caching provider. For faster builds and advanced features, consider switching to the Enhanced Caching provider. See https://github.com/gradle/actions/blob/main/DISTRIBUTION.md for details.
+1958	Basic caching restored entry with key `setup-java-Windows-x64-gradle-14396c32d47e9f04dec12a241b464682c05629ad2b75f5c8ee0fc95b2763221a`. Save was skipped.
+1959	##[group]Generating Job Summary
+1960
+1961
+1962	<table>
+1963	    <tr>
+1964	        <th>Gradle Root Project</th>
+1965	        <th>Requested Tasks</th>
+1966	        <th>Gradle Version</th>
+1967	        <th>Build Outcome</th>
+1968	        <th>Build&nbsp;Scan®</th>
+1969	    </tr>
+1970	    <tr>
+1971	        <td>spring-boot-build</td>
+1972	        <td>build</td>
+1973	        <td align='center'>9.9.2</td>
+1974	        <td align='center'>:x:</td>
+1975	        <td><a href="https://ge.spring.io/s/7opnftgs444je" rel="nofollow" target="_blank"><img src="https://img.shields.io/badge/Build%20Scan%C2%AE-06A0CE?logo=Gradle" alt="Build Scan published" /></a></td>
+1976	    </tr>
+1977	</table>
+1978
+1979	============================
+1980	<h4>Gradle State Caching - 🛡️ Basic</h4>
+1981
+1982	**[Basic Caching](https://github.com/gradle/actions/blob/main/docs/setup-gradle.md#basic-caching)** uses the basic open-source caching provider. For faster builds and advanced features, consider the **[Enhanced Caching](https://github.com/gradle/actions/blob/main/docs/setup-gradle.md#enhanced-caching)** provider.
+1983
+1984	<details>
+1985	<summary>Entries: 1 restored, 0 saved - Expand for more details</summary>
+1986
+1987	[Cache was enabled](https://github.com/gradle/actions/blob/main/docs/setup-gradle.md#caching-build-state-between-jobs) — Gradle User Home was restored from the cache and saved for use by subsequent jobs.
+1988
+1989	<pre>
+1990	Entry: Gradle User Home
+1991	    Requested Key : setup-java-Windows-x64-gradle-14396c32d47e9f04dec12a241b464682c05629ad2b75f5c8ee0fc95b2763221a
+1992	    Restored  Key : setup-java-Windows-x64-gradle-14396c32d47e9f04dec12a241b464682c05629ad2b75f5c8ee0fc95b2763221a
+1993	              Size:
+1994	              Time:
+1995	              (Entry restored: exact match found)
+1996	    Saved     Key :
+1997	              Size:
+1998	              Time:
+1999	              (Entry not saved: entry with key already exists)
+2000	</pre>
+2001	</details>
+2002
+2003	##[endgroup]
+2004	Completed post-action step
+2005	##[end-action id=__758282d7-8bb2-447b-b89b-01e0b7e52264.__gradle_actions;outcome=success;conclusion=success;duration_ms=354]
+2006	##[start-action display=Set Up Java;id=__758282d7-8bb2-447b-b89b-01e0b7e52264.__actions_setup-java]
+2007	Post job cleanup.
+2008	##[end-action id=__758282d7-8bb2-447b-b89b-01e0b7e52264.__actions_setup-java;outcome=success;conclusion=success;duration_ms=115]
+2009	Post job cleanup.
+2010	[command]"C:\Program Files\Git\bin\git.exe" version
+2011	git version 2.56.1.windows.2
+2012	Copying 'C:\Users\runneradmin\.gitconfig' to 'D:\a\_temp\c8858d41-4d2c-4167-be34-59b0010b08e9\.gitconfig'
+2013	Temporarily overriding HOME='D:\a\_temp\c8858d41-4d2c-4167-be34-59b0010b08e9' before making global git config changes
+2014	Adding repository directory to the temporary git global config as a safe directory
+2015	[command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\spring-boot\spring-boot
+2016	Removing SSH command configuration
+2017	[command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2018	[command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2019	Removing HTTP extra header
+2020	[command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2021	[command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2022	Removing includeIf entries pointing to credentials config files
+2023	[command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2024	includeif.gitdir:D:/a/spring-boot/spring-boot/.git.path
+2025	includeif.gitdir:D:/a/spring-boot/spring-boot/.git/worktrees/*.path
+2026	includeif.gitdir:/github/workspace/.git.path
+2027	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2028	[command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:D:/a/spring-boot/spring-boot/.git.path
+2029	D:\a\_temp\git-credentials-3c089d91-9706-4076-832c-82a225aa8832.config
+2030	[command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:D:/a/spring-boot/spring-boot/.git.path D\:\\a\\_temp\\git\-credentials\-3c089d91\-9706\-4076\-832c\-82a225aa8832\.config
+2031	[command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:D:/a/spring-boot/spring-boot/.git/worktrees/*.path
+2032	D:\a\_temp\git-credentials-3c089d91-9706-4076-832c-82a225aa8832.config
+2033	[command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:D:/a/spring-boot/spring-boot/.git/worktrees/*.path D\:\\a\\_temp\\git\-credentials\-3c089d91\-9706\-4076\-832c\-82a225aa8832\.config
+2034	[command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2035	/github/runner_temp/git-credentials-3c089d91-9706-4076-832c-82a225aa8832.config
+2036	[command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-3c089d91\-9706\-4076\-832c\-82a225aa8832\.config
+2037	[command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2038	/github/runner_temp/git-credentials-3c089d91-9706-4076-832c-82a225aa8832.config
+2039	[command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-3c089d91\-9706\-4076\-832c\-82a225aa8832\.config
+2040	[command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2041	Removing credentials config 'D:\a\_temp\git-credentials-3c089d91-9706-4076-832c-82a225aa8832.config'
+2042	Cleaning up orphan processes

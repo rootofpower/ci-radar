@@ -1,0 +1,368 @@
+0	Process completed with exit code 2.
+0	JSDoc '@extends TextSourceCodeBase' does not match the 'extends TextSourceCodeBase' clause.
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261111.635
+5	Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+6	Build Date: 2026-11-11T01:49:01Z
+7	Worker ID: {64963126-cef0-457f-b48a-f7cf0ab37490}
+8	Region: eastus2
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	26.04.1
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-26.04
+18	Version: 20261129.15.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Contents: read
+24	Metadata: read
+25	##[endgroup]
+26	Secret source: Actions
+27	Cache mode: write
+28	Prepare workflow directory
+29	Prepare all required actions
+30	Getting action download info
+31	Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+32	Download action repository 'actions/setup-node@v7' (SHA:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce)
+33	Complete job name: Types (@eslint/css)
+34	##[group]Run actions/checkout@v7
+35	with:
+36	  path: eslint
+37	  repository: eslint/eslint
+38	  token: [REDACTED]
+39	  ssh-strict: true
+40	  ssh-user: git
+41	  persist-credentials: true
+42	  clean: true
+43	  sparse-checkout-cone-mode: true
+44	  fetch-depth: 1
+45	  fetch-tags: false
+46	  show-progress: true
+47	  lfs: false
+48	  submodules: false
+49	  set-safe-directory: true
+50	  allow-unsafe-pr-checkout: false
+51	##[endgroup]
+52	Syncing repository: eslint/eslint
+53	##[group]Getting Git version info
+54	Working directory is '/home/runner/work/eslint/eslint/eslint'
+55	[command]/usr/bin/git version
+56	git version 2.56.1
+57	##[endgroup]
+58	Temporarily overriding HOME='/home/runner/work/_temp/2a9f6551-1983-4630-b333-c72b766ef045' before making global git config changes
+59	Adding repository directory to the temporary git global config as a safe directory
+60	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/eslint/eslint/eslint
+61	##[group]Determining repository object format
+62	##[endgroup]
+63	##[group]Initializing the repository
+64	[command]/usr/bin/git init /home/runner/work/eslint/eslint/eslint
+65	hint: Using 'master' as the name for the initial branch. This default branch name
+66	hint: will change to "main" in Git 3.0. To configure the initial branch name
+67	hint: to use in all of your new repositories, which will suppress this warning,
+68	hint: call:
+69	hint:
+70	hint: 	git config --global init.defaultBranch <name>
+71	hint:
+72	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+73	hint: 'development'. The just-created branch can be renamed via this command:
+74	hint:
+75	hint: 	git branch -m <name>
+76	hint:
+77	hint: Disable this message with "git config set advice.defaultBranchName false"
+78	Initialized empty Git repository in /home/runner/work/eslint/eslint/eslint/.git/
+79	[command]/usr/bin/git remote add origin https://github.com/eslint/eslint
+80	##[endgroup]
+81	##[group]Disabling automatic garbage collection
+82	[command]/usr/bin/git config --local gc.auto 0
+83	##[endgroup]
+84	##[group]Setting up auth
+85	Removing SSH command configuration
+86	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+87	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+88	Removing HTTP extra header
+89	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+90	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+91	Removing includeIf entries pointing to credentials config files
+92	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+93	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+94	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-6252dc2c-5bde-48ad-b9c2-3c1fba6f7678.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+95	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/eslint/eslint/eslint/.git.path /home/runner/work/_temp/git-credentials-6252dc2c-5bde-48ad-b9c2-3c1fba6f7678.config
+96	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/eslint/eslint/eslint/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-6252dc2c-5bde-48ad-b9c2-3c1fba6f7678.config
+97	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/eslint/.git.path /github/runner_temp/git-credentials-6252dc2c-5bde-48ad-b9c2-3c1fba6f7678.config
+98	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/eslint/.git/worktrees/*.path /github/runner_temp/git-credentials-6252dc2c-5bde-48ad-b9c2-3c1fba6f7678.config
+99	##[endgroup]
+100	##[group]Fetching the repository
+101	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +afda32e567386a7705c3a4ab78f688342b072c79:refs/remotes/pull/21665/merge
+102	From https://github.com/eslint/eslint
+103	 * [new ref]         afda32e567386a7705c3a4ab78f688342b072c79 -> pull/21665/merge
+104	##[endgroup]
+105	##[group]Determining the checkout info
+106	##[endgroup]
+107	[command]/usr/bin/git sparse-checkout disable
+108	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+109	##[group]Checking out the ref
+110	[command]/usr/bin/git checkout --progress --force refs/remotes/pull/21665/merge
+111	Note: switching to 'refs/remotes/pull/21665/merge'.
+112
+113	You are in 'detached HEAD' state. You can look around, make experimental
+114	changes and commit them, and you can discard any commits you make in this
+115	state without impacting any branches by switching back to a branch.
+116
+117	If you want to create a new branch to retain commits you create, you may
+118	do so (now or later) by using -c with the switch command. Example:
+119
+120	  git switch -c <new-branch-name>
+121
+122	Or undo this operation with:
+123
+124	  git switch -
+125
+126	Turn off this advice by setting config variable advice.detachedHead to false
+127
+128	HEAD is now at afda32e Merge b95cddc6688011f5a9a2664bff446b1f092e0f86 into 926208fb314f4a84871c585eca841ad224e112a1
+129	##[endgroup]
+130	[command]/usr/bin/git log -1 --format=%H
+131	afda32e567386a7705c3a4ab78f688342b072c79
+132	##[group]Run actions/checkout@v7
+133	with:
+134	  repository: eslint/css
+135	  path: css
+136	  token: [REDACTED]
+137	  ssh-strict: true
+138	  ssh-user: git
+139	  persist-credentials: true
+140	  clean: true
+141	  sparse-checkout-cone-mode: true
+142	  fetch-depth: 1
+143	  fetch-tags: false
+144	  show-progress: true
+145	  lfs: false
+146	  submodules: false
+147	  set-safe-directory: true
+148	  allow-unsafe-pr-checkout: false
+149	##[endgroup]
+150	Syncing repository: eslint/css
+151	##[group]Getting Git version info
+152	Working directory is '/home/runner/work/eslint/eslint/css'
+153	[command]/usr/bin/git version
+154	git version 2.56.1
+155	##[endgroup]
+156	Temporarily overriding HOME='/home/runner/work/_temp/7e63a469-52bb-4871-84c4-dd2607d7ec8f' before making global git config changes
+157	Adding repository directory to the temporary git global config as a safe directory
+158	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/eslint/eslint/css
+159	##[group]Determining repository object format
+160	##[endgroup]
+161	##[group]Initializing the repository
+162	[command]/usr/bin/git init /home/runner/work/eslint/eslint/css
+163	hint: Using 'master' as the name for the initial branch. This default branch name
+164	hint: will change to "main" in Git 3.0. To configure the initial branch name
+165	hint: to use in all of your new repositories, which will suppress this warning,
+166	hint: call:
+167	hint:
+168	hint: 	git config --global init.defaultBranch <name>
+169	hint:
+170	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+171	hint: 'development'. The just-created branch can be renamed via this command:
+172	hint:
+173	hint: 	git branch -m <name>
+174	hint:
+175	hint: Disable this message with "git config set advice.defaultBranchName false"
+176	Initialized empty Git repository in /home/runner/work/eslint/eslint/css/.git/
+177	[command]/usr/bin/git remote add origin https://github.com/eslint/css
+178	##[endgroup]
+179	##[group]Disabling automatic garbage collection
+180	[command]/usr/bin/git config --local gc.auto 0
+181	##[endgroup]
+182	##[group]Setting up auth
+183	Removing SSH command configuration
+184	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+185	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+186	Removing HTTP extra header
+187	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+188	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+189	Removing includeIf entries pointing to credentials config files
+190	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+191	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+192	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-e32e82d2-45d0-4a30-9b7a-16a80f4d7764.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+193	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/eslint/eslint/css/.git.path /home/runner/work/_temp/git-credentials-e32e82d2-45d0-4a30-9b7a-16a80f4d7764.config
+194	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/eslint/eslint/css/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-e32e82d2-45d0-4a30-9b7a-16a80f4d7764.config
+195	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/css/.git.path /github/runner_temp/git-credentials-e32e82d2-45d0-4a30-9b7a-16a80f4d7764.config
+196	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/css/.git/worktrees/*.path /github/runner_temp/git-credentials-e32e82d2-45d0-4a30-9b7a-16a80f4d7764.config
+197	##[endgroup]
+198	##[group]Determining the default branch
+199	Retrieving the default branch name
+200	Default branch 'main'
+201	##[endgroup]
+202	##[group]Fetching the repository
+203	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +refs/heads/main:refs/remotes/origin/main
+204	From https://github.com/eslint/css
+205	 * [new branch]      main       -> origin/main
+206	##[endgroup]
+207	##[group]Determining the checkout info
+208	##[endgroup]
+209	[command]/usr/bin/git sparse-checkout disable
+210	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+211	##[group]Checking out the ref
+212	[command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+213	Switched to a new branch 'main'
+214	branch 'main' set up to track 'origin/main'.
+215	##[endgroup]
+216	[command]/usr/bin/git log -1 --format=%H
+217	0986d482ba84deae34994315ffc2a58a0fe26a92
+218	##[group]Run actions/setup-node@v7
+219	with:
+220	  node-version: lts/*
+221	  check-latest: false
+222	  allow-alpha: false
+223	  token: [REDACTED]
+224	  package-manager-cache: true
+225	##[endgroup]
+226	Attempt to resolve LTS alias from manifest...
+227	Found in cache @ /opt/hostedtoolcache/node/26.13.1/x64
+228	##[group]Environment details
+229	node: v26.13.1
+230	npm: 11.20.0
+231	yarn: 1.22.22
+232	##[endgroup]
+233	##[group]Run npm install
+234	npm install
+235	shell: /usr/bin/bash -e {0}
+236	##[endgroup]
+237	npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+238	npm warn deprecated whatwg-encoding@3.1.1: Use @exodus/bytes instead for a more spec-conformant and faster implementation
+239	npm warn deprecated lodash.get@4.4.2: This package is deprecated. Use the optional chaining (?.) operator instead.
+240	npm warn deprecated read-package-json@2.1.2: This package is no longer supported. Please use @npmcli/package-json instead.
+241	npm warn deprecated readdir-scoped-modules@1.1.0: This functionality has been moved to @npmcli/fs
+242	npm warn deprecated debuglog@1.0.1: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
+243	npm warn deprecated @sinonjs/text-encoding@0.7.3: Deprecated: no longer maintained and no longer used by Sinon packages. See
+244	npm warn deprecated   https://github.com/sinonjs/nise/issues/243 for replacement details.
+245	npm warn deprecated read-installed@4.0.3: This package is no longer supported.
+246	npm warn deprecated lodash.pick@4.4.0: This package is deprecated. Use destructuring assignment syntax instead.
+247	npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting [REDACTED]
+248	npm warn deprecated uuid@8.3.2: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
+249	npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting [REDACTED]
+250	npm warn deprecated glob@13.0.7: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting [REDACTED]
+251	npm warn deprecated sinon@11.1.2: 16.1.1
+252
+253	added 1165 packages, and audited 1168 packages in 29s
+254
+255	279 packages are looking for funding
+256	  run `npm fund` for details
+257
+258	41 vulnerabilities (9 low, 13 moderate, 16 high, 3 critical)
+259
+260	To address issues that do not require attention, run:
+261	  npm audit fix
+262
+263	To address all issues possible (including breaking changes), run:
+264	  npm audit fix --force
+265
+266	Some issues need review, and may require choosing
+267	a different dependency.
+268
+269	Run `npm audit` for details.
+270	##[group]Run npm install
+271	npm install
+272	npm run build
+273	npm install ../eslint @eslint/core@latest
+274	shell: /usr/bin/bash -e {0}
+275	##[endgroup]
+276	npm warn deprecated glob@13.0.7: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting [REDACTED]
+277
+278	> @eslint/css@2.0.1 prepare
+279	> npm run build
+280
+281
+282	> @eslint/css@2.0.1 build
+283	> npm run build:rules && npm run build:types && npm run build:update-rules-docs
+284
+285
+286	> @eslint/css@2.0.1 build:rules
+287	> node tools/build-rules.js
+288
+289	Recommended rules generated successfully.
+290	Rules import file generated successfully.
+291
+292	> @eslint/css@2.0.1 build:types
+293	> tsc
+294
+295	##[error]src/languages/css-source-code.js(67,14): error TS8023: JSDoc '@extends TextSourceCodeBase' does not match the 'extends TextSourceCodeBase' clause.
+296	npm error code 2
+297	npm error path /home/runner/work/eslint/eslint/css
+298	npm error command failed
+299	npm error command sh -c npm run build
+300	npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-18T03_44_51_670Z-debug-0.log
+301	##[error]Process completed with exit code 2.
+302	Post job cleanup.
+303	[command]/usr/bin/git version
+304	git version 2.56.1
+305	Temporarily overriding HOME='/home/runner/work/_temp/5bbe6161-e4ac-4ddd-a454-5bac3e2e1ad4' before making global git config changes
+306	Adding repository directory to the temporary git global config as a safe directory
+307	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/eslint/eslint/css
+308	Removing SSH command configuration
+309	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+310	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+311	Removing HTTP extra header
+312	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+313	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+314	Removing includeIf entries pointing to credentials config files
+315	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+316	includeif.gitdir:/home/runner/work/eslint/eslint/css/.git.path
+317	includeif.gitdir:/home/runner/work/eslint/eslint/css/.git/worktrees/*.path
+318	includeif.gitdir:/github/workspace/css/.git.path
+319	includeif.gitdir:/github/workspace/css/.git/worktrees/*.path
+320	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/eslint/eslint/css/.git.path
+321	/home/runner/work/_temp/git-credentials-e32e82d2-45d0-4a30-9b7a-16a80f4d7764.config
+322	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/eslint/eslint/css/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-e32e82d2\-45d0\-4a30\-9b7a\-16a80f4d7764\.config
+323	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/eslint/eslint/css/.git/worktrees/*.path
+324	/home/runner/work/_temp/git-credentials-e32e82d2-45d0-4a30-9b7a-16a80f4d7764.config
+325	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/eslint/eslint/css/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-e32e82d2\-45d0\-4a30\-9b7a\-16a80f4d7764\.config
+326	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/css/.git.path
+327	/github/runner_temp/git-credentials-e32e82d2-45d0-4a30-9b7a-16a80f4d7764.config
+328	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/css/.git.path \/github\/runner_temp\/git\-credentials\-e32e82d2\-45d0\-4a30\-9b7a\-16a80f4d7764\.config
+329	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/css/.git/worktrees/*.path
+330	/github/runner_temp/git-credentials-e32e82d2-45d0-4a30-9b7a-16a80f4d7764.config
+331	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/css/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-e32e82d2\-45d0\-4a30\-9b7a\-16a80f4d7764\.config
+332	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+333	Removing credentials config '/home/runner/work/_temp/git-credentials-e32e82d2-45d0-4a30-9b7a-16a80f4d7764.config'
+334	Post job cleanup.
+335	[command]/usr/bin/git version
+336	git version 2.56.1
+337	Temporarily overriding HOME='/home/runner/work/_temp/58beb82d-dc97-4035-8a81-355883b9a2cb' before making global git config changes
+338	Adding repository directory to the temporary git global config as a safe directory
+339	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/eslint/eslint/eslint
+340	Removing SSH command configuration
+341	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+342	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+343	Removing HTTP extra header
+344	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+345	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+346	Removing includeIf entries pointing to credentials config files
+347	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+348	includeif.gitdir:/home/runner/work/eslint/eslint/eslint/.git.path
+349	includeif.gitdir:/home/runner/work/eslint/eslint/eslint/.git/worktrees/*.path
+350	includeif.gitdir:/github/workspace/eslint/.git.path
+351	includeif.gitdir:/github/workspace/eslint/.git/worktrees/*.path
+352	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/eslint/eslint/eslint/.git.path
+353	/home/runner/work/_temp/git-credentials-6252dc2c-5bde-48ad-b9c2-3c1fba6f7678.config
+354	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/eslint/eslint/eslint/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-6252dc2c\-5bde\-48ad\-b9c2\-3c1fba6f7678\.config
+355	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/eslint/eslint/eslint/.git/worktrees/*.path
+356	/home/runner/work/_temp/git-credentials-6252dc2c-5bde-48ad-b9c2-3c1fba6f7678.config
+357	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/eslint/eslint/eslint/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-6252dc2c\-5bde\-48ad\-b9c2\-3c1fba6f7678\.config
+358	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/eslint/.git.path
+359	/github/runner_temp/git-credentials-6252dc2c-5bde-48ad-b9c2-3c1fba6f7678.config
+360	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/eslint/.git.path \/github\/runner_temp\/git\-credentials\-6252dc2c\-5bde\-48ad\-b9c2\-3c1fba6f7678\.config
+361	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/eslint/.git/worktrees/*.path
+362	/github/runner_temp/git-credentials-6252dc2c-5bde-48ad-b9c2-3c1fba6f7678.config
+363	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/eslint/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-6252dc2c\-5bde\-48ad\-b9c2\-3c1fba6f7678\.config
+364	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+365	Removing credentials config '/home/runner/work/_temp/git-credentials-6252dc2c-5bde-48ad-b9c2-3c1fba6f7678.config'
+366	Cleaning up orphan processes

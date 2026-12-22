@@ -1,5 +1,7 @@
 """Runtime configuration, read from `CI_RADAR_*` environment variables."""
 
+from pathlib import Path
+
 from pydantic import Field, SecretStr
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
@@ -13,15 +15,23 @@ class DatabaseSettings(BaseSettings):
     database_url: SecretStr
 
 
+class RulesSettings(DatabaseSettings):
+    """Settings for `ci-radar classify`."""
+
+    rules_dir: Path = Path("rules")
+
+
 class ServerSettings(DatabaseSettings):
     """Settings for `ci-radar serve`. A missing secret stops startup: we fail closed."""
 
     webhook_secret: SecretStr = Field(min_length=16)
 
 
-class WorkerSettings(DatabaseSettings):
-    """Settings for `ci-radar worker`."""
+class WorkerSettings(RulesSettings):
+    """Settings for `ci-radar worker`. Without a token it cannot download logs."""
 
+    github_token: SecretStr | None = None
+    github_api_url: str = "https://api.github.com"
     payload_retention_days: int = Field(default=14, ge=1)
     worker_poll_seconds: float = Field(default=1.0, gt=0)
 

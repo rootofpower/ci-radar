@@ -1,0 +1,401 @@
+0	Process completed with exit code 2.
+435
+436	devDependencies:
+437	+ @babel/plugin-proposal-private-property-in-object 7.21.11
+438	+ @eslint/compat 2.1.1
+439	+ @testing-library/dom 10.4.2
+440	+ @testing-library/react 16.3.3
+441	+ @types/flot 0.0.36
+442	+ @types/jest 30.0.0
+443	+ @types/jquery 3.5.34
+444	+ @types/node 24.19.4
+445	+ @types/react 18.3.32
+446	+ @types/react-copy-to-clipboard 5.0.7
+447	+ @types/react-dom 18.3.7
+448	+ @types/sanitize-html 2.16.2
+449	+ @typescript-eslint/eslint-plugin 8.75.0
+450	+ @typescript-eslint/parser 8.75.0
+451	+ confusing-browser-globals 1.0.11
+452	+ eslint 10.16.0
+453	+ eslint-config-prettier 10.2.0
+454	+ eslint-plugin-import 2.32.0
+455	+ eslint-plugin-jsx-a11y 6.10.2
+456	+ eslint-plugin-prettier 5.5.7
+457	+ eslint-plugin-react 7.37.5
+458	+ eslint-plugin-react-hooks 7.1.1
+459	+ eslint-webpack-plugin 6.0.0
+460	+ globals 17.15.0
+461	+ identity-obj-proxy 3.0.0
+462	+ jest-canvas-mock 2.5.8
+463	+ jest-fetch-mock 4.2.0
+464	+ mutationobserver-shim 0.3.7
+465	+ prettier 3.10.2
+466	+ react-app-rewired 2.2.1
+467	+ react-router 7.18.7
+468	+ react-scripts 5.0.1
+469	+ typescript 4.9.5
+470
+471	Done in 4.6s using pnpm v12.14.0
+472	cd web/ui && CI="" pnpm run build
+473	$ bash build_ui.sh --all
+474	build lezer-promql
+475	$ bash ./build.sh
+476	+ pnpm exec lezer-generator src/promql.grammar -o src/parser
+477	Unused rule 'TsOfMaxFirstTime' (src/promql.grammar 503:2)
+478	Wrote src/parser.js and src/parser.terms.js
+479	+ cat src/parser.terms.js
+480	+ bash ./generate-types.sh
+481	+ mkdir -p ./dist
+482	+ indexFile=./dist/index.d.ts
+483	+ [[ -f ./dist/index.d.ts ]]
+484	+ cat
+485	++ sed -E 's/ = [0-9]+/: number/' src/parser.terms.js
+486	+ pnpm exec rollup -c
+487
+488	./src/parser.js → ./dist/index.cjs, ./dist/index.es.js...
+489	created ./dist/index.cjs, ./dist/index.es.js in 81ms
+490	build codemirror-promql
+491	$ pnpm run build:lib
+492	$ bash ./build.sh
+493	+ tsc --module esnext --target es2018 --outDir dist/esm
+494	+ tsc6 --module commonjs --moduleResolution node --target es5 --outDir dist/cjs --downlevelIteration --ignoreDeprecations 6.0
+495	build react-app
+496	$ react-app-rewired build
+497	Creating an optimized production build...
+498	Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
+499	  npx update-browserslist-db@latest
+500	  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+501	Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
+502	  npx update-browserslist-db@latest
+503	  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+504	Compiled with warnings.
+505
+506	[eslint]
+507	src/pages/graph/SeriesName.tsx
+508	  Line 1:21:  'useContext' is defined but never used  @typescript-eslint/no-unused-vars
+509
+510	src/pages/status/Status.tsx
+511	  Line 130:37:  Expected '!==' and instead saw '!='                                                                                                                                                                                                          eqeqeq
+512	  Line 133:6:   React Hook useEffect has a missing dependency: 'setAnimateLogo'. Either include it or remove the dependency array. If 'setAnimateLogo' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+513
+514	Search for the keywords to learn more about each warning.
+515	To ignore, add // eslint-disable-next-line to the line before.
+516
+517	File sizes after gzip:
+518
+519	  503.68 kB  build/static/js/main.3f5393f6.js
+520	  53.76 kB   build/static/css/main.3a01f811.css
+521
+522	The project was built assuming it is hosted at ./.
+523	You can control this with the homepage field in your package.json.
+524
+525	The build folder is ready to be deployed.
+526
+527	Find out more about deployment here:
+528
+529	  https://cra.link/deployment
+530
+531	build mantine-ui
+532	$ tsc && vite build
+533	(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+534	  - `__dirname` (vite.config.ts:21:17). Use `import.meta.dirname` instead
+535	Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+536	vite v8.3.4 building client environment for production...
+537	transforming...
+538	✓ 7583 modules transformed.
+539	rendering chunks...
+540	computing gzip size...
+541	dist/index.html                       1.83 kB │ gzip:   0.82 kB
+542	dist/assets/codicon-B_nZgZYP.ttf     61.02 kB
+543	dist/assets/index-D-ppnS0l.css      314.54 kB │ gzip:  44.98 kB
+544	dist/assets/index-B8_d1G53.js     1,985.37 kB │ gzip: 582.04 kB
+545
+546	[plugin builtin:vite-reporter]
+547	(!) Some chunks are larger than 500 kB after minification. Consider:
+548	- Using dynamic import() to code-split the application
+549	- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+550	- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+551	✓ built in 1.42s
+552	>> compressing assets
+553	scripts/compress_assets.sh
+554	>> building binaries
+555	/go/bin/promu build --prefix /__w/prometheus/prometheus
+556	 >   prometheus
+557	go: downloading github.com/KimMachineGun/automemlimit v1.0.2
+558	go: downloading github.com/alecthomas/kingpin/v2 v2.4.0
+559	go: downloading github.com/alecthomas/units v0.0.0-20240927000941-0f3dac36c52b
+560	go: downloading github.com/grafana/regexp v0.0.0-20261125153703-2a302228d4e4
+561	go: downloading github.com/mwitkow/go-conntrack v0.0.0-20190716064945-2f068394615f
+562	go: downloading github.com/oklog/run v1.2.0
+563	go: downloading github.com/prometheus/client_golang/exp v0.0.0-20261130133235-4d062752e5d6
+564	go: downloading github.com/prometheus/client_golang v1.25.0
+565	go: downloading github.com/prometheus/common v0.74.0
+566	go: downloading github.com/prometheus/exporter-toolkit v0.21.0
+567	go: downloading go.uber.org/atomic v1.12.0
+568	go: downloading go.uber.org/automaxprocs v1.6.0
+569	go: downloading go.yaml.in/yaml/v2 v2.4.5
+570	go: downloading k8s.io/client-go v0.37.3
+571	go: downloading k8s.io/klog v1.0.0
+572	go: downloading k8s.io/klog/v2 v2.140.0
+573	go: downloading github.com/xhit/go-str2duration/v2 v2.1.0
+574	go: downloading github.com/jpillora/backoff v1.0.0
+575	go: downloading golang.org/x/net v0.64.0
+576	go: downloading github.com/pbnjay/memory v0.0.0-20210728143218-7b4eea64cf58
+577	go: downloading github.com/beorn7/perks v1.0.1
+578	go: downloading github.com/cespare/xxhash/v2 v2.3.0
+579	go: downloading github.com/prometheus/client_model v0.6.3
+580	go: downloading github.com/prometheus/procfs v0.22.0
+581	go: downloading google.golang.org/protobuf v1.36.12
+582	go: downloading github.com/prometheus/otlptranslator v1.0.0
+583	go: downloading github.com/prometheus/sigv4 v0.5.0
+584	go: downloading github.com/cenkalti/backoff/v5 v5.0.3
+585	go: downloading golang.org/x/text v0.44.0
+586	go: downloading github.com/go-openapi/strfmt v0.27.4
+587	go: downloading github.com/prometheus/alertmanager v0.35.1
+588	go: downloading github.com/edsrzf/mmap-go v1.2.1-0.20241212181136-fad1cd13edbd
+589	go: downloading github.com/facette/natsort v0.0.0-20181210072756-2cd4dd1e2dcb
+590	go: downloading go.opentelemetry.io/otel v1.47.0
+591	go: downloading go.opentelemetry.io/otel/trace v1.47.0
+592	go: downloading golang.org/x/sync v0.25.0
+593	go: downloading github.com/gogo/protobuf v1.3.2
+594	go: downloading github.com/klauspost/compress v1.20.5
+595	go: downloading go.opentelemetry.io/contrib/instrumentation/net/http/httptrace/otelhttptrace v0.72.0
+596	go: downloading go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.72.0
+597	go: downloading github.com/golang/snappy v1.0.0
+598	go: downloading github.com/open-telemetry/opentelemetry-collector-contrib/processor/deltatocumulativeprocessor v0.166.0
+599	go: downloading go.opentelemetry.io/collector/component v1.72.0
+600	go: downloading go.opentelemetry.io/collector/consumer v1.72.0
+601	go: downloading go.opentelemetry.io/collector/pdata v1.72.0
+602	go: downloading go.opentelemetry.io/collector/processor v1.72.0
+603	go: downloading go.opentelemetry.io/otel/metric v1.47.0
+604	go: downloading go.opentelemetry.io/otel/exporters/otlp/otlptrace v1.47.0
+605	go: downloading go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc v1.47.0
+606	go: downloading go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp v1.47.0
+607	go: downloading go.opentelemetry.io/otel/sdk v1.47.0
+608	go: downloading google.golang.org/grpc v1.85.0
+609	go: downloading github.com/oklog/ulid/v2 v2.1.2
+610	go: downloading github.com/stretchr/testify v1.12.1
+611	go: downloading golang.org/x/sys v0.50.0
+612	go: downloading github.com/oklog/ulid v1.3.1
+613	go: downloading github.com/bboreham/go-loser v0.0.0-20230920113527-fcc2c21820a3
+614	go: downloading github.com/coreos/go-systemd/v22 v22.7.0
+615	go: downloading github.com/mdlayher/vsock v1.4.0
+616	go: downloading golang.org/x/crypto v0.60.0
+617	go: downloading golang.org/x/time v0.16.0
+618	go: downloading github.com/felixge/fgprof v0.9.5
+619	go: downloading github.com/go-logr/logr v1.4.4
+620	go: downloading github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822
+621	go: downloading github.com/pandatix/go-abnf v0.5.5
+622	go: downloading github.com/golang-jwt/jwt/v5 v5.3.1
+623	go: downloading github.com/google/uuid v1.6.0
+624	go: downloading golang.org/x/oauth2 v0.38.0
+625	go: downloading github.com/Azure/azure-sdk-for-go/sdk/azcore v1.24.0
+626	go: downloading github.com/Azure/azure-sdk-for-go/sdk/azidentity v1.15.0
+627	go: downloading google.golang.org/api v0.317.0
+628	go: downloading github.com/aws/aws-sdk-go-v2 v1.48.1
+629	go: downloading github.com/aws/aws-sdk-go-v2/config v1.33.22
+630	go: downloading github.com/aws/aws-sdk-go-v2/credentials v1.21.4
+631	go: downloading github.com/aws/aws-sdk-go-v2/service/sts v1.53.1
+632	go: downloading k8s.io/apimachinery v0.37.3
+633	go: downloading k8s.io/utils v0.0.0-20260626114624-be93311217bd
+634	go: downloading github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.10
+635	go: downloading github.com/aws/aws-sdk-go-v2/service/ec2 v1.350.1
+636	go: downloading github.com/aws/aws-sdk-go-v2/service/ecs v1.106.1
+637	go: downloading github.com/aws/aws-sdk-go-v2/service/elasticache v1.66.1
+638	go: downloading github.com/aws/aws-sdk-go-v2/service/kafka v1.66.1
+639	go: downloading github.com/aws/aws-sdk-go-v2/service/mq v1.45.13
+640	go: downloading github.com/aws/aws-sdk-go-v2/service/lightsail v1.72.1
+641	go: downloading github.com/aws/aws-sdk-go-v2/service/rds v1.134.1
+642	go: downloading github.com/aws/smithy-go v1.28.10
+643	go: downloading github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/compute/armcompute/v9 v9.0.0
+644	go: downloading github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/network/armnetwork/v12 v12.2.0
+645	go: downloading github.com/Code-Hex/go-generics-cache v1.5.1
+646	go: downloading github.com/hashicorp/consul/api v1.35.0
+647	go: downloading github.com/digitalocean/godo v1.247.0
+648	go: downloading github.com/miekg/dns v1.1.73
+649	go: downloading github.com/fsnotify/fsnotify v1.10.1
+650	go: downloading github.com/hetznercloud/hcloud-go/v2 v2.53.0
+651	go: downloading github.com/ionos-cloud/sdk-go/v6 v6.3.11
+652	go: downloading k8s.io/api v0.37.3
+653	go: downloading github.com/linode/linodego v1.69.1
+654	go: downloading github.com/moby/moby/api v1.57.0
+655	go: downloading github.com/moby/moby/client v0.6.3
+656	go: downloading github.com/hashicorp/nomad/api v0.0.0-20261126093134-4e5e3946827f
+657	go: downloading github.com/oracle/oci-go-sdk/v65 v65.132.0
+658	go: downloading github.com/gophercloud/gophercloud/v2 v2.16.0
+659	go: downloading github.com/outscale/osc-sdk-go/v2 v2.36.0
+660	go: downloading github.com/ovh/go-ovh v1.10.0
+661	go: downloading github.com/scaleway/scaleway-sdk-go v1.40.1
+662	go: downloading github.com/stackitcloud/stackit-sdk-go/core v0.27.1
+663	go: downloading github.com/kolo/xmlrpc v0.0.0-20220921171641-a4b6fa1dd06b
+664	go: downloading github.com/vultr/govultr/v3 v3.34.0
+665	go: downloading github.com/envoyproxy/go-control-plane/envoy v1.40.0
+666	go: downloading github.com/envoyproxy/protoc-gen-validate v1.3.3
+667	go: downloading google.golang.org/genproto/googleapis/api v0.0.0-20261202194610-22e8acf14972
+668	go: downloading google.golang.org/genproto v0.0.0-20261012220534-4341edf3f941
+669	go: downloading github.com/go-zookeeper/zk v1.0.4
+670	go: downloading github.com/go-openapi/errors v0.22.9
+671	go: downloading github.com/go-viper/mapstructure/v2 v2.5.0
+672	go: downloading github.com/dennwc/varint v1.0.0
+673	go: downloading github.com/go-openapi/swag v0.29.2
+674	go: downloading github.com/go-openapi/validate v1.0.0
+675	go: downloading go.opentelemetry.io/otel/log v1.47.0
+676	go: downloading go.yaml.in/yaml/v3 v3.0.6
+677	go: downloading github.com/felixge/httpsnoop v1.1.0
+678	go: downloading github.com/open-telemetry/opentelemetry-collector-contrib/internal/exp/metrics v0.166.0
+679	go: downloading github.com/puzpuzpuz/xsync/v4 v4.5.0
+680	go: downloading go.opentelemetry.io/collector/confmap v1.72.0
+681	go: downloading go.opentelemetry.io/collector/processor/xprocessor v0.166.0
+682	go: downloading go.uber.org/zap v1.28.0
+683	go: downloading go.opentelemetry.io/collector/internal/componentalias v0.166.0
+684	go: downloading go.opentelemetry.io/collector/pipeline v1.72.0
+685	go: downloading go.opentelemetry.io/proto/otlp v1.11.0
+686	go: downloading google.golang.org/genproto/googleapis/rpc v0.0.0-20261123191846-1e707ab9fbc2
+687	go: downloading github.com/kylelemons/godebug v1.1.0
+688	go: downloading golang.org/x/exp v0.0.0-20261113113407-e3970619a1a4
+689	go: downloading github.com/mdlayher/socket v0.8.0
+690	go: downloading github.com/google/pprof v0.0.0-20261207092506-5fc685c84086
+691	go: downloading github.com/julienschmidt/httprouter v1.3.0
+692	go: downloading github.com/json-iterator/go v1.1.12
+693	go: downloading github.com/pb33f/go-yaml v0.2.0
+694	go: downloading github.com/envoyproxy/go-control-plane v0.14.0
+695	go: downloading github.com/pb33f/libopenapi v0.44.0
+696	go: downloading github.com/prometheus/common/assets v0.2.0
+697	go: downloading cloud.google.com/go/compute/metadata v0.10.0
+698	go: downloading cloud.google.com/go v0.112.2
+699	go: downloading github.com/Azure/azure-sdk-for-go/sdk/internal v1.13.0
+700	go: downloading github.com/AzureAD/microsoft-authentication-library-for-go v1.10.1
+701	go: downloading github.com/aws/aws-sdk-go-v2/service/signin v1.14.1
+702	go: downloading github.com/aws/aws-sdk-go-v2/service/sso v1.39.6
+703	go: downloading github.com/aws/aws-sdk-go-v2/service/ssooidc v1.44.6
+704	go: downloading github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.13
+705	go: downloading github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.13
+706	go: downloading github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.26
+707	go: downloading github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.13
+708	go: downloading k8s.io/kube-openapi v0.0.0-20260721132016-d427ff9ee9ad
+709	go: downloading sigs.k8s.io/structured-merge-diff/v6 v6.4.2
+710	go: downloading sigs.k8s.io/randfill v1.0.0
+711	go: downloading github.com/fxamacker/cbor/v2 v2.9.1
+712	go: downloading golang.org/x/term v0.48.0
+713	go: downloading github.com/hashicorp/go-cleanhttp v0.5.2
+714	go: downloading github.com/hashicorp/go-hclog v1.6.3
+715	go: downloading github.com/hashicorp/go-multierror v1.1.1
+716	go: downloading github.com/hashicorp/go-rootcerts v1.0.2
+717	go: downloading github.com/hashicorp/serf v0.10.4
+718	go: downloading github.com/google/go-querystring v1.2.0
+719	go: downloading github.com/hashicorp/go-retryablehttp v0.7.8
+720	go: downloading github.com/spf13/pflag v1.0.10
+721	go: downloading github.com/go-resty/resty/v2 v2.17.2
+722	go: downloading gopkg.in/ini.v1 v1.67.2
+723	go: downloading github.com/docker/go-units v0.5.0
+724	go: downloading github.com/moby/docker-image-spec v1.3.1
+725	go: downloading github.com/opencontainers/image-spec v1.1.1
+726	go: downloading github.com/containerd/errdefs v1.0.0
+727	go: downloading github.com/distribution/reference v0.6.0
+728	go: downloading github.com/docker/go-connections v0.8.2
+729	go: downloading github.com/opencontainers/go-digest v1.0.0
+730	go: downloading github.com/gorilla/websocket v1.5.4-0.20250319132907-e064f32e3674
+731	go: downloading github.com/hashicorp/cronexpr v1.1.3
+732	go: downloading cloud.google.com/go/auth v0.24.1-0.20261001053825-dbc26066f70a
+733	go: downloading cloud.google.com/go/auth/oauth2adapt v0.3.1
+734	go: downloading github.com/googleapis/gax-go/v2 v2.27.0
+735	go: downloading github.com/gofrs/flock v0.13.1
+736	go: downloading github.com/sony/gobreaker/v2 v2.4.0
+737	go: downloading github.com/youmark/pkcs8 v0.0.0-20240726163527-a2c0da244d78
+738	go: downloading github.com/aws/aws-sdk-go v1.55.8
+739	go: downloading github.com/go-openapi/jsonpointer v1.0.2
+740	go: downloading github.com/go-openapi/swag/cmdutils v0.29.2
+741	go: downloading github.com/go-openapi/swag/conv v0.29.2
+742	go: downloading github.com/go-openapi/swag/fileutils v0.29.2
+743	go: downloading github.com/go-openapi/swag/jsonutils v0.29.2
+744	go: downloading github.com/go-openapi/swag/loading v0.29.2
+745	go: downloading github.com/go-openapi/swag/mangling v0.29.2
+746	go: downloading github.com/go-openapi/swag/netutils v0.29.2
+747	go: downloading github.com/go-openapi/swag/stringutils v0.29.2
+748	go: downloading github.com/go-openapi/swag/typeutils v0.29.2
+749	go: downloading github.com/go-openapi/swag/yamlutils v0.29.2
+750	go: downloading github.com/go-openapi/analysis v1.0.1
+751	go: downloading github.com/go-openapi/loads v0.25.3
+752	go: downloading github.com/go-openapi/spec v1.0.1
+753	go: downloading github.com/go-openapi/swag/pools v0.29.2
+754	go: downloading github.com/go-logr/stdr v1.2.2
+755	go: downloading go.opentelemetry.io/auto/sdk v1.2.1
+756	go: downloading go.opentelemetry.io/collector/pdata/xpdata v0.166.0
+757	go: downloading go.uber.org/multierr v1.11.0
+758	go: downloading go.opentelemetry.io/collector/consumer/xconsumer v0.166.0
+759	go: downloading github.com/grpc-ecosystem/grpc-gateway/v2 v2.34.0
+760	go: downloading github.com/google/go-cmp v0.7.0
+761	go: downloading go.uber.org/goleak v1.3.0
+762	go: downloading github.com/modern-go/concurrent v0.0.0-20180306012644-bacd9c7ef1dd
+763	go: downloading github.com/modern-go/reflect2 v1.0.3-0.20250322232337-35a7c28c31ee
+764	go: downloading github.com/cncf/xds/go v0.0.0-20260202195803-dba9d589def2
+765	go: downloading github.com/pkg/browser v0.0.0-20240102092130-5ac0b6a4141c
+766	go: downloading github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.13
+767	go: downloading gopkg.in/inf.v0 v0.9.1
+768	go: downloading sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730
+769	go: downloading github.com/pb33f/ordered-map/v2 v2.3.2
+770	go: downloading sigs.k8s.io/yaml v1.6.0
+771	go: downloading github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc
+772	go: downloading github.com/x448/float16 v0.8.4
+773	go: downloading github.com/fatih/color v1.19.0
+774	go: downloading github.com/mattn/go-isatty v0.0.24
+775	go: downloading github.com/hashicorp/errwrap v1.1.0
+776	go: downloading github.com/google/gnostic-models v0.7.0
+777	go: downloading github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2
+778	go: downloading github.com/hashicorp/go-metrics v0.6.0
+779	go: downloading github.com/containerd/errdefs/pkg v0.3.0
+780	go: downloading github.com/google/s2a-go v0.1.11
+781	go: downloading github.com/googleapis/enterprise-certificate-proxy v0.3.25
+782	go: downloading github.com/gobwas/glob v0.2.3
+783	go: downloading github.com/knadh/koanf/maps v0.1.3
+784	go: downloading github.com/knadh/koanf/providers/confmap v1.0.1
+785	go: downloading github.com/knadh/koanf/v2 v2.4.1
+786	go: downloading go.opentelemetry.io/collector/pdata/pprofile v0.166.0
+787	go: downloading go.opentelemetry.io/collector/featuregate v1.72.0
+788	go: downloading github.com/go-openapi/jsonreference v1.0.2
+789	go: downloading github.com/pb33f/jsonpath v0.8.5
+790	go: downloading github.com/bahlo/generic-list-go v0.2.0
+791	go: downloading github.com/buger/jsonparser v1.6.1
+792	go: downloading github.com/mattn/go-colorable v0.1.16
+793	go: downloading gopkg.in/evanphx/json-patch.v4 v4.13.0
+794	go: downloading github.com/armon/go-metrics v0.4.1
+795	go: downloading github.com/mitchellh/copystructure v1.2.0
+796	go: downloading github.com/hashicorp/go-version v1.9.0
+797	go: downloading github.com/hashicorp/go-immutable-radix v1.3.1
+798	go: downloading github.com/mitchellh/reflectwalk v1.0.2
+799	go: downloading github.com/emicklei/go-restful/v3 v3.13.0
+800	go: downloading github.com/hashicorp/golang-lru v1.0.2
+801	go: downloading github.com/jmespath/go-jmespath v0.4.0
+802	discovery/scaleway/baremetal.go:25:2: github.com/scaleway/scaleway-sdk-go@v1.40.1: read "https://proxy.golang.org/github.com/scaleway/scaleway-sdk-go/@v/v1.40.1.zip": stream error: stream ID 1331; INTERNAL_ERROR; received from peer
+803	discovery/scaleway/instance.go:25:2: github.com/scaleway/scaleway-sdk-go@v1.40.1: read "https://proxy.golang.org/github.com/scaleway/scaleway-sdk-go/@v/v1.40.1.zip": stream error: stream ID 1331; INTERNAL_ERROR; received from peer
+804	discovery/scaleway/instance.go:26:2: github.com/scaleway/scaleway-sdk-go@v1.40.1: read "https://proxy.golang.org/github.com/scaleway/scaleway-sdk-go/@v/v1.40.1.zip": stream error: stream ID 1331; INTERNAL_ERROR; received from peer
+805	discovery/scaleway/baremetal.go:26:2: github.com/scaleway/scaleway-sdk-go@v1.40.1: read "https://proxy.golang.org/github.com/scaleway/scaleway-sdk-go/@v/v1.40.1.zip": stream error: stream ID 1331; INTERNAL_ERROR; received from peer
+806	!! command failed: build -o /__w/prometheus/prometheus/prometheus -ldflags -X github.com/prometheus/common/version.Version=3.17.0-rc.0 -X github.com/prometheus/common/version.Revision=fee03c7acaa191b4a46c3736bb305517f8a16183 -X github.com/prometheus/common/version.Branch=HEAD -X github.com/prometheus/common/version.BuildUser=root@d37aac68e4f2 -X github.com/prometheus/common/version.BuildDate=20261221-13:28:24  -extldflags '-static' -tags netgo,builtinassets github.com/prometheus/prometheus/cmd/prometheus: exit status 1
+807	make: *** [Makefile.common:237: common-build] Error 1
+808	##[error]Process completed with exit code 2.
+809	Post job cleanup.
+810	##[start-action display=Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9;id=__6a6f3c84-ea34-4b87-9fb2-7e9ee95d20d2.__actions_cache]
+811	##[end-action id=__6a6f3c84-ea34-4b87-9fb2-7e9ee95d20d2.__actions_cache;outcome=skipped;conclusion=skipped;duration_ms=0]
+812	Post job cleanup.
+813	##[command]/usr/bin/docker exec  d37aac68e4f24a6e9127eeb9c19cf134f81b9ef5eab090ca43422cc80b9d7eb7 sh -c "cat /etc/*release | grep ^ID"
+814	[command]/usr/bin/git version
+815	git version 2.39.5
+816	Temporarily overriding HOME='/__w/_temp/8fef9908-37c0-40fb-9781-3db35ecfa447' before making global git config changes
+817	Adding repository directory to the temporary git global config as a safe directory
+818	[command]/usr/bin/git config --global --add safe.directory /__w/prometheus/prometheus
+819	Removing SSH command configuration
+820	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+821	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+822	Removing HTTP extra header
+823	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+824	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+825	Removing includeIf entries pointing to credentials config files
+826	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+827	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+828	Stop and remove container: ce4f7aae492e44d184117cc812b56901_quayioprometheusgolangbuilder126base_ed7f83
+829	##[command]/usr/bin/docker rm --force d37aac68e4f24a6e9127eeb9c19cf134f81b9ef5eab090ca43422cc80b9d7eb7
+830	d37aac68e4f24a6e9127eeb9c19cf134f81b9ef5eab090ca43422cc80b9d7eb7
+831	Remove container network: github_network_d185caaf99674407b9bbddabfd22dd49
+832	##[command]/usr/bin/docker network rm github_network_d185caaf99674407b9bbddabfd22dd49
+833	github_network_d185caaf99674407b9bbddabfd22dd49
+834	Cleaning up orphan processes

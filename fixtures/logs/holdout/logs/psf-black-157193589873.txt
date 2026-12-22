@@ -1,0 +1,237 @@
+0	Process completed with exit code 1.
+0	Artifact directory does not exist: /home/runner/work/_temp/diff-shades-artifacts
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261207.648
+5	Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+6	Build Date: 2026-12-07T12:11:09Z
+7	Worker ID: {b9e603d4-dd1a-450f-a569-8af55d351017}
+8	Region: westus3
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	26.04.1
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-26.04
+18	Version: 20261214.36.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Metadata: read
+24	PullRequests: write
+25	##[endgroup]
+26	Secret source: Actions
+27	Cache mode: read
+28	Prepare workflow directory
+29	Prepare all required actions
+30	Getting action download info
+31	Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+32	Download action repository 'actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333' (SHA:9000827ccba6bdab643e8b6fd33ac0654aef8333)
+33	Download action repository 'actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0' (SHA:6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)
+34	Download action repository 'peter-evans/find-comment@b30e6a3c0ed37e7c023ccd3f1db5c6c0b0c23aad' (SHA:b30e6a3c0ed37e7c023ccd3f1db5c6c0b0c23aad)
+35	Download action repository 'peter-evans/create-or-update-comment@e8674b075228eee787fea43ef493e45ece1004c9' (SHA:e8674b075228eee787fea43ef493e45ece1004c9)
+36	Complete job name: comment
+37	##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+38	with:
+39	  persist-credentials: false
+40	  repository: psf/black
+41	  token: [REDACTED]
+42	  ssh-strict: true
+43	  ssh-user: git
+44	  clean: true
+45	  sparse-checkout-cone-mode: true
+46	  fetch-depth: 1
+47	  fetch-tags: false
+48	  show-progress: true
+49	  lfs: false
+50	  submodules: false
+51	  set-safe-directory: true
+52	  allow-unsafe-pr-checkout: false
+53	env:
+54	  PIP_UPLOADED_PRIOR_TO: P2D
+55	##[endgroup]
+56	Syncing repository: psf/black
+57	##[group]Getting Git version info
+58	Working directory is '/home/runner/work/black/black'
+59	[command]/usr/bin/git version
+60	git version 2.56.1
+61	##[endgroup]
+62	Temporarily overriding HOME='/home/runner/work/_temp/5cc66e55-612e-4fa5-a163-5e30e08bc4bc' before making global git config changes
+63	Adding repository directory to the temporary git global config as a safe directory
+64	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/black/black
+65	Deleting the contents of '/home/runner/work/black/black'
+66	##[group]Determining repository object format
+67	##[endgroup]
+68	##[group]Initializing the repository
+69	[command]/usr/bin/git init /home/runner/work/black/black
+70	hint: Using 'master' as the name for the initial branch. This default branch name
+71	hint: will change to "main" in Git 3.0. To configure the initial branch name
+72	hint: to use in all of your new repositories, which will suppress this warning,
+73	hint: call:
+74	hint:
+75	hint: 	git config --global init.defaultBranch <name>
+76	hint:
+77	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+78	hint: 'development'. The just-created branch can be renamed via this command:
+79	hint:
+80	hint: 	git branch -m <name>
+81	hint:
+82	hint: Disable this message with "git config set advice.defaultBranchName false"
+83	Initialized empty Git repository in /home/runner/work/black/black/.git/
+84	[command]/usr/bin/git remote add origin https://github.com/psf/black
+85	##[endgroup]
+86	##[group]Disabling automatic garbage collection
+87	[command]/usr/bin/git config --local gc.auto 0
+88	##[endgroup]
+89	##[group]Setting up auth
+90	Removing SSH command configuration
+91	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+92	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+93	Removing HTTP extra header
+94	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+95	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+96	Removing includeIf entries pointing to credentials config files
+97	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+98	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+99	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-0b1e1e13-d1a2-4627-a6c4-368f5de53abb.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+100	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/black/black/.git.path /home/runner/work/_temp/git-credentials-0b1e1e13-d1a2-4627-a6c4-368f5de53abb.config
+101	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/black/black/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-0b1e1e13-d1a2-4627-a6c4-368f5de53abb.config
+102	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-0b1e1e13-d1a2-4627-a6c4-368f5de53abb.config
+103	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-0b1e1e13-d1a2-4627-a6c4-368f5de53abb.config
+104	##[endgroup]
+105	##[group]Fetching the repository
+106	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +40e3ab1a50d85129b7d455bb2f77ae9998c422d1:refs/remotes/origin/main
+107	From https://github.com/psf/black
+108	 * [new ref]         40e3ab1a50d85129b7d455bb2f77ae9998c422d1 -> origin/main
+109	[command]/usr/bin/git branch --list --remote origin/main
+110	  origin/main
+111	[command]/usr/bin/git rev-parse refs/remotes/origin/main
+112	40e3ab1a50d85129b7d455bb2f77ae9998c422d1
+113	##[endgroup]
+114	##[group]Determining the checkout info
+115	##[endgroup]
+116	[command]/usr/bin/git sparse-checkout disable
+117	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+118	##[group]Checking out the ref
+119	[command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+120	Switched to a new branch 'main'
+121	branch 'main' set up to track 'origin/main'.
+122	##[endgroup]
+123	[command]/usr/bin/git log -1 --format=%H
+124	40e3ab1a50d85129b7d455bb2f77ae9998c422d1
+125	##[group]Removing auth
+126	Removing SSH command configuration
+127	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+128	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+129	Removing HTTP extra header
+130	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+131	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+132	Removing includeIf entries pointing to credentials config files
+133	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+134	includeif.gitdir:/home/runner/work/black/black/.git.path
+135	includeif.gitdir:/home/runner/work/black/black/.git/worktrees/*.path
+136	includeif.gitdir:/github/workspace/.git.path
+137	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+138	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/black/black/.git.path
+139	/home/runner/work/_temp/git-credentials-0b1e1e13-d1a2-4627-a6c4-368f5de53abb.config
+140	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/black/black/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-0b1e1e13\-d1a2\-4627\-a6c4\-368f5de53abb\.config
+141	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/black/black/.git/worktrees/*.path
+142	/home/runner/work/_temp/git-credentials-0b1e1e13-d1a2-4627-a6c4-368f5de53abb.config
+143	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/black/black/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-0b1e1e13\-d1a2\-4627\-a6c4\-368f5de53abb\.config
+144	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+145	/github/runner_temp/git-credentials-0b1e1e13-d1a2-4627-a6c4-368f5de53abb.config
+146	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-0b1e1e13\-d1a2\-4627\-a6c4\-368f5de53abb\.config
+147	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+148	/github/runner_temp/git-credentials-0b1e1e13-d1a2-4627-a6c4-368f5de53abb.config
+149	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-0b1e1e13\-d1a2\-4627\-a6c4\-368f5de53abb\.config
+150	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+151	Removing credentials config '/home/runner/work/_temp/git-credentials-0b1e1e13-d1a2-4627-a6c4-368f5de53abb.config'
+152	##[endgroup]
+153	##[group]Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+154	with:
+155	  merge-multiple: true
+156	  pattern: .*.pr-comment.md
+157	  path: /home/runner/work/_temp/diff-shades-artifacts
+158	  github-token: [REDACTED]
+159	  run-id: 50919019496
+160	  repository: psf/black
+161	  skip-decompress: false
+162	  digest-mismatch: error
+163	env:
+164	  PIP_UPLOADED_PRIOR_TO: P2D
+165	##[endgroup]
+166	Fetching artifact list for workflow run 50919019496 in repository psf/black
+167	Found 0 artifact(s)
+168	Filtering artifacts by pattern '.*.pr-comment.md'
+169	Total of 0 artifact(s) downloaded
+170	Download artifact has finished successfully
+171	##[group]Run set -euo pipefail
+172	set -euo pipefail
+173
+174	artifact_dir="${RUNNER_TEMP}/diff-shades-artifacts"
+175	preview_artifact="${artifact_dir}/.preview.pr-comment.md"
+176	stable_artifact="${artifact_dir}/.stable.pr-comment.md"
+177
+178	if [ ! -d "$artifact_dir" ]; then
+179	    echo "::error::Artifact directory does not exist: ${artifact_dir}"
+180	    exit 1
+181	fi
+182
+183	while IFS= read -r -d '' entry; do
+184	    if [ "$(dirname "$entry")" != "$artifact_dir" ]; then
+185	        echo "::error::Unexpected nested artifact path: ${entry}"
+186	        exit 1
+187	    fi
+188
+189	    case "$(basename "$entry")" in
+190	        .preview.pr-comment.md|.stable.pr-comment.md) ;;
+191	        *)
+192	            echo "::error::Unexpected artifact path: ${entry}"
+193	            exit 1
+194	            ;;
+195	    esac
+196
+197	    if [ ! -f "$entry" ] || [ -L "$entry" ]; then
+198	        echo "::error::Artifact must be a regular file: ${entry}"
+199	        exit 1
+200	    fi
+201	done < <(find "$artifact_dir" -mindepth 1 -print0)
+202
+203	for artifact in "$preview_artifact" "$stable_artifact"; do
+204	    if [ ! -f "$artifact" ] || [ -L "$artifact" ]; then
+205	        echo "::error::Missing expected artifact file: ${artifact}"
+206	        exit 1
+207	    fi
+208	done
+209
+210	{
+211	    echo "preview=${preview_artifact}"
+212	    echo "stable=${stable_artifact}"
+213	} >> "$GITHUB_OUTPUT"
+214	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+215	env:
+216	  PIP_UPLOADED_PRIOR_TO: P2D
+217	##[endgroup]
+218	##[error]Artifact directory does not exist: /home/runner/work/_temp/diff-shades-artifacts
+219	##[error]Process completed with exit code 1.
+220	Post job cleanup.
+221	[command]/usr/bin/git version
+222	git version 2.56.1
+223	Temporarily overriding HOME='/home/runner/work/_temp/9b90db12-bc23-4097-86f1-10c8ddf37f71' before making global git config changes
+224	Adding repository directory to the temporary git global config as a safe directory
+225	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/black/black
+226	Removing SSH command configuration
+227	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+228	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+229	Removing HTTP extra header
+230	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+231	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+232	Removing includeIf entries pointing to credentials config files
+233	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+234	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+235	Cleaning up orphan processes

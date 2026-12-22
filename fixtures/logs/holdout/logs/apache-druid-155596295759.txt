@@ -1,0 +1,134 @@
+0	Dependabot encountered an error performing the update
+0
+0	Error: The updater encountered one or more errors.
+0
+0	For more information see: https://github.com/apache/druid/network/updates/1802288283 (write access to the repository is required to view the log)
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261207.648
+5	Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+6	Build Date: 2026-12-07T12:11:09Z
+7	Worker ID: {ecdbc0d2-d31e-434a-b4a1-d490947416c5}
+8	Region: centralus
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	26.04.1
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-26.04
+18	Version: 20261214.36.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Contents: read
+24	Metadata: read
+25	Packages: read
+26	##[endgroup]
+27	Secret source: None
+28	Cache mode: read
+29	Prepare workflow directory
+30	Prepare all required actions
+31	Getting action download info
+32	Download action repository 'github/dependabot-action@main' (SHA:d2cc5de30c2d9fd70730ccd8e8c7b0d90297a6b6)
+33	Complete job name: Dependabot
+34	##[group]Run sudo -n rm -rf -- /usr/local/lib/android /usr/share/dotnet > /dev/null 2>&1 &
+35	sudo -n rm -rf -- /usr/local/lib/android /usr/share/dotnet > /dev/null 2>&1 &
+36	shell: /usr/bin/bash -e {0}
+37	##[endgroup]
+38	##[group]Run mkdir -p  ./dependabot-job-1802288283-1797645508
+39	mkdir -p  ./dependabot-job-1802288283-1797645508
+40	shell: /usr/bin/bash -e {0}
+41	##[endgroup]
+42	##[group]Run github/dependabot-action@main
+43	env:
+44	  DEPENDABOT_DISABLE_CLEANUP: 1
+45	  DEPENDABOT_ENABLE_CONNECTIVITY_CHECK: 0
+46	  GITHUB_TOKEN: [REDACTED]
+47	  GITHUB_DEPENDABOT_JOB_TOKEN: [REDACTED]
+48	  GITHUB_DEPENDABOT_CRED_TOKEN: [REDACTED]
+49	  GITHUB_REGISTRIES_PROXY: ***
+50	##[endgroup]
+51	🤖 ~ starting update ~
+52	Fetching job details
+53	Adding GitHub Packages credential
+54	##[group]Pulling updater images
+55	Pulling image ghcr.io/dependabot/dependabot-updater-maven:68fa0bf36e52e516f94afe7ea1861449a6913188 (attempt 1)...
+56	Successfully sent metric (dependabot.action.ghcr_image_pull) to remote API endpoint
+57	Pulled image ghcr.io/dependabot/dependabot-updater-maven:68fa0bf36e52e516f94afe7ea1861449a6913188
+58	Pulling image ghcr.io/dependabot/proxy:v2.0.20261209165351@sha256:34a3aa26d6030d26d0332063667f5ab5e61c86865ab4fef297c8bd376738353b (attempt 1)...
+59	Successfully sent metric (dependabot.action.ghcr_image_pull) to remote API endpoint
+60	Pulled image ghcr.io/dependabot/proxy:v2.0.20261209165351@sha256:34a3aa26d6030d26d0332063667f5ab5e61c86865ab4fef297c8bd376738353b
+61	##[endgroup]
+62	Starting update process
+63	Created proxy container: 8d5932a57cdcd4549c848b11fb6f1b637ab38ef697b503c4c530401b576ca237
+64	  proxy | 2026/12/19 01:58:57 proxy starting, commit: e4f3a32cbca2fefba56a608b08b08b4380317ca3
+65	  proxy | 2026/12/19 01:58:57 Listening (:1080)
+66	Created container: abf88033c6a95e8e264e755d798091e2dcd6acf9a8e7186a705d8601d071200f
+67	Started container abf88033c6a95e8e264e755d798091e2dcd6acf9a8e7186a705d8601d071200f
+68	updater | Updating certificates in /etc/ssl/certs...
+69	updater | rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+70	updater | 1 added, 0 removed; done.
+71	Running hooks in /etc/ca-certificates/update.d...
+72	updater | Processing triggers for ca-certificates-java (20240118ubuntu0.24.04.2) ...
+73	updater | Adding debian:dbot-ca.pem
+74	updater | done.
+75	updater | done.
+76	updater | fetch_files command is no longer used directly
+77	updater | 2026/12/19 01:59:00 INFO <job_1802288283> Starting job processing
+78	updater | 2026/12/19 01:59:00 INFO <job_1802288283> Job definition: {"job":{"command":"security","allowed-updates":[{"dependency-type":"direct","update-type":"all"}],"commit-message-options":{"prefix":null,"prefix-development":null,"include-scope":null},"credentials-metadata":[{"type":"git_source","host":"github.com"}],"debug":null,"dependencies":["org.xerial.snappy:snappy-java"],"dependency-groups":[],"dependency-group-to-refresh":null,"existing-pull-requests":[],"existing-group-pull-requests":[],"experiments":{"record-ecosystem-versions":true,"record-update-job-unknown-error":true,"github-actions-lockfile":true,"async-retry":true,"automatic-github-packages-auth":true,"azure-registry-backup":true,"blocked-versions":true,"enable-npmrc-credential-generation":true,"enable-yarn-berry-conflicting-dependencies":true,"maven-wrapper-updater":true,"prioritize-scm-source":true,"proxy-egress-enforce":true,"proxy-egress-observe":true,"workflow-job-summary":true},"ignore-conditions":[],"lockfile-o
+79	  proxy | 2026/12/19 01:59:00 [002] GET https://github.com:443/apache/druid.git/info/refs?service=git-upload-pack
+80	  proxy | 2026/12/19 01:59:00 [002] * authenticating git server request (host: github.com)
+81	  proxy | 2026/12/19 01:59:00 [002] 200 https://github.com:443/apache/druid.git/info/refs?service=git-upload-pack
+82	updater | 2026/12/19 01:59:00 INFO <job_1802288283> Started process PID: 1030 with command: {} git clone --no-tags --depth 1 --recurse-submodules --shallow-submodules https://github.com/apache/druid /home/dependabot/dependabot-updater/repo {}
+83	  proxy | 2026/12/19 01:59:00 [004] GET https://github.com:443/apache/druid/info/refs?service=git-upload-pack
+84	2026/12/19 01:59:00 [004] * authenticating git server request (host: github.com)
+85	  proxy | 2026/12/19 01:59:00 [004] 200 https://github.com:443/apache/druid/info/refs?service=git-upload-pack
+86	  proxy | 2026/12/19 01:59:00 [005] POST https://github.com:443/apache/druid/git-upload-pack
+87	2026/12/19 01:59:00 [005] * authenticating git server request (host: github.com)
+88	  proxy | 2026/12/19 01:59:01 [005] 200 https://github.com:443/apache/druid/git-upload-pack
+89	  proxy | 2026/12/19 01:59:01 [006] POST https://github.com:443/apache/druid/git-upload-pack
+90	  proxy | 2026/12/19 01:59:01 [006] * authenticating git server request (host: github.com)
+91	  proxy | 2026/12/19 01:59:01 [006] 200 https://github.com:443/apache/druid/git-upload-pack
+92	updater | 2026/12/19 01:59:08 INFO <job_1802288283> Process PID: 1030 completed with status: pid 1030 exit 0
+93	2026/12/19 01:59:08 INFO <job_1802288283> Total execution time: 7.42 seconds
+94	updater | 2026/12/19 01:59:08 INFO <job_1802288283> Started process PID: 1072 with command: {} git -C /home/dependabot/dependabot-updater/repo ls-files --stage {}
+95	updater | 2026/12/19 01:59:08 INFO <job_1802288283> Process PID: 1072 completed with status: pid 1072 exit 0
+96	2026/12/19 01:59:08 INFO <job_1802288283> Total execution time: 0.02 seconds
+97	updater | 2026/12/19 01:59:08 INFO <job_1802288283> Started process PID: 1166 with command: {} git rev-parse HEAD {}
+98	updater | 2026/12/19 01:59:08 INFO <job_1802288283> Process PID: 1166 completed with status: pid 1166 exit 0
+99	2026/12/19 01:59:08 INFO <job_1802288283> Total execution time: 0.0 seconds
+100	updater | 2026/12/19 01:59:08 ERROR <job_1802288283> Error during file fetching; aborting: /extensions-contrib/parquet-extensions/pom.xml not found
+101	  proxy | 2026/12/19 01:59:08 [008] POST /update_jobs/1802288283/record_update_job_error
+102	  proxy | 2026/12/19 01:59:08 [008] 204 /update_jobs/1802288283/record_update_job_error
+103	  proxy | 2026/12/19 01:59:08 [010] PATCH /update_jobs/1802288283/mark_as_processed
+104	  proxy | 2026/12/19 01:59:08 [010] 204 /update_jobs/1802288283/mark_as_processed
+105	updater | 2026/12/19 01:59:08 INFO <job_1802288283> Finished job processing
+106	updater | 2026/12/19 01:59:08 INFO Results:
+107	Dependabot encountered '1' error(s) during execution, please check the logs for more details.
+108	+------------------------------------------------------------------------------------------------------+
+109	|                                                Errors                                                |
+110	+---------------------------+--------------------------------------------------------------------------+
+111	| Type                      | Details                                                                  |
+112	+---------------------------+--------------------------------------------------------------------------+
+113	| dependency_file_not_found | {                                                                        |
+114	|                           |   "message": "/extensions-contrib/parquet-extensions/pom.xml not found", |
+115	|                           |   "file-path": "/extensions-contrib/parquet-extensions/pom.xml"          |
+116	|                           | }                                                                        |
+117	+---------------------------+--------------------------------------------------------------------------+
+118	Failure running container abf88033c6a95e8e264e755d798091e2dcd6acf9a8e7186a705d8601d071200f: Error: Command failed with exit code 1: /bin/sh -c $DEPENDABOT_HOME/dependabot-updater/bin/run update_files
+119	Cleaned up container abf88033c6a95e8e264e755d798091e2dcd6acf9a8e7186a705d8601d071200f
+120	  proxy | 2026/12/19 01:59:13 Posting metrics to remote API endpoint
+121	  proxy | 2026/12/19 01:59:13 0/6 calls cached (0%)
+122	##[error]Dependabot encountered an error performing the update
+123
+124	Error: The updater encountered one or more errors.
+125
+126	For more information see: https://github.com/apache/druid/network/updates/1802288283 (write access to the repository is required to view the log)
+127	🤖 ~ finished: error reported to Dependabot ~
+128	Post job cleanup.
+129	Cleaning up orphan processes

@@ -1,0 +1,402 @@
+0	Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/cache@v4, actions/checkout@v4, actions/setup-node@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+0	Process completed with exit code 255.
+355	 * [new tag]                 v2.5.3          -> v2.5.3
+356	 * [new tag]                 v2.5.4          -> v2.5.4
+357	 * [new tag]                 v2.5.5          -> v2.5.5
+358	 * [new tag]                 v2.5.6          -> v2.5.6
+359	 * [new tag]                 v2.5.7          -> v2.5.7
+360	 * [new tag]                 v2.5.8          -> v2.5.8
+361	 * [new tag]                 v2.5.9          -> v2.5.9
+362	 * [new tag]                 v2.6.0          -> v2.6.0
+363	 * [new tag]                 v2.6.0-M1       -> v2.6.0-M1
+364	 * [new tag]                 v2.6.0-M2       -> v2.6.0-M2
+365	 * [new tag]                 v2.6.0-M3       -> v2.6.0-M3
+366	 * [new tag]                 v2.6.0-RC1      -> v2.6.0-RC1
+367	 * [new tag]                 v2.6.1          -> v2.6.1
+368	 * [new tag]                 v2.6.10         -> v2.6.10
+369	 * [new tag]                 v2.6.11         -> v2.6.11
+370	 * [new tag]                 v2.6.12         -> v2.6.12
+371	 * [new tag]                 v2.6.13         -> v2.6.13
+372	 * [new tag]                 v2.6.14         -> v2.6.14
+373	 * [new tag]                 v2.6.15         -> v2.6.15
+374	 * [new tag]                 v2.6.2          -> v2.6.2
+375	 * [new tag]                 v2.6.3          -> v2.6.3
+376	 * [new tag]                 v2.6.4          -> v2.6.4
+377	 * [new tag]                 v2.6.5          -> v2.6.5
+378	 * [new tag]                 v2.6.6          -> v2.6.6
+379	 * [new tag]                 v2.6.7          -> v2.6.7
+380	 * [new tag]                 v2.6.8          -> v2.6.8
+381	 * [new tag]                 v2.6.9          -> v2.6.9
+382	 * [new tag]                 v2.7.0          -> v2.7.0
+383	 * [new tag]                 v2.7.0-M1       -> v2.7.0-M1
+384	 * [new tag]                 v2.7.0-M2       -> v2.7.0-M2
+385	 * [new tag]                 v2.7.0-M3       -> v2.7.0-M3
+386	 * [new tag]                 v2.7.0-RC1      -> v2.7.0-RC1
+387	 * [new tag]                 v2.7.1          -> v2.7.1
+388	 * [new tag]                 v2.7.10         -> v2.7.10
+389	 * [new tag]                 v2.7.11         -> v2.7.11
+390	 * [new tag]                 v2.7.12         -> v2.7.12
+391	 * [new tag]                 v2.7.13         -> v2.7.13
+392	 * [new tag]                 v2.7.14         -> v2.7.14
+393	 * [new tag]                 v2.7.15         -> v2.7.15
+394	 * [new tag]                 v2.7.16         -> v2.7.16
+395	 * [new tag]                 v2.7.17         -> v2.7.17
+396	 * [new tag]                 v2.7.18         -> v2.7.18
+397	 * [new tag]                 v2.7.2          -> v2.7.2
+398	 * [new tag]                 v2.7.3          -> v2.7.3
+399	 * [new tag]                 v2.7.4          -> v2.7.4
+400	 * [new tag]                 v2.7.5          -> v2.7.5
+401	 * [new tag]                 v2.7.6          -> v2.7.6
+402	 * [new tag]                 v2.7.7          -> v2.7.7
+403	 * [new tag]                 v2.7.8          -> v2.7.8
+404	 * [new tag]                 v2.7.9          -> v2.7.9
+405	 * [new tag]                 v3.0.0          -> v3.0.0
+406	 * [new tag]                 v3.0.0-M1       -> v3.0.0-M1
+407	 * [new tag]                 v3.0.0-M2       -> v3.0.0-M2
+408	 * [new tag]                 v3.0.0-M3       -> v3.0.0-M3
+409	 * [new tag]                 v3.0.0-M4       -> v3.0.0-M4
+410	 * [new tag]                 v3.0.0-M5       -> v3.0.0-M5
+411	 * [new tag]                 v3.0.0-RC1      -> v3.0.0-RC1
+412	 * [new tag]                 v3.0.0-RC2      -> v3.0.0-RC2
+413	 * [new tag]                 v3.0.1          -> v3.0.1
+414	 * [new tag]                 v3.0.10         -> v3.0.10
+415	 * [new tag]                 v3.0.11         -> v3.0.11
+416	 * [new tag]                 v3.0.12         -> v3.0.12
+417	 * [new tag]                 v3.0.13         -> v3.0.13
+418	 * [new tag]                 v3.0.2          -> v3.0.2
+419	 * [new tag]                 v3.0.3          -> v3.0.3
+420	 * [new tag]                 v3.0.4          -> v3.0.4
+421	 * [new tag]                 v3.0.5          -> v3.0.5
+422	 * [new tag]                 v3.0.6          -> v3.0.6
+423	 * [new tag]                 v3.0.7          -> v3.0.7
+424	 * [new tag]                 v3.0.8          -> v3.0.8
+425	 * [new tag]                 v3.0.9          -> v3.0.9
+426	 * [new tag]                 v3.1.0          -> v3.1.0
+427	 * [new tag]                 v3.1.0-M1       -> v3.1.0-M1
+428	 * [new tag]                 v3.1.0-M2       -> v3.1.0-M2
+429	 * [new tag]                 v3.1.0-RC1      -> v3.1.0-RC1
+430	 * [new tag]                 v3.1.0-RC2      -> v3.1.0-RC2
+431	 * [new tag]                 v3.1.1          -> v3.1.1
+432	 * [new tag]                 v3.1.10         -> v3.1.10
+433	 * [new tag]                 v3.1.11         -> v3.1.11
+434	 * [new tag]                 v3.1.12         -> v3.1.12
+435	 * [new tag]                 v3.1.2          -> v3.1.2
+436	 * [new tag]                 v3.1.3          -> v3.1.3
+437	 * [new tag]                 v3.1.4          -> v3.1.4
+438	 * [new tag]                 v3.1.5          -> v3.1.5
+439	 * [new tag]                 v3.1.6          -> v3.1.6
+440	 * [new tag]                 v3.1.7          -> v3.1.7
+441	 * [new tag]                 v3.1.8          -> v3.1.8
+442	 * [new tag]                 v3.1.9          -> v3.1.9
+443	 * [new tag]                 v3.2.0          -> v3.2.0
+444	 * [new tag]                 v3.2.0-M1       -> v3.2.0-M1
+445	 * [new tag]                 v3.2.0-M2       -> v3.2.0-M2
+446	 * [new tag]                 v3.2.0-M3       -> v3.2.0-M3
+447	 * [new tag]                 v3.2.0-RC1      -> v3.2.0-RC1
+448	 * [new tag]                 v3.2.0-RC2      -> v3.2.0-RC2
+449	 * [new tag]                 v3.2.1          -> v3.2.1
+450	 * [new tag]                 v3.2.10         -> v3.2.10
+451	 * [new tag]                 v3.2.11         -> v3.2.11
+452	 * [new tag]                 v3.2.12         -> v3.2.12
+453	 * [new tag]                 v3.2.2          -> v3.2.2
+454	 * [new tag]                 v3.2.3          -> v3.2.3
+455	 * [new tag]                 v3.2.4          -> v3.2.4
+456	 * [new tag]                 v3.2.5          -> v3.2.5
+457	 * [new tag]                 v3.2.6          -> v3.2.6
+458	 * [new tag]                 v3.2.7          -> v3.2.7
+459	 * [new tag]                 v3.2.8          -> v3.2.8
+460	 * [new tag]                 v3.2.9          -> v3.2.9
+461	 * [new tag]                 v3.3.0          -> v3.3.0
+462	 * [new tag]                 v3.3.0-M1       -> v3.3.0-M1
+463	 * [new tag]                 v3.3.0-M2       -> v3.3.0-M2
+464	 * [new tag]                 v3.3.0-M3       -> v3.3.0-M3
+465	 * [new tag]                 v3.3.0-RC1      -> v3.3.0-RC1
+466	 * [new tag]                 v3.3.1          -> v3.3.1
+467	 * [new tag]                 v3.3.10         -> v3.3.10
+468	 * [new tag]                 v3.3.11         -> v3.3.11
+469	 * [new tag]                 v3.3.12         -> v3.3.12
+470	 * [new tag]                 v3.3.13         -> v3.3.13
+471	 * [new tag]                 v3.3.2          -> v3.3.2
+472	 * [new tag]                 v3.3.3          -> v3.3.3
+473	 * [new tag]                 v3.3.4          -> v3.3.4
+474	 * [new tag]                 v3.3.5          -> v3.3.5
+475	 * [new tag]                 v3.3.6          -> v3.3.6
+476	 * [new tag]                 v3.3.7          -> v3.3.7
+477	 * [new tag]                 v3.3.8          -> v3.3.8
+478	 * [new tag]                 v3.3.9          -> v3.3.9
+479	 * [new tag]                 v3.4.0          -> v3.4.0
+480	 * [new tag]                 v3.4.0-M1       -> v3.4.0-M1
+481	 * [new tag]                 v3.4.0-M2       -> v3.4.0-M2
+482	 * [new tag]                 v3.4.0-M3       -> v3.4.0-M3
+483	 * [new tag]                 v3.4.0-RC1      -> v3.4.0-RC1
+484	 * [new tag]                 v3.4.1          -> v3.4.1
+485	 * [new tag]                 v3.4.10         -> v3.4.10
+486	 * [new tag]                 v3.4.11         -> v3.4.11
+487	 * [new tag]                 v3.4.12         -> v3.4.12
+488	 * [new tag]                 v3.4.13         -> v3.4.13
+489	 * [new tag]                 v3.4.2          -> v3.4.2
+490	 * [new tag]                 v3.4.3          -> v3.4.3
+491	 * [new tag]                 v3.4.4          -> v3.4.4
+492	 * [new tag]                 v3.4.5          -> v3.4.5
+493	 * [new tag]                 v3.4.6          -> v3.4.6
+494	 * [new tag]                 v3.4.7          -> v3.4.7
+495	 * [new tag]                 v3.4.8          -> v3.4.8
+496	 * [new tag]                 v3.4.9          -> v3.4.9
+497	 * [new tag]                 v3.5.0          -> v3.5.0
+498	 * [new tag]                 v3.5.0-M1       -> v3.5.0-M1
+499	 * [new tag]                 v3.5.0-M2       -> v3.5.0-M2
+500	 * [new tag]                 v3.5.0-M3       -> v3.5.0-M3
+501	 * [new tag]                 v3.5.0-RC1      -> v3.5.0-RC1
+502	 * [new tag]                 v3.5.1          -> v3.5.1
+503	 * [new tag]                 v3.5.10         -> v3.5.10
+504	 * [new tag]                 v3.5.11         -> v3.5.11
+505	 * [new tag]                 v3.5.12         -> v3.5.12
+506	 * [new tag]                 v3.5.13         -> v3.5.13
+507	 * [new tag]                 v3.5.14         -> v3.5.14
+508	 * [new tag]                 v3.5.15         -> v3.5.15
+509	 * [new tag]                 v3.5.16         -> v3.5.16
+510	 * [new tag]                 v3.5.2          -> v3.5.2
+511	 * [new tag]                 v3.5.3          -> v3.5.3
+512	 * [new tag]                 v3.5.4          -> v3.5.4
+513	 * [new tag]                 v3.5.5          -> v3.5.5
+514	 * [new tag]                 v3.5.6          -> v3.5.6
+515	 * [new tag]                 v3.5.7          -> v3.5.7
+516	 * [new tag]                 v3.5.8          -> v3.5.8
+517	 * [new tag]                 v3.5.9          -> v3.5.9
+518	 * [new tag]                 v4.0.0          -> v4.0.0
+519	 * [new tag]                 v4.0.0-M1       -> v4.0.0-M1
+520	 * [new tag]                 v4.0.0-M2       -> v4.0.0-M2
+521	 * [new tag]                 v4.0.0-M3       -> v4.0.0-M3
+522	 * [new tag]                 v4.0.0-RC1      -> v4.0.0-RC1
+523	 * [new tag]                 v4.0.0-RC2      -> v4.0.0-RC2
+524	 * [new tag]                 v4.0.1          -> v4.0.1
+525	 * [new tag]                 v4.0.10         -> v4.0.10
+526	 * [new tag]                 v4.0.2          -> v4.0.2
+527	 * [new tag]                 v4.0.3          -> v4.0.3
+528	 * [new tag]                 v4.0.4          -> v4.0.4
+529	 * [new tag]                 v4.0.5          -> v4.0.5
+530	 * [new tag]                 v4.0.6          -> v4.0.6
+531	 * [new tag]                 v4.0.7          -> v4.0.7
+532	 * [new tag]                 v4.0.8          -> v4.0.8
+533	 * [new tag]                 v4.0.9          -> v4.0.9
+534	 * [new tag]                 v4.1.0          -> v4.1.0
+535	 * [new tag]                 v4.1.0-M1       -> v4.1.0-M1
+536	 * [new tag]                 v4.1.0-M2       -> v4.1.0-M2
+537	 * [new tag]                 v4.1.0-M3       -> v4.1.0-M3
+538	 * [new tag]                 v4.1.0-M4       -> v4.1.0-M4
+539	 * [new tag]                 v4.1.0-RC1      -> v4.1.0-RC1
+540	 * [new tag]                 v4.1.1          -> v4.1.1
+541	 * [new tag]                 v4.1.2          -> v4.1.2
+542	 * [new tag]                 v4.1.3          -> v4.1.3
+543	 * [new tag]                 v4.2.0          -> v4.2.0
+544	 * [new tag]                 v4.2.0-M1       -> v4.2.0-M1
+545	 * [new tag]                 v4.2.0-M2       -> v4.2.0-M2
+546	 * [new tag]                 v4.2.0-RC1      -> v4.2.0-RC1
+547	 * [new tag]                 v4.2.0-RC2      -> v4.2.0-RC2
+548	[command]/usr/bin/git branch --list --remote origin/docs-build
+549	  origin/docs-build
+550	[command]/usr/bin/git rev-parse refs/remotes/origin/docs-build
+551	6c01261c5ad87a255a1c6f66b728a259f6cd9710
+552	##[endgroup]
+553	##[group]Determining the checkout info
+554	##[endgroup]
+555	[command]/usr/bin/git sparse-checkout disable
+556	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+557	##[group]Checking out the ref
+558	[command]/usr/bin/git checkout --progress --force -B docs-build refs/remotes/origin/docs-build
+559	Switched to a new branch 'docs-build'
+560	branch 'docs-build' set up to track 'origin/docs-build'.
+561	##[endgroup]
+562	[command]/usr/bin/git log -1 --format=%H
+563	6c01261c5ad87a255a1c6f66b728a259f6cd9710
+564	##[group]Run git update-ref refs/remotes/origin/main b1437f7c11c77039771e60700e8d94838510bc8a
+565	git update-ref refs/remotes/origin/main b1437f7c11c77039771e60700e8d94838510bc8a
+566	git update-ref refs/heads/main b1437f7c11c77039771e60700e8d94838510bc8a
+567	shell: /usr/bin/bash -e {0}
+568	##[endgroup]
+569	##[group]Run git fetch origin main:main
+570	git fetch origin main:main
+571	shell: /usr/bin/bash -e {0}
+572	##[endgroup]
+573	##[group]Run actions/setup-node@v4
+574	with:
+575	  node-version: 20
+576	  always-auth: false
+577	  check-latest: false
+578	  token: [REDACTED]
+579	##[endgroup]
+580	Attempting to download 20...
+581	(node:2133) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+582	(Use `node --trace-deprecation ...` to show where the warning was created)
+583	Acquiring 20.20.2 - x64 from https://github.com/actions/node-versions/releases/download/20.20.2-23521894959/node-20.20.2-linux-x64.tar.gz
+584	Extracting ...
+585	[command]/usr/bin/tar xz --strip 1 --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/50b29532-3ac5-4e99-b870-392798751d4c -f /home/runner/work/_temp/4190182f-8f52-495d-8dce-b626ef8fe1f3
+586	Adding to the cache ...
+587	##[group]Environment details
+588	node: v20.20.2
+589	npm: 10.8.2
+590	yarn: 1.22.22
+591	##[endgroup]
+592	##[group]Run node run.js --only-checkout
+593	node run.js --only-checkout
+594	shell: /usr/bin/bash -e {0}
+595	##[endgroup]
+596	Checking out Antora package.json files from `main`
+597	##[group]Run actions/cache@v4
+598	with:
+599	  key: [REDACTED]
+600	  path: ~/.npm
+601	~/.cache/antora
+602
+603	  enableCrossOsArchive: false
+604	  fail-on-cache-miss: false
+605	  lookup-only: false
+606	  save-always: false
+607	##[endgroup]
+608	(node:2195) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+609	(Use `node --trace-deprecation ...` to show where the warning was created)
+610	Cache not found for input keys: [REDACTED]
+611	##[group]Run node run.js --no-checkout
+612	node run.js --no-checkout
+613	shell: /usr/bin/bash -e {0}
+614	env:
+615	  ARTIFACTORY_USERNAME: ***
+616	  ARTIFACTORY_PASSWORD: [REDACTED]
+617	  COMMERCIAL_REPO_USERNAME:
+618	  COMMERCIAL_REPO_PASSWORD:
+619	  COMMERCIAL_SNAPSHOT_REPO_URL:
+620	  COMMERCIAL_RELEASE_REPO_URL:
+621	  BUILD_REFNAME: main
+622	  BUILD_VERSION: 4.3.0-SNAPSHOT
+623	##[endgroup]
+624	Installing modules
+625	Running Antora
+626	$ npx antora antora-playbook.yml --stacktrace --ui-bundle-url https://github.com/spring-io/antora-ui-spring/releases/download/v0.4.26/ui-bundle.zip
+627	sources.length = 2 so deferring filtering till contentAggregated
+628	##[group]Run spring-io/spring-doc-actions/rsync-antora-reference@v0.0.21
+629	with:
+630	  docs-username: ***
+631	  docs-host: ***
+632	  docs-ssh-key: ***
+633	  docs-ssh-host-key: ***
+634	  httpdocs-path: /spring-boot/antora/
+635	  dry-run: false
+636	  site-path: build/site
+637	env:
+638	  BUILD_REFNAME: main
+639	  BUILD_VERSION: 4.3.0-SNAPSHOT
+640	##[endgroup]
+641	##[start-action display=Run PATH=$PATH:/home/runner/work/_actions/spring-io/spring-doc-actions/v0.0.21/rsync-antora-reference/src;id=__spring-io_spring-doc-actions.publish-docs]
+642	##[group]Run PATH=$PATH:/home/runner/work/_actions/spring-io/spring-doc-actions/v0.0.21/rsync-antora-reference/src
+643	PATH=$PATH:/home/runner/work/_actions/spring-io/spring-doc-actions/v0.0.21/rsync-antora-reference/src
+644	flag_options=''
+645	if [ -z "false" ]; then
+646	  flag_options="${flag_options} --dry-run"
+647	fi
+648	/home/runner/work/_actions/spring-io/spring-doc-actions/v0.0.21/rsync-antora-reference/src/action.sh --docs-username "***" --docs-host "***" --docs-ssh-key "***
+649	***
+650	***
+651	***
+652	***
+653	***
+654	***
+655	***
+656	***
+657	***
+658	***
+659	***
+660	***
+661	***
+662	***
+663	***
+664	***
+665	***
+666	***
+667	***
+668	***
+669	***
+670	***
+671	***
+672	***
+673	***
+674	***
+675	***
+676	***
+677	***
+678	***
+679	***
+680	***
+681	***
+682	***
+683	***
+684	***
+685	***
+686	***" --docs-ssh-host-key "***" --site-path "build/site" --github-repository "spring-projects/spring-boot" --httpdocs-path "/spring-boot/antora/" $flag_options
+687	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+688	env:
+689	  BUILD_REFNAME: main
+690	  BUILD_VERSION: 4.3.0-SNAPSHOT
+691	##[endgroup]
+692	ssh: connect to host *** port 22: Connection timed out
+693	##[error]Process completed with exit code 255.
+694	##[end-action id=__spring-io_spring-doc-actions.publish-docs;outcome=failure;conclusion=failure;duration_ms=133849]
+695	Prepare all required actions
+696	##[group]Run ./.github/actions/send-notification
+697	with:
+698	  run-name: docs-build | Build and Deploy OSS Docs
+699	  status: failure
+700	  webhook-url: ***
+701	##[endgroup]
+702	##[start-action display=Prepare Variables;id=__self.__run]
+703	##[group]Run echo "BUILD_SCAN= [build scan unavailable]" >> "$GITHUB_ENV"
+704	echo "BUILD_SCAN= [build scan unavailable]" >> "$GITHUB_ENV"
+705	echo "RUN_URL=https://github.com/spring-projects/spring-boot/actions/runs/49757365687" >> "$GITHUB_ENV"
+706	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+707	##[endgroup]
+708	##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=8]
+709	##[start-action display=Success Notification;id=__self.__run_2]
+710	##[end-action id=__self.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+711	##[start-action display=Failure Notification;id=__self.__run_3]
+712	##[group]Run curl -X POST '***' -H 'Content-Type: application/json' -d '{ text: "<users/all> *<https://github.com/spring-projects/spring-boot/actions/runs/49757365687|docs-build | Build and Deploy OSS Docs> failed*  [build scan unavailable]"}' || true
+713	curl -X POST '***' -H 'Content-Type: application/json' -d '{ text: "<users/all> *<https://github.com/spring-projects/spring-boot/actions/runs/49757365687|docs-build | Build and Deploy OSS Docs> failed*  [build scan unavailable]"}' || true
+714	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+715	env:
+716	  BUILD_SCAN:  [build scan unavailable]
+717	  RUN_URL: https://github.com/spring-projects/spring-boot/actions/runs/49757365687
+718	##[endgroup]
+719	  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+720	                                 Dload  Upload  Total   Spent   Left   Speed
+721
+722	  0      0   0      0   0      0      0      0                              0
+723	100    554   0    384 100    170    967    428                              0
+724	100    554   0    384 100    170    966    428                              0
+725	100    554   0    384 100    170    966    428                              0
+726	{
+727	  "name": "spaces/AAAAuk_dnXc/messages/TJ322H1I-eo.TJ322H1I-eo",
+728	  "text": "\u003cusers/all\u003e *\u003chttps://github.com/spring-projects/spring-boot/actions/runs/49757365687|docs-build | Build and Deploy OSS Docs\u003e failed*  [build scan unavailable]",
+729	  "thread": {
+730	    "name": "spaces/AAAAuk_dnXc/threads/TJ322H1I-eo"
+731	  },
+732	  "space": {
+733	    "name": "spaces/AAAAuk_dnXc"
+734	  }
+735	}
+736	##[end-action id=__self.__run_3;outcome=success;conclusion=success;duration_ms=413]
+737	##[start-action display=Cancel Notification;id=__self.__run_4]
+738	##[end-action id=__self.__run_4;outcome=skipped;conclusion=skipped;duration_ms=0]
+739	Post job cleanup.
+740	[command]/usr/bin/git version
+741	git version 2.56.1
+742	Temporarily overriding HOME='/home/runner/work/_temp/c172f7f0-9f74-4463-a79b-e36c36f00731' before making global git config changes
+743	Adding repository directory to the temporary git global config as a safe directory
+744	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/spring-boot/spring-boot
+745	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+746	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+747	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+748	http.https://github.com/.extraheader
+749	[command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+750	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+751	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+752	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+753	Cleaning up orphan processes
+754	##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/cache@v4, actions/checkout@v4, actions/setup-node@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

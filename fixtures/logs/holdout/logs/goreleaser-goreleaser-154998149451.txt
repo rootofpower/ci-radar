@@ -1,0 +1,404 @@
+0	Unable to upload "results.sarif" as it is not valid SARIF:
+0	- instance.runs[0].results[1].stacks contains duplicate item
+0	- instance.runs[0].results[4].stacks contains duplicate item
+0	- instance.runs[0].results[5].stacks contains duplicate item
+9972	              }
+9973	            },
+9974	            "message": {
+9975	              "text": "github.com/goreleaser/goreleaser/v2/internal/pipe/chocolatey.*Nuspec.Bytes"
+9976	            }
+9977	          }
+9978	        },
+9979	        {
+9980	          "module": "stdlib@v1.27.4",
+9981	          "location": {
+9982	            "physicalLocation": {
+9983	              "artifactLocation": {
+9984	                "uri": "src/encoding/xml/marshal.go",
+9985	                "uriBaseId": "%GOROOT%"
+9986	              },
+9987	              "region": {
+9988	                "startLine": 176,
+9989	                "startColumn": 22
+9990	              }
+9991	            },
+9992	            "message": {
+9993	              "text": "encoding/xml.*Encoder.Encode"
+9994	            }
+9995	          }
+9996	        },
+9997	        {
+9998	          "module": "stdlib@v1.27.4",
+9999	          "location": {
+10000	            "physicalLocation": {
+10001	              "artifactLocation": {
+10002	                "uri": "src/bufio/bufio.go",
+10003	                "uriBaseId": "%GOROOT%"
+10004	              },
+10005	              "region": {
+10006	                "startLine": 642,
+10007	                "startColumn": 22
+10008	              }
+10009	            },
+10010	            "message": {
+10011	              "text": "bufio.*Writer.Flush"
+10012	            }
+10013	          }
+10014	        },
+10015	        {
+10016	          "module": "stdlib@v1.27.4",
+10017	          "location": {
+10018	            "physicalLocation": {
+10019	              "artifactLocation": {
+10020	                "uri": "src/net/http/internal/http2/transport.go",
+10021	                "uriBaseId": "%GOROOT%"
+10022	              },
+10023	              "region": {
+10024	                "startLine": 339,
+10025	                "startColumn": 28
+10026	              }
+10027	            },
+10028	            "message": {
+10029	              "text": "net/http/internal/http2.stickyErrWriter.Write"
+10030	            }
+10031	          }
+10032	        }
+10033	      ]
+10034	    },
+10035	    {
+10036	      "message": {
+10037	        "text": "A call stack for vulnerable function net/http/internal/http2.stickyErrWriter.Write"
+10038	      },
+10039	      "frames": [
+10040	        {
+10041	          "module": "github.com/goreleaser/goreleaser/v2@",
+10042	          "location": {
+10043	            "physicalLocation": {
+10044	              "artifactLocation": {
+10045	                "uri": "internal/pipe/chocolatey/nuspec.go",
+10046	                "uriBaseId": "%SRCROOT%"
+10047	              },
+10048	              "region": {
+10049	                "startLine": 74,
+10050	                "startColumn": 22
+10051	              }
+10052	            },
+10053	            "message": {
+10054	              "text": "github.com/goreleaser/goreleaser/v2/internal/pipe/chocolatey.*Nuspec.Bytes"
+10055	            }
+10056	          }
+10057	        },
+10058	        {
+10059	          "module": "stdlib@v1.27.4",
+10060	          "location": {
+10061	            "physicalLocation": {
+10062	              "artifactLocation": {
+10063	                "uri": "src/encoding/xml/marshal.go",
+10064	                "uriBaseId": "%GOROOT%"
+10065	              },
+10066	              "region": {
+10067	                "startLine": 176,
+10068	                "startColumn": 22
+10069	              }
+10070	            },
+10071	            "message": {
+10072	              "text": "encoding/xml.*Encoder.Encode"
+10073	            }
+10074	          }
+10075	        },
+10076	        {
+10077	          "module": "stdlib@v1.27.4",
+10078	          "location": {
+10079	            "physicalLocation": {
+10080	              "artifactLocation": {
+10081	                "uri": "src/bufio/bufio.go",
+10082	                "uriBaseId": "%GOROOT%"
+10083	              },
+10084	              "region": {
+10085	                "startLine": 642,
+10086	                "startColumn": 22
+10087	              }
+10088	            },
+10089	            "message": {
+10090	              "text": "bufio.*Writer.Flush"
+10091	            }
+10092	          }
+10093	        },
+10094	        {
+10095	          "module": "stdlib@v1.27.4",
+10096	          "location": {
+10097	            "physicalLocation": {
+10098	              "artifactLocation": {
+10099	                "uri": "src/net/http/internal/http2/transport.go",
+10100	                "uriBaseId": "%GOROOT%"
+10101	              },
+10102	              "region": {
+10103	                "startLine": 339,
+10104	                "startColumn": 28
+10105	              }
+10106	            },
+10107	            "message": {
+10108	              "text": "net/http/internal/http2.stickyErrWriter.Write"
+10109	            }
+10110	          }
+10111	        }
+10112	      ]
+10113	    },
+10114	    {
+10115	      "message": {
+10116	        "text": "A call stack for vulnerable function net/http/internal/http2.transportResponseBody.Close"
+10117	      },
+10118	      "frames": [
+10119	        {
+10120	          "module": "github.com/goreleaser/goreleaser/v2@",
+10121	          "location": {
+10122	            "physicalLocation": {
+10123	              "artifactLocation": {
+10124	                "uri": "internal/pipe/linkedin/client.go",
+10125	                "uriBaseId": "%SRCROOT%"
+10126	              },
+10127	              "region": {
+10128	                "startLine": 215,
+10129	                "startColumn": 2
+10130	              }
+10131	            },
+10132	            "message": {
+10133	              "text": "github.com/goreleaser/goreleaser/v2/internal/pipe/linkedin.client.Share"
+10134	            }
+10135	          }
+10136	        },
+10137	        {
+10138	          "module": "stdlib@v1.27.4",
+10139	          "location": {
+10140	            "physicalLocation": {
+10141	              "artifactLocation": {
+10142	                "uri": "src/net/http/internal/http2/transport.go",
+10143	                "uriBaseId": "%GOROOT%"
+10144	              },
+10145	              "region": {
+10146	                "startLine": 2455,
+10147	                "startColumn": 32
+10148	              }
+10149	            },
+10150	            "message": {
+10151	              "text": "net/http/internal/http2.transportResponseBody.Close"
+10152	            }
+10153	          }
+10154	        }
+10155	      ]
+10156	    },
+10157	    {
+10158	      "message": {
+10159	        "text": "A call stack for vulnerable function net/http/internal/http2.transportResponseBody.Close"
+10160	      },
+10161	      "frames": [
+10162	        {
+10163	          "module": "github.com/goreleaser/goreleaser/v2@",
+10164	          "location": {
+10165	            "physicalLocation": {
+10166	              "artifactLocation": {
+10167	                "uri": "internal/pipe/linkedin/client.go",
+10168	                "uriBaseId": "%SRCROOT%"
+10169	              },
+10170	              "region": {
+10171	                "startLine": 215,
+10172	                "startColumn": 2
+10173	              }
+10174	            },
+10175	            "message": {
+10176	              "text": "github.com/goreleaser/goreleaser/v2/internal/pipe/linkedin.client.Share"
+10177	            }
+10178	          }
+10179	        },
+10180	        {
+10181	          "module": "stdlib@v1.27.4",
+10182	          "location": {
+10183	            "physicalLocation": {
+10184	              "artifactLocation": {
+10185	                "uri": "src/net/http/internal/http2/transport.go",
+10186	                "uriBaseId": "%GOROOT%"
+10187	              },
+10188	              "region": {
+10189	                "startLine": 2455,
+10190	                "startColumn": 32
+10191	              }
+10192	            },
+10193	            "message": {
+10194	              "text": "net/http/internal/http2.transportResponseBody.Close"
+10195	            }
+10196	          }
+10197	        }
+10198	      ]
+10199	    },
+10200	    {
+10201	      "message": {
+10202	        "text": "A call stack for vulnerable function net/http/internal/http2.transportResponseBody.Read"
+10203	      },
+10204	      "frames": [
+10205	        {
+10206	          "module": "github.com/goreleaser/goreleaser/v2@",
+10207	          "location": {
+10208	            "physicalLocation": {
+10209	              "artifactLocation": {
+10210	                "uri": "internal/pipe/linkedin/client.go",
+10211	                "uriBaseId": "%SRCROOT%"
+10212	              },
+10213	              "region": {
+10214	                "startLine": 218,
+10215	                "startColumn": 24
+10216	              }
+10217	            },
+10218	            "message": {
+10219	              "text": "github.com/goreleaser/goreleaser/v2/internal/pipe/linkedin.client.Share"
+10220	            }
+10221	          }
+10222	        },
+10223	        {
+10224	          "module": "stdlib@v1.27.4",
+10225	          "location": {
+10226	            "physicalLocation": {
+10227	              "artifactLocation": {
+10228	                "uri": "src/io/io.go",
+10229	                "uriBaseId": "%GOROOT%"
+10230	              },
+10231	              "region": {
+10232	                "startLine": 722,
+10233	                "startColumn": 19
+10234	              }
+10235	            },
+10236	            "message": {
+10237	              "text": "io.ReadAll"
+10238	            }
+10239	          }
+10240	        },
+10241	        {
+10242	          "module": "stdlib@v1.27.4",
+10243	          "location": {
+10244	            "physicalLocation": {
+10245	              "artifactLocation": {
+10246	                "uri": "src/net/http/internal/http2/transport.go",
+10247	                "uriBaseId": "%GOROOT%"
+10248	              },
+10249	              "region": {
+10250	                "startLine": 2401,
+10251	                "startColumn": 32
+10252	              }
+10253	            },
+10254	            "message": {
+10255	              "text": "net/http/internal/http2.transportResponseBody.Read"
+10256	            }
+10257	          }
+10258	        }
+10259	      ]
+10260	    },
+10261	    {
+10262	      "message": {
+10263	        "text": "A call stack for vulnerable function net/http/internal/http2.transportResponseBody.Read"
+10264	      },
+10265	      "frames": [
+10266	        {
+10267	          "module": "github.com/goreleaser/goreleaser/v2@",
+10268	          "location": {
+10269	            "physicalLocation": {
+10270	              "artifactLocation": {
+10271	                "uri": "internal/pipe/linkedin/client.go",
+10272	                "uriBaseId": "%SRCROOT%"
+10273	              },
+10274	              "region": {
+10275	                "startLine": 218,
+10276	                "startColumn": 24
+10277	              }
+10278	            },
+10279	            "message": {
+10280	              "text": "github.com/goreleaser/goreleaser/v2/internal/pipe/linkedin.client.Share"
+10281	            }
+10282	          }
+10283	        },
+10284	        {
+10285	          "module": "stdlib@v1.27.4",
+10286	          "location": {
+10287	            "physicalLocation": {
+10288	              "artifactLocation": {
+10289	                "uri": "src/io/io.go",
+10290	                "uriBaseId": "%GOROOT%"
+10291	              },
+10292	              "region": {
+10293	                "startLine": 722,
+10294	                "startColumn": 19
+10295	              }
+10296	            },
+10297	            "message": {
+10298	              "text": "io.ReadAll"
+10299	            }
+10300	          }
+10301	        },
+10302	        {
+10303	          "module": "stdlib@v1.27.4",
+10304	          "location": {
+10305	            "physicalLocation": {
+10306	              "artifactLocation": {
+10307	                "uri": "src/net/http/internal/http2/transport.go",
+10308	                "uriBaseId": "%GOROOT%"
+10309	              },
+10310	              "region": {
+10311	                "startLine": 2401,
+10312	                "startColumn": 32
+10313	              }
+10314	            },
+10315	            "message": {
+10316	              "text": "net/http/internal/http2.transportResponseBody.Read"
+10317	            }
+10318	          }
+10319	        }
+10320	      ]
+10321	    }
+10322	  ],
+10323	  "name": "uniqueItems",
+10324	  "stack": "instance.runs[0].results[5].stacks contains duplicate item"
+10325	}
+10326	##[endgroup]
+10327	##[error]Unable to upload "results.sarif" as it is not valid SARIF:
+10328	- instance.runs[0].results[1].stacks contains duplicate item
+10329	- instance.runs[0].results[4].stacks contains duplicate item
+10330	- instance.runs[0].results[5].stacks contains duplicate item
+10331	Post job cleanup.
+10332	##[group]Uploading combined SARIF debug artifact
+10333	##[endgroup]
+10334	Post job cleanup.
+10335	##[start-action display=Run actions/setup-go@7a3fe6cf4cb3a834922a1244abfce67bcef6a0c5;id=__08647f32-fc8e-41e7-957c-8299b0c6a0e3.__actions_setup-go]
+10336	##[end-action id=__08647f32-fc8e-41e7-957c-8299b0c6a0e3.__actions_setup-go;outcome=skipped;conclusion=skipped;duration_ms=0]
+10337	##[start-action display=Run actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd;id=__08647f32-fc8e-41e7-957c-8299b0c6a0e3.__actions_checkout]
+10338	Post job cleanup.
+10339	[command]/usr/bin/git version
+10340	git version 2.56.1
+10341	Temporarily overriding HOME='/home/runner/work/_temp/e62cbed7-a015-4d12-8271-3a12d944e792' before making global git config changes
+10342	Adding repository directory to the temporary git global config as a safe directory
+10343	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/goreleaser/goreleaser
+10344	Removing SSH command configuration
+10345	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+10346	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+10347	Removing HTTP extra header
+10348	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+10349	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+10350	Removing includeIf entries pointing to credentials config files
+10351	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+10352	includeif.gitdir:/home/runner/work/goreleaser/goreleaser/.git.path
+10353	includeif.gitdir:/home/runner/work/goreleaser/goreleaser/.git/worktrees/*.path
+10354	includeif.gitdir:/github/workspace/.git.path
+10355	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+10356	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/goreleaser/goreleaser/.git.path
+10357	/home/runner/work/_temp/git-credentials-7699cd6e-e06b-4fab-8127-0c88443cdc1b.config
+10358	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/goreleaser/goreleaser/.git.path /home/runner/work/_temp/git-credentials-7699cd6e-e06b-4fab-8127-0c88443cdc1b.config
+10359	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/goreleaser/goreleaser/.git/worktrees/*.path
+10360	/home/runner/work/_temp/git-credentials-7699cd6e-e06b-4fab-8127-0c88443cdc1b.config
+10361	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/goreleaser/goreleaser/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-7699cd6e-e06b-4fab-8127-0c88443cdc1b.config
+10362	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+10363	/github/runner_temp/git-credentials-7699cd6e-e06b-4fab-8127-0c88443cdc1b.config
+10364	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-7699cd6e-e06b-4fab-8127-0c88443cdc1b.config
+10365	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+10366	/github/runner_temp/git-credentials-7699cd6e-e06b-4fab-8127-0c88443cdc1b.config
+10367	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-7699cd6e-e06b-4fab-8127-0c88443cdc1b.config
+10368	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+10369	Removing credentials config '/home/runner/work/_temp/git-credentials-7699cd6e-e06b-4fab-8127-0c88443cdc1b.config'
+10370	##[end-action id=__08647f32-fc8e-41e7-957c-8299b0c6a0e3.__actions_checkout;outcome=success;conclusion=success;duration_ms=160]
+10371	Cleaning up orphan processes

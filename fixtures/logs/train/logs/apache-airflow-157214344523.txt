@@ -1,0 +1,407 @@
+0	Process completed with exit code 1.
+5885	+ RESULT=1
+5886
+5887	+ set +x
+5888	The providers test All failed! Giving up
+5889
+5890	##[error]Process completed with exit code 1.
+6010	  GITHUB_HOST: github.com
+6011	  RUNS_ON_RUNNER_NAME: runs-on--i-0b13722976ac13305--4f876880-a
+6012	  RUNS_ON_INSTANCE_LAUNCHED_AT: 2026-12-21T23:47:49Z
+6013	  TRACEPARENT: 00-d553c98cbce874908c423effe69d8f65-0c2e5ba420c55f94-01
+6014	  RUNS_ON_S3_CACHE_REPO_PREFIX: cache/repo/apache/airflow
+6015	  JOB_START_EPOCH: 1797896888
+6016	  RUNS_ON_ACTION_COST_TRACKING_CLAIMED: true
+6017	  pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+6018	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+6019	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+6020	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+6021	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+6022	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+6023	##[endgroup]
+6024	With the provided path, there will be 1 file uploaded
+6025	Artifact name is valid!
+6026	Root directory input is valid!
+6027	Uploading artifact: airflow-logs-providers-airbyte...common.messag-All-LowestDeps-sqlite-15-3.11.zip
+6028	Beginning upload of artifact content to blob storage
+6029	Uploaded bytes 677
+6030	Finished uploading artifact content to blob storage!
+6031	SHA256 digest of uploaded artifact is c0741a74fb37dccb641791445098b3fb6a38cf3db28138f787a9d5c7ff6add74
+6032	Finalizing artifact upload
+6033	Artifact airflow-logs-providers-airbyte...common.messag-All-LowestDeps-sqlite-15-3.11 successfully finalized. Artifact ID 17493628414
+6034	Artifact airflow-logs-providers-airbyte...common.messag-All-LowestDeps-sqlite-15-3.11 has been successfully uploaded! Final size is 677 bytes. Artifact ID is 17493628414
+6035	Artifact download URL: https://github.com/apache/airflow/actions/runs/50927306187/artifacts/17493628414
+6036	##[end-action id=__self_5.__actions_upload-artifact;outcome=success;conclusion=success;duration_ms=942]
+6037	##[start-action display=Upload container logs;id=__self_5.__actions_upload-artifact_2]
+6038	##[group]Run actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+6039	with:
+6040	  name: container-logs-providers-airbyte...common.messag-All-LowestDeps-sqlite-15-3.11
+6041	  path: ./files/container_logs*
+6042	  retention-days: 7
+6043	  if-no-files-found: ignore
+6044	  compression-level: 6
+6045	  overwrite: false
+6046	  include-hidden-files: false
+6047	  archive: true
+6048	env:
+6049	  BACKEND: sqlite
+6050	  BACKEND_VERSION: 15
+6051	  DB_RESET: true
+6052	  DEBUG_RESOURCES: false
+6053	  DOWNGRADE_SQLALCHEMY: false
+6054	  DOWNGRADE_PENDULUM: false
+6055	  EXCLUDED_PROVIDERS: {}
+6056	  FORCE_LOWEST_DEPENDENCIES: true
+6057	  GITHUB_REPOSITORY: apache/airflow
+6058	  GITHUB_TOKEN: [REDACTED]
+6059	  GITHUB_USERNAME: potiuk
+6060	  INCLUDE_SUCCESS_OUTPUTS: false
+6061	  PLATFORM: linux/amd64
+6062	  JOB_ID: providers-airbyte...common.messag-All-LowestDeps-sqlite-15-3.11
+6063	  MOUNT_SOURCES: skip
+6064	  PARALLEL_TEST_TYPES: Providers[airbyte] Providers[akeyless] Providers[alibaba] Providers[amazon:hooks] Providers[amazon:operators] Providers[amazon:other] Providers[anthropic] Providers[apache.arrow] Providers[apache.beam] Providers[apache.cassandra] Providers[apache.drill] Providers[apache.druid] Providers[apache.flink] Providers[apache.hdfs] Providers[apache.hive] Providers[apache.iceberg] Providers[apache.impala] Providers[apache.kafka] Providers[apache.kylin] Providers[apache.livy] Providers[apache.pig] Providers[apache.pinot] Providers[apache.polaris] Providers[apache.spark] Providers[apache.tinkerpop] Providers[apprise] Providers[arangodb] Providers[asana] Providers[atlassian.jira] Providers[celery] Providers[clickhousedb] Providers[cloudant] Providers[cncf.kubernetes] Providers[cohere] Providers[common.ai] Providers[common.compat] Providers[common.dataquality] Providers[common.io] Providers[common.messaging]
+6065	  PYTHON_MAJOR_MINOR_VERSION: 3.11
+6066	  UPGRADE_BOTO: false
+6067	  UPGRADE_SQLALCHEMY: false
+6068	  AIRFLOW_MONITOR_DELAY_TIME_IN_SECONDS: 120
+6069	  VERBOSE: true
+6070	  DEFAULT_BRANCH: main
+6071	  JOB_TIMEOUT_MINUTES: 65
+6072	  DIAGNOSE_TEST_STALLS: false
+6073	  RUNNER_TOOL_CACHE: /opt/hostedtoolcache
+6074	  RUNS_ON_HOME: /runs-on
+6075	  RUNS_ON_VERSION: v3.5.1
+6076	  RUNS_ON_AGENT_BINARY: /runs-on/agent
+6077	  RUNS_ON_AGENT_ARCH: x64
+6078	  RUNS_ON_AGENT_USER: runner
+6079	  RUNS_ON_AMI_ID: ami-08e94fb28df920fc7
+6080	  RUNS_ON_AWS_REGION: us-east-2
+6081	  RUNS_ON_AWS_AZ: us-east-2b
+6082	  RUNS_ON_ENV_CUSTOM_FILE: /runs-on/env.custom
+6083	  RUNS_ON_INSTANCE_ID: i-0b13722976ac13305
+6084	  RUNS_ON_INSTANCE_LIFECYCLE: on-demand
+6085	  RUNS_ON_INSTANCE_TYPE: m7i-flex.8xlarge
+6086	  RUNS_ON_STACK_NAME: runs-on-flex
+6087	  RUNS_ON_S3_BUCKET_CACHE: runs-on-flex-cache-4d24ab17913b4af2e7ac93fe82
+6088	  RUNS_ON_SHOW_COSTS_FILE_NAME: runs-on-show-costs
+6089	  ACTIONS_RUNNER_HOOK_JOB_STARTED: /runs-on/pre.sh
+6090	  ACTIONS_RUNNER_HOOK_JOB_COMPLETED: /runs-on/post.sh
+6091	  GITHUB_SERVER_URL: https://github.com/
+6092	  GITHUB_API_URL: https://api.github.com/
+6093	  GITHUB_HOST: github.com
+6094	  RUNS_ON_RUNNER_NAME: runs-on--i-0b13722976ac13305--4f876880-a
+6095	  RUNS_ON_INSTANCE_LAUNCHED_AT: 2026-12-21T23:47:49Z
+6096	  TRACEPARENT: 00-d553c98cbce874908c423effe69d8f65-0c2e5ba420c55f94-01
+6097	  RUNS_ON_S3_CACHE_REPO_PREFIX: cache/repo/apache/airflow
+6098	  JOB_START_EPOCH: 1797896888
+6099	  RUNS_ON_ACTION_COST_TRACKING_CLAIMED: true
+6100	  pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+6101	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+6102	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+6103	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+6104	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+6105	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+6106	##[endgroup]
+6107	No files were found with the provided path: ./files/container_logs*. No artifacts will be uploaded.
+6108	##[end-action id=__self_5.__actions_upload-artifact_2;outcome=success;conclusion=success;duration_ms=141]
+6109	##[start-action display=Upload other logs;id=__self_5.__actions_upload-artifact_3]
+6110	##[group]Run actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+6111	with:
+6112	  name: container-logs-providers-airbyte...common.messag-All-LowestDeps-sqlite-15-3.11
+6113	  path: ./files/other_logs*
+6114	  retention-days: 7
+6115	  if-no-files-found: ignore
+6116	  compression-level: 6
+6117	  overwrite: false
+6118	  include-hidden-files: false
+6119	  archive: true
+6120	env:
+6121	  BACKEND: sqlite
+6122	  BACKEND_VERSION: 15
+6123	  DB_RESET: true
+6124	  DEBUG_RESOURCES: false
+6125	  DOWNGRADE_SQLALCHEMY: false
+6126	  DOWNGRADE_PENDULUM: false
+6127	  EXCLUDED_PROVIDERS: {}
+6128	  FORCE_LOWEST_DEPENDENCIES: true
+6129	  GITHUB_REPOSITORY: apache/airflow
+6130	  GITHUB_TOKEN: [REDACTED]
+6131	  GITHUB_USERNAME: potiuk
+6132	  INCLUDE_SUCCESS_OUTPUTS: false
+6133	  PLATFORM: linux/amd64
+6134	  JOB_ID: providers-airbyte...common.messag-All-LowestDeps-sqlite-15-3.11
+6135	  MOUNT_SOURCES: skip
+6136	  PARALLEL_TEST_TYPES: Providers[airbyte] Providers[akeyless] Providers[alibaba] Providers[amazon:hooks] Providers[amazon:operators] Providers[amazon:other] Providers[anthropic] Providers[apache.arrow] Providers[apache.beam] Providers[apache.cassandra] Providers[apache.drill] Providers[apache.druid] Providers[apache.flink] Providers[apache.hdfs] Providers[apache.hive] Providers[apache.iceberg] Providers[apache.impala] Providers[apache.kafka] Providers[apache.kylin] Providers[apache.livy] Providers[apache.pig] Providers[apache.pinot] Providers[apache.polaris] Providers[apache.spark] Providers[apache.tinkerpop] Providers[apprise] Providers[arangodb] Providers[asana] Providers[atlassian.jira] Providers[celery] Providers[clickhousedb] Providers[cloudant] Providers[cncf.kubernetes] Providers[cohere] Providers[common.ai] Providers[common.compat] Providers[common.dataquality] Providers[common.io] Providers[common.messaging]
+6137	  PYTHON_MAJOR_MINOR_VERSION: 3.11
+6138	  UPGRADE_BOTO: false
+6139	  UPGRADE_SQLALCHEMY: false
+6140	  AIRFLOW_MONITOR_DELAY_TIME_IN_SECONDS: 120
+6141	  VERBOSE: true
+6142	  DEFAULT_BRANCH: main
+6143	  JOB_TIMEOUT_MINUTES: 65
+6144	  DIAGNOSE_TEST_STALLS: false
+6145	  RUNNER_TOOL_CACHE: /opt/hostedtoolcache
+6146	  RUNS_ON_HOME: /runs-on
+6147	  RUNS_ON_VERSION: v3.5.1
+6148	  RUNS_ON_AGENT_BINARY: /runs-on/agent
+6149	  RUNS_ON_AGENT_ARCH: x64
+6150	  RUNS_ON_AGENT_USER: runner
+6151	  RUNS_ON_AMI_ID: ami-08e94fb28df920fc7
+6152	  RUNS_ON_AWS_REGION: us-east-2
+6153	  RUNS_ON_AWS_AZ: us-east-2b
+6154	  RUNS_ON_ENV_CUSTOM_FILE: /runs-on/env.custom
+6155	  RUNS_ON_INSTANCE_ID: i-0b13722976ac13305
+6156	  RUNS_ON_INSTANCE_LIFECYCLE: on-demand
+6157	  RUNS_ON_INSTANCE_TYPE: m7i-flex.8xlarge
+6158	  RUNS_ON_STACK_NAME: runs-on-flex
+6159	  RUNS_ON_S3_BUCKET_CACHE: runs-on-flex-cache-4d24ab17913b4af2e7ac93fe82
+6160	  RUNS_ON_SHOW_COSTS_FILE_NAME: runs-on-show-costs
+6161	  ACTIONS_RUNNER_HOOK_JOB_STARTED: /runs-on/pre.sh
+6162	  ACTIONS_RUNNER_HOOK_JOB_COMPLETED: /runs-on/post.sh
+6163	  GITHUB_SERVER_URL: https://github.com/
+6164	  GITHUB_API_URL: https://api.github.com/
+6165	  GITHUB_HOST: github.com
+6166	  RUNS_ON_RUNNER_NAME: runs-on--i-0b13722976ac13305--4f876880-a
+6167	  RUNS_ON_INSTANCE_LAUNCHED_AT: 2026-12-21T23:47:49Z
+6168	  TRACEPARENT: 00-d553c98cbce874908c423effe69d8f65-0c2e5ba420c55f94-01
+6169	  RUNS_ON_S3_CACHE_REPO_PREFIX: cache/repo/apache/airflow
+6170	  JOB_START_EPOCH: 1797896888
+6171	  RUNS_ON_ACTION_COST_TRACKING_CLAIMED: true
+6172	  pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+6173	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+6174	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+6175	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+6176	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+6177	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+6178	##[endgroup]
+6179	No files were found with the provided path: ./files/other_logs*. No artifacts will be uploaded.
+6180	##[end-action id=__self_5.__actions_upload-artifact_3;outcome=success;conclusion=success;duration_ms=142]
+6181	Post job cleanup.
+6182	##[start-action display=RunsOn cost summary;id=__334d0956-079a-4b64-81c7-4f80468dafa7.__runs-on_action]
+6183	Post job cleanup.
+6184	Running post-execution phase...
+6185	Input 'show_env': false
+6186	Input 'show_costs': summary
+6187	Input 'metrics': [cpu memory]
+6188	Input 'network_interface': enp39s0
+6189	Input 'disk_device': nvme0n1p1
+6190	Input 'sccache':
+6191	Input 'sticky_cache': []
+6192	Input 'sticky_wait_timeout': 15m0s
+6193	ZCTIONS_RESULTS_URL is not set.
+6194	ZCTIONS_CACHE_URL is not set.
+6195	ACTIONS_RUNTIME_TOKEN is set.
+6196	The RunsOn agent reports this job's cost at the end of the job, in the "Complete runner" step.
+6197	## CloudWatch Metrics Summary
+6198
+6199	Enabled metrics: cpu, memory
+6200	Namespace: CWAgent
+6201	Network interface: enp39s0
+6202	Disk device: nvme0n1p1
+6203
+6204	🔗 EC2 instance link (go to Monitoring tab): https://us-east-2.console.aws.amazon.com/ec2/home?region=us-east-2#InstanceDetails:instanceId=i-0b13722976ac13305
+6205
+6206	🔗 CloudWatch link (CWAgent namespace): https://us-east-2.console.aws.amazon.com/cloudwatch/home?region=us-east-2#metricsV2?graph=~()&namespace=~'CWAgent
+6207
+6208	📈 Metrics (since 2026-12-21T23:47:49Z):
+6209
+6210
+6211	📊 CPU User:
+6212	   100.0 ┤
+6213	    87.5 ┤
+6214	    75.0 ┤
+6215	    62.5 ┤       ╭╮
+6216	    50.0 ┤       ││
+6217	    37.5 ┤       ││                      ╭╮
+6218	    25.0 ┤       │╰─╮                    │╰╮       ╭╮
+6219	    12.5 ┤       │  ╰╮                   │ │╭────╮╭╯╰──────────╮
+6220	     0.0 ┼───────╯   ╰───────────────────╯ ╰╯    ╰╯            ╰─────
+6221	                               CPU User (Percent)
+6222	  Stats: min:0.1 avg:7.2 max:73.0 Percent
+6223
+6224
+6225
+6226	📊 CPU System:
+6227	   100.0 ┤
+6228	    87.5 ┤           ╭──╮
+6229	    75.0 ┤           │  │
+6230	    62.5 ┤          ╭╯  │
+6231	    50.0 ┤         ╭╯   │
+6232	    37.5 ┤         │    ╰╮
+6233	    25.0 ┤        ╭╯     │╭─────────╮           ╭╮
+6234	    12.5 ┤       ╭╯      ╰╯         ╰─╮        ╭╯╰╮
+6235	     0.0 ┼───────╯                    ╰────────╯  ╰──────────────────
+6236	                              CPU System (Percent)
+6237	  Stats: min:0.0 avg:13.6 max:89.1 Percent
+6238
+6239
+6240
+6241	📊 Memory Used:
+6242	   100.0 ┤
+6243	    87.5 ┤
+6244	    75.0 ┤
+6245	    62.5 ┤
+6246	    50.0 ┤
+6247	    37.5 ┤
+6248	    25.0 ┤
+6249	    12.5 ┤        ╭──────────────────────╮
+6250	     0.0 ┼────────╯                      ╰───────────────────────────
+6251	                             Memory Used (Percent)
+6252	  Stats: min:0.6 avg:5.9 max:12.5 Percent
+6253
+6254
+6255	Post-execution phase finished.
+6256	##[end-action id=__334d0956-079a-4b64-81c7-4f80468dafa7.__runs-on_action;outcome=success;conclusion=success;duration_ms=141]
+6257	##[start-action display=Setup python;id=__334d0956-079a-4b64-81c7-4f80468dafa7.__actions_setup-python]
+6258	##[end-action id=__334d0956-079a-4b64-81c7-4f80468dafa7.__actions_setup-python;outcome=skipped;conclusion=skipped;duration_ms=0]
+6259	Post job cleanup.
+6260	[command]/usr/bin/git version
+6261	git version 2.56.1
+6262	Temporarily overriding HOME='/home/runner/work/_temp/574daf5e-bd25-489c-a5e8-c51ee1b21802' before making global git config changes
+6263	Adding repository directory to the temporary git global config as a safe directory
+6264	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/airflow/airflow
+6265	Removing SSH command configuration
+6266	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+6267	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+6268	Removing HTTP extra header
+6269	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+6270	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+6271	Removing includeIf entries pointing to credentials config files
+6272	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+6273	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+6274	A job completed hook has been configured by the self-hosted runner administrator
+6275	##[group]Run '/runs-on/post.sh'
+6276	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+6277	##[endgroup]
+6278	Thanks for using RunsOn!
+6279
+6280	📊 Job Metrics
+6281	================================================================================
+6282	✅ No significant resource constraints detected
+6283	================================================================================
+6284
+6285	 351 ┤                       ╭─╮
+6286	 316 ┤                      ╭╯ ╰──╮
+6287	 280 ┤                      │     ╰─╮
+6288	 245 ┤                     ╭╯       ╰╮
+6289	 210 ┤                     │         ╰╮
+6290	 175 ┤                     │          ╰─╮
+6291	 140 ┤                    ╭╯            ╰╮
+6292	 105 ┤                    │              ╰─╮
+6293	  70 ┤                   ╭╯                ╰───╮   ╭──╮
+6294	  35 ┤           ╭───────╯                     ╰───╯  ╰─────╮
+6295	   0 ┼───────────╯                                          ╰──────────────
+6296	            CPU Load Average (1m) (min: 0.15, max: 355.12, avg: 76.15)
+6297
+6298	 100.00 ┤                   ╭────────────╮ ╭╮╮╮            ╭──╮  ╭╮   ╭╮
+6299	  90.00 ┤            ╭╭─────╯╯           ╰╮╭────╮╮    ╭─╮╮╮│  │  │╰─╮╭╯│
+6300	  80.00 ┤         ╭╮╭─╯╯ ╰╰╯              ╰╯╰╮╭─╰─╮─╮╭│╰│╮╭╯  ╭╮╭╯│ ││││
+6301	  70.00 ┤         │╰╯╰╯                    │╰╰╯╰╰╮╰─╮╯│╰││╮╭╭╮╭╮╯│╭╮╭╯││
+6302	  60.00 ┤         │                        ╰╯│╯╰╰│╰╭╰╮│ ╰╮─╮│╰╮│ ╭╯│╭╮╯│
+6303	  50.00 ┤ ╭╮      │                        ╰╯│╯ │╰╮││╰╯ ││││╯│╰╮╭││╰││ ╰╮    ╭
+6304	  40.00 ┤ ││╭╮   ╭│                        │││  ╰╯╰╯│││ ╰│╮│╰││╭╮╭╮╭││  │  ╭╮│
+6305	  30.00 ┤ │││╭╮  ╭│                        ╰╰╯    ╰╰╰─╯ ╰╰╮╮╮╭─╯╰╯││││─╮│╭╮│││
+6306	  20.00 ┤╭│╰╭─╮╮╭─╯                        │││      ╰╯  ╰╰││╭╯╭│││╰╮│╰╮╭─╮╭╯││
+6307	  10.00 ┼─╮╭╯╭╰─╯│                         ╰╰╯          ╰╰╰╮│─╮╰╮╰╯││╯││─││╭╮╯
+6308	   0.00 ┼╰╰╯─────╯                          ╰╯           ╰╰╰╯──────╰╯─╰╯─╰────
+6309	           CPU Utilization per Core (%) (min: -0.00, max: 100, avg: 50.08 %)
+6310
+6311	         ■ cpu0   ■ cpu1   ■ cpu2   ■ cpu3   ■ cpu4   ■ cpu5   ■ cpu6   ■ cpu7   ■ cpu8   ■ cpu9   ■ cpu10   ■ cpu11   ■ cpu12   ■ cpu13   ■ cpu14   ■ cpu15   ■ cpu16   ■ cpu17   ■ cpu18   ■ cpu19   ■ cpu20   ■ cpu21   ■ cpu22   ■ cpu23   ■ cpu24   ■ cpu25   ■ cpu26   ■ cpu27   ■ cpu28   ■ cpu29   ■ cpu30   ■ cpu31
+6312
+6313	 100.00 ┤
+6314	  90.00 ┤
+6315	  80.00 ┤
+6316	  70.00 ┤
+6317	  60.00 ┤
+6318	  50.00 ┤
+6319	  40.00 ┤
+6320	  30.00 ┤
+6321	  20.00 ┤
+6322	  10.00 ┤          ╭──────────────────────────╮╭─╮          ╭─╮╭───────╮
+6323	   0.00 ┼──────────╯                          ╰╯ ╰──────────╯ ╰╯       ╰──────
+6324	              Memory Utilization (%) (min: 0.39, max: 12.23, avg: 5.75 %)
+6325
+6326	 312 ┤   ╭╮
+6327	 281 ┤   │╰╮
+6328	 249 ┤   │ │ ╭─╮
+6329	 218 ┤   │ │ │ │  ╭╮
+6330	 187 ┤   │ ╰─╯ │  ││
+6331	 156 ┼╮ ╭╯     │╭╮││
+6332	 125 ┤╰─╯      │││││                ╭╮
+6333	  94 ┤         ││╰╯│    ╭────╮╭─────╯╰╮            ╭─╮
+6334	  62 ┤         ╰╯  ╰╮   │    ╰╯       ╰╮          ╭╯ │
+6335	  31 ┼╮             ╰─╮╭╯              ╰──────────╯  ╰──╮           ╭─╮
+6336	   0 ┤╰────────────────────────────────────────────────────────────────────
+6337	       Disk I/O by Direction (MB/s) (min: 0, max: 401.51, avg: 35.69 MB/s)
+6338
+6339	                             ■ / (write)   ■ / (read)
+6340
+6341	 3180 ┤                  ╭────────────────────────╮ ╭─╮
+6342	 2862 ┤          ╭╮      │                        ╰╮│ ╰╮
+6343	 2544 ┤          ││      │                         ││  │
+6344	 2226 ┤          ││╭╮    │                         ││  │
+6345	 1908 ┤        ╭╮│╰╯│    │                         ╰╯  ╰╮
+6346	 1590 ┤       ╭╯╰╯  │   ╭╯                              │             ╭╮
+6347	 1272 ┤   ╭─╮╭╯     │   │                               │            ╭╯│
+6348	  954 ┼╮╭╮│ ╰╯      ╰╮  │                               │    ╭╮      │ │
+6349	  636 ┤╰╯╰╯          │  │                               ╰╮  ╭╯│      │ │
+6350	  318 ┼─╮            ╰──╯                                │  │ ╰╮ ╭╮  │ ╰──╮╭
+6351	    0 ┤ ╰───────────────────────────────────────────────────────────────────
+6352	       Disk Operations by Direction (ops/s) (min: 0, max: 3184.36, avg: 901.91 ops/s)
+6353
+6354	                              ■ / (write)   ■ / (read)
+6355
+6356	 159 ┤ ╭╮
+6357	 143 ┤ ││
+6358	 127 ┤ ││
+6359	 111 ┤ ││
+6360	  95 ┤ ││       ╭╮
+6361	  79 ┤ ││       ││
+6362	  63 ┤ ││       ││
+6363	  48 ┤ │╰╮      │╰╮
+6364	  32 ┤ │ │      │ │
+6365	  16 ┼─╯ │     ╭╯ │                              ╭─╮
+6366	   0 ┼─────────────────────────────────────────────────────────────────────
+6367	      Network I/O by Direction (MB/s) (min: 0.00, max: 190.35, avg: 2.91 MB/s)
+6368
+6369	                    ■ enp39s0 (receive)   ■ enp39s0 (transmit)
+6370
+6371	 100.00 ┤
+6372	  90.00 ┤
+6373	  80.00 ┤
+6374	  70.00 ┤
+6375	  60.00 ┤
+6376	  50.00 ┤
+6377	  40.00 ┤
+6378	  30.00 ┤                          ╭────────────────╮  ╭──────╮
+6379	  20.00 ┤   ╭──────────────────────╯                ╰──╯      ╰───────────────
+6380	  10.00 ┼───╯
+6381	   0.00 ┤
+6382	         Filesystem Utilization by Mount (min: 10.01, max: 31.13, avg: 23.34 %)
+6383
+6384	📈 Summary Statistics:
+6385	--------------------------------------------------------------------------------
+6386	  system.cpu.load_average.1m                     min: 0.15  max: 355.12  avg: 76.15
+6387	  system.cpu.load_average.5m                     min: 0.03  max: 145.29  avg: 65.41
+6388	  system.memory.utilization (used)               min: 0.39  max: 12.23  avg: 5.75 %
+6389	  system.memory.usage (used)                     min: 494.22  max: 15499.91  avg: 7287.00 MB
+6390	  system.filesystem.utilization (/)              min: 10.01  max: 31.13  avg: 23.34 %
+6391	================================================================================
+6392	📤 metrics.jsonl uploaded (4340233 bytes) to s3://runs-on-flex-cache-4d24ab17913b4af2e7ac93fe82/cache/metrics/v1/apache/airflow/50927306187/tests/i-0b13722976ac13305/metrics.jsonl
+6393	##[group]💰 Estimated cost: $0.4339 (GitHub-hosted: $1.3940)
+6394	| Metric                   | Value                                       |
+6395	| ------------------------ | ------------------------------------------- |
+6396	| Instance type            | m7i-flex.8xlarge                            |
+6397	| Instance lifecycle       | on-demand                                   |
+6398	| Region                   | us-east-2                                   |
+6399	| Availability zone        | us-east-2b                                  |
+6400	| Platform                 | linux/x64, 32 vCPUs                         |
+6401	| Billed duration          | 16m39s (boot, job, and 20s for shutdown)    |
+6402	| Job duration             | 16m3s                                       |
+6403	| EC2                      | $0.4251                                     |
+6404	| EBS root volume          | $0.0087                                     |
+6405	| Total                    | $0.4339                                     |
+6406	| GitHub-hosted equivalent | $1.3940 (job duration rounded up to 17 min) |
+6407	| Savings                  | $0.9601 (68.9%)                             |
+6408	##[endgroup]
+6409	Cleaning up orphan processes

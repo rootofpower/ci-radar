@@ -1,0 +1,401 @@
+0	prek exited with code 1
+7779	  homeassistant/components/android_ip_webcam/icons.json 1ms (unchanged)
+7780	  tests/components/matter/fixtures/nodes/zemismart_mt25b.json 4ms (unchanged)
+7781	  tests/components/fronius/fixtures/gen24/GetMeterRealtimeData.json 1ms (unchanged)
+7782	  tests/components/directv/fixtures/info-get-version.json 0ms (unchanged)
+7783	  homeassistant/components/kaiterra/manifest.json 1ms (unchanged)
+7784	  homeassistant/components/ephember/strings.json 1ms (unchanged)
+7785	  tests/components/zwave_js/fixtures/config_entry_diagnostics_redacted.json 21ms (unchanged)
+7786	  homeassistant/components/poolsense/icons.json 1ms (unchanged)
+7787	  homeassistant/components/nobo_hub/strings.json 1ms (unchanged)
+7788	  tests/components/matter/fixtures/nodes/mock_window_covering_pa_lift.json 3ms (unchanged)
+7789	  homeassistant/components/vivotek/strings.json 1ms (unchanged)
+7790	  homeassistant/brands/midea.json 0ms (unchanged)
+7791	  tests/components/ptdevices/fixtures/ptdevices_level.json 1ms (unchanged)
+7792	  homeassistant/components/cync/quality_scale.yaml 5ms (unchanged)
+7793	  tests/components/nut/fixtures/EATON5P1550.json 1ms (unchanged)
+7794	  homeassistant/components/withings/icons.json 3ms (unchanged)
+7795	  tests/components/lidarr/fixtures/wanted-missing.json 1ms (unchanged)
+7796	  homeassistant/components/vacuum/strings.json 2ms (unchanged)
+7797	  tests/components/tuya/fixtures/cl_rD7uqAAgQOpSA2Rx.json 1ms (unchanged)
+7798	  homeassistant/components/smappee/manifest.json 1ms (unchanged)
+7799	  homeassistant/components/blockchain/manifest.json 1ms (unchanged)
+7800	  tests/components/august/fixtures/get_lock.online.unknown_state.json 1ms (unchanged)
+7801	  homeassistant/components/airzone_cloud/strings.json 1ms (unchanged)
+7802	  homeassistant/components/lastfm/icons.json 1ms (unchanged)
+7803	  homeassistant/components/streamlabswater/icons.json 0ms (unchanged)
+7804	  tests/components/tradfri/fixtures/outlet.json 1ms (unchanged)
+7805	  tests/components/mastodon/fixtures/status_post.json 1ms (unchanged)
+7806	  homeassistant/components/hisense_aehw4a1/strings.json 1ms (unchanged)
+7807	  homeassistant/components/imou/strings.json 1ms (unchanged)
+7808	  homeassistant/components/config/manifest.json 1ms (unchanged)
+7809	  tests/components/homekit_controller/fixtures/rainmachine-pro-8.json 8ms (unchanged)
+7810	  tests/components/google_air_quality/fixtures/air_quality_data.json 1ms (unchanged)
+7811	  homeassistant/components/ituran/strings.json 1ms (unchanged)
+7812	  homeassistant/components/power/conditions.yaml 2ms (unchanged)
+7813	  homeassistant/components/iperf3/manifest.json 0ms (unchanged)
+7814	  homeassistant/components/adguard/strings.json 1ms (unchanged)
+7815	  tests/components/miele/fixtures/4_actions.json 1ms (unchanged)
+7816	  homeassistant/components/air_quality/icons.json 1ms (unchanged)
+7817	  homeassistant/components/nexia/services.yaml 2ms (unchanged)
+7818	  homeassistant/components/rest/services.yaml 0ms (unchanged)
+7819	  tests/components/roku/fixtures/roku3.json 1ms (unchanged)
+7820	  homeassistant/components/sharkiq/icons.json 1ms (unchanged)
+7821	  homeassistant/components/alpha_vantage/manifest.json 1ms (unchanged)
+7822	  homeassistant/components/haven_iaq/manifest.json 1ms (unchanged)
+7823	  tests/components/xbox/fixtures/smartglass_installed_applications.json 1ms (unchanged)
+7824	  homeassistant/components/airvisual/icons.json 1ms (unchanged)
+7825	  tests/components/airgradient/fixtures/measures_v1_zero.json 1ms (unchanged)
+7826	  homeassistant/components/onedrive/icons.json 0ms (unchanged)
+7827	  tests/components/tuya/fixtures/mzj_qavcakohisj5adyh.json 1ms (unchanged)
+7828	  tests/components/smartthings/fixtures/device_status/hub.json 0ms (unchanged)
+7829	  homeassistant/components/trend/strings.json 1ms (unchanged)
+7830	  tests/components/ambient_network/fixtures/devices_by_location_response.json 4ms (unchanged)
+7831	  tests/components/marketplace/fixtures/proxy/api.github.com/repos/hacs-test-org/theme-basic/git/trees/2.0.0.json 1ms (unchanged)
+7832	  homeassistant/components/ffmpeg/services.yaml 1ms (unchanged)
+7833	  homeassistant/components/ghost/strings.json 1ms (unchanged)
+7834	  homeassistant/components/ovhcloud_ai_endpoints/quality_scale.yaml 3ms (unchanged)
+7835	  tests/components/smartthings/fixtures/devices/ikea_motion_illuminance_battery.json 1ms (unchanged)
+7836	  homeassistant/components/tts/icons.json 1ms (unchanged)
+7837	  homeassistant/components/tankerkoenig/manifest.json 1ms (unchanged)
+7838	  homeassistant/components/omnilogic/strings.json 1ms (unchanged)
+7839	  homeassistant/components/collection_image/manifest.json 1ms (unchanged)
+7840	  tests/components/homewizard/fixtures/SDM630/data.json 1ms (unchanged)
+7841	  tests/components/overkiz/fixtures/setup/cloud_nexity_rail_din_europe.json 55ms (unchanged)
+7842	  tests/components/tuya/fixtures/cz_4mbgrfotyNzMxDAv.json 1ms (unchanged)
+7843	  tests/components/jellyfin/fixtures/auth-connect-address-failure.json 0ms (unchanged)
+7844	  tests/fixtures/core/config/component_validation/include_dir_list/configuration.yaml 1ms (unchanged)
+7845	  homeassistant/components/tailwind/icons.json 1ms (unchanged)
+7846	  homeassistant/components/kitchen_sink/manifest.json 1ms (unchanged)
+7847	  tests/components/tuya/fixtures/dlq_0tnvg2xaisqdadcf.json 1ms (unchanged)
+7848	  tests/components/matter/fixtures/nodes/silabs_laundrywasher.json 8ms (unchanged)
+7849	  homeassistant/components/input_number/strings.json 1ms (unchanged)
+7850	  homeassistant/components/home_plus_control/manifest.json 1ms (unchanged)
+7851	  homeassistant/components/trmnl/icons.json 1ms (unchanged)
+7852	  homeassistant/components/xbox/quality_scale.yaml 3ms (unchanged)
+7853	  tests/components/marketplace/fixtures/proxy/raw.githubusercontent.com/hacs-test-org/integration-basic/1.0.0/hacs.json 0ms (unchanged)
+7854	  homeassistant/components/sony_infrared/icons.json 1ms (unchanged)
+7855	  homeassistant/components/august/manifest.json 1ms (unchanged)
+7856	  tests/components/smartthings/fixtures/devices/da_sac_ehs_000002_sub.json 2ms (unchanged)
+7857	  homeassistant/components/yardian/services.yaml 1ms (unchanged)
+7858	  homeassistant/components/croma_infrared/quality_scale.yaml 3ms (unchanged)
+7859	  homeassistant/components/hotspring/icons.json 1ms (unchanged)
+7860	  homeassistant/components/diaz/manifest.json 0ms (unchanged)
+7861	  homeassistant/components/hydroquebec_peak/strings.json 1ms (unchanged)
+7862	  tests/components/airgradient/fixtures/config_v1_full.json 1ms (unchanged)
+7863	  homeassistant/components/ecosmart/manifest.json 1ms (unchanged)
+7864	  tests/components/tuya/fixtures/cz_PGEkBctAbtzKOZng.json 1ms (unchanged)
+7865	  homeassistant/components/bond/icons.json 1ms (unchanged)
+7866	  homeassistant/components/gentex_homelink/quality_scale.yaml 2ms (unchanged)
+7867	  homeassistant/components/nzbget/strings.json 1ms (unchanged)
+7868	  tests/components/homewizard/fixtures/HWE-P1/data.json 1ms (unchanged)
+7869	  homeassistant/components/soma/manifest.json 0ms (unchanged)
+7870	  tests/components/lamarzocco/fixtures/config_gs3_bluetooth.json 1ms (unchanged)
+7871	  homeassistant/components/tami4/manifest.json 1ms (unchanged)
+7872	  homeassistant/components/device_automation/manifest.json 1ms (unchanged)
+7873	  homeassistant/components/onedrive/services.yaml 1ms (unchanged)
+7874	  homeassistant/components/epion/strings.json 1ms (unchanged)
+7875	  homeassistant/components/aeg/manifest.json 0ms (unchanged)
+7876	  homeassistant/components/bambu_lab/quality_scale.yaml 2ms (unchanged)
+7877	  homeassistant/components/tessie/strings.json 5ms (unchanged)
+7878	  homeassistant/components/geo_json_events/manifest.json 1ms (unchanged)
+7879	  homeassistant/components/temperature/icons.json 0ms (unchanged)
+7880	  tests/components/renault/fixtures/action.set_ac_schedules.json 1ms (unchanged)
+7881	  tests/components/tplink_omada/fixtures/vpn-policies.json 0ms (unchanged)
+7882	  homeassistant/components/azure_service_bus/strings.json 0ms (unchanged)
+7883	  tests/components/doorbird/fixtures/schedule_missing_param.json 1ms (unchanged)
+7884	  tests/components/vicare/fixtures/ViAir300F.json 4ms (unchanged)
+7885	  homeassistant/components/bge/manifest.json 0ms (unchanged)
+7886	  tests/components/pterodactyl/fixtures/utilization_data.json 0ms (unchanged)
+7887	  tests/fixtures/core/config/component_validation/basic_include/integrations/adr_0007_3.yaml 1ms (unchanged)
+7888	  homeassistant/components/scrape/icons.json 0ms (unchanged)
+7889	  tests/components/volvo/fixtures/xc40_electric_2024/statistics.json 0ms (unchanged)
+7890	  homeassistant/components/autarco/manifest.json 0ms (unchanged)
+7891	  tests/components/sfr_box/fixtures/dsl_getInfo.json 0ms (unchanged)
+7892	  homeassistant/components/yalexs_ble/strings.json 1ms (unchanged)
+7893	  tests/components/tuya/fixtures/cs_ipmyy4nigpqcnd8q.json 1ms (unchanged)
+7894	  homeassistant/components/sunsynk/strings.json 1ms (unchanged)
+7895	  homeassistant/components/guardian/icons.json 1ms (unchanged)
+7896	  homeassistant/components/temper/manifest.json 1ms (unchanged)
+7897	  homeassistant/components/nfandroidtv/strings.json 1ms (unchanged)
+7898	  tests/components/lg_thinq/fixtures/air_conditioner2/profile.json 1ms (unchanged)
+7899	  homeassistant/components/sfr_box/quality_scale.yaml 2ms (unchanged)
+7900	  homeassistant/components/ibeacon/icons.json 0ms (unchanged)
+7901	  homeassistant/components/sensorblue/manifest.json 0ms (unchanged)
+7902	  homeassistant/components/google_health/quality_scale.yaml 2ms (unchanged)
+7903	  tests/components/smartthings/fixtures/device_status/aeotec_smart_home_hub.json 2ms (unchanged)
+7904	  homeassistant/components/devolo_home_control/strings.json 1ms (unchanged)
+7905	  homeassistant/components/splunk/manifest.json 0ms (unchanged)
+7906	  tests/components/teslemetry/fixtures/live_status.json 1ms (unchanged)
+7907	  homeassistant/components/nature_remo/quality_scale.yaml 3ms (unchanged)
+7908	  tests/components/marketplace/fixtures/proxy/api.github.com/repos/hacs-test-org/theme-basic/git/trees/1.0.0.json 1ms (unchanged)
+7909	  tests/components/habitica/fixtures/warrior_skills_unavailable.json 1ms (unchanged)
+7910	  tests/components/bsblan/fixtures/dhw_state.json 1ms (unchanged)
+7911	  homeassistant/components/grandstream_home/manifest.json 1ms (unchanged)
+7912	  homeassistant/components/teslemetry/icons.json 7ms (unchanged)
+7913	  homeassistant/components/glances/strings.json 1ms (unchanged)
+7914	  tests/components/eheimdigital/fixtures/classic_led_ctrl/ccv.json 0ms (unchanged)
+7915	  homeassistant/components/indi_allsky/manifest.json 1ms (unchanged)
+7916	  homeassistant/components/opensky/manifest.json 0ms (unchanged)
+7917	  homeassistant/components/shopping_list/strings.json 1ms (unchanged)
+7918	  homeassistant/components/mystrom/manifest.json 0ms (unchanged)
+7919	  tests/components/overseerr/fixtures/webhook_issue_reported.json 0ms (unchanged)
+7920	  tests/components/notion/fixtures/user_preferences_data.json 0ms (unchanged)
+7921	  homeassistant/components/alexa/services.yaml 0ms (unchanged)
+7922	  homeassistant/components/vera/manifest.json 0ms (unchanged)
+7923	  homeassistant/components/switcher_kis/services.yaml 1ms (unchanged)
+7924	  homeassistant/components/nest/services.yaml 1ms (unchanged)
+7925	  homeassistant/components/songpal/services.yaml 1ms (unchanged)
+7926	  tests/components/cambridge_audio/fixtures/get_display.json 0ms (unchanged)
+7927	  homeassistant/components/advantage_air/manifest.json 0ms (unchanged)
+7928	  homeassistant/components/yeelightsunflower/manifest.json 0ms (unchanged)
+7929	  tests/components/smartthings/fixtures/devices/sensibo_airconditioner_1.json 0ms (unchanged)
+7930	  tests/components/homekit_controller/fixtures/velux_window.json 1ms (unchanged)
+7931	  tests/components/knx/fixtures/config_store_invalid.json 1ms (unchanged)
+7932	  tests/components/github/fixtures/repository.json 2ms (unchanged)
+7933	  homeassistant/components/blackbird/strings.json 0ms (unchanged)
+7934	  tests/components/renault/fixtures/cockpit_fuel.json 0ms (unchanged)
+7935	  homeassistant/components/monoprice/services.yaml 1ms (unchanged)
+7936	  tests/components/smartthings/fixtures/devices/multipurpose_sensor.json 1ms (unchanged)
+7937	  homeassistant/components/justnimbus/icons.json 1ms (unchanged)
+7938	  homeassistant/components/myneomitis/icons.json 1ms (unchanged)
+7939	  homeassistant/components/tautulli/manifest.json 0ms (unchanged)
+7940	  homeassistant/components/pterodactyl/quality_scale.yaml 2ms (unchanged)
+7941	  homeassistant/components/ondilo_ico/icons.json 0ms (unchanged)
+7942	  homeassistant/components/gpsd/manifest.json 0ms (unchanged)
+7943	  tests/components/fully_kiosk/fixtures/deviceinfo_empty_mac2.json 1ms (unchanged)
+7944	  tests/components/tuya/fixtures/wk_6kijc7nd.json 1ms (unchanged)
+7945	  homeassistant/components/v2c/manifest.json 0ms (unchanged)
+7946	  tests/components/tuya/fixtures/dj_tmsloaroqavbucgn.json 2ms (unchanged)
+7947	  tests/components/homewizard/fixtures/v2/HWE-P1/measurement.json 0ms (unchanged)
+7948	  homeassistant/components/compensation/manifest.json 0ms (unchanged)
+7949	  homeassistant/components/totalconnect/strings.json 1ms (unchanged)
+7950	  homeassistant/components/vivotek/manifest.json 0ms (unchanged)
+7951	  tests/components/overkiz/fixtures/setup/cloud_somfy_tahoma_switch_europe.json 4ms (unchanged)
+7952	  tests/components/efergy/fixtures/current_values_multi.json 0ms (unchanged)
+7953	  tests/components/homekit_controller/fixtures/velux_active_netatmo_co2.json 1ms (unchanged)
+7954	  tests/components/jellyfin/fixtures/auth-connect-address.json 0ms (unchanged)
+7955	  homeassistant/components/mijndomein_energie/manifest.json 0ms (unchanged)
+7956	  homeassistant/components/nintendo_parental_controls/manifest.json 0ms (unchanged)
+7957	  homeassistant/components/generic_hygrostat/services.yaml 0ms (unchanged)
+7958	  homeassistant/components/lw12wifi/manifest.json 0ms (unchanged)
+7959	  tests/components/flo/fixtures/device_info_response_detector.json 1ms (unchanged)
+7960	  homeassistant/components/pocketcasts/manifest.json 0ms (unchanged)
+7961	  homeassistant/components/yale/manifest.json 0ms (unchanged)
+7962	  tests/components/bring/fixtures/usersettings.json 1ms (unchanged)
+7963	  homeassistant/components/devialet/strings.json 0ms (unchanged)
+7964	  tests/components/habitica/fixtures/user.json 1ms (unchanged)
+7965	  tests/components/homekit_controller/fixtures/ecobee3_no_sensors.json 2ms (unchanged)
+7966	  homeassistant/components/rachio/icons.json 0ms (unchanged)
+7967	  tests/components/myuplink/fixtures/device-batman.json 0ms (unchanged)
+7968	  homeassistant/components/renson/manifest.json 0ms (unchanged)
+7969	  homeassistant/brands/elgato.json 0ms (unchanged)
+7970	  homeassistant/components/sanix/manifest.json 0ms (unchanged)
+7971	  homeassistant/components/alarm_control_panel/icons.json 1ms (unchanged)
+7972	  homeassistant/components/yandextts/manifest.json 0ms (unchanged)
+7973	  homeassistant/components/marantz_rs232/manifest.json 0ms (unchanged)
+7974	  homeassistant/components/alexa/manifest.json 0ms (unchanged)
+7975	  homeassistant/components/switch/strings.json 1ms (unchanged)
+7976	  homeassistant/components/thermoplus/manifest.json 0ms (unchanged)
+7977	  tests/components/fyta/fixtures/plant_status1.json 0ms (unchanged)
+7978	  homeassistant/components/watttime/icons.json 0ms (unchanged)
+7979	  homeassistant/components/zonneplan/icons.json 1ms (unchanged)
+7980	  packages/pytest-homeassistant/tests/standalone/integration_tests/fixtures/sample.json 0ms (unchanged)
+7981	  tests/components/sonarr/fixtures/episodes.json 0ms (unchanged)
+7982	  homeassistant/components/irm_kmi/manifest.json 0ms (unchanged)
+7983	  tests/components/indevolt/fixtures/gen_2.json 1ms (unchanged)
+7984	  homeassistant/components/cloudflare/services.yaml 0ms (unchanged)
+7985	  tests/components/fyta/fixtures/plant_status2.json 0ms (unchanged)
+7986	  tests/components/smartthings/fixtures/device_status/zwave_rgbw_controller.json 0ms (unchanged)
+7987	  tests/components/homekit_controller/fixtures/anker_eufycam.json 8ms (unchanged)
+7988	  [warn] Ignored unknown option { jsonSortOrder: "{\"domain\":null,\"name\":null,\"/.*/\":\"numeric\"}" }.
+7989	  tests/testing_config/custom_components/test/manifest.json 0ms (unchanged)
+7990	  homeassistant/components/intent_script/icons.json 0ms (unchanged)
+7991	  tests/components/matter/fixtures/nodes/mock_composed_bridge.json 3ms (unchanged)
+7992	  homeassistant/components/ecoforest/icons.json 0ms (unchanged)
+7993	  homeassistant/components/advantage_air/quality_scale.yaml 2ms (unchanged)
+7994	  homeassistant/components/nissan_leaf/services.yaml 1ms (unchanged)
+7995	  homeassistant/components/browser/strings.json 0ms (unchanged)
+7996	  homeassistant/components/automation/blueprints/notify_leaving_zone.yaml 1ms (unchanged)
+7997	  tests/components/tado/fixtures/add_readings_invalid_meter_reading.json 0ms (unchanged)
+7998	  tests/components/tplink_omada/fixtures/switch-TL-SG3210XHP-M2.json 3ms (unchanged)
+7999	  homeassistant/components/picnic/manifest.json 0ms (unchanged)
+8000	  tests/components/google_health/fixtures/total_calories.json 0ms (unchanged)
+8001	  homeassistant/components/google_generative_ai_conversation/strings.json 1ms (unchanged)
+8002	  homeassistant/components/devolo_home_network/icons.json 0ms (unchanged)
+8003	  tests/components/tile/fixtures/tile_details_data.json 1ms (unchanged)
+8004	  tests/components/zinvolt/fixtures/current_state_offline.json 0ms (unchanged)
+8005	  homeassistant/components/sleepiq/manifest.json 0ms (unchanged)
+8006	  homeassistant/components/centriconnect/manifest.json 0ms (unchanged)
+8007	  homeassistant/components/asuswrt/strings.json 1ms (unchanged)
+8008	  homeassistant/components/recorder/manifest.json 0ms (unchanged)
+8009	  tests/components/github/fixtures/user.json 0ms (unchanged)
+8010	  homeassistant/components/home_connect/icons.json 1ms (unchanged)
+8011	  tests/components/august/fixtures/get_activity.doorbell_motion.json 0ms (unchanged)
+8012	  homeassistant/components/youtube/manifest.json 0ms (unchanged)
+8013	  tests/components/home_connect/fixtures/available_commands.json 1ms (unchanged)
+8014	  homeassistant/components/tplink_lte/strings.json 0ms (unchanged)
+8015	  tests/components/syncthing/fixtures/config.json 0ms (unchanged)
+8016	  homeassistant/components/yamaha_musiccast/manifest.json 0ms (unchanged)
+8017	  tests/components/fully_kiosk/fixtures/mqtt-discovery-deviceinfo.json 1ms (unchanged)
+8018	  tests/components/renault/fixtures/charging_settings.json 1ms (unchanged)
+8019	  homeassistant/components/yeelight/services.yaml 3ms (unchanged)
+8020	  tests/components/ecovacs/fixtures/devices/123/device.json 0ms (unchanged)
+8021	  homeassistant/components/uptime_kuma/icons.json 0ms (unchanged)
+8022	  homeassistant/components/google_health/strings.json 1ms (unchanged)
+8023	  homeassistant/components/rainbird/icons.json 0ms (unchanged)
+8024	mypy....................................................................Skipped
+8025	pylint..................................................................Skipped
+8026	gen_requirements_all....................................................Skipped
+8027	hassfest................................................................Skipped
+8028	hassfest-metadata.......................................................Skipped
+8029	hassfest-mypy-config....................................................Skipped
+8030
+8031	hint: Some hooks made changes to the files.
+8032	If you are seeing this message in CI, reproduce locally with: `prek run --all-files`
+8033	To run prek as part of Git workflow, use `prek install` to set up Git shims.
+8034
+8035	All changes made by hooks:
+8036	diff --git a/tests/components/varta/fixtures/registers.json b/tests/components/varta/fixtures/registers.json
+8037	index 6c210425..ee4c3f54 100644
+8038	--- a/tests/components/varta/fixtures/registers.json
+8039	+++ b/tests/components/varta/fixtures/registers.json
+8040	@@ -1 +1,7 @@
+8041	-[50, 46, 54, 48, 46, 54, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 48, 46, 48, 46, 48, 46, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 49, 46, 53, 46, 52, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 13, 12521, 27432, 49, 50, 51, 52, 53, 54, 55, 56, 57, 0, 1, 4, 0, 0, 0, 65402, 31, 586, 0, 0, 32768, 65535, 6869, 0, 64259, 35974, 3214, 42965, 5000, 2500, 0, 5867, 0, 0, 257, 1001, 2500, 2500]
+8042	+[
+8043	+  50, 46, 54, 48, 46, 54, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 48, 46, 48, 46, 48,
+8044	+  46, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 49, 46, 53, 46, 52, 0, 0, 0, 0, 0, 0, 0,
+8045	+  0, 0, 0, 0, 0, 13, 12521, 27432, 49, 50, 51, 52, 53, 54, 55, 56, 57, 0, 1, 4,
+8046	+  0, 0, 0, 65402, 31, 586, 0, 0, 32768, 65535, 6869, 0, 64259, 35974, 3214,
+8047	+  42965, 5000, 2500, 0, 5867, 0, 0, 257, 1001, 2500, 2500
+8048	+]
+8049	##[group]Prek verbose logs
+8050	Using prek cache dir /home/runner/.cache/prek
+8051	2026-12-21T22:02:16.449108Z DEBUG prek: 0.6.2 (8b60ba11d 2026-12-21)
+8052	2026-12-21T22:02:16.449123Z DEBUG Args: ["/opt/hostedtoolcache/prek/0.6.2/x64/prek", "run", "--show-diff-on-failure", "--color=always", "--all-files"]
+8053	2026-12-21T22:02:16.450413Z DEBUG discover{cwd="/home/runner/work/core/core"}: Git repository state state=Repo { root: Ok("/home/runner/work/core/core"), git_dir: "/home/runner/work/core/core/.git", common_dir: "/home/runner/work/core/core/.git", hooks_dir: "/home/runner/work/core/core/.git/hooks" }
+8054	2026-12-21T22:02:16.450431Z TRACE discover{cwd="/home/runner/work/core/core"}: close time.busy=1.29ms time.idle=2.25µs
+8055	2026-12-21T22:02:16.450445Z TRACE Searching for global config path=/home/runner/.config/prek/prek.toml
+8056	2026-12-21T22:02:16.450454Z TRACE Global config not found or inaccessible, skipping path=/home/runner/.config/prek/prek.toml
+8057	2026-12-21T22:02:16.450470Z DEBUG Found workspace root at `/home/runner/work/core/core`
+8058	2026-12-21T22:02:16.450473Z TRACE Include selectors: ``
+8059	2026-12-21T22:02:16.450490Z TRACE Skip selectors: `no-commit-to-branch, mypy, pylint, gen_requirements_all, hassfest, hassfest-metadata, hassfest-mypy-config, zizmor`
+8060	2026-12-21T22:02:16.450504Z DEBUG discover{root="/home/runner/work/core/core" config=None refresh=false}: Performing fresh workspace discovery
+8061	2026-12-21T22:02:16.450517Z TRACE discover{root="/home/runner/work/core/core" config=None refresh=false}:list_submodules{git_root="/home/runner/work/core/core"}: close time.busy=4.12µs time.idle=250ns
+8062	2026-12-21T22:02:16.451278Z DEBUG discover{root="/home/runner/work/core/core" config=None refresh=false}: Loading project configuration path=.pre-commit-config.yaml
+8063	2026-12-21T22:02:16.452696Z DEBUG discover{root="/home/runner/work/core/core" config=None refresh=false}: opened gitignore file: /home/runner/work/core/core/.gitignore
+8064	2026-12-21T22:02:16.452964Z DEBUG discover{root="/home/runner/work/core/core" config=None refresh=false}: opened gitignore file: /home/runner/work/core/core/.git/info/exclude
+8065	2026-12-21T22:02:16.456196Z DEBUG opened gitignore file: /home/runner/work/core/core/tests/components/marketplace/fixtures/proxy/github.com/.gitignore
+8066	2026-12-21T22:02:16.466014Z DEBUG opened gitignore file: /home/runner/work/core/core/packages/hassfest/.gitignore
+8067	2026-12-21T22:02:16.466430Z TRACE discover{root="/home/runner/work/core/core" config=None refresh=false}: close time.busy=15.9ms time.idle=461ns
+8068	2026-12-21T22:02:16.466490Z TRACE Checking lock resource=store updates path=/home/runner/.cache/prek/.write.lock
+8069	2026-12-21T22:02:16.466567Z DEBUG Acquired lock resource=store updates
+8070	2026-12-21T22:02:16.467600Z TRACE No requires-python found in pyproject.toml hook=ruff-check
+8071	2026-12-21T22:02:16.467633Z TRACE Failed to extract metadata from entry for hook `ruff-check`: failed to read from file `/home/runner/.cache/prek/repos/536102a7cec2207d/ruff`: No such file or directory (os error 2)
+8072	2026-12-21T22:02:16.467662Z TRACE No requires-python found in pyproject.toml hook=ruff-format
+8073	2026-12-21T22:02:16.467682Z TRACE Failed to extract metadata from entry for hook `ruff-format`: failed to read from file `/home/runner/.cache/prek/repos/536102a7cec2207d/ruff`: No such file or directory (os error 2)
+8074	2026-12-21T22:02:16.467751Z TRACE Using pyproject.toml-derived language_version hook=codespell version=>=3.9
+8075	2026-12-21T22:02:16.467774Z TRACE Failed to extract metadata from entry for hook `codespell`: failed to read from file `/home/runner/.cache/prek/repos/acc57484f9af19df/codespell`: No such file or directory (os error 2)
+8076	2026-12-21T22:02:16.467796Z TRACE No requires-python found in pyproject.toml hook=check-executables-have-shebangs
+8077	2026-12-21T22:02:16.467817Z TRACE Failed to extract metadata from entry for hook `check-executables-have-shebangs`: failed to read from file `/home/runner/.cache/prek/repos/0321a11f464e05f4/check-executables-have-shebangs`: No such file or directory (os error 2)
+8078	2026-12-21T22:02:16.467837Z TRACE No requires-python found in pyproject.toml hook=check-json
+8079	2026-12-21T22:02:16.467857Z TRACE Failed to extract metadata from entry for hook `check-json`: failed to read from file `/home/runner/.cache/prek/repos/0321a11f464e05f4/check-json`: No such file or directory (os error 2)
+8080	2026-12-21T22:02:16.467882Z TRACE No requires-python found in pyproject.toml hook=no-commit-to-branch
+8081	2026-12-21T22:02:16.467903Z TRACE Failed to extract metadata from entry for hook `no-commit-to-branch`: failed to read from file `/home/runner/.cache/prek/repos/0321a11f464e05f4/no-commit-to-branch`: No such file or directory (os error 2)
+8082	2026-12-21T22:02:16.467950Z TRACE Using pyproject.toml-derived language_version hook=yamllint version=>=3.10
+8083	2026-12-21T22:02:16.467972Z TRACE Failed to extract metadata from entry for hook `yamllint`: failed to read from file `/home/runner/.cache/prek/repos/e608809ebabc942d/yamllint`: Is a directory (os error 21)
+8084	2026-12-21T22:02:16.467978Z TRACE Released lock path=/home/runner/.cache/prek/.write.lock
+8085	2026-12-21T22:02:16.467986Z DEBUG Hooks going to run: ["ruff-check", "ruff-format", "codespell", "check-json", "no-commit-to-branch", "yamllint", "prettier", "mypy", "pylint", "gen_requirements_all", "hassfest", "hassfest-metadata", "hassfest-mypy-config"]
+8086	2026-12-21T22:02:16.468000Z TRACE ls_files{cwd="/home/runner/work/core/core"}: Executing `cd /home/runner/work/core/core && /usr/bin/git -c core.useBuiltinFSMonitor=false --literal-pathspecs ls-files -z -- /home/runner/work/core/core`
+8087	2026-12-21T22:02:16.475584Z TRACE ls_files{cwd="/home/runner/work/core/core"}: close time.busy=2.85ms time.idle=4.74ms
+8088	2026-12-21T22:02:16.475594Z DEBUG All files in the workspace: 31934
+8089	2026-12-21T22:02:16.496476Z TRACE Checking lock resource=store updates path=/home/runner/.cache/prek/.write.lock
+8090	2026-12-21T22:02:16.496523Z DEBUG Acquired lock resource=store updates
+8091	2026-12-21T22:02:16.496849Z TRACE Executing `/usr/bin/python3.14 -I -S -c import sys
+8092	info = ".".join(map(str, sys.version_info[:3])) + "\n" + sys.base_exec_prefix
+8093	sys.stdout.buffer.write(info.encode("utf-8"))
+8094	`
+8095	2026-12-21T22:02:16.503220Z TRACE Executing `/usr/local/bin/node -p JSON.stringify({version: process.version, lts: process.release.lts || false})`
+8096	2026-12-21T22:02:16.633595Z  WARN Skipping unhealthy installed hook err=Node version mismatch: expected 24.22.3, found 24.24.0 path=/home/runner/.cache/prek/hooks/node-L8Pf68NSC1JPaIesZb6V
+8097	2026-12-21T22:02:16.633619Z  WARN Skipping unhealthy installed hook err=Node version mismatch: expected 24.23.0, found 24.24.0 path=/home/runner/.cache/prek/hooks/node-qlhPPgNGL7ChDsFGeP22
+8098	2026-12-21T22:02:16.633632Z TRACE Released lock path=/home/runner/.cache/prek/.write.lock
+8099	2026-12-21T22:02:16.633741Z TRACE Files for project `.` after filtered: 31934
+8100	2026-12-21T22:02:16.633755Z TRACE diff_worktree{path="/home/runner/work/core/core"}: Executing `cd /home/runner/work/core/core && /usr/bin/git -c core.useBuiltinFSMonitor=false diff --full-index --no-ext-diff --no-textconv --ignore-submodules -- /home/runner/work/core/core`
+8101	2026-12-21T22:02:16.754208Z TRACE diff_worktree{path="/home/runner/work/core/core"}: close time.busy=259µs time.idle=120ms
+8102	2026-12-21T22:02:16.754230Z DEBUG Running hook group: ["ruff-check"]
+8103	2026-12-21T22:02:16.754554Z TRACE matching_filenames{hook="ruff-check"}: close time.busy=314µs time.idle=591ns
+8104	2026-12-21T22:02:16.754562Z TRACE Files for hook `ruff-check` after filtering matched=true filenames=21295
+8105	2026-12-21T22:02:16.754665Z TRACE run{hook_id=ruff-check language=python}: Running ruff-check total_files=21295 concurrency=1
+8106	2026-12-21T22:02:16.756691Z TRACE run{hook_id=ruff-check language=python}: Executing `cd /home/runner/work/core/core && /home/runner/.cache/prek/hooks/python-5OsXNxKFFEuNSb3FLWWN/bin/ruff check --force-exclude --fix`
+8107	2026-12-21T22:02:18.778515Z TRACE run{hook_id=ruff-check language=python}: Executing `cd /home/runner/work/core/core && /home/runner/.cache/prek/hooks/python-5OsXNxKFFEuNSb3FLWWN/bin/ruff check --force-exclude --fix`
+8108	2026-12-21T22:02:18.992843Z  INFO run{hook_id=ruff-check language=python}: close time.busy=6.46ms time.idle=2.23s
+8109	2026-12-21T22:02:18.992881Z TRACE diff_worktree{path="/home/runner/work/core/core"}: Executing `cd /home/runner/work/core/core && /usr/bin/git -c core.useBuiltinFSMonitor=false diff --full-index --no-ext-diff --no-textconv --ignore-submodules -- /home/runner/work/core/core`
+8110	2026-12-21T22:02:19.111288Z TRACE diff_worktree{path="/home/runner/work/core/core"}: close time.busy=389µs time.idle=118ms
+8111	2026-12-21T22:02:19.111343Z DEBUG Running hook group: ["ruff-format"]
+8112	2026-12-21T22:02:19.114125Z TRACE matching_filenames{hook="ruff-format"}: close time.busy=2.77ms time.idle=761ns
+8113	2026-12-21T22:02:19.114145Z TRACE Files for hook `ruff-format` after filtering matched=true filenames=21321
+8114	2026-12-21T22:02:19.114252Z TRACE run{hook_id=ruff-format language=python}: Running ruff-format total_files=21321 concurrency=1
+8115	2026-12-21T22:02:19.115186Z TRACE run{hook_id=ruff-format language=python}: Executing `cd /home/runner/work/core/core && /home/runner/.cache/prek/hooks/python-5OsXNxKFFEuNSb3FLWWN/bin/ruff format --force-exclude`
+8116	2026-12-21T22:02:20.318676Z TRACE run{hook_id=ruff-format language=python}: Executing `cd /home/runner/work/core/core && /home/runner/.cache/prek/hooks/python-5OsXNxKFFEuNSb3FLWWN/bin/ruff format --force-exclude`
+8117	2026-12-21T22:02:20.450901Z  INFO run{hook_id=ruff-format language=python}: close time.busy=5.46ms time.idle=1.33s
+8118	2026-12-21T22:02:20.450941Z TRACE diff_worktree{path="/home/runner/work/core/core"}: Executing `cd /home/runner/work/core/core && /usr/bin/git -c core.useBuiltinFSMonitor=false diff --full-index --no-ext-diff --no-textconv --ignore-submodules -- /home/runner/work/core/core`
+8119	2026-12-21T22:02:20.567771Z TRACE diff_worktree{path="/home/runner/work/core/core"}: close time.busy=383µs time.idle=116ms
+8120	2026-12-21T22:02:20.567829Z DEBUG Running hook group: ["codespell"]
+8121	2026-12-21T22:02:20.570148Z TRACE matching_filenames{hook="codespell"}: close time.busy=2.31ms time.idle=1.33µs
+8122	2026-12-21T22:02:20.570166Z TRACE Files for hook `codespell` after filtering matched=true filenames=22618
+8123	2026-12-21T22:02:20.570251Z TRACE run{hook_id=codespell language=python}: Found shebang: ["/home/runner/.cache/prek/hooks/python-UzDDZW67CZfrVmZeQR6b/bin/python"]
+8124	2026-12-21T22:02:20.570364Z TRACE run{hook_id=codespell language=python}: Running codespell total_files=22618 concurrency=4
+8125	2026-12-21T22:02:20.570918Z TRACE run{hook_id=codespell language=python}: Executing `cd /home/runner/work/core/core && /home/runner/.cache/prek/hooks/python-UzDDZW67CZfrVmZeQR6b/bin/python /home/runner/.cache/prek/hooks/python-UzDDZW67CZfrVmZeQR6b/bin/codespell --ignore-words-list=aiport,astroid,checkin,currenty,hass,iif,incomfort,lookin,nam,NotIn --skip="./.*,*.csv,*.json,*.ambr" --quiet-level=2`
+8126	2026-12-21T22:02:20.572553Z TRACE run{hook_id=codespell language=python}: Executing `cd /home/runner/work/core/core && /home/runner/.cache/prek/hooks/python-UzDDZW67CZfrVmZeQR6b/bin/python /home/runner/.cache/prek/hooks/python-UzDDZW67CZfrVmZeQR6b/bin/codespell --ignore-words-list=aiport,astroid,checkin,currenty,hass,iif,incomfort,lookin,nam,NotIn --skip="./.*,*.csv,*.json,*.ambr" --quiet-level=2`
+8127	2026-12-21T22:02:20.574493Z TRACE run{hook_id=codespell language=python}: Executing `cd /home/runner/work/core/core && /home/runner/.cache/prek/hooks/python-UzDDZW67CZfrVmZeQR6b/bin/python /home/runner/.cache/prek/hooks/python-UzDDZW67CZfrVmZeQR6b/bin/codespell --ignore-words-list=aiport,astroid,checkin,currenty,hass,iif,incomfort,lookin,nam,NotIn --skip="./.*,*.csv,*.json,*.ambr" --quiet-level=2`
+8128	2026-12-21T22:02:20.576460Z TRACE run{hook_id=codespell language=python}: Executing `cd /home/runner/work/core/core && /home/runner/.cache/prek/hooks/python-UzDDZW67CZfrVmZeQR6b/bin/python /home/runner/.cache/prek/hooks/python-UzDDZW67CZfrVmZeQR6b/bin/codespell --ignore-words-list=aiport,astroid,checkin,currenty,hass,iif,incomfort,lookin,nam,NotIn --skip="./.*,*.csv,*.json,*.ambr" --quiet-level=2`
+8129	2026-12-21T22:02:23.635672Z  INFO run{hook_id=codespell language=python}: close time.busy=8.47ms time.idle=3.06s
+8130	2026-12-21T22:02:23.635722Z TRACE diff_worktree{path="/home/runner/work/core/core"}: Executing `cd /home/runner/work/core/core && /usr/bin/git -c core.useBuiltinFSMonitor=false diff --full-index --no-ext-diff --no-textconv --ignore-submodules -- /home/runner/work/core/core`
+8131	2026-12-21T22:02:23.751978Z TRACE diff_worktree{path="/home/runner/work/core/core"}: close time.busy=433µs time.idle=116ms
+8132	2026-12-21T22:02:23.752040Z DEBUG Running hook group: ["check-json", "no-commit-to-branch", "yamllint"]
+8133	2026-12-21T22:02:23.752853Z TRACE matching_filenames{hook="check-json"}: close time.busy=801µs time.idle=311ns
+8134	2026-12-21T22:02:23.752863Z TRACE Files for hook `check-json` after filtering matched=true filenames=6604
+8135	2026-12-21T22:02:23.752892Z DEBUG run{hook_id=check-json language=python}: Running hook `check-json` with prek's bundled Rust implementation instead of `https://github.com/pre-commit/pre-commit-hooks@v6.0.0` (fast path); behavior and defaults may differ. Set `language: python` for this hook or `PREK_NO_FAST_PATH=1` to run the pinned implementation
+8136	2026-12-21T22:02:23.753318Z TRACE matching_filenames{hook="yamllint"}: close time.busy=87.0µs time.idle=311ns
+8137	2026-12-21T22:02:23.753327Z TRACE Files for hook `yamllint` after filtering matched=true filenames=1119
+8138	2026-12-21T22:02:23.753375Z TRACE run{hook_id=yamllint language=python}: Found shebang: ["/home/runner/.cache/prek/hooks/python-0kjLbmsAPyEUJhWspZsD/bin/python"]
+8139	2026-12-21T22:02:23.753433Z TRACE run{hook_id=yamllint language=python}: Running yamllint total_files=1119 concurrency=4
+8140	2026-12-21T22:02:23.753571Z TRACE run{hook_id=yamllint language=python}: Executing `cd /home/runner/work/core/core && /home/runner/.cache/prek/hooks/python-0kjLbmsAPyEUJhWspZsD/bin/python /home/runner/.cache/prek/hooks/python-0kjLbmsAPyEUJhWspZsD/bin/yamllint`
+8141	2026-12-21T22:02:23.755491Z TRACE run{hook_id=yamllint language=python}: Executing `cd /home/runner/work/core/core && /home/runner/.cache/prek/hooks/python-0kjLbmsAPyEUJhWspZsD/bin/python /home/runner/.cache/prek/hooks/python-0kjLbmsAPyEUJhWspZsD/bin/yamllint`
+8142	2026-12-21T22:02:23.759463Z TRACE run{hook_id=yamllint language=python}: Executing `cd /home/runner/work/core/core && /home/runner/.cache/prek/hooks/python-0kjLbmsAPyEUJhWspZsD/bin/python /home/runner/.cache/prek/hooks/python-0kjLbmsAPyEUJhWspZsD/bin/yamllint`
+8143	2026-12-21T22:02:23.760331Z TRACE run{hook_id=yamllint language=python}: Executing `cd /home/runner/work/core/core && /home/runner/.cache/prek/hooks/python-0kjLbmsAPyEUJhWspZsD/bin/python /home/runner/.cache/prek/hooks/python-0kjLbmsAPyEUJhWspZsD/bin/yamllint`
+8144	2026-12-21T22:02:23.812285Z  INFO run{hook_id=check-json language=python}: close time.busy=364µs time.idle=59.0ms
+8145	2026-12-21T22:02:25.601480Z  INFO run{hook_id=yamllint language=python}: close time.busy=8.46ms time.idle=1.84s
+8146	2026-12-21T22:02:25.601555Z DEBUG Running hook group: ["prettier"]
+8147	2026-12-21T22:02:25.602388Z TRACE matching_filenames{hook="prettier"}: close time.busy=823µs time.idle=321ns
+8148	2026-12-21T22:02:25.602399Z TRACE Files for hook `prettier` after filtering matched=true filenames=31852
+8149	2026-12-21T22:02:25.602498Z TRACE run{hook_id=prettier language=node}: Found shebang: ["node"]
+8150	2026-12-21T22:02:25.602556Z TRACE run{hook_id=prettier language=node}: Running prettier total_files=31852 concurrency=4
+8151	2026-12-21T22:02:25.602942Z TRACE run{hook_id=prettier language=node}: Executing `cd /home/runner/work/core/core && /usr/local/bin/node /home/runner/.cache/prek/hooks/node-76aQuM9PHVqa6d38C0QT/bin/prettier --write --ignore-unknown`
+8152	2026-12-21T22:02:25.604725Z TRACE run{hook_id=prettier language=node}: Executing `cd /home/runner/work/core/core && /usr/local/bin/node /home/runner/.cache/prek/hooks/node-76aQuM9PHVqa6d38C0QT/bin/prettier --write --ignore-unknown`
+8153	2026-12-21T22:02:25.606626Z TRACE run{hook_id=prettier language=node}: Executing `cd /home/runner/work/core/core && /usr/local/bin/node /home/runner/.cache/prek/hooks/node-76aQuM9PHVqa6d38C0QT/bin/prettier --write --ignore-unknown`
+8154	2026-12-21T22:02:25.608919Z TRACE run{hook_id=prettier language=node}: Executing `cd /home/runner/work/core/core && /usr/local/bin/node /home/runner/.cache/prek/hooks/node-76aQuM9PHVqa6d38C0QT/bin/prettier --write --ignore-unknown`
+8155	2026-12-21T22:02:59.199866Z  INFO run{hook_id=prettier language=node}: close time.busy=128ms time.idle=33.5s
+8156	2026-12-21T22:02:59.199919Z TRACE diff_worktree{path="/home/runner/work/core/core"}: Executing `cd /home/runner/work/core/core && /usr/bin/git -c core.useBuiltinFSMonitor=false diff --full-index --no-ext-diff --no-textconv --ignore-submodules -- /home/runner/work/core/core`
+8157	2026-12-21T22:02:59.326000Z TRACE diff_worktree{path="/home/runner/work/core/core"}: close time.busy=397µs time.idle=126ms
+8158	2026-12-21T22:02:59.355904Z DEBUG Running hook group: ["mypy", "pylint", "gen_requirements_all", "hassfest", "hassfest-metadata", "hassfest-mypy-config"]
+8159	2026-12-21T22:02:59.355977Z TRACE Executing `cd /home/runner/work/core/core && /usr/bin/git -c core.useBuiltinFSMonitor=false --no-pager diff --no-ext-diff --color=always -- /home/runner/work/core/core`
+8160	2026-12-21T22:02:59.479946Z TRACE Released lock path=/home/runner/.cache/prek/.lock
+8161	##[endgroup]
+8162	##[error]prek exited with code 1
+8163	Post job cleanup.
+8164	[command]/usr/bin/git version
+8165	git version 2.56.1
+8166	Temporarily overriding HOME='/home/runner/work/_temp/e2d28cf6-8a03-49e7-8e47-3d3434b9f8e7' before making global git config changes
+8167	Adding repository directory to the temporary git global config as a safe directory
+8168	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/core/core
+8169	Removing SSH command configuration
+8170	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+8171	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+8172	Removing HTTP extra header
+8173	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+8174	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+8175	Removing includeIf entries pointing to credentials config files
+8176	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+8177	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+8178	Cleaning up orphan processes

@@ -1,0 +1,401 @@
+0	Process completed with exit code 1.
+193	hint: call:
+194	hint:
+195	hint: 	git config --global init.defaultBranch <name>
+196	hint:
+197	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+198	hint: 'development'. The just-created branch can be renamed via this command:
+199	hint:
+200	hint: 	git branch -m <name>
+201	hint:
+202	hint: Disable this message with "git config set advice.defaultBranchName false"
+203	Initialized empty Git repository in /home/runner/work/scikit-learn/scikit-learn/.git/
+204	[command]/usr/bin/git remote add origin https://github.com/scikit-learn/scikit-learn
+205	##[endgroup]
+206	##[group]Disabling automatic garbage collection
+207	[command]/usr/bin/git config --local gc.auto 0
+208	##[endgroup]
+209	##[group]Setting up auth
+210	Removing SSH command configuration
+211	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+212	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+213	Removing HTTP extra header
+214	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+215	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+216	Removing includeIf entries pointing to credentials config files
+217	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+218	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+219	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-b63e7e9a-6de2-4e61-8d74-73988ab74cd7.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+220	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/scikit-learn/scikit-learn/.git.path /home/runner/work/_temp/git-credentials-b63e7e9a-6de2-4e61-8d74-73988ab74cd7.config
+221	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/scikit-learn/scikit-learn/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-b63e7e9a-6de2-4e61-8d74-73988ab74cd7.config
+222	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-b63e7e9a-6de2-4e61-8d74-73988ab74cd7.config
+223	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-b63e7e9a-6de2-4e61-8d74-73988ab74cd7.config
+224	##[endgroup]
+225	##[group]Fetching the repository
+226	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules origin +refs/heads/*:refs/remotes/origin/* +refs/tags/*:refs/tags/* +00b8fc497d42762333d706622505f26f13c18c41:refs/remotes/pull/35823/merge
+227	From https://github.com/scikit-learn/scikit-learn
+228	 * [new branch]            0.10.X                -> origin/0.10.X
+229	 * [new branch]            0.11.X                -> origin/0.11.X
+230	 * [new branch]            0.12.X                -> origin/0.12.X
+231	 * [new branch]            0.13.X                -> origin/0.13.X
+232	 * [new branch]            0.14.X                -> origin/0.14.X
+233	 * [new branch]            0.15.X                -> origin/0.15.X
+234	 * [new branch]            0.16.X                -> origin/0.16.X
+235	 * [new branch]            0.17.X                -> origin/0.17.X
+236	 * [new branch]            0.18.X                -> origin/0.18.X
+237	 * [new branch]            0.19.X                -> origin/0.19.X
+238	 * [new branch]            0.20.X                -> origin/0.20.X
+239	 * [new branch]            0.21.X                -> origin/0.21.X
+240	 * [new branch]            0.22.X                -> origin/0.22.X
+241	 * [new branch]            0.23.X                -> origin/0.23.X
+242	 * [new branch]            0.24.X                -> origin/0.24.X
+243	 * [new branch]            0.6.X                 -> origin/0.6.X
+244	 * [new branch]            0.7.X                 -> origin/0.7.X
+245	 * [new branch]            0.8.X                 -> origin/0.8.X
+246	 * [new branch]            0.9.X                 -> origin/0.9.X
+247	 * [new branch]            1.0.X                 -> origin/1.0.X
+248	 * [new branch]            1.1.X                 -> origin/1.1.X
+249	 * [new branch]            1.10.X                -> origin/1.10.X
+250	 * [new branch]            1.2.X                 -> origin/1.2.X
+251	 * [new branch]            1.3.X                 -> origin/1.3.X
+252	 * [new branch]            1.4.X                 -> origin/1.4.X
+253	 * [new branch]            1.5.X                 -> origin/1.5.X
+254	 * [new branch]            1.6.X                 -> origin/1.6.X
+255	 * [new branch]            1.7.X                 -> origin/1.7.X
+256	 * [new branch]            1.8.X                 -> origin/1.8.X
+257	 * [new branch]            1.9.X                 -> origin/1.9.X
+258	 * [new branch]            copilot/backport-token-default-setting -> origin/copilot/backport-token-default-setting
+259	 * [new branch]            copilot/fix-ci-issue  -> origin/copilot/fix-ci-issue
+260	 * [new branch]            copilot/fix-ci-issues-in-pr-34303 -> origin/copilot/fix-ci-issues-in-pr-34303
+261	 * [new branch]            copilot/investigate-performance-regression -> origin/copilot/investigate-performance-regression
+262	 * [new branch]            copilot/list-open-prs-ci-update-lock-files -> origin/copilot/list-open-prs-ci-update-lock-files
+263	 * [new branch]            copilot/review-ci-issues-pr-33899 -> origin/copilot/review-ci-issues-pr-33899
+264	 * [new branch]            copilot/root-cause-analysis-test-failure -> origin/copilot/root-cause-analysis-test-failure
+265	 * [new branch]            copilot/search-root-cause-openblas-to-blis -> origin/copilot/search-root-cause-openblas-to-blis
+266	 * [new branch]            copilot/sub-pr-32981  -> origin/copilot/sub-pr-32981
+267	 * [new branch]            copilot/update-lock-files-failure -> origin/copilot/update-lock-files-failure
+268	 * [new branch]            copilot/update-pr-34153-user-guide -> origin/copilot/update-pr-34153-user-guide
+269	 * [new branch]            debian                -> origin/debian
+270	 * [new branch]            debug-publish-failure -> origin/debug-publish-failure
+271	 * [new branch]            feature/engine-api    -> origin/feature/engine-api
+272	 * [new branch]            fix-git-link          -> origin/fix-git-link
+273	 * [new branch]            keep-cache-alive      -> origin/keep-cache-alive
+274	 * [new branch]            main                  -> origin/main
+275	 * [new branch]            pull/29138/head       -> origin/pull/29138/head
+276	 * [new branch]            refactor/cython-tree-class-hierarchy -> origin/refactor/cython-tree-class-hierarchy
+277	 * [new branch]            tweak-build-script-shebang -> origin/tweak-build-script-shebang
+278	 * [new tag]               0.1                   -> 0.1
+279	 * [new tag]               0.1-beta              -> 0.1-beta
+280	 * [new tag]               0.10                  -> 0.10
+281	 * [new tag]               0.10-branching        -> 0.10-branching
+282	 * [new tag]               0.11                  -> 0.11
+283	 * [new tag]               0.11-beta             -> 0.11-beta
+284	 * [new tag]               0.11-branching        -> 0.11-branching
+285	 * [new tag]               0.12                  -> 0.12
+286	 * [new tag]               0.12-branching        -> 0.12-branching
+287	 * [new tag]               0.12.1                -> 0.12.1
+288	 * [new tag]               0.13                  -> 0.13
+289	 * [new tag]               0.13-branching        -> 0.13-branching
+290	 * [new tag]               0.13.1                -> 0.13.1
+291	 * [new tag]               0.14                  -> 0.14
+292	 * [new tag]               0.14.1                -> 0.14.1
+293	 * [new tag]               0.14a1                -> 0.14a1
+294	 * [new tag]               0.15-branching        -> 0.15-branching
+295	 * [new tag]               0.15.0                -> 0.15.0
+296	 * [new tag]               0.15.0b1              -> 0.15.0b1
+297	 * [new tag]               0.15.0b2              -> 0.15.0b2
+298	 * [new tag]               0.15.1                -> 0.15.1
+299	 * [new tag]               0.15.2                -> 0.15.2
+300	 * [new tag]               0.16-branching        -> 0.16-branching
+301	 * [new tag]               0.16.0                -> 0.16.0
+302	 * [new tag]               0.16.1                -> 0.16.1
+303	 * [new tag]               0.16b1                -> 0.16b1
+304	 * [new tag]               0.17                  -> 0.17
+305	 * [new tag]               0.17-branching        -> 0.17-branching
+306	 * [new tag]               0.17.1                -> 0.17.1
+307	 * [new tag]               0.17.1-1              -> 0.17.1-1
+308	 * [new tag]               0.17b1                -> 0.17b1
+309	 * [new tag]               0.18                  -> 0.18
+310	 * [new tag]               0.18.1                -> 0.18.1
+311	 * [new tag]               0.18.2                -> 0.18.2
+312	 * [new tag]               0.18rc                -> 0.18rc
+313	 * [new tag]               0.18rc1               -> 0.18rc1
+314	 * [new tag]               0.18rc2               -> 0.18rc2
+315	 * [new tag]               0.19-branching        -> 0.19-branching
+316	 * [new tag]               0.19.0                -> 0.19.0
+317	 * [new tag]               0.19.1                -> 0.19.1
+318	 * [new tag]               0.19.2                -> 0.19.2
+319	 * [new tag]               0.19b1                -> 0.19b1
+320	 * [new tag]               0.19b2                -> 0.19b2
+321	 * [new tag]               0.2                   -> 0.2
+322	 * [new tag]               0.2-beta              -> 0.2-beta
+323	 * [new tag]               0.20.0                -> 0.20.0
+324	 * [new tag]               0.20.1                -> 0.20.1
+325	 * [new tag]               0.20.2                -> 0.20.2
+326	 * [new tag]               0.20.3                -> 0.20.3
+327	 * [new tag]               0.20.4                -> 0.20.4
+328	 * [new tag]               0.20rc1               -> 0.20rc1
+329	 * [new tag]               0.21.0                -> 0.21.0
+330	 * [new tag]               0.21.1                -> 0.21.1
+331	 * [new tag]               0.21.2                -> 0.21.2
+332	 * [new tag]               0.21.3                -> 0.21.3
+333	 * [new tag]               0.21b2                -> 0.21b2
+334	 * [new tag]               0.21rc1               -> 0.21rc1
+335	 * [new tag]               0.21rc2               -> 0.21rc2
+336	 * [new tag]               0.22                  -> 0.22
+337	 * [new tag]               0.22.1                -> 0.22.1
+338	 * [new tag]               0.22.2                -> 0.22.2
+339	 * [new tag]               0.22.2.post1          -> 0.22.2.post1
+340	 * [new tag]               0.22rc1               -> 0.22rc1
+341	 * [new tag]               0.22rc2               -> 0.22rc2
+342	 * [new tag]               0.22rc2.post1         -> 0.22rc2.post1
+343	 * [new tag]               0.22rc3               -> 0.22rc3
+344	 * [new tag]               0.23.0                -> 0.23.0
+345	 * [new tag]               0.23.0rc1             -> 0.23.0rc1
+346	 * [new tag]               0.23.1                -> 0.23.1
+347	 * [new tag]               0.23.2                -> 0.23.2
+348	 * [new tag]               0.24.0                -> 0.24.0
+349	 * [new tag]               0.24.0rc1             -> 0.24.0rc1
+350	 * [new tag]               0.24.1                -> 0.24.1
+351	 * [new tag]               0.24.2                -> 0.24.2
+352	 * [new tag]               0.3                   -> 0.3
+353	 * [new tag]               0.4                   -> 0.4
+354	 * [new tag]               0.5                   -> 0.5
+355	 * [new tag]               0.5.rc                -> 0.5.rc
+356	 * [new tag]               0.5.rc2               -> 0.5.rc2
+357	 * [new tag]               0.5.rc3               -> 0.5.rc3
+358	 * [new tag]               0.6-rc                -> 0.6-rc
+359	 * [new tag]               0.6.0                 -> 0.6.0
+360	 * [new tag]               0.7                   -> 0.7
+361	 * [new tag]               0.7-branching         -> 0.7-branching
+362	 * [new tag]               0.7.1                 -> 0.7.1
+363	 * [new tag]               0.8                   -> 0.8
+364	 * [new tag]               0.8-branching         -> 0.8-branching
+365	 * [new tag]               0.8.1                 -> 0.8.1
+366	 * [new tag]               0.9                   -> 0.9
+367	 * [new tag]               0.9-branching         -> 0.9-branching
+368	 * [new tag]               1.0                   -> 1.0
+369	 * [new tag]               1.0.1                 -> 1.0.1
+370	 * [new tag]               1.0.2                 -> 1.0.2
+371	 * [new tag]               1.0.rc1               -> 1.0.rc1
+372	 * [new tag]               1.0.rc2               -> 1.0.rc2
+373	 * [new tag]               1.1.0                 -> 1.1.0
+374	 * [new tag]               1.1.0rc1              -> 1.1.0rc1
+375	 * [new tag]               1.1.1                 -> 1.1.1
+376	 * [new tag]               1.1.2                 -> 1.1.2
+377	 * [new tag]               1.1.3                 -> 1.1.3
+378	 * [new tag]               1.10.0                -> 1.10.0
+379	 * [new tag]               1.10.0rc1             -> 1.10.0rc1
+380	 * [new tag]               1.2.0                 -> 1.2.0
+381	 * [new tag]               1.2.0rc1              -> 1.2.0rc1
+382	 * [new tag]               1.2.1                 -> 1.2.1
+383	 * [new tag]               1.2.2                 -> 1.2.2
+384	 * [new tag]               1.3.0                 -> 1.3.0
+385	 * [new tag]               1.3.0rc1              -> 1.3.0rc1
+386	 * [new tag]               1.3.1                 -> 1.3.1
+387	 * [new tag]               1.3.2                 -> 1.3.2
+388	 * [new tag]               1.4.0                 -> 1.4.0
+389	 * [new tag]               1.4.0-1               -> 1.4.0-1
+390	 * [new tag]               1.4.0rc1              -> 1.4.0rc1
+391	 * [new tag]               1.4.1                 -> 1.4.1
+392	 * [new tag]               1.4.1.post1           -> 1.4.1.post1
+393	 * [new tag]               1.4.2                 -> 1.4.2
+394	 * [new tag]               1.5.0                 -> 1.5.0
+395	 * [new tag]               1.5.0rc1              -> 1.5.0rc1
+396	 * [new tag]               1.5.1                 -> 1.5.1
+397	 * [new tag]               1.5.2                 -> 1.5.2
+398	 * [new tag]               1.6.0                 -> 1.6.0
+399	 * [new tag]               1.6.0rc1              -> 1.6.0rc1
+400	 * [new tag]               1.6.1                 -> 1.6.1
+401	 * [new tag]               1.7.0                 -> 1.7.0
+402	 * [new tag]               1.7.0rc1              -> 1.7.0rc1
+403	 * [new tag]               1.7.1                 -> 1.7.1
+404	 * [new tag]               1.7.2                 -> 1.7.2
+405	 * [new tag]               1.8.0                 -> 1.8.0
+406	 * [new tag]               1.8.0rc1              -> 1.8.0rc1
+407	 * [new tag]               1.9.0                 -> 1.9.0
+408	 * [new tag]               1.9.0rc1              -> 1.9.0rc1
+409	 * [new tag]               1.9.1                 -> 1.9.1
+410	 * [new tag]               debian/0.10.0-1       -> debian/0.10.0-1
+411	 * [new tag]               debian/0.11.0-1       -> debian/0.11.0-1
+412	 * [new tag]               debian/0.11.0-2       -> debian/0.11.0-2
+413	 * [new tag]               debian/0.12.0-1       -> debian/0.12.0-1
+414	 * [new tag]               debian/0.16.1-2       -> debian/0.16.1-2
+415	 * [new tag]               debian/0.17.0-1       -> debian/0.17.0-1
+416	 * [new tag]               debian/0.17.0-3       -> debian/0.17.0-3
+417	 * [new tag]               debian/0.17.0-4       -> debian/0.17.0-4
+418	 * [new tag]               debian/0.17.0_b1+git14-g4e6829c-1 -> debian/0.17.0_b1+git14-g4e6829c-1
+419	 * [new tag]               debian/0.17.0_b1-1    -> debian/0.17.0_b1-1
+420	 * [new tag]               debian/0.2+svn625-1   -> debian/0.2+svn625-1
+421	 * [new tag]               debian/0.3-1          -> debian/0.3-1
+422	 * [new tag]               debian/0.3-2          -> debian/0.3-2
+423	 * [new tag]               debian/0.3-3          -> debian/0.3-3
+424	 * [new tag]               debian/0.3-4          -> debian/0.3-4
+425	 * [new tag]               debian/0.4-1          -> debian/0.4-1
+426	 * [new tag]               debian/0.4-2          -> debian/0.4-2
+427	 * [new tag]               debian/0.4-3          -> debian/0.4-3
+428	 * [new tag]               debian/0.5-1          -> debian/0.5-1
+429	 * [new tag]               debian/0.6.0.dfsg-1   -> debian/0.6.0.dfsg-1
+430	 * [new tag]               debian/0.7.1.dfsg-1   -> debian/0.7.1.dfsg-1
+431	 * [new tag]               debian/0.7.1.dfsg-3   -> debian/0.7.1.dfsg-3
+432	 * [new tag]               debian/0.8.0.dfsg-1   -> debian/0.8.0.dfsg-1
+433	 * [new tag]               debian/0.8.1.dfsg-1   -> debian/0.8.1.dfsg-1
+434	 * [new tag]               debian/0.9.0.dfsg-1   -> debian/0.9.0.dfsg-1
+435	 * [new tag]               sprint01              -> sprint01
+436	 * [new ref]               00b8fc497d42762333d706622505f26f13c18c41 -> pull/35823/merge
+437	##[endgroup]
+438	##[group]Determining the checkout info
+439	##[endgroup]
+440	[command]/usr/bin/git sparse-checkout disable
+441	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+442	##[group]Checking out the ref
+443	[command]/usr/bin/git checkout --progress --force refs/remotes/pull/35823/merge
+444	Note: switching to 'refs/remotes/pull/35823/merge'.
+445
+446	You are in 'detached HEAD' state. You can look around, make experimental
+447	changes and commit them, and you can discard any commits you make in this
+448	state without impacting any branches by switching back to a branch.
+449
+450	If you want to create a new branch to retain commits you create, you may
+451	do so (now or later) by using -c with the switch command. Example:
+452
+453	  git switch -c <new-branch-name>
+454
+455	Or undo this operation with:
+456
+457	  git switch -
+458
+459	Turn off this advice by setting config variable advice.detachedHead to false
+460
+461	HEAD is now at 00b8fc497d Merge 846d77b9f662e5f83852688d2038019d93201a9c into 5411886ab8963512b2a8fa9949bd07ec5099dc03
+462	##[endgroup]
+463	[command]/usr/bin/git log -1 --format=%H
+464	00b8fc497d42762333d706622505f26f13c18c41
+465	##[group]Run set -xe
+466	set -xe
+467	changed_files=$(git diff --name-only origin/main)
+468	# Changelog should be updated only if tests have been modified
+469	if [[ "$changed_files" =~ sklearn\/.+test_.+\.py ]]
+470	then
+471	  echo "check_changelog=true" >> $GITHUB_OUTPUT
+472	fi
+473	shell: /usr/bin/bash -e {0}
+474	##[endgroup]
+475	++ git diff --name-only origin/main
+476	+ changed_files=sklearn/metrics/tests/test_common.py
+477	+ [[ sklearn/metrics/tests/test_common.py =~ sklearn/.+test_.+\.py ]]
+478	+ echo check_changelog=true
+479	##[group]Run scientific-python/action-towncrier-changelog@v2.0.0
+480	env:
+481	  GITHUB_TOKEN: [REDACTED]
+482	  BOT_USERNAME: changelog-bot
+483	##[endgroup]
+484	##[command]/usr/bin/docker run --name a7e151030347fb786f4106a62751d9d2509ee2_df2cc9 --label a7e151 --workdir /github/workspace --rm -e "GITHUB_TOKEN" -e "BOT_USERNAME" -e "HOME" -e "GITHUB_JOB" -e "GITHUB_REF" -e "GITHUB_SHA" -e "GITHUB_REPOSITORY" -e "GITHUB_REPOSITORY_OWNER" -e "GITHUB_REPOSITORY_OWNER_ID" -e "GITHUB_RUN_ID" -e "GITHUB_RUN_NUMBER" -e "GITHUB_RETENTION_DAYS" -e "GITHUB_RUN_ATTEMPT" -e "GITHUB_ACTOR_ID" -e "GITHUB_ACTOR" -e "GITHUB_WORKFLOW" -e "GITHUB_HEAD_REF" -e "GITHUB_BASE_REF" -e "GITHUB_EVENT_NAME" -e "GITHUB_SERVER_URL" -e "GITHUB_API_URL" -e "GITHUB_GRAPHQL_URL" -e "GITHUB_REF_NAME" -e "GITHUB_REF_PROTECTED" -e "GITHUB_REF_TYPE" -e "GITHUB_WORKFLOW_REF" -e "GITHUB_WORKFLOW_SHA" -e "GITHUB_REPOSITORY_ID" -e "GITHUB_TRIGGERING_ACTOR" -e "GITHUB_WORKSPACE" -e "GITHUB_ACTION" -e "GITHUB_EVENT_PATH" -e "GITHUB_ACTION_REPOSITORY" -e "GITHUB_ACTION_REF" -e "GITHUB_PATH" -e "GITHUB_ENV" -e "GITHUB_STEP_SUMMARY" -e "GITHUB_STATE" -e "GITHUB_OUTPUT" -e "GITHUB_ARTIFACTS
+485	Bot username: changelog-bot
+486	Base repository: scikit-learn/scikit-learn
+487
+488	PR author: lucyleeow
+489
+490	PR labels: ['module:metrics', 'size/M', 'contributor:team-member']
+491
+492	No "whatsnew-needed" label, skipping What's New entry check
+493	No changelog file was added in the correct directories for PR 35823, looked in 45 directories:
+494	doc/whats_new/upcoming_changes/security
+495	doc/whats_new/upcoming_changes/changed-models
+496	doc/whats_new/upcoming_changes/many-modules
+497	doc/whats_new/upcoming_changes/array-api
+498	doc/whats_new/upcoming_changes/metadata-routing
+499	doc/whats_new/upcoming_changes/callback
+500	doc/whats_new/upcoming_changes/custom-top-level
+501	doc/whats_new/upcoming_changes/sklearn.base
+502	doc/whats_new/upcoming_changes/sklearn.calibration
+503	doc/whats_new/upcoming_changes/sklearn.cluster
+504	doc/whats_new/upcoming_changes/sklearn.compose
+505	doc/whats_new/upcoming_changes/sklearn.covariance
+506	doc/whats_new/upcoming_changes/sklearn.cross_decomposition
+507	doc/whats_new/upcoming_changes/sklearn.datasets
+508	doc/whats_new/upcoming_changes/sklearn.decomposition
+509	doc/whats_new/upcoming_changes/sklearn.discriminant_analysis
+510	doc/whats_new/upcoming_changes/sklearn.dummy
+511	doc/whats_new/upcoming_changes/sklearn.ensemble
+512	doc/whats_new/upcoming_changes/sklearn.exceptions
+513	doc/whats_new/upcoming_changes/sklearn.feature_extraction
+514	doc/whats_new/upcoming_changes/sklearn.feature_selection
+515	doc/whats_new/upcoming_changes/sklearn.frozen
+516	doc/whats_new/upcoming_changes/sklearn.gaussian_process
+517	doc/whats_new/upcoming_changes/sklearn.impute
+518	doc/whats_new/upcoming_changes/sklearn.inspection
+519	doc/whats_new/upcoming_changes/sklearn.isotonic
+520	doc/whats_new/upcoming_changes/sklearn.kernel_approximation
+521	doc/whats_new/upcoming_changes/sklearn.kernel_ridge
+522	doc/whats_new/upcoming_changes/sklearn.linear_model
+523	doc/whats_new/upcoming_changes/sklearn.manifold
+524	doc/whats_new/upcoming_changes/sklearn.metrics
+525	doc/whats_new/upcoming_changes/sklearn.mixture
+526	doc/whats_new/upcoming_changes/sklearn.model_selection
+527	doc/whats_new/upcoming_changes/sklearn.multiclass
+528	doc/whats_new/upcoming_changes/sklearn.multioutput
+529	doc/whats_new/upcoming_changes/sklearn.naive_bayes
+530	doc/whats_new/upcoming_changes/sklearn.neighbors
+531	doc/whats_new/upcoming_changes/sklearn.neural_network
+532	doc/whats_new/upcoming_changes/sklearn.pipeline
+533	doc/whats_new/upcoming_changes/sklearn.preprocessing
+534	doc/whats_new/upcoming_changes/sklearn.random_projection
+535	doc/whats_new/upcoming_changes/sklearn.semi_supervised
+536	doc/whats_new/upcoming_changes/sklearn.svm
+537	doc/whats_new/upcoming_changes/sklearn.tree
+538	doc/whats_new/upcoming_changes/sklearn.utils
+539	##[group]Run cat << EOF
+540
+541	cat << EOF
+542	- if your PR is likely to affect users, you will need to add a changelog entry describing your PR changes
+543	- otherwise you don't need to do anything, a maintainer will set the relevant label to make this CI build pass
+544
+545	See instructions on how to write a changelog entry:
+546	https://github.com/scikit-learn/scikit-learn/blob/main/doc/whats_new/upcoming_changes/README.md
+547
+548	EOF
+549
+550	exit 1
+551	shell: /usr/bin/bash -e {0}
+552	##[endgroup]
+553	- if your PR is likely to affect users, you will need to add a changelog entry describing your PR changes
+554	- otherwise you don't need to do anything, a maintainer will set the relevant label to make this CI build pass
+555
+556	See instructions on how to write a changelog entry:
+557	https://github.com/scikit-learn/scikit-learn/blob/main/doc/whats_new/upcoming_changes/README.md
+558
+559	##[error]Process completed with exit code 1.
+560	Post job cleanup.
+561	[command]/usr/bin/git version
+562	git version 2.56.1
+563	Temporarily overriding HOME='/home/runner/work/_temp/85bf2e77-db94-4075-9e7f-f92ac22116a2' before making global git config changes
+564	Adding repository directory to the temporary git global config as a safe directory
+565	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/scikit-learn/scikit-learn
+566	Removing SSH command configuration
+567	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+568	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+569	Removing HTTP extra header
+570	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+571	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+572	Removing includeIf entries pointing to credentials config files
+573	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+574	includeif.gitdir:/home/runner/work/scikit-learn/scikit-learn/.git.path
+575	includeif.gitdir:/home/runner/work/scikit-learn/scikit-learn/.git/worktrees/*.path
+576	includeif.gitdir:/github/workspace/.git.path
+577	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+578	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/scikit-learn/scikit-learn/.git.path
+579	/home/runner/work/_temp/git-credentials-b63e7e9a-6de2-4e61-8d74-73988ab74cd7.config
+580	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/scikit-learn/scikit-learn/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-b63e7e9a\-6de2\-4e61\-8d74\-73988ab74cd7\.config
+581	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/scikit-learn/scikit-learn/.git/worktrees/*.path
+582	/home/runner/work/_temp/git-credentials-b63e7e9a-6de2-4e61-8d74-73988ab74cd7.config
+583	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/scikit-learn/scikit-learn/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-b63e7e9a\-6de2\-4e61\-8d74\-73988ab74cd7\.config
+584	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+585	/github/runner_temp/git-credentials-b63e7e9a-6de2-4e61-8d74-73988ab74cd7.config
+586	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-b63e7e9a\-6de2\-4e61\-8d74\-73988ab74cd7\.config
+587	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+588	/github/runner_temp/git-credentials-b63e7e9a-6de2-4e61-8d74-73988ab74cd7.config
+589	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-b63e7e9a\-6de2\-4e61\-8d74\-73988ab74cd7\.config
+590	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+591	Removing credentials config '/home/runner/work/_temp/git-credentials-b63e7e9a-6de2-4e61-8d74-73988ab74cd7.config'
+592	Cleaning up orphan processes

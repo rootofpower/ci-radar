@@ -1,0 +1,403 @@
+0	The job has exceeded the maximum execution time of 7m0s
+0	The operation was canceled.
+0	"The ubuntu-latest label will migrate to Ubuntu 26 beginning October 19, 2026. For more information, see https://github.com/actions/runner-images/issues/14748"
+261	      "updated_at": "2026-11-02T11:21:31Z",
+262	      "url": "https://api.github.com/repos/fastapi/fastapi",
+263	      "visibility": "public",
+264	      "watchers": 104554,
+265	      "watchers_count": 104554,
+266	      "web_commit_signoff_required": false
+267	    },
+268	    "sender": {
+269	      "avatar_url": "https://avatars.githubusercontent.com/u/109919500?v=4",
+270	      "events_url": "https://api.github.com/users/YuriiMotov/events{/privacy}",
+271	      "followers_url": "https://api.github.com/users/YuriiMotov/followers",
+272	      "following_url": "https://api.github.com/users/YuriiMotov/following{/other_user}",
+273	      "gists_url": "https://api.github.com/users/YuriiMotov/gists{/gist_id}",
+274	      "gravatar_id": "",
+275	      "html_url": "https://github.com/YuriiMotov",
+276	      "id": 109919500,
+277	      "login": "YuriiMotov",
+278	      "node_id": "U_kgDOBo09DA",
+279	      "organizations_url": "https://api.github.com/users/YuriiMotov/orgs",
+280	      "received_events_url": "https://api.github.com/users/YuriiMotov/received_events",
+281	      "repos_url": "https://api.github.com/users/YuriiMotov/repos",
+282	      "site_admin": false,
+283	      "starred_url": "https://api.github.com/users/YuriiMotov/starred{/owner}{/repo}",
+284	      "subscriptions_url": "https://api.github.com/users/YuriiMotov/subscriptions",
+285	      "type": "User",
+286	      "url": "https://api.github.com/users/YuriiMotov",
+287	      "user_view_type": "public"
+288	    }
+289	  },
+290	  "workflow_ref": "fastapi/fastapi/.github/workflows/build-docs.yml@refs/heads/master",
+291	  "workflow_sha": "bd8fa7104b3ebc1132288fa62bcb6d121df0eb05",
+292	  "repository_id": "160919119",
+293	  "triggering_actor": "YuriiMotov",
+294	  "workspace": "/home/runner/work/fastapi/fastapi",
+295	  "action": "__run"
+296	}
+297	##[endgroup]
+298	{
+299	  "token": "***",
+300	  "job": "build-docs",
+301	  "ref": "refs/heads/master",
+302	  "sha": "bd8fa7104b3ebc1132288fa62bcb6d121df0eb05",
+303	  "repository": "fastapi/fastapi",
+304	  "repository_owner": "fastapi",
+305	  "repository_owner_id": "156354296",
+306	  "repositoryUrl": "git://github.com/fastapi/fastapi.git",
+307	  "run_id": "41436459039",
+308	  "run_number": "26016",
+309	  "retention_days": "90",
+310	  "run_attempt": "1",
+311	  "artifact_cache_size_limit": "10",
+312	  "repository_visibility": "public",
+313	  "actor_id": "109919500",
+314	  "actor": "YuriiMotov",
+315	  "workflow": "Build Docs",
+316	  "head_ref": "",
+317	  "base_ref": "",
+318	  "event_name": "push",
+319	  "server_url": "https://github.com",
+320	  "api_url": "https://api.github.com",
+321	  "graphql_url": "https://api.github.com/graphql",
+322	  "ref_name": "master",
+323	  "ref_protected": true,
+324	  "ref_type": "branch",
+325	  "secret_source": "Actions",
+326	  "event": {
+327	    "after": "bd8fa7104b3ebc1132288fa62bcb6d121df0eb05",
+328	    "base_ref": null,
+329	    "before": "d024c1ef1641de2260eaf4302a40469fc300df71",
+330	    "commits": [
+331	      {
+332	        "author": {
+333	          "email": "[REDACTED]",
+334	          "name": "pr-submit[bot]",
+335	          "username": "pr-submit[bot]"
+336	        },
+337	        "committer": {
+338	          "email": "[REDACTED]",
+339	          "name": "GitHub",
+340	          "username": "web-flow"
+341	        },
+342	        "distinct": true,
+343	        "id": "bd8fa7104b3ebc1132288fa62bcb6d121df0eb05",
+344	        "message": "🌐 Update translations for fr (update-outdated) (#16649)\n\nCo-authored-by: pr-submit[bot] <[REDACTED]>\nCo-authored-by: pr-push[bot] <[REDACTED]>",
+345	        "timestamp": "2026-11-02T12:23:27+01:00",
+346	        "tree_id": "a21850b2f8217d0cb366ea0b128a6bf5b88711bd",
+347	        "url": "https://github.com/fastapi/fastapi/commit/bd8fa7104b3ebc1132288fa62bcb6d121df0eb05"
+348	      }
+349	    ],
+350	    "compare": "https://github.com/fastapi/fastapi/compare/d024c1ef1641...bd8fa7104b3e",
+351	    "created": false,
+352	    "deleted": false,
+353	    "forced": false,
+354	    "head_commit": {
+355	      "author": {
+356	        "email": "[REDACTED]",
+357	        "name": "pr-submit[bot]",
+358	        "username": "pr-submit[bot]"
+359	      },
+360	      "committer": {
+361	        "email": "[REDACTED]",
+362	        "name": "GitHub",
+363	        "username": "web-flow"
+364	      },
+365	      "distinct": true,
+366	      "id": "bd8fa7104b3ebc1132288fa62bcb6d121df0eb05",
+367	      "message": "🌐 Update translations for fr (update-outdated) (#16649)\n\nCo-authored-by: pr-submit[bot] <[REDACTED]>\nCo-authored-by: pr-push[bot] <[REDACTED]>",
+368	      "timestamp": "2026-11-02T12:23:27+01:00",
+369	      "tree_id": "a21850b2f8217d0cb366ea0b128a6bf5b88711bd",
+370	      "url": "https://github.com/fastapi/fastapi/commit/bd8fa7104b3ebc1132288fa62bcb6d121df0eb05"
+371	    },
+372	    "organization": {
+373	      "avatar_url": "https://avatars.githubusercontent.com/u/156354296?v=4",
+374	      "description": "FastAPI and friends open source projects. Created and managed by @tiangolo.",
+375	      "events_url": "https://api.github.com/orgs/fastapi/events",
+376	      "hooks_url": "https://api.github.com/orgs/fastapi/hooks",
+377	      "id": 156354296,
+378	      "issues_url": "https://api.github.com/orgs/fastapi/issues",
+379	      "login": "fastapi",
+380	      "members_url": "https://api.github.com/orgs/fastapi/members{/member}",
+381	      "node_id": "O_kgDOCVHG-A",
+382	      "public_members_url": "https://api.github.com/orgs/fastapi/public_members{/member}",
+383	      "repos_url": "https://api.github.com/orgs/fastapi/repos",
+384	      "url": "https://api.github.com/orgs/fastapi"
+385	    },
+386	    "pusher": {
+387	      "email": "[REDACTED]",
+388	      "name": "YuriiMotov"
+389	    },
+390	    "ref": "refs/heads/master",
+391	    "repository": {
+392	      "allow_forking": true,
+393	      "archive_url": "https://api.github.com/repos/fastapi/fastapi/{archive_format}{/ref}",
+394	      "archived": false,
+395	      "assignees_url": "https://api.github.com/repos/fastapi/fastapi/assignees{/user}",
+396	      "blobs_url": "https://api.github.com/repos/fastapi/fastapi/git/blobs{/sha}",
+397	      "branches_url": "https://api.github.com/repos/fastapi/fastapi/branches{/branch}",
+398	      "clone_url": "https://github.com/fastapi/fastapi.git",
+399	      "collaborators_url": "https://api.github.com/repos/fastapi/fastapi/collaborators{/collaborator}",
+400	      "comments_url": "https://api.github.com/repos/fastapi/fastapi/comments{/number}",
+401	      "commits_url": "https://api.github.com/repos/fastapi/fastapi/commits{/sha}",
+402	      "compare_url": "https://api.github.com/repos/fastapi/fastapi/compare/{base}...{head}",
+403	      "contents_url": "https://api.github.com/repos/fastapi/fastapi/contents/{+path}",
+404	      "contributors_url": "https://api.github.com/repos/fastapi/fastapi/contributors",
+405	      "created_at": 1544257307,
+406	      "custom_properties": {},
+407	      "default_branch": "master",
+408	      "deployments_url": "https://api.github.com/repos/fastapi/fastapi/deployments",
+409	      "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+410	      "disabled": false,
+411	      "downloads_url": "https://api.github.com/repos/fastapi/fastapi/downloads",
+412	      "events_url": "https://api.github.com/repos/fastapi/fastapi/events",
+413	      "fork": false,
+414	      "forks": 10174,
+415	      "forks_count": 10174,
+416	      "forks_url": "https://api.github.com/repos/fastapi/fastapi/forks",
+417	      "full_name": "fastapi/fastapi",
+418	      "git_commits_url": "https://api.github.com/repos/fastapi/fastapi/git/commits{/sha}",
+419	      "git_refs_url": "https://api.github.com/repos/fastapi/fastapi/git/refs{/sha}",
+420	      "git_tags_url": "https://api.github.com/repos/fastapi/fastapi/git/tags{/sha}",
+421	      "git_url": "git://github.com/fastapi/fastapi.git",
+422	      "has_discussions": true,
+423	      "has_downloads": true,
+424	      "has_issues": true,
+425	      "has_pages": false,
+426	      "has_projects": true,
+427	      "has_pull_requests": true,
+428	      "has_wiki": false,
+429	      "homepage": "https://fastapi.tiangolo.com/",
+430	      "hooks_url": "https://api.github.com/repos/fastapi/fastapi/hooks",
+431	      "html_url": "https://github.com/fastapi/fastapi",
+432	      "id": 160919119,
+433	      "is_template": false,
+434	      "issue_comment_url": "https://api.github.com/repos/fastapi/fastapi/issues/comments{/number}",
+435	      "issue_events_url": "https://api.github.com/repos/fastapi/fastapi/issues/events{/number}",
+436	      "issues_url": "https://api.github.com/repos/fastapi/fastapi/issues{/number}",
+437	      "keys_url": "https://api.github.com/repos/fastapi/fastapi/keys{/key_id}",
+438	      "labels_url": "https://api.github.com/repos/fastapi/fastapi/labels{/name}",
+439	      "language": "Python",
+440	      "languages_url": "https://api.github.com/repos/fastapi/fastapi/languages",
+441	      "license": {
+442	        "key": "mit",
+443	        "name": "MIT License",
+444	        "node_id": "MDc6TGljZW5zZTEz",
+445	        "spdx_id": "MIT",
+446	        "url": "https://api.github.com/licenses/mit"
+447	      },
+448	      "master_branch": "master",
+449	      "merges_url": "https://api.github.com/repos/fastapi/fastapi/merges",
+450	      "milestones_url": "https://api.github.com/repos/fastapi/fastapi/milestones{/number}",
+451	      "mirror_url": null,
+452	      "name": "fastapi",
+453	      "node_id": "MDEwOlJlcG9zaXRvcnkxNjA5MTkxMTk=",
+454	      "notifications_url": "https://api.github.com/repos/fastapi/fastapi/notifications{?since,all,participating}",
+455	      "open_issues": 66,
+456	      "open_issues_count": 66,
+457	      "organization": "fastapi",
+458	      "owner": {
+459	        "avatar_url": "https://avatars.githubusercontent.com/u/156354296?v=4",
+460	        "email": null,
+461	        "events_url": "https://api.github.com/users/fastapi/events{/privacy}",
+462	        "followers_url": "https://api.github.com/users/fastapi/followers",
+463	        "following_url": "https://api.github.com/users/fastapi/following{/other_user}",
+464	        "gists_url": "https://api.github.com/users/fastapi/gists{/gist_id}",
+465	        "gravatar_id": "",
+466	        "html_url": "https://github.com/fastapi",
+467	        "id": 156354296,
+468	        "login": "fastapi",
+469	        "name": "fastapi",
+470	        "node_id": "O_kgDOCVHG-A",
+471	        "organizations_url": "https://api.github.com/users/fastapi/orgs",
+472	        "received_events_url": "https://api.github.com/users/fastapi/received_events",
+473	        "repos_url": "https://api.github.com/users/fastapi/repos",
+474	        "site_admin": false,
+475	        "starred_url": "https://api.github.com/users/fastapi/starred{/owner}{/repo}",
+476	        "subscriptions_url": "https://api.github.com/users/fastapi/subscriptions",
+477	        "type": "Organization",
+478	        "url": "https://api.github.com/users/fastapi",
+479	        "user_view_type": "public"
+480	      },
+481	      "private": false,
+482	      "pull_request_creation_policy": "all",
+483	      "pulls_url": "https://api.github.com/repos/fastapi/fastapi/pulls{/number}",
+484	      "pushed_at": 1793618607,
+485	      "releases_url": "https://api.github.com/repos/fastapi/fastapi/releases{/id}",
+486	      "size": 56426,
+487	      "ssh_url": "[REDACTED]:fastapi/fastapi.git",
+488	      "stargazers": 104554,
+489	      "stargazers_count": 104554,
+490	      "stargazers_url": "https://api.github.com/repos/fastapi/fastapi/stargazers",
+491	      "statuses_url": "https://api.github.com/repos/fastapi/fastapi/statuses/{sha}",
+492	      "subscribers_url": "https://api.github.com/repos/fastapi/fastapi/subscribers",
+493	      "subscription_url": "https://api.github.com/repos/fastapi/fastapi/subscription",
+494	      "svn_url": "https://github.com/fastapi/fastapi",
+495	      "tags_url": "https://api.github.com/repos/fastapi/fastapi/tags",
+496	      "teams_url": "https://api.github.com/repos/fastapi/fastapi/teams",
+497	      "topics": [
+498	        "api",
+499	        "async",
+500	        "asyncio",
+501	        "fastapi",
+502	        "framework",
+503	        "json",
+504	        "json-schema",
+505	        "openapi",
+506	        "openapi3",
+507	        "pydantic",
+508	        "python",
+509	        "python-types",
+510	        "python3",
+511	        "redoc",
+512	        "rest",
+513	        "starlette",
+514	        "swagger",
+515	        "swagger-ui",
+516	        "uvicorn",
+517	        "web"
+518	      ],
+519	      "trees_url": "https://api.github.com/repos/fastapi/fastapi/git/trees{/sha}",
+520	      "updated_at": "2026-11-02T11:21:31Z",
+521	      "url": "https://api.github.com/repos/fastapi/fastapi",
+522	      "visibility": "public",
+523	      "watchers": 104554,
+524	      "watchers_count": 104554,
+525	      "web_commit_signoff_required": false
+526	    },
+527	    "sender": {
+528	      "avatar_url": "https://avatars.githubusercontent.com/u/109919500?v=4",
+529	      "events_url": "https://api.github.com/users/YuriiMotov/events{/privacy}",
+530	      "followers_url": "https://api.github.com/users/YuriiMotov/followers",
+531	      "following_url": "https://api.github.com/users/YuriiMotov/following{/other_user}",
+532	      "gists_url": "https://api.github.com/users/YuriiMotov/gists{/gist_id}",
+533	      "gravatar_id": "",
+534	      "html_url": "https://github.com/YuriiMotov",
+535	      "id": 109919500,
+536	      "login": "YuriiMotov",
+537	      "node_id": "U_kgDOBo09DA",
+538	      "organizations_url": "https://api.github.com/users/YuriiMotov/orgs",
+539	      "received_events_url": "https://api.github.com/users/YuriiMotov/received_events",
+540	      "repos_url": "https://api.github.com/users/YuriiMotov/repos",
+541	      "site_admin": false,
+542	      "starred_url": "https://api.github.com/users/YuriiMotov/starred{/owner}{/repo}",
+543	      "subscriptions_url": "https://api.github.com/users/YuriiMotov/subscriptions",
+544	      "type": "User",
+545	      "url": "https://api.github.com/users/YuriiMotov",
+546	      "user_view_type": "public"
+547	    }
+548	  },
+549	  "workflow_ref": "fastapi/fastapi/.github/workflows/build-docs.yml@refs/heads/master",
+550	  "workflow_sha": "bd8fa7104b3ebc1132288fa62bcb6d121df0eb05",
+551	  "repository_id": "160919119",
+552	  "triggering_actor": "YuriiMotov",
+553	  "workspace": "/home/runner/work/fastapi/fastapi",
+554	  "action": "__run"
+555	}
+556	##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+557	with:
+558	  persist-credentials: false
+559	  repository: fastapi/fastapi
+560	  token: [REDACTED]
+561	  ssh-strict: true
+562	  ssh-user: git
+563	  clean: true
+564	  sparse-checkout-cone-mode: true
+565	  fetch-depth: 1
+566	  fetch-tags: false
+567	  show-progress: true
+568	  lfs: false
+569	  submodules: false
+570	  set-safe-directory: true
+571	  allow-unsafe-pr-checkout: false
+572	##[endgroup]
+573	Syncing repository: fastapi/fastapi
+574	##[group]Getting Git version info
+575	Working directory is '/home/runner/work/fastapi/fastapi'
+576	[command]/usr/bin/git version
+577	git version 2.56.0
+578	##[endgroup]
+579	Temporarily overriding HOME='/home/runner/work/_temp/6ec624de-4a08-43c2-a992-09f75068a6c9' before making global git config changes
+580	Adding repository directory to the temporary git global config as a safe directory
+581	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/fastapi/fastapi
+582	Deleting the contents of '/home/runner/work/fastapi/fastapi'
+583	##[group]Determining repository object format
+584	##[endgroup]
+585	##[group]Initializing the repository
+586	[command]/usr/bin/git init /home/runner/work/fastapi/fastapi
+587	hint: Using 'master' as the name for the initial branch. This default branch name
+588	hint: will change to "main" in Git 3.0. To configure the initial branch name
+589	hint: to use in all of your new repositories, which will suppress this warning,
+590	hint: call:
+591	hint:
+592	hint: 	git config --global init.defaultBranch <name>
+593	hint:
+594	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+595	hint: 'development'. The just-created branch can be renamed via this command:
+596	hint:
+597	hint: 	git branch -m <name>
+598	hint:
+599	hint: Disable this message with "git config set advice.defaultBranchName false"
+600	Initialized empty Git repository in /home/runner/work/fastapi/fastapi/.git/
+601	[command]/usr/bin/git remote add origin https://github.com/fastapi/fastapi
+602	##[endgroup]
+603	##[group]Disabling automatic garbage collection
+604	[command]/usr/bin/git config --local gc.auto 0
+605	##[endgroup]
+606	##[group]Setting up auth
+607	Removing SSH command configuration
+608	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+609	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+610	Removing HTTP extra header
+611	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+612	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+613	Removing includeIf entries pointing to credentials config files
+614	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+615	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+616	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-207fbb9d-afc5-4f80-99b8-98a8b8879a45.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+617	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/fastapi/fastapi/.git.path /home/runner/work/_temp/git-credentials-207fbb9d-afc5-4f80-99b8-98a8b8879a45.config
+618	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/fastapi/fastapi/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-207fbb9d-afc5-4f80-99b8-98a8b8879a45.config
+619	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-207fbb9d-afc5-4f80-99b8-98a8b8879a45.config
+620	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-207fbb9d-afc5-4f80-99b8-98a8b8879a45.config
+621	##[endgroup]
+622	##[group]Fetching the repository
+623	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +bd8fa7104b3ebc1132288fa62bcb6d121df0eb05:refs/remotes/origin/master
+624	##[error]The operation was canceled.
+625	Post job cleanup.
+626	[command]/usr/bin/git version
+627	git version 2.56.0
+628	Temporarily overriding HOME='/home/runner/work/_temp/192a8e18-9333-4ac6-823b-fd4406adce5f' before making global git config changes
+629	Adding repository directory to the temporary git global config as a safe directory
+630	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/fastapi/fastapi
+631	Removing SSH command configuration
+632	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+633	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+634	Removing HTTP extra header
+635	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+636	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+637	Removing includeIf entries pointing to credentials config files
+638	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+639	includeif.gitdir:/home/runner/work/fastapi/fastapi/.git.path
+640	includeif.gitdir:/home/runner/work/fastapi/fastapi/.git/worktrees/*.path
+641	includeif.gitdir:/github/workspace/.git.path
+642	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+643	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/fastapi/fastapi/.git.path
+644	/home/runner/work/_temp/git-credentials-207fbb9d-afc5-4f80-99b8-98a8b8879a45.config
+645	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/fastapi/fastapi/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-207fbb9d\-afc5\-4f80\-99b8\-98a8b8879a45\.config
+646	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/fastapi/fastapi/.git/worktrees/*.path
+647	/home/runner/work/_temp/git-credentials-207fbb9d-afc5-4f80-99b8-98a8b8879a45.config
+648	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/fastapi/fastapi/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-207fbb9d\-afc5\-4f80\-99b8\-98a8b8879a45\.config
+649	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+650	/github/runner_temp/git-credentials-207fbb9d-afc5-4f80-99b8-98a8b8879a45.config
+651	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-207fbb9d\-afc5\-4f80\-99b8\-98a8b8879a45\.config
+652	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+653	/github/runner_temp/git-credentials-207fbb9d-afc5-4f80-99b8-98a8b8879a45.config
+654	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-207fbb9d\-afc5\-4f80\-99b8\-98a8b8879a45\.config
+655	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+656	Removing credentials config '/home/runner/work/_temp/git-credentials-207fbb9d-afc5-4f80-99b8-98a8b8879a45.config'
+657	Cleaning up orphan processes
+658	Terminate orphan process: pid (2324) (git)
+659	Terminate orphan process: pid (2325) (git)
+660	Terminate orphan process: pid (2326) (git-remote-https)

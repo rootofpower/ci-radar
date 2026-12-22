@@ -1,0 +1,401 @@
+0	Process completed with exit code 1.
+9024	[INFO] Completed processing batch 156/226 (69%) in 208ms
+9025	[INFO] Completed processing batch 157/226 (69%) in 272ms
+9026	[INFO] Completed processing batch 158/226 (70%) in 619ms
+9027	[INFO] Completed processing batch 159/226 (70%) in 190ms
+9028	[INFO] Completed processing batch 160/226 (71%) in 249ms
+9029	[INFO] Completed processing batch 161/226 (71%) in 187ms
+9030	[INFO] Completed processing batch 162/226 (72%) in 264ms
+9031	[INFO] Completed processing batch 163/226 (72%) in 116ms
+9032	[INFO] Completed processing batch 164/226 (73%) in 267ms
+9033	[INFO] Completed processing batch 165/226 (73%) in 179ms
+9034	[INFO] Completed processing batch 166/226 (73%) in 261ms
+9035	[INFO] Completed processing batch 167/226 (74%) in 169ms
+9036	[INFO] Completed processing batch 168/226 (74%) in 906ms
+9037	[INFO] Completed processing batch 169/226 (75%) in 324ms
+9038	[INFO] Completed processing batch 170/226 (75%) in 270ms
+9039	[INFO] Completed processing batch 171/226 (76%) in 292ms
+9040	[INFO] Completed processing batch 172/226 (76%) in 241ms
+9041	[INFO] Completed processing batch 173/226 (77%) in 213ms
+9042	[INFO] Completed processing batch 174/226 (77%) in 209ms
+9043	[INFO] Completed processing batch 175/226 (77%) in 171ms
+9044	[INFO] Completed processing batch 176/226 (78%) in 278ms
+9045	[INFO] Completed processing batch 177/226 (78%) in 144ms
+9046	[INFO] Completed processing batch 178/226 (79%) in 151ms
+9047	[INFO] Completed processing batch 179/226 (79%) in 188ms
+9048	[INFO] Completed processing batch 180/226 (80%) in 201ms
+9049	[INFO] Completed processing batch 181/226 (80%) in 140ms
+9050	[INFO] Completed processing batch 182/226 (81%) in 161ms
+9051	[INFO] Completed processing batch 183/226 (81%) in 1,891ms
+9052	[INFO] Completed processing batch 184/226 (81%) in 220ms
+9053	[INFO] Completed processing batch 185/226 (82%) in 243ms
+9054	[INFO] Completed processing batch 186/226 (82%) in 131ms
+9055	[INFO] Completed processing batch 187/226 (83%) in 134ms
+9056	[INFO] Completed processing batch 188/226 (83%) in 151ms
+9057	[INFO] Completed processing batch 189/226 (84%) in 137ms
+9058	[INFO] Completed processing batch 190/226 (84%) in 134ms
+9059	[INFO] Completed processing batch 191/226 (85%) in 167ms
+9060	[INFO] Completed processing batch 192/226 (85%) in 115ms
+9061	[INFO] Completed processing batch 193/226 (85%) in 88ms
+9062	[INFO] Completed processing batch 194/226 (86%) in 138ms
+9063	[INFO] Completed processing batch 195/226 (86%) in 199ms
+9064	[INFO] Completed processing batch 196/226 (87%) in 88ms
+9065	[INFO] Completed processing batch 197/226 (87%) in 114ms
+9066	[INFO] Completed processing batch 198/226 (88%) in 133ms
+9067	[INFO] Completed processing batch 199/226 (88%) in 106ms
+9068	[INFO] Completed processing batch 200/226 (88%) in 100ms
+9069	[INFO] Completed processing batch 201/226 (89%) in 80ms
+9070	[INFO] Completed processing batch 202/226 (89%) in 118ms
+9071	[INFO] Completed processing batch 203/226 (90%) in 76ms
+9072	[INFO] Completed processing batch 204/226 (90%) in 176ms
+9073	[INFO] Completed processing batch 205/226 (91%) in 79ms
+9074	[INFO] Completed processing batch 206/226 (91%) in 160ms
+9075	[INFO] Completed processing batch 207/226 (92%) in 120ms
+9076	[INFO] Completed processing batch 208/226 (92%) in 64ms
+9077	[INFO] Completed processing batch 209/226 (92%) in 78ms
+9078	[INFO] Completed processing batch 210/226 (93%) in 101ms
+9079	[INFO] Completed processing batch 211/226 (93%) in 84ms
+9080	[INFO] Completed processing batch 212/226 (94%) in 102ms
+9081	[INFO] Completed processing batch 213/226 (94%) in 75ms
+9082	[INFO] Completed processing batch 214/226 (95%) in 120ms
+9083	[INFO] Completed processing batch 215/226 (95%) in 71ms
+9084	[INFO] Completed processing batch 216/226 (96%) in 74ms
+9085	[INFO] Completed processing batch 217/226 (96%) in 67ms
+9086	[INFO] Completed processing batch 218/226 (96%) in 62ms
+9087	[INFO] Completed processing batch 219/226 (97%) in 78ms
+9088	[INFO] Completed processing batch 220/226 (97%) in 65ms
+9089	[INFO] Completed processing batch 221/226 (98%) in 83ms
+9090	[INFO] Completed processing batch 222/226 (98%) in 129ms
+9091	[INFO] Completed processing batch 223/226 (99%) in 57ms
+9092	[INFO] Completed processing batch 224/226 (99%) in 44ms
+9093	[INFO] Completed processing batch 225/226 (100%) in 90ms
+9094	[INFO] Completed processing batch 226/226 (100%) in 60ms
+9095	[INFO] Updating CISA Known Exploited Vulnerability list: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
+9096	[INFO] Begin database defrag
+9097	[INFO] End database defrag (5893 ms)
+9098	[INFO] Check for updates complete (250708 ms)
+9099	[INFO]
+9100
+9101	Dependency-Check is an open source tool performing a best effort analysis of 3rd party dependencies; false positives and false negatives may exist in the analysis performed by the tool. Use of the tool and the reporting provided constitutes acceptance for use in an AS IS condition, and there are NO warranties, implied or otherwise, with regard to the analysis or its use. Any use of the tool and the reporting provided is at the user's risk. In no event shall the copyright holder or OWASP be held liable for any damages whatsoever arising out of or in connection with the use of this tool, the analysis performed, or the resulting report.
+9102
+9103
+9104	   About ODC: https://dependency-check.github.io/DependencyCheck/general/internals.html
+9105	   False Positives: https://dependency-check.github.io/DependencyCheck/general/suppression.html
+9106
+9107
+9108	[INFO] Analysis Started
+9109	[INFO] Finished File Name Analyzer (0 seconds)
+9110	[INFO] Finished Dependency Merging Analyzer (0 seconds)
+9111	[INFO] Finished Hint Analyzer (0 seconds)
+9112	WARNING: A restricted method in java.lang.foreign.Linker has been called
+9113	WARNING: java.lang.foreign.Linker::downcallHandle has been called by org.apache.lucene.store.PosixNativeAccess in an unnamed module (file:/home/runner/.m2/repository/org/apache/lucene/lucene-core/9.12.3/lucene-core-9.12.3.jar)
+9114	WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+9115	WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+9116
+9117	[INFO] Created CPE Index (1 seconds)
+9118	[INFO] Finished CPE Analyzer (1 seconds)
+9119	[INFO] Finished False Positive Analyzer (0 seconds)
+9120	[INFO] Finished NVD CVE Analyzer (0 seconds)
+9121	[WARNING] Sonatype OSS Index is migrating to Sonatype Guide, but it looks like you're not yet using a Sonatype Guide personal access token. Legacy OSS Index API tokens should be replaced with Sonatype Guide Personal Access Tokens before December 31, 2026. See https://dependency-check.github.io/DependencyCheck/analyzers/oss-index-analyzer.html for more information on authentication with Sonatype Guide OSS Index.
+9122	[INFO] Finished Sonatype OSS Index Analyzer (0 seconds)
+9123	[INFO] Finished Vulnerability Suppression Analyzer (0 seconds)
+9124	[INFO] Finished Known Exploited Vulnerability Analyzer (0 seconds)
+9125	[INFO] Finished Dependency Bundling Analyzer (0 seconds)
+9126	[INFO] Finished Unused Suppression Rule Analyzer (0 seconds)
+9127	[INFO] Analysis Complete (1 seconds)
+9128	[INFO] Writing HTML report to: /home/runner/work/druid/druid/target/dependency-check-report.html
+9129	[INFO]
+9130	[INFO] -----------------< org.apache.druid:druid-processing >------------------
+9131	[INFO] Building druid-processing 40.0.0-SNAPSHOT                         [2/81]
+9132	[INFO]   from processing/pom.xml
+9133	[INFO] --------------------------------[ jar ]---------------------------------
+9134	[INFO]
+9135	[INFO] --- dependency-check:13.0.0:check (default-cli) @ druid-processing ---
+9136	[INFO] Checking for updates
+9137	[INFO] Skipping the NVD API Update as it was completed within the last 240 minutes
+9138	[INFO] Should skip RetireJSDataSource update since last update was within period PT24H.
+9139	[INFO] Should skip HostedSuppressionsDataSource update since last update was within period PT2H.
+9140	[INFO] Skipping Known Exploited Vulnerabilities update check since last check was within 24 hours.
+9141	[INFO] Check for updates complete (4 ms)
+9142	[INFO]
+9143
+9144	Dependency-Check is an open source tool performing a best effort analysis of 3rd party dependencies; false positives and false negatives may exist in the analysis performed by the tool. Use of the tool and the reporting provided constitutes acceptance for use in an AS IS condition, and there are NO warranties, implied or otherwise, with regard to the analysis or its use. Any use of the tool and the reporting provided is at the user's risk. In no event shall the copyright holder or OWASP be held liable for any damages whatsoever arising out of or in connection with the use of this tool, the analysis performed, or the resulting report.
+9145
+9146
+9147	   About ODC: https://dependency-check.github.io/DependencyCheck/general/internals.html
+9148	   False Positives: https://dependency-check.github.io/DependencyCheck/general/suppression.html
+9149
+9150
+9151	[INFO] Analysis Started
+9152	[INFO] Finished Archive Analyzer (0 seconds)
+9153	[INFO] Finished File Name Analyzer (0 seconds)
+9154	[INFO] Finished Jar Analyzer (0 seconds)
+9155	[INFO] Finished Dependency Merging Analyzer (0 seconds)
+9156	[INFO] Finished Hint Analyzer (0 seconds)
+9157	[INFO] Finished Version Filter Analyzer (0 seconds)
+9158	[INFO] Created CPE Index (0 seconds)
+9159	[INFO] Finished CPE Analyzer (2 seconds)
+9160	[INFO] Finished False Positive Analyzer (0 seconds)
+9161	[INFO] Finished NVD CVE Analyzer (0 seconds)
+9162	[WARNING] Sonatype OSS Index is migrating to Sonatype Guide, but it looks like you're not yet using a Sonatype Guide personal access token. Legacy OSS Index API tokens should be replaced with Sonatype Guide Personal Access Tokens before December 31, 2026. See https://dependency-check.github.io/DependencyCheck/analyzers/oss-index-analyzer.html for more information on authentication with Sonatype Guide OSS Index.
+9163	[INFO] Finished Sonatype OSS Index Analyzer (0 seconds)
+9164	[INFO] Finished Vulnerability Suppression Analyzer (0 seconds)
+9165	[INFO] Finished Known Exploited Vulnerability Analyzer (0 seconds)
+9166	[INFO] Finished Dependency Bundling Analyzer (0 seconds)
+9167	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/com\.amazonaws/elasticache-java-cluster-client@.*$, regex=true, caseSensitive=false},cpe={PropertyType{value=cpe:/a:memcached:memcached, regex=false, caseSensitive=false},}}
+9168	[INFO] Suppression Rule had zero matches: SuppressionRule{cve={CVE-2022-45688,CVE-2023-35116,}}
+9169	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/io\.grpc/grpc-context@1.27.2$, regex=true, caseSensitive=false},cve={CVE-2023-4785,CVE-2023-33953,CVE-2023-32732,}}
+9170	[INFO] Suppression Rule had zero matches: SuppressionRule{cve={CVE-2023-42503,}}
+9171	[INFO] Suppression Rule had zero matches: SuppressionRule{cve={CVE-2020-8908,}}
+9172	[INFO] Suppression Rule had zero matches: SuppressionRule{cve={CVE-2021-26291,}}
+9173	[INFO] Suppression Rule had zero matches: SuppressionRule{cve={CVE-2022-46337,}}
+9174	[INFO] Suppression Rule had zero matches: SuppressionRule{cve={CVE-2023-36479,}}
+9175	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/com\.fasterxml\.jackson\.core/jackson\-databind@.*$, regex=true, caseSensitive=false},cve={CVE-2022-42003,CVE-2022-42004,}}
+9176	[INFO] Suppression Rule had zero matches: SuppressionRule{cve={CVE-2022-36364,CVE-2022-39135,CVE-2020-13955,}}
+9177	[INFO] Suppression Rule had zero matches: SuppressionRule{cve={CVE-2023-33546,}}
+9178	[INFO] Suppression Rule had zero matches: SuppressionRule{until=2027-01-31T00:00:00Z,cve={CVE-2022-26612,CVE-2023-25613,CVE-2023-2976,CVE-2023-1370,CVE-2023-37475,CVE-2023-39410,CVE-2023-44487,CVE-2023-36478,CVE-2024-7254,CVE-2024-47554,CVE-2024-47561,CVE-2024-29131,CVE-2024-22201,CVE-2025-52999,CVE-2024-9823,CVE-2025-27821,CVE-2025-5115,}}
+9179	[INFO] Suppression Rule had zero matches: SuppressionRule{until=2027-04-30T00:00:00Z,cve={CVE-2026-5795,}}
+9180	[INFO] Suppression Rule had zero matches: SuppressionRule{cve={CVE-2015-7430,CVE-2017-3162,CVE-2021-31684,CVE-2022-3509,CVE-2022-40152,}}
+9181	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/org\.apache\.hive.*, regex=true, caseSensitive=false},cve={CVE-2020-13949,CVE-2021-34538,CVE-2021-4125,}}
+9182	[INFO] Suppression Rule had zero matches: SuppressionRule{cve={CVE-2020-10740,CVE-2020-25644,CVE-2020-10718,CVE-2022-1278,}}
+9183	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/org\.apache\.kafka/kafka\-clients@.*$, regex=true, caseSensitive=false},cve={CVE-2022-34917,CVE-2023-25194,CVE-2024-31141,CVE-2025-27818,}}
+9184	[INFO] Suppression Rule had zero matches: SuppressionRule{cve={CVE-2023-34411,}}
+9185	[INFO] Suppression Rule had zero matches: SuppressionRule{cve={CVE-2014-125074,}}
+9186	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/org\.bitbucket\.b_c/jose4j@.*$, regex=true, caseSensitive=false},cve={CVE-2023-31582,}}
+9187	[INFO] Suppression Rule had zero matches: SuppressionRule{cve={CVE-2021-0341,CVE-2016-2402,CVE-2023-0833,}}
+9188	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/org\.codehaus\.jackson/jackson\-mapper\-asl@1.9.13$, regex=true, caseSensitive=false},cvssBelow={10.0,}}
+9189	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/com\.ibm\.icu/icu4j@77.1$, regex=true, caseSensitive=false},cve={CVE-2025-5222,}}
+9190	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/org\.apache\.thrift/libthrift@0.6.1$, regex=true, caseSensitive=false},cve={CVE-2018-1320,CVE-2019-0205,}}
+9191	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/org\.codehaus\.jettison/jettison@1.*$, regex=true, caseSensitive=false},cve={CVE-2022-40149,CVE-2022-40150,CVE-2022-45685,CVE-2022-45693,CVE-2023-1436,}}
+9192	[INFO] Suppression Rule had zero matches: SuppressionRule{cve={CVE-2022-1471,CVE-2023-2251,CVE-2022-3064,}}
+9193	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:npm/node\-sass@.*$, regex=true, caseSensitive=false},vulnerabilityName={PropertyType{value=CWE-400: Uncontrolled Resource Consumption ('Resource Exhaustion'), regex=false, caseSensitive=false},}}
+9194	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/org\.codehaus\.jackson/jackson-(xc|jaxrs)@1.9.*$, regex=true, caseSensitive=false},cve={CVE-2018-14718,CVE-2018-7489,CVE-2022-42003,CVE-2022-42004,}}
+9195	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/org\.apache\.thrift/libthrift@.*, regex=true, caseSensitive=false},cve={CVE-2020-13949,}}
+9196	[INFO] Suppression Rule had zero matches: SuppressionRule{cve={CVE-2022-25647,}}
+9197	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:npm/d3\-color@.*$, regex=true, caseSensitive=false},vulnerabilityName={PropertyType{value=1084597, regex=false, caseSensitive=false},PropertyType{value=1088594, regex=false, caseSensitive=false},}}
+9198	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:npm/d3\-color@.*$, regex=true, caseSensitive=false},vulnerabilityName={PropertyType{value=1084597, regex=false, caseSensitive=false},}}
+9199	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/com\.google\.protobuf/protobuf\-java@.*$, regex=true, caseSensitive=false},cve={CVE-2022-3171,}}
+9200	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/dev\.cel/protobuf@.*$, regex=true, caseSensitive=false},cve={CVE-2022-3171,CVE-2021-22569,}}
+9201	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:npm/ansi\-regex@.*$, regex=true, caseSensitive=false},cve={CVE-2021-3807,}vulnerabilityName={PropertyType{value=1084697, regex=false, caseSensitive=false},}}
+9202	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:npm/glob\-parent@.*$, regex=true, caseSensitive=false},cve={CVE-2020-28469,}vulnerabilityName={PropertyType{value=1081884, regex=false, caseSensitive=false},}}
+9203	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:npm/minimatch@.*$, regex=true, caseSensitive=false},vulnerabilityName={PropertyType{value=1084765, regex=false, caseSensitive=false},}}
+9204	[INFO] Suppression Rule had zero matches: SuppressionRule{until=2027-01-31T00:00:00Z,cve={CVE-2022-26612,CVE-2023-25613,CVE-2023-2976,CVE-2023-1370,CVE-2023-37475,CVE-2023-39410,CVE-2023-44487,CVE-2023-36478,CVE-2025-48734,CVE-2023-52428,CVE-2024-13009,}}
+9205	[INFO] Suppression Rule had zero matches: SuppressionRule{cve={CVE-2020-28458,}vulnerabilityName={PropertyType{value=prototype pollution, regex=false, caseSensitive=false},}}
+9206	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/.*/.*@.*$, regex=true, caseSensitive=false},cve={CVE-2021-4277,}}
+9207	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/com\.squareup\.okio/okio@..*$, regex=true, caseSensitive=false},cve={CVE-2023-3635,}}
+9208	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/org\.codehaus\.plexus/plexus-utils@.*$, regex=true, caseSensitive=false},cve={CVE-2025-67030,}}
+9209	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/org\.apache\.thrift/libthrift@.*$, regex=true, caseSensitive=false},cve={CVE-2016-5397,CVE-2018-1320,CVE-2019-0205,CVE-2015-3254,}}
+9210	[INFO] Suppression Rule had zero matches: SuppressionRule{cve={CVE-2012-6708,CVE-2015-9251,CVE-2019-11358,CVE-2020-11022,CVE-2020-11023,CVE-2020-7656,CVE-2011-4969,CVE-2020-17516,CVE-2020-13946,}}
+9211	[INFO] Suppression Rule had zero matches: SuppressionRule{cve={CVE-2020-12689,CVE-2020-12691,CVE-2020-12690,CVE-2021-3563,CVE-2016-0738,CVE-2017-16613,}}
+9212	[INFO] Suppression Rule had zero matches: SuppressionRule{cve={CVE-2023-46120,}}
+9213	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/org\.apache\.hadoop/hadoop\-annotations@.*$, regex=true, caseSensitive=false},cve={CVE-2015-1776,CVE-2016-3086,CVE-2016-5393,CVE-2016-6811,CVE-2017-3162,CVE-2018-11768,CVE-2018-1296,CVE-2018-8009,CVE-2018-8029,}}
+9214	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/log4j/log4j@1.2.17$, regex=true, caseSensitive=false},cve={CVE-2019-17571,CVE-2021-4104,CVE-2020-9493,CVE-2022-23307,CVE-2022-23305,CVE-2022-23302,CVE-2023-26464,}}
+9215	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/io\.netty/[REDACTED]$, regex=true, caseSensitive=false},cve={CVE-2019-16869,CVE-2019-20444,CVE-2019-20445,CVE-2021-37136,CVE-2021-37137,CVE-2021-4104,CVE-2020-9493,CVE-2022-23307,CVE-2022-23305,CVE-2022-23302,CVE-2022-41881,CVE-2020-11612,}}
+9216	[INFO] Suppression Rule had zero matches: SuppressionRule{cve={CVE-2022-45855,CVE-2022-42009,CVE-2022-25168,CVE-2021-33036,CVE-2020-9492,}}
+9217	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/org\.ini4j/ini4j@.*$, regex=true, caseSensitive=false},vulnerabilityName={PropertyType{value=CVE-2022-41404, regex=false, caseSensitive=false},}}
+9218	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/org\.jdom/jdom2@2.0.6$, regex=true, caseSensitive=false},cve={CVE-2021-33813,}}
+9219	[INFO] Suppression Rule had zero matches: SuppressionRule{cve={CVE-2016-5397,CVE-2018-1320,CVE-2019-0210,CVE-2020-13949,CVE-2019-0205,CVE-2019-0210,CVE-2020-13949,}}
+9220	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/com\.azure/azure*@*.*$, regex=true, caseSensitive=false},cve={CVE-2023-36052,CVE-2024-43591,}}
+9221	[INFO] Suppression Rule had zero matches: SuppressionRule{cve={CVE-2021-40531,}}
+9222	[INFO] Suppression Rule had zero matches: SuppressionRule{cve={CVE-2023-36415,}}
+9223	[INFO] Suppression Rule had zero matches: SuppressionRule{cve={CVE-2023-50291,CVE-2023-50298,CVE-2023-50386,CVE-2023-50292,}}
+9224	[INFO] Suppression Rule had zero matches: SuppressionRule{vulnerabilityName={PropertyType{value=CVE-2024-25638, regex=false, caseSensitive=false},}}
+9225	[INFO] Suppression Rule had zero matches: SuppressionRule{vulnerabilityName={PropertyType{value=CVE-2022-1271, regex=false, caseSensitive=false},}}
+9226	[INFO] Suppression Rule had zero matches: SuppressionRule{vulnerabilityName={PropertyType{value=CVE-2024-9329, regex=false, caseSensitive=false},}}
+9227	[INFO] Suppression Rule had zero matches: SuppressionRule{vulnerabilityName={PropertyType{value=CVE-2024-36114, regex=false, caseSensitive=false},}}
+9228	[INFO] Suppression Rule had zero matches: SuppressionRule{vulnerabilityName={PropertyType{value=CVE-2022-4244, regex=false, caseSensitive=false},}}
+9229	[INFO] Suppression Rule had zero matches: SuppressionRule{vulnerabilityName={PropertyType{value=CVE-2024-45772, regex=false, caseSensitive=false},}}
+9230	[INFO] Suppression Rule had zero matches: SuppressionRule{vulnerabilityName={PropertyType{value=CVE-2024-11407, regex=false, caseSensitive=false},}}
+9231	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/io\.grpc/grpc-.*@.*$, regex=true, caseSensitive=false},cve={CVE-2026-33186,}}
+9232	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:npm/uuid@7\.0\.3$, regex=true, caseSensitive=false},vulnerabilityName={PropertyType{value=GHSA-w5hq-g745-h8pq, regex=false, caseSensitive=false},}}
+9233	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/org\.jetbrains\.kotlin/kotlin-stdlib@.*$, regex=true, caseSensitive=false},cve={CVE-2026-53914,}}
+9234	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/com\.azure/azure-(core|core-http-netty|identity|json)@.*$, regex=true, caseSensitive=false},cve={CVE-2026-33117,}}
+9235	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/org\.apache\.hive/hive-storage-api@.*$, regex=true, caseSensitive=false},cve={CVE-2026-49845,CVE-2026-53561,CVE-2026-55976,}}
+9236	[INFO] Suppression Rule had zero matches: SuppressionRule{filePath=PropertyType{value=.*/(hadoop-client-runtime|parquet-jackson)-[0-9][^/]*\.jar/META-INF/maven/com\.fasterxml\.jackson\.core/jackson-databind/pom\.xml$, regex=true, caseSensitive=false},cve={CVE-2026-54512,CVE-2026-54513,CVE-2026-83557,CVE-2026-91776,CVE-2026-91777,}}
+9237	[INFO] Suppression Rule had zero matches: SuppressionRule{until=2027-04-30T00:00:00Z,filePath=PropertyType{value=.*/(hadoop-client-runtime|parquet-jackson)-[0-9][^/]*\.jar/META-INF/maven/com\.fasterxml\.jackson\.core/jackson-databind/pom\.xml$, regex=true, caseSensitive=false},cve={CVE-2026-110879,}}
+9238	[INFO] Suppression Rule had zero matches: SuppressionRule{filePath=PropertyType{value=.*/(hadoop-client-runtime|parquet-jackson)-[0-9][^/]*\.jar/META-INF/maven/com\.fasterxml\.jackson\.core/jackson-core/pom\.xml$, regex=true, caseSensitive=false},cve={CVE-2026-89407,CVE-2026-68498,CVE-2026-89425,}}
+9239	[INFO] Suppression Rule had zero matches: SuppressionRule{until=2027-04-30T00:00:00Z,filePath=PropertyType{value=.*/(hadoop-client-runtime)-[0-9][^/]*\.jar/META-INF/maven/com\.fasterxml\.jackson\.core/jackson-core/pom\.xml$, regex=true, caseSensitive=false},cve={CVE-2026-68494,}}
+9240	[INFO] Suppression Rule had zero matches: SuppressionRule{until=2027-04-30T00:00:00Z,filePath=PropertyType{value=.*/(hadoop-client-runtime)-[0-9][^/]*\.jar/META-INF/maven/com\.fasterxml\.jackson\.core/jackson-databind/pom\.xml$, regex=true, caseSensitive=false},cve={CVE-2026-19032,CVE-2026-54514,CVE-2026-54515,CVE-2026-59888,CVE-2026-59889,CVE-2026-68497,CVE-2026-77310,}vulnerabilityName={PropertyType{value=GHSA-mhm7-754m-9p8w, regex=false, caseSensitive=false},}}
+9241	[INFO] Suppression Rule had zero matches: SuppressionRule{until=2027-04-30T00:00:00Z,filePath=PropertyType{value=.*/(hadoop-client-runtime)-[0-9][^/]*\.jar/META-INF/maven/org\.apache\.commons/commons-configuration2/pom\.xml$, regex=true, caseSensitive=false},cve={CVE-2026-45205,}}
+9242	[INFO] Suppression Rule had zero matches: SuppressionRule{filePath=PropertyType{value=.*/(hadoop-client-runtime)-[0-9][^/]*\.jar/META-INF/maven/org\.eclipse\.jetty[^/]*/[^/]*/pom\.xml$, regex=true, caseSensitive=false},cve={CVE-2026-2332,CVE-2026-10050,CVE-2026-19203,CVE-2024-6763,CVE-2026-77711,CVE-2026-76184,}}
+9243	[INFO] Suppression Rule had zero matches: SuppressionRule{filePath=PropertyType{value=.*/(hadoop-client-runtime)-[0-9][^/]*\.jar/META-INF/maven/org\.jline/jline[^/]*/pom\.xml$, regex=true, caseSensitive=false},cve={CVE-2026-56741,CVE-2026-56740,CVE-2026-77422,CVE-2026-77423,CVE-2026-77420,CVE-2026-77421,}}
+9244	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/io\.opentelemetry\.contrib/opentelemetry-gcp-resources@.*$, regex=true, caseSensitive=false},cve={CVE-2026-24051,CVE-2026-39883,CVE-2026-29181,}}
+9245	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/org\.apache\.httpcomponents\.(client5/httpclient5|core5/httpcore5|core5/httpcore5-h2)@.*$, regex=true, caseSensitive=false},cve={CVE-2026-40542,CVE-2026-71290,CVE-2026-54399,CVE-2026-54428,}}
+9246	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/org\.pac4j/pac4j-(core|oidc)@5\.8\.0$, regex=true, caseSensitive=false},cve={CVE-2026-82463,CVE-2026-82461,}}
+9247	[INFO] Suppression Rule had zero matches: SuppressionRule{packageUrl=PropertyType{value=^pkg:maven/io\.projectreactor\.netty/reactor-netty-(core|http)@1\.2\.18$, regex=true, caseSensitive=false},cve={CVE-2026-47874,CVE-2026-47845,CVE-2026-47848,CVE-2026-47843,}}
+9248	[INFO] Suppression Rule had zero matches: SuppressionRule{until=2027-04-30T00:00:00Z,filePath=PropertyType{value=.*/(hadoop-shaded-guava|hadoop-client-runtime)-[0-9][^/]*\.jar/META-INF/maven/com\.google\.guava/guava/pom\.xml$, regex=true, caseSensitive=false},cve={CVE-2026-102554,CVE-2026-118042,}}
+9249	[INFO] Finished Unused Suppression Rule Analyzer (0 seconds)
+9250	[INFO] Analysis Complete (4 seconds)
+9251	[INFO] Writing HTML report to: /home/runner/work/druid/druid/processing/target/dependency-check-report.html
+9252	[WARNING]
+9253
+9254	One or more dependencies were identified with known vulnerabilities in druid-processing:
+9255
+9256	datasketches-java-6.0.0.jar (pkg:maven/org.apache.datasketches/datasketches-java@6.0.0) : CVE-2026-122096
+9257	jackson-core-2.23.0.jar (pkg:maven/com.fasterxml.jackson.core/jackson-core@2.23.0, cpe:2.3:a:fasterxml:jackson-core:2.23.0:*:*:*:*:*:*:*, cpe:2.3:a:fasterxml:jackson-modules-java8:2.23.0:*:*:*:*:*:*:*) : CVE-2026-142547
+9258	jackson-databind-2.23.0.jar (pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.23.0, cpe:2.3:a:fasterxml:jackson-core:2.23.0:*:*:*:*:*:*:*, cpe:2.3:a:fasterxml:jackson-databind:2.23.0:*:*:*:*:*:*:*, cpe:2.3:a:fasterxml:jackson-modules-java8:2.23.0:*:*:*:*:*:*:*) : CVE-2026-142546, CVE-2026-150521, CVE-2026-142548
+9259	netty-buffer-4.2.21.Final.jar (pkg:maven/io.netty/[REDACTED], cpe:2.3:a:netty:netty:4.2.21:*:*:*:*:*:*:*) : CVE-2026-147409
+9260	netty-codec-http-4.2.21.Final.jar (pkg:maven/io.netty/[REDACTED], cpe:2.3:a:netty:netty:4.2.21:*:*:*:*:*:*:*) : CVE-2026-147420, CVE-2026-147426, CVE-2026-147427
+9261	netty-codec-http2-4.2.21.Final.jar (pkg:maven/io.netty/[REDACTED], cpe:2.3:a:netty:netty:4.2.21:*:*:*:*:*:*:*) : CVE-2026-147423, CVE-2026-147431
+9262	netty-handler-4.2.21.Final.jar (pkg:maven/io.netty/[REDACTED], cpe:2.3:a:netty:netty:4.2.21:*:*:*:*:*:*:*) : CVE-2026-147407, CVE-2026-147405, CVE-2026-147404
+9263
+9264
+9265	See the dependency-check report for more details.
+9266
+9267
+9268	[INFO] ------------------------------------------------------------------------
+9269	[INFO] Reactor Summary for Druid 40.0.0-SNAPSHOT:
+9270	[INFO]
+9271	[INFO] druid-aws-common ................................... SKIPPED
+9272	[INFO] druid-gcp-common ................................... SKIPPED
+9273	[INFO] druid-server ....................................... SKIPPED
+9274	[INFO] druid-indexing-service ............................. SKIPPED
+9275	[INFO] druid-sql .......................................... SKIPPED
+9276	[INFO] druid-datasketches ................................. SKIPPED
+9277	[INFO] druid-compressed-bigdecimal ........................ SKIPPED
+9278	[INFO] druid-multi-stage-query ............................ SKIPPED
+9279	[INFO] druid-services ..................................... SKIPPED
+9280	[INFO] druid-histogram .................................... SKIPPED
+9281	[INFO] druid-stats ........................................ SKIPPED
+9282	[INFO] druid-protobuf-extensions .......................... SKIPPED
+9283	[INFO] druid-exact-count-bitmap ........................... SKIPPED
+9284	[INFO] druid-benchmarks ................................... SKIPPED
+9285	[INFO] web-console ........................................ SKIPPED
+9286	[INFO] druid-basic-security ............................... SKIPPED
+9287	[INFO] simple-client-sslcontext ........................... SKIPPED
+9288	[INFO] druid-testing-tools ................................ SKIPPED
+9289	[INFO] Druid JDBC Driver .................................. SKIPPED
+9290	[INFO] druid-kubernetes-extensions ........................ SKIPPED
+9291	[INFO] druid-kubernetes-overlord-extensions ............... SKIPPED
+9292	[INFO] druid-avro-extensions .............................. SKIPPED
+9293	[INFO] druid-azure-extensions ............................. SKIPPED
+9294	[INFO] druid-bloom-filter ................................. SKIPPED
+9295	[INFO] druid-kerberos ..................................... SKIPPED
+9296	[INFO] druid-pac4j ........................................ SKIPPED
+9297	[INFO] druid-parquet-extensions ........................... SKIPPED
+9298	[INFO] druid-orc-extensions ............................... SKIPPED
+9299	[INFO] druid-hdfs-storage ................................. SKIPPED
+9300	[INFO] druid-lookups-cached-global ........................ SKIPPED
+9301	[INFO] druid-kafka-extraction-namespace ................... SKIPPED
+9302	[INFO] druid-kafka-indexing-service ....................... SKIPPED
+9303	[INFO] druid-kinesis-indexing-service ..................... SKIPPED
+9304	[INFO] mysql-metadata-storage ............................. SKIPPED
+9305	[INFO] postgresql-metadata-storage ........................ SKIPPED
+9306	[INFO] druid-lookups-cached-single ........................ SKIPPED
+9307	[INFO] druid-ec2-extensions ............................... SKIPPED
+9308	[INFO] druid-s3-extensions ................................ SKIPPED
+9309	[INFO] druid-aws-rds-extensions ........................... SKIPPED
+9310	[INFO] druid-google-extensions ............................ SKIPPED
+9311	[INFO] druid-catalog ...................................... SKIPPED
+9312	[INFO] druid-testcontainers ............................... SKIPPED
+9313	[INFO] druid-influx-extensions ............................ SKIPPED
+9314	[INFO] druid-cassandra-storage ............................ SKIPPED
+9315	[INFO] dropwizard-emitter ................................. SKIPPED
+9316	[INFO] druid-cloudfiles-extensions ........................ SKIPPED
+9317	[INFO] druid-consul-extensions ............................ SKIPPED
+9318	[INFO] graphite-emitter ................................... SKIPPED
+9319	[INFO] druid-distinctcount ................................ SKIPPED
+9320	[INFO] statsd-emitter ..................................... SKIPPED
+9321	[INFO] druid-time-min-max ................................. SKIPPED
+9322	[INFO] druid-opa-authorizer ............................... SKIPPED
+9323	[INFO] druid-virtual-columns .............................. SKIPPED
+9324	[INFO] druid-thrift-extensions ............................ SKIPPED
+9325	[INFO] ambari-metrics-emitter ............................. SKIPPED
+9326	[INFO] sqlserver-metadata-storage ......................... SKIPPED
+9327	[INFO] kafka-emitter ...................................... SKIPPED
+9328	[INFO] openlineage-emitter ................................ SKIPPED
+9329	[INFO] druid-redis-cache .................................. SKIPPED
+9330	[INFO] druid-opentsdb-emitter ............................. SKIPPED
+9331	[INFO] druid-momentsketch ................................. SKIPPED
+9332	[INFO] druid-moving-average-query ......................... SKIPPED
+9333	[INFO] tdigestsketch ...................................... SKIPPED
+9334	[INFO] druid-ddsketch ..................................... SKIPPED
+9335	[INFO] druid-influxdb-emitter ............................. SKIPPED
+9336	[INFO] gce-extensions ..................................... SKIPPED
+9337	[INFO] aliyun-oss-extensions .............................. SKIPPED
+9338	[INFO] prometheus-emitter ................................. SKIPPED
+9339	[INFO] opentelemetry-emitter .............................. SKIPPED
+9340	[INFO] grpc-query ......................................... SKIPPED
+9341	[INFO] druid-iceberg-extensions ........................... SKIPPED
+9342	[INFO] druid-deltalake-extensions ......................... SKIPPED
+9343	[INFO] druid-spectator-histogram .......................... SKIPPED
+9344	[INFO] druid-rabbit-indexing-service ...................... SKIPPED
+9345	[INFO] druid-ranger-security .............................. SKIPPED
+9346	[INFO] druid-tsfile-extensions ............................ SKIPPED
+9347	[INFO] distribution ....................................... SKIPPED
+9348	[INFO] druid-quidem-ut .................................... SKIPPED
+9349	[INFO] druid-embedded-tests ............................... SKIPPED
+9350	[INFO] Druid .............................................. SUCCESS [04:13 min]
+9351	[ERROR] druid-processing ................................... FAILURE [  5.741 s]
+9352	[INFO] ------------------------------------------------------------------------
+9353	[ERROR] BUILD FAILURE
+9354	[INFO] ------------------------------------------------------------------------
+9355	[INFO] Total time:  04:21 min
+9356	[INFO] Finished at: 2026-12-21T03:18:23Z
+9357	[INFO] ------------------------------------------------------------------------
+9358	[ERROR] Failed to execute goal org.owasp:dependency-check-maven:13.0.0:check (default-cli) on project druid-processing:
+9359	[ERROR]
+9360	[ERROR] One or more dependencies were identified with vulnerabilities that have a CVSS score greater than or equal to '7.0':
+9361	[ERROR]
+9362	[ERROR] datasketches-java-6.0.0.jar (pkg:maven/org.apache.datasketches/datasketches-java@6.0.0): CVE-2026-122096(8.699999809265137)
+9363	[ERROR] jackson-core-2.23.0.jar (pkg:maven/com.fasterxml.jackson.core/jackson-core@2.23.0, cpe:2.3:a:fasterxml:jackson-core:2.23.0:*:*:*:*:*:*:*, cpe:2.3:a:fasterxml:jackson-modules-java8:2.23.0:*:*:*:*:*:*:*): CVE-2026-142547(8.699999809265137)
+9364	[ERROR] jackson-databind-2.23.0.jar (pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.23.0, cpe:2.3:a:fasterxml:jackson-core:2.23.0:*:*:*:*:*:*:*, cpe:2.3:a:fasterxml:jackson-databind:2.23.0:*:*:*:*:*:*:*, cpe:2.3:a:fasterxml:jackson-modules-java8:2.23.0:*:*:*:*:*:*:*): CVE-2026-142546(8.699999809265137)
+9365	[ERROR] netty-buffer-4.2.21.Final.jar (pkg:maven/io.netty/[REDACTED], cpe:2.3:a:netty:netty:4.2.21:*:*:*:*:*:*:*): CVE-2026-147409(7.0)
+9366	[ERROR] netty-codec-http-4.2.21.Final.jar (pkg:maven/io.netty/[REDACTED], cpe:2.3:a:netty:netty:4.2.21:*:*:*:*:*:*:*): CVE-2026-147420(7.5)
+9367	[ERROR] netty-codec-http2-4.2.21.Final.jar (pkg:maven/io.netty/[REDACTED], cpe:2.3:a:netty:netty:4.2.21:*:*:*:*:*:*:*): CVE-2026-147431(7.5), CVE-2026-147423(7.5)
+9368	[ERROR] netty-handler-4.2.21.Final.jar (pkg:maven/io.netty/[REDACTED], cpe:2.3:a:netty:netty:4.2.21:*:*:*:*:*:*:*): CVE-2026-147407(7.400000095367432)
+9369	[ERROR]
+9370	[ERROR] See the dependency-check report for more details.
+9371	[ERROR] -> [Help 1]
+9372	[ERROR]
+9373	[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+9374	[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+9375	[ERROR]
+9376	[ERROR] For more information about the errors and possible solutions, please read the following articles:
+9377	[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+9378	[ERROR]
+9379	[ERROR] After correcting the problems, you can resume the build with the command
+9380	[ERROR]   mvn <args> -rf :druid-processing
+9381
+9382	The OWASP dependency check has found security vulnerabilities. Please use a newer version
+9383	of the dependency that does not have vulnerabilities. To see a report run
+9384	'./mvnw dependency-check:check'
+9385	If the analysis has false positives,
+9386	they can be suppressed by adding entries to owasp-dependency-check-suppressions.xml (for more
+9387	information, see https://jeremylong.github.io/DependencyCheck/general/suppression.html).
+9388
+9389	##[error]Process completed with exit code 1.
+9390	Post job cleanup.
+9391	Post job cleanup.
+9392	[command]/usr/bin/git version
+9393	git version 2.56.1
+9394	Temporarily overriding HOME='/home/runner/work/_temp/904eb8ba-da41-4ce1-9137-3f7c4ecef4b7' before making global git config changes
+9395	Adding repository directory to the temporary git global config as a safe directory
+9396	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/druid/druid
+9397	Removing SSH command configuration
+9398	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+9399	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+9400	Removing HTTP extra header
+9401	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+9402	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+9403	Removing includeIf entries pointing to credentials config files
+9404	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+9405	includeif.gitdir:/home/runner/work/druid/druid/.git.path
+9406	includeif.gitdir:/home/runner/work/druid/druid/.git/worktrees/*.path
+9407	includeif.gitdir:/github/workspace/.git.path
+9408	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+9409	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/druid/druid/.git.path
+9410	/home/runner/work/_temp/git-credentials-be2235b3-d3be-4061-bb26-a9049cc5c9fa.config
+9411	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/druid/druid/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-be2235b3\-d3be\-4061\-bb26\-a9049cc5c9fa\.config
+9412	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/druid/druid/.git/worktrees/*.path
+9413	/home/runner/work/_temp/git-credentials-be2235b3-d3be-4061-bb26-a9049cc5c9fa.config
+9414	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/druid/druid/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-be2235b3\-d3be\-4061\-bb26\-a9049cc5c9fa\.config
+9415	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+9416	/github/runner_temp/git-credentials-be2235b3-d3be-4061-bb26-a9049cc5c9fa.config
+9417	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-be2235b3\-d3be\-4061\-bb26\-a9049cc5c9fa\.config
+9418	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+9419	/github/runner_temp/git-credentials-be2235b3-d3be-4061-bb26-a9049cc5c9fa.config
+9420	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-be2235b3\-d3be\-4061\-bb26\-a9049cc5c9fa\.config
+9421	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+9422	Removing credentials config '/home/runner/work/_temp/git-credentials-be2235b3-d3be-4061-bb26-a9049cc5c9fa.config'
+9423	Cleaning up orphan processes

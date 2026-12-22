@@ -1,0 +1,403 @@
+0	Process completed with exit code 1.
+0	command (/Users/runner/work/next.js/next.js/packages/next-swc) /opt/homebrew/bin/pnpm run build-native-release --target aarch64-apple-darwin exited (1)
+0	Due to capacity constraints, jobs targeting macOS arm64 runners may experience longer queue times.
+1083	Rustc binary: /opt/homebrew/opt/rustup/bin/rustc: Bourne-Again shell script text executable, ASCII text
+1084	rustc 1.102.0-nightly (fb83c26bd 2026-12-12)
+1085	binary: rustc
+1086	commit-hash: fb83c26bd62fa7807a969a71d8ef9f3e04b07921
+1087	commit-date: 2026-12-12
+1088	host: aarch64-apple-darwin
+1089	release: 1.102.0-nightly
+1090	LLVM version: 23.1.7
+1091	v22.24.0
+1092
+1093	added 68 packages in 8s
+1094
+1095	7 packages are looking for funding
+1096	  run `npm fund` for details
+1097	! Corepack is about to download https://registry.npmjs.org/pnpm/-/pnpm-12.23.0.tgz
+1098	Downloading the pnpm 12.23.0 binary for darwin-arm64...
+1099	.../mxxqfm40-2cp                         | Progress: resolved 0, reused 0, downloaded 1, added 0
+1100	Downloading @turbo/darwin-arm64@2.11.10: 0.00 B/17.52 MB
+1101	Packages are cloned from the content-addressable store to the virtual store.
+1102	  Content-addressable store is at: /Users/runner/Library/pnpm/store/v11
+1103	  Virtual store is at:             ../../../Library/Caches/pnpm/dlx/1cabe7c3b9ca0aff754b693e5db69606/mxxqfm40-2cp/node_modules/.pnpm
+1104	.../mxxqfm40-2cp                         | Progress: resolved 2, reused 0, downloaded 2, added 2, done
+1105
+1106	dependencies:
+1107	+ turbo 2.11.10 (2.11.17 is available)
+1108
+1109
+1110	Attention:
+1111	Turborepo now collects completely anonymous telemetry regarding usage.
+1112	This information is used to shape the Turborepo roadmap and prioritize features.
+1113	You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+1114	https://turborepo.dev/docs/telemetry
+1115
+1116	 WARNING  No locally installed `turbo` found in your repository. Using globally installed version (2.11.10). Using a specified version in your repository will result in more predictable behavior.
+1117	 WARNING  An issue occurred while attempting to parse /Users/runner/work/next.js/next.js/pnpm-lock.yaml. Turborepo will still function, but some features may not be available:
+1118	   x Could not resolve workspace.
+1119	  |-> Unable to convert to yaml: missing field `lockfileVersion`
+1120	  `-> missing field `lockfileVersion`
+1121
+1122
+1123	   • Packages in scope: @next/bundle-analyzer, @next/bundle-analyzer-ui, @next/codemod, @next/env, @next/eslint-plugin-internal, @next/eslint-plugin-next, @next/font, @next/mcp, @next/mdx, @next/playwright, @next/plugin-storybook, @next/polyfill-module, @next/polyfill-nomodule, @next/react-refresh-utils, @next/routing, @next/swc, @next/third-parties, @turbopack/nft, @vercel/turbopack-cli, @vercel/turbopack-ecmascript-runtime, @vercel/turbopack-next, @vercel/turbopack-node, bench-app-router-server, bench-heavy-npm-deps, bench-large-app-router, bench-nested-deps, bench-nested-deps-app-router, bench-production, bench-recursive-delete, bench-rendering, create-next-app, eslint-config-next, execution-test, fuzzponent, module-cost, nested-deps-app-router-many-pages, next, next-minimal-server, next-rspack
+1124	   • Running build-native-release in 39 packages
+1125	   • Remote caching enabled
+1126
+1127	@next/swc:rust-fingerprint: cache bypass, force executing 407313a5e4bf1417
+1128	@next/swc:rust-fingerprint: $ node ../../scripts/rust-fingerprint.js
+1129	@next/swc:rust-fingerprint: rust-fingerprint: 407313a5e4bf1417
+1130	@next/swc:build-native-release: cache bypass, force executing 4cb2282019b48bbf
+1131	@next/swc:build-native-release: $ node ../../scripts/native-release.js --target aarch64-apple-darwin
+1132	@next/swc:build-native-release: Native ThinLTO: aarch64-apple-darwin, Clang 18.1.8, rustc LLVM 23
+1133	@next/swc:build-native-release:    Compiling proc-macro2 v1.0.95
+1134	@next/swc:build-native-release:    Compiling unicode-ident v1.0.18
+1135	@next/swc:build-native-release:    Compiling quote v1.0.45
+1136	@next/swc:build-native-release:    Compiling serde_core v1.0.228
+1137	@next/swc:build-native-release:    Compiling serde v1.0.228
+1138	@next/swc:build-native-release:    Compiling libc v0.2.186
+1139	@next/swc:build-native-release:    Compiling syn v2.0.104
+1140	@next/swc:build-native-release:    Compiling cfg-if v1.0.1
+1141	@next/swc:build-native-release:    Compiling autocfg v1.1.0
+1142	@next/swc:build-native-release:    Compiling memchr v2.8.0
+1143	@next/swc:build-native-release:    Compiling virtue v0.0.18 (https://github.com/vercel-labs/virtue-fork.git?branch=trunk#06e262d7)
+1144	@next/swc:build-native-release:    Compiling bincode_derive v2.0.1 (https://github.com/vercel-labs/bincode-fork.git?branch=main#099bf4fd)
+1145	@next/swc:build-native-release:    Compiling unty v0.0.4
+1146	@next/swc:build-native-release:    Compiling equivalent v1.0.2
+1147	@next/swc:build-native-release:    Compiling zmij v1.0.21
+1148	@next/swc:build-native-release:    Compiling syn v3.0.3
+1149	@next/swc:build-native-release:    Compiling hashbrown v0.17.0
+1150	@next/swc:build-native-release:    Compiling indexmap v2.14.0
+1151	@next/swc:build-native-release:    Compiling itoa v1.0.18
+1152	@next/swc:build-native-release:    Compiling anyhow v1.0.100
+1153	@next/swc:build-native-release:    Compiling once_cell v1.21.3
+1154	@next/swc:build-native-release:    Compiling serde_derive v1.0.228
+1155	@next/swc:build-native-release:    Compiling stable_deref_trait v1.2.0
+1156	@next/swc:build-native-release:    Compiling rustc-hash v2.1.1
+1157	@next/swc:build-native-release:    Compiling synstructure v0.14.0
+1158	@next/swc:build-native-release:    Compiling displaydoc v0.2.5
+1159	@next/swc:build-native-release:    Compiling zerofrom-derive v0.1.8
+1160	@next/swc:build-native-release:    Compiling serde_json v1.0.151
+1161	@next/swc:build-native-release:    Compiling scopeguard v1.2.0
+1162	@next/swc:build-native-release:    Compiling synstructure v0.13.1
+1163	@next/swc:build-native-release:    Compiling bincode v2.0.1 (https://github.com/vercel-labs/bincode-fork.git?branch=main#099bf4fd)
+1164	@next/swc:build-native-release:    Compiling yoke-derive v0.7.5
+1165	@next/swc:build-native-release:    Compiling allocator-api2 v0.2.21
+1166	@next/swc:build-native-release:    Compiling smallvec v1.15.1
+1167	@next/swc:build-native-release:    Compiling zerovec-derive v0.10.3
+1168	@next/swc:build-native-release:    Compiling pin-project-lite v0.2.17
+1169	@next/swc:build-native-release:    Compiling parking_lot_core v0.9.12
+1170	@next/swc:build-native-release:    Compiling lock_api v0.4.14
+1171	@next/swc:build-native-release:    Compiling zerofrom v0.1.8
+1172	@next/swc:build-native-release:    Compiling foldhash v0.1.5
+1173	@next/swc:build-native-release:    Compiling either v1.17.0
+1174	@next/swc:build-native-release:    Compiling hashbrown v0.15.4
+1175	@next/swc:build-native-release:    Compiling bitflags v2.13.2
+1176	@next/swc:build-native-release:    Compiling bytes v1.11.1
+1177	@next/swc:build-native-release:    Compiling icu_provider_macros v1.5.0
+1178	@next/swc:build-native-release:    Compiling jobserver v0.1.33
+1179	@next/swc:build-native-release:    Compiling shlex v2.0.1
+1180	@next/swc:build-native-release:    Compiling find-msvc-tools v0.1.15
+1181	@next/swc:build-native-release:    Compiling parking_lot v0.12.1
+1182	@next/swc:build-native-release:    Compiling cc v1.9.0
+1183	@next/swc:build-native-release:    Compiling tracing-attributes v0.1.31
+1184	@next/swc:build-native-release:    Compiling yoke v0.7.5
+1185	@next/swc:build-native-release:    Compiling tracing-core v0.1.36
+1186	@next/swc:build-native-release:    Compiling zerovec v0.10.4
+1187	@next/swc:build-native-release:    Compiling tracing v0.1.44
+1188	@next/swc:build-native-release:    Compiling num-traits v0.2.16
+1189	@next/swc:build-native-release:    Compiling writeable v0.5.5
+1190	@next/swc:build-native-release:    Compiling litemap v0.7.4
+1191	@next/swc:build-native-release:    Compiling utf8_iter v1.0.4
+1192	@next/swc:build-native-release:    Compiling data-encoding v2.4.0
+1193	@next/swc:build-native-release:    Compiling tinystr v0.7.6
+1194	@next/swc:build-native-release:    Compiling icu_locid v1.5.0
+1195	@next/swc:build-native-release:    Compiling icu_locid_transform_data v1.5.0
+1196	@next/swc:build-native-release:    Compiling percent-encoding v2.3.1
+1197	@next/swc:build-native-release:    Compiling icu_collections v1.5.0
+1198	@next/swc:build-native-release:    Compiling shrink-to-fit-macro v0.2.5
+1199	@next/swc:build-native-release:    Compiling icu_provider v1.5.0
+1200	@next/swc:build-native-release:    Compiling icu_properties_data v1.5.0
+1201	@next/swc:build-native-release:    Compiling icu_locid_transform v1.5.0
+1202	@next/swc:build-native-release:    Compiling shrink-to-fit v0.2.10
+1203	@next/swc:build-native-release:    Compiling swc_macros_common v1.0.2
+1204	@next/swc:build-native-release:    Compiling icu_normalizer_data v1.5.0
+1205	@next/swc:build-native-release:    Compiling utf16_iter v1.0.5
+1206	@next/swc:build-native-release:    Compiling write16 v1.0.0
+1207	@next/swc:build-native-release:    Compiling bytes-str v0.2.7
+1208	@next/swc:build-native-release:    Compiling new_debug_unreachable v1.0.6
+1209	@next/swc:build-native-release:    Compiling form_urlencoded v1.2.1
+1210	@next/swc:build-native-release:    Compiling icu_properties v1.5.1
+1211	@next/swc:build-native-release:    Compiling hashbrown v0.14.5
+1212	@next/swc:build-native-release:    Compiling from_variant v4.0.0
+1213	@next/swc:build-native-release:    Compiling radium v0.7.0
+1214	@next/swc:build-native-release:    Compiling tap v1.0.1
+1215	@next/swc:build-native-release:    Compiling wyz v0.5.1
+1216	@next/swc:build-native-release:    Compiling num-integer v0.1.45
+1217	@next/swc:build-native-release:    Compiling vsimd v0.8.0
+1218	@next/swc:build-native-release:    Compiling icu_normalizer v1.5.0
+1219	@next/swc:build-native-release:    Compiling uuid v1.18.1
+1220	@next/swc:build-native-release:    Compiling outref v0.5.2
+1221	@next/swc:build-native-release:    Compiling funty v2.0.0
+1222	@next/swc:build-native-release:    Compiling idna_adapter v1.2.0
+1223	@next/swc:build-native-release:    Compiling idna v1.0.3
+1224	@next/swc:build-native-release:    Compiling url v2.5.4
+1225	@next/swc:build-native-release:    Compiling bitvec v1.0.1
+1226	@next/swc:build-native-release:    Compiling base64-simd v0.8.0
+1227	@next/swc:build-native-release:    Compiling debugid v0.8.0
+1228	@next/swc:build-native-release:    Compiling num-bigint v0.4.3
+1229	@next/swc:build-native-release:    Compiling siphasher v1.0.3
+1230	@next/swc:build-native-release:    Compiling if_chain v1.0.2
+1231	@next/swc:build-native-release:    Compiling unicode-id-start v1.2.0
+1232	@next/swc:build-native-release:    Compiling crossbeam-utils v0.8.20
+1233	@next/swc:build-native-release:    Compiling swc_sourcemap v10.0.5
+1234	@next/swc:build-native-release:    Compiling termcolor v1.2.0
+1235	@next/swc:build-native-release:    Compiling version_check v0.9.5
+1236	@next/swc:build-native-release:    Compiling ast_node v8.0.0
+1237	@next/swc:build-native-release:    Compiling swc_eq_ignore_macros v2.0.0
+1238	@next/swc:build-native-release:    Compiling unicode-width v0.2.1
+1239	@next/swc:build-native-release:    Compiling triomphe v0.1.13
+1240	@next/swc:build-native-release:    Compiling hstr v5.1.0
+1241	@next/swc:build-native-release:    Compiling scoped-tls v1.0.1
+1242	@next/swc:build-native-release:    Compiling cbor4ii v1.2.0
+1243	@next/swc:build-native-release:    Compiling swc_atoms v11.0.0
+1244	@next/swc:build-native-release:    Compiling better_scoped_tls v2.0.0
+1245	@next/swc:build-native-release:    Compiling swc_visit v3.0.0
+1246	@next/swc:build-native-release:    Compiling swc_common v28.0.0
+1247	@next/swc:build-native-release:    Compiling Inflector v0.11.4
+1248	@next/swc:build-native-release:    Compiling fastrand v2.2.0
+1249	@next/swc:build-native-release:    Compiling string_enum v2.0.0
+1250	@next/swc:build-native-release:    Compiling is-macro v0.3.5
+1251	@next/swc:build-native-release:    Compiling phf_shared v0.14.0
+1252	@next/swc:build-native-release:    Compiling semver v1.0.23
+1253	@next/swc:build-native-release:    Compiling phf_generator v0.14.0
+1254	@next/swc:build-native-release:    Compiling phf_macros v0.14.0
+1255	@next/swc:build-native-release:    Compiling aho-corasick v1.1.2
+1256	@next/swc:build-native-release:    Compiling rustversion v1.0.21
+1257	@next/swc:build-native-release:    Compiling regex-syntax v0.8.5
+1258	@next/swc:build-native-release:    Compiling regex-automata v0.4.14
+1259	@next/swc:build-native-release:    Compiling memoffset v0.9.0
+1260	@next/swc:build-native-release:    Compiling phf v0.14.0
+1261	@next/swc:build-native-release:    Compiling crossbeam-epoch v0.9.15
+1262	@next/swc:build-native-release:    Compiling log v0.4.27
+1263	@next/swc:build-native-release:    Compiling thiserror v1.0.69
+1264	@next/swc:build-native-release:    Compiling swc_ecma_ast v31.0.1
+1265	@next/swc:build-native-release:    Compiling thiserror-impl v1.0.69
+1266	@next/swc:build-native-release:    Compiling rayon-core v1.12.1
+1267	@next/swc:build-native-release:    Compiling crossbeam-deque v0.8.3
+1268	@next/swc:build-native-release:    Compiling rayon v1.10.0
+1269	@next/swc:build-native-release:    Compiling regex v1.12.3
+1270	@next/swc:build-native-release:    Compiling psm v0.1.21
+1271	@next/swc:build-native-release:    Compiling typenum v1.20.0
+1272	@next/swc:build-native-release:    Compiling stacker v0.1.15
+1273	@next/swc:build-native-release:    Compiling dragonbox_ecma v0.1.12
+1274	@next/swc:build-native-release:    Compiling par-core v2.1.0
+1275	@next/swc:build-native-release:    Compiling syn v1.0.109
+1276	@next/swc:build-native-release:    Compiling num_cpus v1.16.0
+1277	@next/swc:build-native-release:    Compiling arrayvec v0.7.6
+1278	@next/swc:build-native-release:    Compiling swc_ecma_visit v31.0.0
+1279	@next/swc:build-native-release:    Compiling siphasher v0.3.11
+1280	@next/swc:build-native-release:    Compiling rand_core v0.6.4
+1281	@next/swc:build-native-release:    Compiling seq-macro v0.3.6
+1282	@next/swc:build-native-release:    Compiling rand v0.8.5
+1283	@next/swc:build-native-release:    Compiling phf_shared v0.11.2
+1284	@next/swc:build-native-release:    Compiling tokio-macros v2.7.0
+1285	@next/swc:build-native-release:    Compiling signal-hook-registry v1.4.1
+1286	@next/swc:build-native-release:    Compiling mio v1.2.0
+1287	@next/swc:build-native-release:    Compiling socket2 v0.6.3
+1288	@next/swc:build-native-release:    Compiling futures-core v0.3.31
+1289	@next/swc:build-native-release:    Compiling tokio v1.52.1
+1290	@next/swc:build-native-release:    Compiling phf_generator v0.11.2
+1291	@next/swc:build-native-release:    Compiling slab v0.4.9
+1292	@next/swc:build-native-release:    Compiling core-foundation-sys v0.8.7
+1293	@next/swc:build-native-release:    Compiling getrandom v0.3.3
+1294	@next/swc:build-native-release:    Compiling futures-sink v0.3.31
+1295	@next/swc:build-native-release:    Compiling swc_ecma_utils v37.1.2
+1296	@next/swc:build-native-release:    Compiling futures-channel v0.3.31
+1297	@next/swc:build-native-release:    Compiling swc_ecma_parser v48.1.1
+1298	@next/swc:build-native-release:    Compiling dashmap v6.1.0
+1299	@next/swc:build-native-release:    Compiling yoke-derive v0.8.4
+1300	@next/swc:build-native-release:    Compiling pin-utils v0.1.0
+1301	@next/swc:build-native-release:    Compiling yoke v0.8.4
+1302	@next/swc:build-native-release:    Compiling futures-macro v0.3.31
+1303	@next/swc:build-native-release:    Compiling futures-task v0.3.31
+1304	@next/swc:build-native-release:    Compiling futures-io v0.3.31
+1305	@next/swc:build-native-release:    Compiling zerovec-derive v0.11.7
+1306	@next/swc:build-native-release:    Compiling futures-util v0.3.31
+1307	@next/swc:build-native-release:    Compiling swc_ecma_transforms_base v52.0.5
+1308	@next/swc:build-native-release:    Compiling foldhash v0.2.0
+1309	@next/swc:build-native-release:    Compiling hashbrown v0.16.1
+1310	@next/swc:build-native-release:    Compiling zerovec v0.11.9
+1311	@next/swc:build-native-release:    Compiling phf_macros v0.11.2
+1312	@next/swc:build-native-release:    Compiling zerocopy v0.8.24
+1313	@next/swc:build-native-release:    Compiling phf v0.11.2
+1314	@next/swc:build-native-release:    Compiling regress v0.11.1
+1315	@next/swc:build-native-release:    Compiling ahash v0.8.12
+1316	@next/swc:build-native-release:    Compiling generic-array v0.14.7
+1317	@next/swc:build-native-release:    Compiling zerocopy-derive v0.8.24
+1318	@next/swc:build-native-release:    Compiling fixedbitset v0.5.7
+1319	@next/swc:build-native-release:    Compiling writeable v0.6.4
+1320	@next/swc:build-native-release:    Compiling iana-time-zone v0.1.64
+1321	@next/swc:build-native-release:    Compiling proc-macro-error-attr v1.0.4
+1322	@next/swc:build-native-release:    Compiling tinystr v0.8.5
+1323	@next/swc:build-native-release:    Compiling swc_ecma_hooks v3.0.0
+1324	@next/swc:build-native-release:    Compiling proc-macro-error v1.0.4
+1325	@next/swc:build-native-release:    Compiling errno v0.3.12
+1326	@next/swc:build-native-release:    Compiling litemap v0.8.1
+1327	@next/swc:build-native-release:    Compiling adler2 v2.0.0
+1328	@next/swc:build-native-release:    Compiling icu_properties_data v2.4.0
+1329	@next/swc:build-native-release:    Compiling icu_locale_core v2.4.0
+1330	@next/swc:build-native-release:    Compiling potential_utf v0.1.4
+1331	@next/swc:build-native-release:    Compiling zerotrie v0.2.5
+1332	@next/swc:build-native-release:    Compiling icu_casemap_data v2.4.0
+1333	@next/swc:build-native-release:    Compiling rustix v1.0.7
+1334	@next/swc:build-native-release:    Compiling swc_ecma_regexp_common v0.0.1
+1335	@next/swc:build-native-release:    Compiling pathdiff v0.2.1
+1336	@next/swc:build-native-release:    Compiling swc_ecma_regexp_ast v5.0.1
+1337	@next/swc:build-native-release:    Compiling icu_provider v2.4.0
+1338	@next/swc:build-native-release:    Compiling icu_collections v2.4.0
+1339	@next/swc:build-native-release:    Compiling crypto-common v0.1.6
+1340	@next/swc:build-native-release:    Compiling block-buffer v0.10.4
+1341	@next/swc:build-native-release:    Compiling napi-build v2.6.0
+1342	@next/swc:build-native-release:    Compiling linktime-proc-macro v0.2.3
+1343	@next/swc:build-native-release:    Compiling digest v0.10.7
+1344	@next/swc:build-native-release:    Compiling icu_properties v2.4.0
+1345	@next/swc:build-native-release:    Compiling swc_ecma_regexp_visit v1.0.0
+1346	@next/swc:build-native-release:    Compiling link-section v0.19.5
+1347	@next/swc:build-native-release:    Compiling chrono v0.4.40
+1348	@next/swc:build-native-release:    Compiling cpufeatures v0.2.9
+1349	@next/swc:build-native-release:    Compiling xxhash-rust v0.8.21
+1350	@next/swc:build-native-release:    Compiling icu_casemap v2.4.0
+1351	@next/swc:build-native-release:    Compiling ctor v1.0.15
+1352	@next/swc:build-native-release:    Compiling futures-executor v0.3.31
+1353	@next/swc:build-native-release:    Compiling mimalloc-sys v3.7.0 (https://github.com/microsoft/mimalloc?tag=v3.7.0#1ed67b51)
+1354	@next/swc:build-native-release:    Compiling lazy_static v1.4.0
+1355	@next/swc:build-native-release:    Compiling futures v0.3.31
+1356	@next/swc:build-native-release:    Compiling swc_ecma_compat_regexp v11.1.0
+1357	@next/swc:build-native-release:    Compiling swc_ecma_regexp v1.1.0
+1358	@next/swc:build-native-release: warning: mimalloc-sys@3.7.0: In file included from /Users/runner/.cargo/git/checkouts/mimalloc-8aa563667006e5b7/1ed67b5/contrib/rust/sys/../../../src/static.c:29:
+1359	@next/swc:build-native-release: warning: mimalloc-sys@3.7.0: /Users/runner/.cargo/git/checkouts/mimalloc-8aa563667006e5b7/1ed67b5/contrib/rust/sys/../../../include/mimalloc.h:100:10: fatal error: 'assert.h' file not found
+1360	@next/swc:build-native-release: warning: mimalloc-sys@3.7.0:   100 | #include <assert.h>     // inline assertions
+1361	@next/swc:build-native-release: warning: mimalloc-sys@3.7.0:       |          ^~~~~~~~~~
+1362	@next/swc:build-native-release: warning: mimalloc-sys@3.7.0: 1 error generated.
+1363	@next/swc:build-native-release: error: failed to run custom build command for `mimalloc-sys v3.7.0 (https://github.com/microsoft/mimalloc?tag=v3.7.0#1ed67b51)`
+1364	@next/swc:build-native-release: note: To improve backtraces for build dependencies, set the CARGO_PROFILE_RELEASE_BUILD_OVERRIDE_DEBUG=true environment variable to enable debug information generation.
+1365	@next/swc:build-native-release:
+1366	@next/swc:build-native-release: Caused by:
+1367	@next/swc:build-native-release:   process didn't exit successfully: `/Users/runner/work/next.js/next.js/target/native-lto/release/build/mimalloc-sys/1673c207a210af0e/out/build_script_build` (exit status: 1)
+1368	@next/swc:build-native-release:   --- stdout
+1369	@next/swc:build-native-release:   cargo:rerun-if-env-changed=MIMALLOC_SRC_DIR
+1370	@next/swc:build-native-release:   cargo:rerun-if-changed=/Users/runner/.cargo/git/checkouts/mimalloc-8aa563667006e5b7/1ed67b5/contrib/rust/sys/../../../include
+1371	@next/swc:build-native-release:   cargo:rerun-if-changed=/Users/runner/.cargo/git/checkouts/mimalloc-8aa563667006e5b7/1ed67b5/contrib/rust/sys/../../../src
+1372	@next/swc:build-native-release:   cargo:include=/Users/runner/.cargo/git/checkouts/mimalloc-8aa563667006e5b7/1ed67b5/contrib/rust/sys/../../../include
+1373	@next/swc:build-native-release:   PATH = Some(/Users/runner/work/next.js/next.js/packages/next-swc/node_modules/.bin:/Users/runner/.cache/node/corepack/v1/pnpm/12.23.0/dist/node-gyp-bin:/Users/runner/work/next.js/next.js/node_modules/.bin:/Users/runner/Library/Caches/pnpm/dlx/1cabe7c3b9ca0aff754b693e5db69606/mxxqfm40-2cp/node_modules/.bin:/opt/homebrew/opt/rustup/bin:/opt/homebrew/lib/ruby/gems/3.3.0/bin:/opt/homebrew/opt/ruby@3.3/bin:/Users/runner/.local/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/Users/runner/.cargo/bin:/usr/local/opt/curl/bin:/usr/local/bin:/usr/local/sbin:/Users/runner/bin:/Users/runner/.yarn/bin:/Users/runner/Library/Android/sdk/tools:/Users/runner/Library/Android/sdk/platform-tools:/Library/Frameworks/Python.framework/Versions/Current/bin:/Library/Frameworks/Mono.framework/Versions/Current/Commands:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.s
+1374	@next/swc:build-native-release:   cargo:rerun-if-env-changed=CC_aarch64-apple-darwin
+1375	@next/swc:build-native-release:   CC_aarch64-apple-darwin = None
+1376	@next/swc:build-native-release:   cargo:rerun-if-env-changed=CC_aarch64_apple_darwin
+1377	@next/swc:build-native-release:   CC_aarch64_apple_darwin = Some(/Users/runner/work/_temp/llvm-18.1.8/bin/clang)
+1378	@next/swc:build-native-release:   cargo:rerun-if-env-changed=CC_ENABLE_DEBUG_OUTPUT
+1379	@next/swc:build-native-release:   cargo:rerun-if-env-changed=CPATH
+1380	@next/swc:build-native-release:   cargo:rerun-if-env-changed=C_INCLUDE_PATH
+1381	@next/swc:build-native-release:   cargo:rerun-if-env-changed=CPLUS_INCLUDE_PATH
+1382	@next/swc:build-native-release:   cargo:rerun-if-env-changed=OBJC_INCLUDE_PATH
+1383	@next/swc:build-native-release:   cargo:rerun-if-env-changed=OBJCPLUS_INCLUDE_PATH
+1384	@next/swc:build-native-release:   cargo:rerun-if-env-changed=COMPILER_PATH
+1385	@next/swc:build-native-release:   cargo:rerun-if-env-changed=SOURCE_DATE_EPOCH
+1386	@next/swc:build-native-release:   cargo:rerun-if-env-changed=CCC_OVERRIDE_OPTIONS
+1387	@next/swc:build-native-release:   cargo:rerun-if-env-changed=CLANG_NO_DEFAULT_CONFIG
+1388	@next/swc:build-native-release:   cargo:rerun-if-env-changed=DEVELOPER_DIR
+1389	@next/swc:build-native-release:   cargo:rerun-if-env-changed=TOOLCHAINS
+1390	@next/swc:build-native-release:   cargo:rerun-if-env-changed=SDKROOT
+1391	@next/swc:build-native-release:   cargo:rerun-if-env-changed=RC_DEBUG_OPTIONS
+1392	@next/swc:build-native-release:   cargo:rerun-if-env-changed=RC_DEBUG_PREFIX_MAP
+1393	@next/swc:build-native-release:   cargo:rerun-if-env-changed=MACOSX_DEPLOYMENT_TARGET
+1394	@next/swc:build-native-release:   cargo:rerun-if-env-changed=CRATE_CC_NO_DEFAULTS
+1395	@next/swc:build-native-release:   CRATE_CC_NO_DEFAULTS = None
+1396	@next/swc:build-native-release:   MACOSX_DEPLOYMENT_TARGET = Some(11.0)
+1397	@next/swc:build-native-release:   cargo:rerun-if-env-changed=CFLAGS
+1398	@next/swc:build-native-release:   CFLAGS = None
+1399	@next/swc:build-native-release:   cargo:rerun-if-env-changed=HOST_CFLAGS
+1400	@next/swc:build-native-release:   HOST_CFLAGS = None
+1401	@next/swc:build-native-release:   cargo:rerun-if-env-changed=CFLAGS_aarch64_apple_darwin
+1402	@next/swc:build-native-release:   CFLAGS_aarch64_apple_darwin = Some(-flto=thin -mmacosx-version-min=11.0)
+1403	@next/swc:build-native-release:   cargo:rerun-if-env-changed=CC_SHELL_ESCAPED_FLAGS
+1404	@next/swc:build-native-release:   CC_SHELL_ESCAPED_FLAGS = None
+1405	@next/swc:build-native-release:   cargo:rerun-if-env-changed=CFLAGS_aarch64-apple-darwin
+1406	@next/swc:build-native-release:   CFLAGS_aarch64-apple-darwin = None
+1407	@next/swc:build-native-release:   CRATE_CC_NO_DEFAULTS = None
+1408	@next/swc:build-native-release:   CFLAGS = None
+1409	@next/swc:build-native-release:   HOST_CFLAGS = None
+1410	@next/swc:build-native-release:   CFLAGS_aarch64_apple_darwin = Some(-flto=thin -mmacosx-version-min=11.0)
+1411	@next/swc:build-native-release:   CC_SHELL_ESCAPED_FLAGS = None
+1412	@next/swc:build-native-release:   CFLAGS_aarch64-apple-darwin = None
+1413	@next/swc:build-native-release:   cargo:rerun-if-env-changed=MIMALLOC_DEFINES
+1414	@next/swc:build-native-release:   cargo:rerun-if-env-changed=CC_FORCE_DISABLE
+1415	@next/swc:build-native-release:   CC_FORCE_DISABLE = None
+1416	@next/swc:build-native-release:   PATH = Some(/Users/runner/work/next.js/next.js/packages/next-swc/node_modules/.bin:/Users/runner/.cache/node/corepack/v1/pnpm/12.23.0/dist/node-gyp-bin:/Users/runner/work/next.js/next.js/node_modules/.bin:/Users/runner/Library/Caches/pnpm/dlx/1cabe7c3b9ca0aff754b693e5db69606/mxxqfm40-2cp/node_modules/.bin:/opt/homebrew/opt/rustup/bin:/opt/homebrew/lib/ruby/gems/3.3.0/bin:/opt/homebrew/opt/ruby@3.3/bin:/Users/runner/.local/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/Users/runner/.cargo/bin:/usr/local/opt/curl/bin:/usr/local/bin:/usr/local/sbin:/Users/runner/bin:/Users/runner/.yarn/bin:/Users/runner/Library/Android/sdk/tools:/Users/runner/Library/Android/sdk/platform-tools:/Library/Frameworks/Python.framework/Versions/Current/bin:/Library/Frameworks/Mono.framework/Versions/Current/Commands:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.s
+1417	@next/swc:build-native-release:   CC_aarch64-apple-darwin = None
+1418	@next/swc:build-native-release:   CC_aarch64_apple_darwin = Some(/Users/runner/work/_temp/llvm-18.1.8/bin/clang)
+1419	@next/swc:build-native-release:   CRATE_CC_NO_DEFAULTS = None
+1420	@next/swc:build-native-release:   CFLAGS = None
+1421	@next/swc:build-native-release:   HOST_CFLAGS = None
+1422	@next/swc:build-native-release:   CFLAGS_aarch64_apple_darwin = Some(-flto=thin -mmacosx-version-min=11.0)
+1423	@next/swc:build-native-release:   CC_SHELL_ESCAPED_FLAGS = None
+1424	@next/swc:build-native-release:   CFLAGS_aarch64-apple-darwin = None
+1425	@next/swc:build-native-release:   CRATE_CC_NO_DEFAULTS = None
+1426	@next/swc:build-native-release:   CFLAGS = None
+1427	@next/swc:build-native-release:   HOST_CFLAGS = None
+1428	@next/swc:build-native-release:   CFLAGS_aarch64_apple_darwin = Some(-flto=thin -mmacosx-version-min=11.0)
+1429	@next/swc:build-native-release:   CC_SHELL_ESCAPED_FLAGS = None
+1430	@next/swc:build-native-release:   CFLAGS_aarch64-apple-darwin = None
+1431	@next/swc:build-native-release:   cargo:warning=In file included from /Users/runner/.cargo/git/checkouts/mimalloc-8aa563667006e5b7/1ed67b5/contrib/rust/sys/../../../src/static.c:29:
+1432	@next/swc:build-native-release:   cargo:warning=/Users/runner/.cargo/git/checkouts/mimalloc-8aa563667006e5b7/1ed67b5/contrib/rust/sys/../../../include/mimalloc.h:100:10: fatal error: 'assert.h' file not found
+1433	@next/swc:build-native-release:   cargo:warning=  100 | #include <assert.h>     // inline assertions
+1434	@next/swc:build-native-release:   cargo:warning=      |          ^~~~~~~~~~
+1435	@next/swc:build-native-release:   cargo:warning=1 error generated.
+1436	@next/swc:build-native-release:
+1437	@next/swc:build-native-release:   --- stderr
+1438	@next/swc:build-native-release:
+1439	@next/swc:build-native-release:
+1440	@next/swc:build-native-release:   error occurred in cc-rs: command did not execute successfully (status code exit status: 1): "/Users/runner/work/_temp/llvm-18.1.8/bin/clang" "-O3" "-ffunction-sections" "-fdata-sections" "-fPIC" "--target=arm64-apple-macosx" "-mmacosx-version-min=11.0" "-I" "/Users/runner/.cargo/git/checkouts/mimalloc-8aa563667006e5b7/1ed67b5/contrib/rust/sys/../../../include" "-flto=thin" "-fvisibility=hidden" "-Wno-unknown-pragmas" "-Wno-static-in-inline" "-mno-outline" "-ftls-model=initial-exec" "-march=armv8.3-a" "-DMI_DEBUG=0" "-DNDEBUG=1" "-flto=thin" "-mmacosx-version-min=11.0" "-o" "/Users/runner/work/next.js/next.js/target/native-lto/aarch64-apple-darwin/release/build/mimalloc-sys/da391733dc0f681d/out/ebca3571d035011f-static.o" "-c" "/Users/runner/.cargo/git/checkouts/mimalloc-8aa563667006e5b7/1ed67b5/contrib/rust/sys/../../../src/static.c"
+1441	@next/swc:build-native-release:
+1442	@next/swc:build-native-release:
+1443	@next/swc:build-native-release: warning: build failed, waiting for other jobs to finish...
+1444	@next/swc:build-native-release: Internal Error: Build failed with exit code 101
+1445	@next/swc:build-native-release:     at ChildProcess.<anonymous> (file:///opt/homebrew/lib/node_modules/@napi-rs/cli/dist/cli.js:1346:36)
+1446	@next/swc:build-native-release:     at Object.onceWrapper (node:events:634:26)
+1447	@next/swc:build-native-release:     at ChildProcess.emit (node:events:531:35)
+1448	@next/swc:build-native-release:     at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+1449	@next/swc:build-native-release: Native release build: Command failed: napi build --platform -p next-napi-bindings --manifest-path ../../Cargo.toml --release --features tracing/release_max_level_trace --no-js -o native --target aarch64-apple-darwin --target-dir /Users/runner/work/next.js/next.js/target/native-lto -- --config /Users/runner/work/next.js/next.js/.cargo/native-release.toml
+1450	@next/swc:build-native-release: [ELIFECYCLE] Command failed with exit code 1.
+1451	##[error]command (/Users/runner/work/next.js/next.js/packages/next-swc) /opt/homebrew/bin/pnpm run build-native-release --target aarch64-apple-darwin exited (1)
+1452	@next/swc#build-native-release:  ERROR  command (/Users/runner/work/next.js/next.js/packages/next-swc) /opt/homebrew/bin/pnpm run build-native-release --target aarch64-apple-darwin exited (1)
+1453	 ERROR  run failed: command  exited (1)
+1454
+1455	  Tasks:    1 successful, 2 total
+1456	 Cached:    0 cached, 2 total
+1457	   Time:    3m9.733s
+1458	Summary:    /Users/runner/work/next.js/next.js/.turbo/runs/3Nnagzevc7kHv3KBduOcozUBc2V.json
+1459	 Failed:    @next/swc#build-native-release
+1460
+1461	##[error]Process completed with exit code 1.
+1462	Post job cleanup.
+1463	##[start-action display=Setup Rust toolchain;id=__5daf9098-7b82-4200-b8af-d22a3d338579.__actions-rust-lang_setup-rust-toolchain]
+1464	Post job cleanup.
+1465	##[end-action id=__5daf9098-7b82-4200-b8af-d22a3d338579.__actions-rust-lang_setup-rust-toolchain;outcome=success;conclusion=success;duration_ms=28]
+1466	Post job cleanup.
+1467	[command]/opt/homebrew/bin/git version
+1468	git version 2.56.1
+1469	Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/87d00ca2-51f1-4c86-9263-65145fa9e2ad/.gitconfig'
+1470	Temporarily overriding HOME='/Users/runner/work/_temp/87d00ca2-51f1-4c86-9263-65145fa9e2ad' before making global git config changes
+1471	Adding repository directory to the temporary git global config as a safe directory
+1472	[command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/next.js/next.js
+1473	Removing SSH command configuration
+1474	[command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+1475	[command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+1476	Removing HTTP extra header
+1477	[command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+1478	[command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+1479	Removing includeIf entries pointing to credentials config files
+1480	[command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+1481	[command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+1482	Cleaning up orphan processes

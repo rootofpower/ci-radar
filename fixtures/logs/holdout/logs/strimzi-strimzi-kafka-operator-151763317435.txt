@@ -1,0 +1,430 @@
+0	The job has exceeded the maximum execution time of 10h0m0s
+0	The operation was canceled.
+0	io.strimzi.api.kafka.model.kafka.exporter.KafkaExporterSpec in io.strimzi.api.kafka.model.kafka.exporter has been deprecated
+0	zooKeeperContainerSecurityContext(io.strimzi.plugin.security.profiles.ContainerSecurityProviderContext) in io.strimzi.plugin.security.profiles.PodSecurityProvider has been deprecated
+0	zooKeeperPodSecurityContext(io.strimzi.plugin.security.profiles.PodSecurityProviderContext) in io.strimzi.plugin.security.profiles.PodSecurityProvider has been deprecated
+0	io.strimzi.api.kafka.model.kafka.exporter.KafkaExporterSpec in io.strimzi.api.kafka.model.kafka.exporter has been deprecated
+0	io.strimzi.api.kafka.model.kafka.exporter.KafkaExporterSpec in io.strimzi.api.kafka.model.kafka.exporter has been deprecated
+0	io.strimzi.api.kafka.model.kafka.exporter.KafkaExporterSpec in io.strimzi.api.kafka.model.kafka.exporter has been deprecated
+0	io.strimzi.api.kafka.model.kafka.exporter.KafkaExporterSpec in io.strimzi.api.kafka.model.kafka.exporter has been deprecated
+0	io.strimzi.api.kafka.model.kafka.exporter.KafkaExporterSpec in io.strimzi.api.kafka.model.kafka.exporter has been deprecated
+0	io.strimzi.api.kafka.model.kafka.exporter.KafkaExporterSpec in io.strimzi.api.kafka.model.kafka.exporter has been deprecated
+0	io.strimzi.api.kafka.model.kafka.exporter.KafkaExporterSpec in io.strimzi.api.kafka.model.kafka.exporter has been deprecated
+0	ignoring old recipe for target 'docker_build'
+0	overriding recipe for target 'docker_build'
+0	ignoring old recipe for target 'docker_build'
+0	overriding recipe for target 'docker_build'
+0	ignoring old recipe for target 'docker_build'
+0	overriding recipe for target 'docker_build'
+0	ignoring old recipe for target 'docker_build'
+0	overriding recipe for target 'docker_build'
+0	ignoring old recipe for target 'docker_build'
+0	overriding recipe for target 'docker_build'
+0	Failed to restore:
+0	Failed to restore:
+21677	2026-12-15 01:25:13 [T-1] INFO  [ClientUtils:35] Waiting for producer: namespace-59/cluster-bd3d03d5-producer and consumer: namespace-59/cluster-bd3d03d5-consumer Jobs to finish successfully
+21678	2026-12-15 01:25:24 [T-1] INFO  [LoggerUtils:78] Deleting Job/cluster-bd3d03d5-producer in namespace-59
+21679	2026-12-15 01:25:24 [T-1] INFO  [LoggerUtils:78] Deleting Job/cluster-bd3d03d5-consumer in namespace-59
+21680	2026-12-15 01:25:24 [T-1] INFO  [RollingUpdateST:219] Scale up Kafka to 5
+21681	2026-12-15 01:25:24 [T-1] INFO  [RollingUpdateUtils:160] Waiting for 5 Pod(s) of namespace-59/cluster-bd3d03d5-b-8d23d84c to be ready
+21682	##[error]The operation was canceled.
+21851	|[systemtest/target/failsafe-reports/TEST-io.strimzi.systemtest.security.custom.CustomCaST.xml](#user-content-tr-jiEctg-r9)|5 ✅|||1730s|
+21852	|[systemtest/target/failsafe-reports/TEST-io.strimzi.systemtest.security.DisablingPkcs12StoresST.xml](#user-content-tr-jiEctg-r10)|1 ✅|||239s|
+21853	|[systemtest/target/failsafe-reports/TEST-io.strimzi.systemtest.security.NetworkPoliciesST.xml](#user-content-tr-jiEctg-r11)|3 ✅|||1734s|
+21854	|[systemtest/target/failsafe-reports/TEST-io.strimzi.systemtest.security.oauth.OauthAuthorizationST.xml](#user-content-tr-jiEctg-r12)|5 ✅|||536s|
+21855	|[systemtest/target/failsafe-reports/TEST-io.strimzi.systemtest.security.oauth.OauthPlainST.xml](#user-content-tr-jiEctg-r13)|5 ✅|||786s|
+21856	|[systemtest/target/failsafe-reports/TEST-io.strimzi.systemtest.security.PodSecurityProfilesST.xml](#user-content-tr-jiEctg-r14)|1 ✅|||826s|
+21857	|[systemtest/target/failsafe-reports/TEST-io.strimzi.systemtest.security.SecurityST.xml](#user-content-tr-jiEctg-r15)|19 ✅|||8881s|
+21858	## ✅ <a id="user-content-tr-jiEctg-r0" href="#user-content-tr-jiEctg-r0">systemtest/target/failsafe-reports/TEST-io.strimzi.systemtest.mirrormaker.MirrorMaker2ST.xml</a>
+21859	**9** tests were completed in **4590s** with **9** passed, **0** failed and **0** skipped.
+21860	|Test suite|Passed|Failed|Skipped|Time|
+21861	|:---|---:|---:|---:|---:|
+21862	|[io.strimzi.systemtest.mirrormaker.MirrorMaker2ST](#user-content-tr-jiEctg-r0s0)|9 ✅|||4590s|
+21863	### ✅ <a id="user-content-tr-jiEctg-r0s0" href="#user-content-tr-jiEctg-r0s0">io.strimzi.systemtest.mirrormaker.MirrorMaker2ST</a>
+21864	```
+21865	✅ testRestoreOffsetsInConsumerGroup
+21866	✅ testMirrorMaker2
+21867	✅ testKMM2RollAfterSecretsCertsUpdateTLS
+21868	✅ testIdentityReplicationPolicy
+21869	✅ testKafkaMirrorMaker2ConnectorsStateAndOffsetManagement
+21870	✅ testKMM2RollAfterSecretsCertsUpdateScramSha
+21871	✅ testMirrorMaker2TlsAndTlsClientAuth
+21872	✅ testMirrorMaker2TlsAndScramSha512Auth
+21873	✅ testScaleMirrorMaker2UpAndDownToZero
+21874	```
+21875	## ✅ <a id="user-content-tr-jiEctg-r1" href="#user-content-tr-jiEctg-r1">systemtest/target/failsafe-reports/TEST-io.strimzi.systemtest.rollingupdate.AlternativeReconcileTriggersST.xml</a>
+21876	**5** tests were completed in **2504s** with **5** passed, **0** failed and **0** skipped.
+21877	|Test suite|Passed|Failed|Skipped|Time|
+21878	|:---|---:|---:|---:|---:|
+21879	|[io.strimzi.systemtest.rollingupdate.AlternativeReconcileTriggersST](#user-content-tr-jiEctg-r1s0)|5 ✅|||2504s|
+21880	### ✅ <a id="user-content-tr-jiEctg-r1s0" href="#user-content-tr-jiEctg-r1s0">io.strimzi.systemtest.rollingupdate.AlternativeReconcileTriggersST</a>
+21881	```
+21882	✅ testManualRollingUpdateForSinglePod
+21883	✅ testManualTriggeringRollingUpdate
+21884	✅ testAddingAndRemovingJbodVolumes
+21885	✅ testJbodMetadataLogRelocation
+21886	✅ testTriggerRollingUpdateAfterOverrideBootstrap
+21887	```
+21888	## ✅ <a id="user-content-tr-jiEctg-r2" href="#user-content-tr-jiEctg-r2">systemtest/target/failsafe-reports/TEST-io.strimzi.systemtest.rollingupdate.InPlacePodResizingST.xml</a>
+21889	**6** tests were completed in **794s** with **6** passed, **0** failed and **0** skipped.
+21890	|Test suite|Passed|Failed|Skipped|Time|
+21891	|:---|---:|---:|---:|---:|
+21892	|[io.strimzi.systemtest.rollingupdate.InPlacePodResizingST](#user-content-tr-jiEctg-r2s0)|6 ✅|||794s|
+21893	### ✅ <a id="user-content-tr-jiEctg-r2s0" href="#user-content-tr-jiEctg-r2s0">io.strimzi.systemtest.rollingupdate.InPlacePodResizingST</a>
+21894	```
+21895	✅ testInfeasibleInPlaceConnectResourceUpdates
+21896	✅ testDynamicInPlaceConnectResourceUpdates
+21897	✅ testDeferredInPlaceConnectResourceUpdates
+21898	✅ testDynamicInPlaceKafkaResourceUpdates
+21899	✅ testDeferredInPlaceKafkaResourceUpdates
+21900	✅ testInfeasibleInPlaceKafkaResourceUpdates
+21901	```
+21902	## ✅ <a id="user-content-tr-jiEctg-r3" href="#user-content-tr-jiEctg-r3">systemtest/target/failsafe-reports/TEST-io.strimzi.systemtest.rollingupdate.KafkaRollerST.xml</a>
+21903	**8** tests were completed in **2683s** with **8** passed, **0** failed and **0** skipped.
+21904	|Test suite|Passed|Failed|Skipped|Time|
+21905	|:---|---:|---:|---:|---:|
+21906	|[io.strimzi.systemtest.rollingupdate.KafkaRollerST](#user-content-tr-jiEctg-r3s0)|8 ✅|||2683s|
+21907	### ✅ <a id="user-content-tr-jiEctg-r3s0" href="#user-content-tr-jiEctg-r3s0">io.strimzi.systemtest.rollingupdate.KafkaRollerST</a>
+21908	```
+21909	✅ testKafkaDoesNotRollsWhenTopicIsUnderReplicated
+21910	✅ testKafkaRollingUpdatesWithDedicatedControllers
+21911	✅ testKafkaPodPendingDueToRack
+21912	✅ testKafkaRollingUpdatesOfMixedNodes
+21913	✅ testKafkaPodImagePullBackOff
+21914	✅ testKafkaRollingUpdatesOfSingleRoleNodePools
+21915	✅ testKafkaTopicRFLowerThanMinInSyncReplicas
+21916	✅ testKafkaPodCrashLooping
+21917	```
+21918	## ❌ <a id="user-content-tr-jiEctg-r4" href="#user-content-tr-jiEctg-r4">systemtest/target/failsafe-reports/TEST-io.strimzi.systemtest.security.CertManagerST.xml</a>
+21919	**5** tests were completed in **2372s** with **4** passed, **1** failed and **0** skipped.
+21920	|Test suite|Passed|Failed|Skipped|Time|
+21921	|:---|---:|---:|---:|---:|
+21922	|[io.strimzi.systemtest.security.CertManagerST](#user-content-tr-jiEctg-r4s0)|4 ✅|1 ❌||2372s|
+21923	### ❌ <a id="user-content-tr-jiEctg-r4s0" href="#user-content-tr-jiEctg-r4s0">io.strimzi.systemtest.security.CertManagerST</a>
+21924	```
+21925	✅ testSwitchBetweenCertManagerAndCustomCa
+21926	✅ testCertManagerClusterCa
+21927	✅ testCertManagerCaCertRenewal
+21928	✅ testSwitchFromStrimziToCertManager
+21929	❌ testCertManagerCaKeyReplacement
+21930		java.lang.AssertionError: ca-cert-generation on broker Secret must still be 0 after 1st roll
+21931		Expected: is "0"
+21932		     but: was "1"
+21933	```
+21934	## ✅ <a id="user-content-tr-jiEctg-r5" href="#user-content-tr-jiEctg-r5">systemtest/target/failsafe-reports/TEST-io.strimzi.systemtest.security.ClusterSecurityST.xml</a>
+21935	**7** tests were completed in **3163s** with **7** passed, **0** failed and **0** skipped.
+21936	|Test suite|Passed|Failed|Skipped|Time|
+21937	|:---|---:|---:|---:|---:|
+21938	|[io.strimzi.systemtest.security.ClusterSecurityST](#user-content-tr-jiEctg-r5s0)|7 ✅|||3163s|
+21939	### ✅ <a id="user-content-tr-jiEctg-r5s0" href="#user-content-tr-jiEctg-r5s0">io.strimzi.systemtest.security.ClusterSecurityST</a>
+21940	```
+21941	✅ testClusterSecurityConfiguration(ClusterSecurityEncryptionType, ClusterSecurityAuthenticationType) Encryption: TLS; Authentication: NONE
+21942	✅ testClusterSecurityConfiguration(ClusterSecurityEncryptionType, ClusterSecurityAuthenticationType) Encryption: NONE; Authentication: NONE
+21943	✅ testClusterSecurityConfiguration(ClusterSecurityEncryptionType, ClusterSecurityAuthenticationType) Encryption: TLS; Authentication: SERVICE_ACCOUNT
+21944	✅ testClusterSecurityConfiguration(ClusterSecurityEncryptionType, ClusterSecurityAuthenticationType) Encryption: NONE; Authentication: SERVICE_ACCOUNT
+21945	✅ testClusterSecurityMigration(ClusterSecurityEncryptionType, ClusterSecurityAuthenticationType, ClusterSecurityEncryptionType, ClusterSecurityAuthenticationType) EncryptionFrom: TLS; AuthenticationFrom: MTLS, EncryptionTo: NONE; AuthenticationTo: NONE
+21946	✅ testClusterSecurityMigration(ClusterSecurityEncryptionType, ClusterSecurityAuthenticationType, ClusterSecurityEncryptionType, ClusterSecurityAuthenticationType) EncryptionFrom: TLS; AuthenticationFrom: MTLS, EncryptionTo: NONE; AuthenticationTo: SERVICE_ACCOUNT
+21947	✅ testClusterSecurityMigration(ClusterSecurityEncryptionType, ClusterSecurityAuthenticationType, ClusterSecurityEncryptionType, ClusterSecurityAuthenticationType) EncryptionFrom: NONE; AuthenticationFrom: NONE, EncryptionTo: TLS; AuthenticationTo: SERVICE_ACCOUNT
+21948	```
+21949	## ✅ <a id="user-content-tr-jiEctg-r6" href="#user-content-tr-jiEctg-r6">systemtest/target/failsafe-reports/TEST-io.strimzi.systemtest.security.custom.CustomAuthenticationST.xml</a>
+21950	**1** tests were completed in **330s** with **1** passed, **0** failed and **0** skipped.
+21951	|Test suite|Passed|Failed|Skipped|Time|
+21952	|:---|---:|---:|---:|---:|
+21953	|[io.strimzi.systemtest.security.custom.CustomAuthenticationST](#user-content-tr-jiEctg-r6s0)|1 ✅|||330s|
+21954	### ✅ <a id="user-content-tr-jiEctg-r6s0" href="#user-content-tr-jiEctg-r6s0">io.strimzi.systemtest.security.custom.CustomAuthenticationST</a>
+21955	```
+21956	✅ testServiceAccountAuthentication
+21957	```
+21958	## ✅ <a id="user-content-tr-jiEctg-r7" href="#user-content-tr-jiEctg-r7">systemtest/target/failsafe-reports/TEST-io.strimzi.systemtest.security.custom.CustomAuthorizerST.xml</a>
+21959	**2** tests were completed in **326s** with **2** passed, **0** failed and **0** skipped.
+21960	|Test suite|Passed|Failed|Skipped|Time|
+21961	|:---|---:|---:|---:|---:|
+21962	|[io.strimzi.systemtest.security.custom.CustomAuthorizerST](#user-content-tr-jiEctg-r7s0)|2 ✅|||326s|
+21963	### ✅ <a id="user-content-tr-jiEctg-r7s0" href="#user-content-tr-jiEctg-r7s0">io.strimzi.systemtest.security.custom.CustomAuthorizerST</a>
+21964	```
+21965	✅ testAclWithSuperUser
+21966	✅ testAclRuleReadAndWrite
+21967	```
+21968	## ✅ <a id="user-content-tr-jiEctg-r8" href="#user-content-tr-jiEctg-r8">systemtest/target/failsafe-reports/TEST-io.strimzi.systemtest.security.custom.CustomCaChainST.xml</a>
+21969	**4** tests were completed in **2257s** with **4** passed, **0** failed and **0** skipped.
+21970	|Test suite|Passed|Failed|Skipped|Time|
+21971	|:---|---:|---:|---:|---:|
+21972	|[io.strimzi.systemtest.security.custom.CustomCaChainST](#user-content-tr-jiEctg-r8s0)|4 ✅|||2257s|
+21973	### ✅ <a id="user-content-tr-jiEctg-r8s0" href="#user-content-tr-jiEctg-r8s0">io.strimzi.systemtest.security.custom.CustomCaChainST</a>
+21974	```
+21975	✅ testMultistageCustomCaTrustChainEstablishment
+21976	✅ testMultistageCustomCaUserCertificateAuthentication
+21977	✅ testCustomCaTrustChainOnInternalPort
+21978	✅ testKafkaConnectTrustWithCustomCaChain
+21979	```
+21980	## ✅ <a id="user-content-tr-jiEctg-r9" href="#user-content-tr-jiEctg-r9">systemtest/target/failsafe-reports/TEST-io.strimzi.systemtest.security.custom.CustomCaST.xml</a>
+21981	**5** tests were completed in **1730s** with **5** passed, **0** failed and **0** skipped.
+21982	|Test suite|Passed|Failed|Skipped|Time|
+21983	|:---|---:|---:|---:|---:|
+21984	|[io.strimzi.systemtest.security.custom.CustomCaST](#user-content-tr-jiEctg-r9s0)|5 ✅|||1730s|
+21985	### ✅ <a id="user-content-tr-jiEctg-r9s0" href="#user-content-tr-jiEctg-r9s0">io.strimzi.systemtest.security.custom.CustomCaST</a>
+21986	```
+21987	✅ testReplacingCustomClusterKeyPairToInvokeRenewalProcess
+21988	✅ testReplacingCustomClientsKeyPairToInvokeRenewalProcess
+21989	✅ testCustomClusterCaAndClientsCaCertificates
+21990	✅ testReplaceCustomClusterCACertificateValidityToInvokeRenewalProcess
+21991	✅ testReplaceCustomClientsCACertificateValidityToInvokeRenewalProcess
+21992	```
+21993	## ✅ <a id="user-content-tr-jiEctg-r10" href="#user-content-tr-jiEctg-r10">systemtest/target/failsafe-reports/TEST-io.strimzi.systemtest.security.DisablingPkcs12StoresST.xml</a>
+21994	**1** tests were completed in **239s** with **1** passed, **0** failed and **0** skipped.
+21995	|Test suite|Passed|Failed|Skipped|Time|
+21996	|:---|---:|---:|---:|---:|
+21997	|[io.strimzi.systemtest.security.DisablingPkcs12StoresST](#user-content-tr-jiEctg-r10s0)|1 ✅|||239s|
+21998	### ✅ <a id="user-content-tr-jiEctg-r10s0" href="#user-content-tr-jiEctg-r10s0">io.strimzi.systemtest.security.DisablingPkcs12StoresST</a>
+21999	```
+22000	✅ testDisabledPKCS12Stores
+22001	```
+22002	## ✅ <a id="user-content-tr-jiEctg-r11" href="#user-content-tr-jiEctg-r11">systemtest/target/failsafe-reports/TEST-io.strimzi.systemtest.security.NetworkPoliciesST.xml</a>
+22003	**3** tests were completed in **1734s** with **3** passed, **0** failed and **0** skipped.
+22004	|Test suite|Passed|Failed|Skipped|Time|
+22005	|:---|---:|---:|---:|---:|
+22006	|[io.strimzi.systemtest.security.NetworkPoliciesST](#user-content-tr-jiEctg-r11s0)|3 ✅|||1734s|
+22007	### ✅ <a id="user-content-tr-jiEctg-r11s0" href="#user-content-tr-jiEctg-r11s0">io.strimzi.systemtest.security.NetworkPoliciesST</a>
+22008	```
+22009	✅ testNetworkPoliciesOnListenersWhenOperatorIsInSameNamespaceAsOperands
+22010	✅ testNPGenerationEnvironmentVariable
+22011	✅ testNPWhenOperatorIsInDifferentNamespaceThanOperand
+22012	```
+22013	## ✅ <a id="user-content-tr-jiEctg-r12" href="#user-content-tr-jiEctg-r12">systemtest/target/failsafe-reports/TEST-io.strimzi.systemtest.security.oauth.OauthAuthorizationST.xml</a>
+22014	**5** tests were completed in **536s** with **5** passed, **0** failed and **0** skipped.
+22015	|Test suite|Passed|Failed|Skipped|Time|
+22016	|:---|---:|---:|---:|---:|
+22017	|[io.strimzi.systemtest.security.oauth.OauthAuthorizationST](#user-content-tr-jiEctg-r12s0)|5 ✅|||536s|
+22018	### ✅ <a id="user-content-tr-jiEctg-r12s0" href="#user-content-tr-jiEctg-r12s0">io.strimzi.systemtest.security.oauth.OauthAuthorizationST</a>
+22019	```
+22020	✅ smokeTestForClients
+22021	✅ testTeamAWriteToTopic
+22022	✅ testTeamAReadFromTopic
+22023	✅ testTeamBWriteToTopic
+22024	✅ testTeamAWriteToTopicStartingWithXAndTeamBReadFromTopicStartingWithX
+22025	```
+22026	## ✅ <a id="user-content-tr-jiEctg-r13" href="#user-content-tr-jiEctg-r13">systemtest/target/failsafe-reports/TEST-io.strimzi.systemtest.security.oauth.OauthPlainST.xml</a>
+22027	**5** tests were completed in **786s** with **5** passed, **0** failed and **0** skipped.
+22028	|Test suite|Passed|Failed|Skipped|Time|
+22029	|:---|---:|---:|---:|---:|
+22030	|[io.strimzi.systemtest.security.oauth.OauthPlainST](#user-content-tr-jiEctg-r13s0)|5 ✅|||786s|
+22031	### ✅ <a id="user-content-tr-jiEctg-r13s0" href="#user-content-tr-jiEctg-r13s0">io.strimzi.systemtest.security.oauth.OauthPlainST</a>
+22032	```
+22033	✅ testProducerConsumerWithOauthMetrics
+22034	✅ testSaslPlainProducerConsumer
+22035	✅ testProducerConsumerMirrorMaker2WithOauthMetrics
+22036	✅ testProducerConsumerBridgeWithOauthMetrics
+22037	✅ testProducerConsumerConnectWithOauthMetrics
+22038	```
+22039	## ✅ <a id="user-content-tr-jiEctg-r14" href="#user-content-tr-jiEctg-r14">systemtest/target/failsafe-reports/TEST-io.strimzi.systemtest.security.PodSecurityProfilesST.xml</a>
+22040	**1** tests were completed in **826s** with **1** passed, **0** failed and **0** skipped.
+22041	|Test suite|Passed|Failed|Skipped|Time|
+22042	|:---|---:|---:|---:|---:|
+22043	|[io.strimzi.systemtest.security.PodSecurityProfilesST](#user-content-tr-jiEctg-r14s0)|1 ✅|||826s|
+22044	### ✅ <a id="user-content-tr-jiEctg-r14s0" href="#user-content-tr-jiEctg-r14s0">io.strimzi.systemtest.security.PodSecurityProfilesST</a>
+22045	```
+22046	✅ testOperandsWithRestrictedSecurityProfile
+22047	```
+22048	## ✅ <a id="user-content-tr-jiEctg-r15" href="#user-content-tr-jiEctg-r15">systemtest/target/failsafe-reports/TEST-io.strimzi.systemtest.security.SecurityST.xml</a>
+22049	**19** tests were completed in **8881s** with **19** passed, **0** failed and **0** skipped.
+22050	|Test suite|Passed|Failed|Skipped|Time|
+22051	|:---|---:|---:|---:|---:|
+22052	|[io.strimzi.systemtest.security.SecurityST](#user-content-tr-jiEctg-r15s0)|19 ✅|||8881s|
+22053	### ✅ <a id="user-content-tr-jiEctg-r15s0" href="#user-content-tr-jiEctg-r15s0">io.strimzi.systemtest.security.SecurityST</a>
+22054	```
+22055	✅ testAutoRenewCaCertsTriggerByExpiredCertificate
+22056	✅ testAutoReplaceClientsCaKeysTriggeredByAnno
+22057	✅ testAclWithSuperUser
+22058	✅ testAutoRenewClusterCaCertsTriggeredByAnno
+22059	✅ testCaRenewalBreakInMiddle
+22060	✅ testAutoRenewAllCaCertsTriggeredByAnno
+22061	✅ testCertRegeneratedAfterInternalCAisDeleted
+22062	✅ testKafkaAndKafkaConnectCipherSuites
+22063	✅ testAclRuleReadAndWrite
+22064	✅ testOwnerReferenceOfCASecrets
+22065	✅ testAutoRenewClientsCaCertsTriggeredByAnno
+22066	✅ testAutoReplaceClusterCaKeysTriggeredByAnno
+22067	✅ testAutoReplaceAllCaKeysTriggeredByAnno
+22068	✅ testClusterCACertRenew
+22069	✅ testKafkaAndKafkaConnectTlsVersion
+22070	✅ testTlsHostnameVerificationWithKafkaConnect
+22071	✅ testCertRenewalInMaintenanceTimeWindow
+22072	✅ testClientsCACertRenew
+22073	✅ testBrokerCertificatesIncludeFullCaChain
+22074	```
+22075	##[endgroup]
+22076	Prepare all required actions
+22077	Getting action download info
+22078	##[group]Run ./.github/actions/utils/check-and-status
+22079	with:
+22080	  sha: e2185c33ec1d2b3605fba980b54346775babaac5
+22081	  checkState: cancelled
+22082	  checkName: custom-all-amd64
+22083	  checkDescription: Test run for custom-all-amd64
+22084	env:
+22085	  KAFKA_VERSION: latest
+22086	  DOCKER_TAG: latest
+22087	  PROFILE: all
+22088	  ARCH: amd64
+22089	  STRIMZI_RBAC_SCOPE: CLUSTER
+22090	  CLUSTER_OPERATOR_INSTALL_TYPE: yaml
+22091	  STRIMZI_FEATURE_GATES:
+22092	  CLUSTER_SECURITY_ENCRYPTION: tls
+22093	  CLUSTER_SECURITY_AUTHENTICATION: mtls
+22094	  PARALLEL: 1
+22095	  IP_FAMILY: ipv4
+22096	  STRIMZI_DEFAULT_LOG_LEVEL: DEBUG
+22097	  OPERATOR_IMAGE_PULL_POLICY: IfNotPresent
+22098	  COMPONENTS_IMAGE_PULL_POLICY: IfNotPresent
+22099	  KIND_NODE_IMAGE: latest
+22100	  KUBE_VERSION: latest
+22101	  JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+22102	  JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+22103	  MAVEN_ARGS: -ntp
+22104	  DOCKER_REGISTRY: 10.0.20.30:5001
+22105	  CONNECT_BUILD_REGISTRY: 10.0.20.30:5001
+22106	  COMMIT: a341e26a44cb4ee10074fbc7c0d10439bfa02a03
+22107	  TAG: pr
+22108	  PULL_REQUEST: true
+22109	  DOCKER_ORG: strimzi
+22110	  CONNECT_IMAGE_WITH_FILE_SINK_PLUGIN: 10.0.20.30:5001/strimzi/connect-file-sink:latest
+22111	  KAFKA_TIERED_STORAGE_BASE_IMAGE: 10.0.20.30:5001/strimzi/kafka:latest-kafka-4.4.0
+22112	##[endgroup]
+22113	##[start-action display=Add issue/commit check;id=__self_6.comment-and-check]
+22114	##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+22115	with:
+22116	  script: const {owner, repo} = context.repo;
+22117
+22118	const checkState  = process.env.CHECK_STATE
+22119	const checkName   = process.env.CHECK_NAME
+22120	const desc      = process.env.CHECK_DESCRIPTION
+22121	let   sha       = process.env.SHA
+22122
+22123	//------------------------------------------------------------------
+22124	// 1) Work out HEAD SHA
+22125	//------------------------------------------------------------------
+22126	if (context.payload.pull_request) {
+22127	  sha ||= context.payload.pull_request.head.sha;
+22128	} else if (context.payload.issue?.pull_request) {
+22129	  if (!sha) {
+22130	    const pr = await github.request(
+22131	      context.payload.issue.pull_request.url);
+22132	    sha = pr.data.head.sha;
+22133	  }
+22134	} else {
+22135	  sha ||= context.sha;
+22136	}
+22137
+22138	core.info(`Going to work with the following sha: "${sha}".`);
+22139
+22140	if (sha) {
+22141	  //------------------------------------------------------------------
+22142	  // 2) Map state for commit status API
+22143	  //------------------------------------------------------------------
+22144	  const stateForStatusApi =
+22145	    checkState === 'pending' ? 'pending' :
+22146	    checkState === 'failure' ? 'failure' :
+22147	    checkState === 'error'   ? 'error'   :
+22148	    checkState === 'neutral' ? 'pending' : 'success';
+22149
+22150	  core.info(`Creating commit status "${checkName}"="${stateForStatusApi}" for sha: "${sha}".`);
+22151
+22152	  //------------------------------------------------------------------
+22153	  // 3) Create commit status (this creates separate status contexts)
+22154	  //------------------------------------------------------------------
+22155	  await github.rest.repos.createCommitStatus({
+22156	    owner, repo,
+22157	    sha,
+22158	    state: stateForStatusApi,
+22159	    context: checkName,
+22160	    description: desc,
+22161	    target_url:
+22162	      `${process.env.GITHUB_SERVER_URL}/${process.env.GITHUB_REPOSITORY}` +
+22163	      `/actions/runs/${process.env.GITHUB_RUN_ID}`
+22164	  });
+22165	}
+22166	  github-token: [REDACTED]
+22167	  debug: false
+22168	  user-agent: actions/github-script
+22169	  result-encoding: json
+22170	  retries: 0
+22171	  retry-exempt-status-codes: 400,401,403,404,422
+22172	env:
+22173	  KAFKA_VERSION: latest
+22174	  DOCKER_TAG: latest
+22175	  PROFILE: all
+22176	  ARCH: amd64
+22177	  STRIMZI_RBAC_SCOPE: CLUSTER
+22178	  CLUSTER_OPERATOR_INSTALL_TYPE: yaml
+22179	  STRIMZI_FEATURE_GATES:
+22180	  CLUSTER_SECURITY_ENCRYPTION: tls
+22181	  CLUSTER_SECURITY_AUTHENTICATION: mtls
+22182	  PARALLEL: 1
+22183	  IP_FAMILY: ipv4
+22184	  STRIMZI_DEFAULT_LOG_LEVEL: DEBUG
+22185	  OPERATOR_IMAGE_PULL_POLICY: IfNotPresent
+22186	  COMPONENTS_IMAGE_PULL_POLICY: IfNotPresent
+22187	  KIND_NODE_IMAGE: latest
+22188	  KUBE_VERSION: latest
+22189	  JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+22190	  JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+22191	  MAVEN_ARGS: -ntp
+22192	  DOCKER_REGISTRY: 10.0.20.30:5001
+22193	  CONNECT_BUILD_REGISTRY: 10.0.20.30:5001
+22194	  COMMIT: a341e26a44cb4ee10074fbc7c0d10439bfa02a03
+22195	  TAG: pr
+22196	  PULL_REQUEST: true
+22197	  DOCKER_ORG: strimzi
+22198	  CONNECT_IMAGE_WITH_FILE_SINK_PLUGIN: 10.0.20.30:5001/strimzi/connect-file-sink:latest
+22199	  KAFKA_TIERED_STORAGE_BASE_IMAGE: 10.0.20.30:5001/strimzi/kafka:latest-kafka-4.4.0
+22200	  CHECK_STATE: cancelled
+22201	  CHECK_NAME: custom-all-amd64
+22202	  CHECK_DESCRIPTION: Test run for custom-all-amd64
+22203	  SHA: e2185c33ec1d2b3605fba980b54346775babaac5
+22204	##[endgroup]
+22205	Going to work with the following sha: "e2185c33ec1d2b3605fba980b54346775babaac5".
+22206	Creating commit status "custom-all-amd64"="success" for sha: "e2185c33ec1d2b3605fba980b54346775babaac5".
+22207	##[end-action id=__self_6.comment-and-check;outcome=success;conclusion=success;duration_ms=694]
+22208	Post job cleanup.
+22209	##[start-action display=Cache cloud-provider-kind container image;id=__6001296c-3953-4d65-bae5-9fb14bc52b17.cache-cloud-provider-kind]
+22210	##[end-action id=__6001296c-3953-4d65-bae5-9fb14bc52b17.cache-cloud-provider-kind;outcome=skipped;conclusion=skipped;duration_ms=0]
+22211	##[start-action display=Cache registry Docker image;id=__6001296c-3953-4d65-bae5-9fb14bc52b17.cache-registry]
+22212	##[end-action id=__6001296c-3953-4d65-bae5-9fb14bc52b17.cache-registry;outcome=skipped;conclusion=skipped;duration_ms=0]
+22213	Post job cleanup.
+22214	##[start-action display=Run actions/setup-java@77dd5b2ce225ea11469928ac317850245a74ae78;id=__926cb638-ad08-45dd-903b-f025afe129f4.__actions_setup-java]
+22215	Post job cleanup.
+22216	##[end-action id=__926cb638-ad08-45dd-903b-f025afe129f4.__actions_setup-java;outcome=success;conclusion=success;duration_ms=107]
+22217	Post job cleanup.
+22218	[command]/usr/bin/git version
+22219	git version 2.56.1
+22220	Temporarily overriding HOME='/home/ubuntu/_work/_temp/8e8fa3e1-707a-45b2-87b4-f8cb523a5c12' before making global git config changes
+22221	Adding repository directory to the temporary git global config as a safe directory
+22222	[command]/usr/bin/git config --global --add safe.directory /home/ubuntu/_work/strimzi-kafka-operator/strimzi-kafka-operator
+22223	Removing SSH command configuration
+22224	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+22225	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+22226	Removing HTTP extra header
+22227	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+22228	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+22229	Removing includeIf entries pointing to credentials config files
+22230	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+22231	includeif.gitdir:/home/ubuntu/_work/strimzi-kafka-operator/strimzi-kafka-operator/.git.path
+22232	includeif.gitdir:/home/ubuntu/_work/strimzi-kafka-operator/strimzi-kafka-operator/.git/worktrees/*.path
+22233	includeif.gitdir:/github/workspace/.git.path
+22234	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+22235	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/ubuntu/_work/strimzi-kafka-operator/strimzi-kafka-operator/.git.path
+22236	/home/ubuntu/_work/_temp/git-credentials-22addb36-0dda-4aab-bd25-09d097970d3c.config
+22237	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/ubuntu/_work/strimzi-kafka-operator/strimzi-kafka-operator/.git.path \/home\/ubuntu\/_work\/_temp\/git\-credentials\-22addb36\-0dda\-4aab\-bd25\-09d097970d3c\.config
+22238	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/ubuntu/_work/strimzi-kafka-operator/strimzi-kafka-operator/.git/worktrees/*.path
+22239	/home/ubuntu/_work/_temp/git-credentials-22addb36-0dda-4aab-bd25-09d097970d3c.config
+22240	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/ubuntu/_work/strimzi-kafka-operator/strimzi-kafka-operator/.git/worktrees/*.path \/home\/ubuntu\/_work\/_temp\/git\-credentials\-22addb36\-0dda\-4aab\-bd25\-09d097970d3c\.config
+22241	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+22242	/github/runner_temp/git-credentials-22addb36-0dda-4aab-bd25-09d097970d3c.config
+22243	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-22addb36\-0dda\-4aab\-bd25\-09d097970d3c\.config
+22244	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+22245	/github/runner_temp/git-credentials-22addb36-0dda-4aab-bd25-09d097970d3c.config
+22246	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-22addb36\-0dda\-4aab\-bd25\-09d097970d3c\.config
+22247	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+22248	Removing credentials config '/home/ubuntu/_work/_temp/git-credentials-22addb36-0dda-4aab-bd25-09d097970d3c.config'
+22249	Cleaning up orphan processes
+22250	Terminate orphan process: pid (17942) (java)

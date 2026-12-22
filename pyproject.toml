@@ -28,6 +28,7 @@ dependencies = [
     "httpx2>=2.18.1",
     "psycopg[binary]>=3.3.10",
     "pydantic-settings>=2.16.4",
+    "pyyaml>=6.0.5",
     "sqlalchemy>=2.1.10",
     "typer>=0.29",
     "uvicorn>=0.58",
@@ -47,6 +48,7 @@ dev = [
     "pytest-cov>=7.1",
     "ruff>=0.17",
     "testcontainers>=4.15.0",
+    "types-pyyaml>=6.0.12.20261220",
 ]
 
 # --- Versioning: the version comes from git tags (see ADR-0001) -------------
@@ -104,7 +106,7 @@ select = [
 python_version = "3.13"
 strict = true
 warn_unreachable = true
-files = ["src", "tests"]
+files = ["src", "tests", "scripts"]
 
 [[tool.mypy.overrides]]
 # Tests are type-checked, but test functions do not need full annotations.

@@ -1,11 +1,12 @@
 """Command-line interface.
 
-Later milestones add `classify`, `flaky` and `dora`.
+Later milestones add `flaky` and `dora`.
 """
 
 import logging
 import signal
 import threading
+from contextlib import AbstractContextManager, nullcontext
 from datetime import UTC, datetime, timedelta
 from typing import Annotated
 
@@ -13,12 +14,23 @@ import typer
 import uvicorn
 from pydantic import ValidationError
 from pydantic_settings import BaseSettings
+from sqlalchemy import select
+from sqlalchemy.orm import Session
 
 from ci_radar import __version__, worker
 from ci_radar.api.app import create_app
-from ci_radar.config import BackfillSettings, DatabaseSettings, ServerSettings, WorkerSettings
+from ci_radar.classify.rules import load_rules
+from ci_radar.classify.service import queue_outdated
+from ci_radar.config import (
+    BackfillSettings,
+    DatabaseSettings,
+    RulesSettings,
+    ServerSettings,
+    WorkerSettings,
+)
 from ci_radar.db.engine import open_engine
 from ci_radar.db.migrate import upgrade
+from ci_radar.db.models import Classification
 from ci_radar.github.client import GitHubClient, GitHubError
 from ci_radar.ingest.backfill import backfill as run_backfill
 
@@ -27,6 +39,7 @@ app = typer.Typer(
     help="CI reliability radar for GitHub Actions.",
     no_args_is_help=True,
     add_completion=False,
+    pretty_exceptions_show_locals=False,  # local variables can hold secrets
 )
 
 
@@ -97,9 +110,20 @@ def run_worker() -> None:
     # Docker and Kubernetes stop a container with SIGTERM: finish the task, then exit.
     for number in (signal.SIGTERM, signal.SIGINT):
         signal.signal(number, lambda *_: stop.set())
-    with open_engine(settings.database_url) as engine:
+    ruleset = load_rules(settings.rules_dir)
+    log = logging.getLogger("ci_radar.worker")
+    log.info("loaded %d rules, version %s", len(ruleset.rules), ruleset.version)
+    token = settings.github_token
+    if token is None or not token.get_secret_value():
+        log.warning("CI_RADAR_GITHUB_TOKEN is not set: failures are classified without logs")
+        github: AbstractContextManager[GitHubClient | None] = nullcontext()
+    else:
+        # Tasks run inside a transaction, so long waits go back to the queue instead.
+        github = GitHubClient(token, settings.github_api_url, max_sleep=10)
+    with open_engine(settings.database_url) as engine, github as client:
         worker.run_forever(
             engine,
+            worker.build_handlers(client, ruleset),
             stop,
             retention_days=settings.payload_retention_days,
             poll_seconds=settings.worker_poll_seconds,
@@ -128,3 +152,35 @@ def backfill(
             f"{result.skipped} attempts skipped; "
             f"API requests left this hour: {client.rate_limit_remaining}"
         )
+
+
+@app.command("classify")
+def run_classify() -> None:
+    """Queue every failed job that the current rules have not classified yet."""
+    settings = _load(RulesSettings)
+    version = load_rules(settings.rules_dir).version
+    with open_engine(settings.database_url) as engine, Session(engine) as session, session.begin():
+        count = queue_outdated(session, version)
+    typer.echo(f"{count} jobs queued for rule set {version}; the worker classifies them")
+
+
+@app.command()
+def explain(job_id: Annotated[int, typer.Argument(help="GitHub job ID.")]) -> None:
+    """Show how a job was classified, and why. The newest answer comes last."""
+    with open_engine(_load(DatabaseSettings).database_url) as engine, Session(engine) as session:
+        rows = session.scalars(
+            select(Classification)
+            .where(Classification.job_id == job_id)
+            .order_by(Classification.id)
+        ).all()
+        if not rows:
+            typer.echo(f"job {job_id} has no classification", err=True)
+            raise typer.Exit(1)
+        for row in rows:
+            typer.echo(
+                f"{row.classified_at:%Y-%m-%d %H:%M} {row.failure_class} "
+                f"by {row.rule_id or 'no rule'}@{row.ruleset_version}"
+            )
+            for line in row.evidence:
+                where = f"line {line['number']}" if line["number"] else "annotation"
+                typer.echo(f"  {where}: {line['text']}")

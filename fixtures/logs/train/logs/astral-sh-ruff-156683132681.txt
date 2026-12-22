@@ -1,0 +1,409 @@
+0	Process completed with exit code 1.
+0	unexpected error: [invalid-argument-type] "Argument is incorrect: Expected `int`, found `Literal["a"]`"
+0	unexpected error: [invalid-argument-type] "Argument is incorrect: Expected `int`, found `Literal["a"]`"
+10889	        PASS [   0.107s] ( 9978/10205) ty_test::mdtest ruff_pull_types::pylint/potential-index-error.md
+10890	        FAIL [  16.743s] ( 9979/10205) ty_test::mdtest mdtest::generics/legacy/functions.md
+10891	  stdout ───
+10892
+10893	    running 1 test
+10894	##[error]unexpected error: [invalid-argument-type] "Argument is incorrect: Expected `int`, found `Literal["a"]`"
+10906	    To rerun this specific test, set the environment variable: MDTEST_TEST_FILTER='functions.md - Generic functions: L… - Constrained callback… (4741e74e7baed27c)'
+10907	    MDTEST_TEST_FILTER='functions.md - Generic functions: L… - Constrained callback… (4741e74e7baed27c)' cargo test -p ty_python_semantic --test mdtest -- generics/legacy/functions.md
+10908
+10909	    --------------------------------------------------
+10910
+10911
+10912
+10913	    failures:
+10914	        mdtest::generics/legacy/functions.md
+10915
+10916	    test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 16.73s
+10917
+10918
+10919	        PASS [   0.085s] ( 9980/10205) ty_test::mdtest ruff_pull_types::pylint/redeclared-assigned-name.md
+10920	        PASS [   0.069s] ( 9981/10205) ty_test::mdtest ruff_pull_types::pylint/self-assigning-variable.md
+10921	        PASS [   0.143s] ( 9982/10205) ty_test::mdtest ruff_pull_types::pylint/property-with-parameters.md
+10922	        PASS [   0.229s] ( 9983/10205) ty_test::mdtest ruff_pull_types::pylint/nested-min-max.md
+10923	        PASS [   0.107s] ( 9984/10205) ty_test::mdtest ruff_pull_types::pylint/redefined-slots-in-subclass.md
+10924	        PASS [   0.132s] ( 9985/10205) ty_test::mdtest ruff_pull_types::pylint/raise-stop-iteration-in-generator.md
+10925	        PASS [   0.087s] ( 9986/10205) ty_test::mdtest ruff_pull_types::pylint/return-in-init.md
+10926	        PASS [   0.111s] ( 9987/10205) ty_test::mdtest ruff_pull_types::pylint/repeated-equality-comparison.md
+10927	        PASS [   0.095s] ( 9988/10205) ty_test::mdtest ruff_pull_types::pylint/repeated-keyword-argument.md
+10928	        PASS [   0.128s] ( 9989/10205) ty_test::mdtest ruff_pull_types::pylint/redefined-for-or-with-target.md
+10929	        PASS [   0.100s] ( 9990/10205) ty_test::mdtest ruff_pull_types::pylint/self-or-cls-assignment.md
+10930	        PASS [   0.094s] ( 9991/10205) ty_test::mdtest ruff_pull_types::pylint/single-string-slots.md
+10931	        PASS [   0.165s] ( 9992/10205) ty_test::mdtest ruff_pull_types::pylint/redefined-parameter-from-local.md
+10932	        PASS [   0.117s] ( 9993/10205) ty_test::mdtest ruff_pull_types::pylint/shallow-copy-environ.md
+10933	        PASS [   0.054s] ( 9994/10205) ty_test::mdtest ruff_pull_types::pylint/too-many-locals.md
+10934	        PASS [   0.090s] ( 9995/10205) ty_test::mdtest ruff_pull_types::pylint/super-without-brackets.md
+10935	        PASS [   0.103s] ( 9996/10205) ty_test::mdtest ruff_pull_types::pylint/singledispatchmethod-function.md
+10936	        PASS [   0.095s] ( 9997/10205) ty_test::mdtest ruff_pull_types::pylint/swap-with-temporary-variable.md
+10937	        PASS [   0.099s] ( 9998/10205) ty_test::mdtest ruff_pull_types::pylint/too-many-branches.md
+10938	        PASS [   0.161s] ( 9999/10205) ty_test::mdtest ruff_pull_types::pylint/singledispatch-method.md
+10939	        PASS [   0.118s] (10000/10205) ty_test::mdtest ruff_pull_types::pylint/too-many-boolean-expressions.md
+10940	        PASS [   0.089s] (10001/10205) ty_test::mdtest ruff_pull_types::pylint/too-many-nested-blocks.md
+10941	        PASS [   0.089s] (10002/10205) ty_test::mdtest ruff_pull_types::pylint/too-many-parameters.md
+10942	        PASS [   0.045s] (10003/10205) ty_test::mdtest ruff_pull_types::pylint/type-bivariance.md
+10943	        PASS [   0.087s] (10004/10205) ty_test::mdtest ruff_pull_types::pylint/too-many-positional-parameters.md
+10944	        PASS [   0.151s] (10005/10205) ty_test::mdtest ruff_pull_types::pylint/subprocess-run-without-check.md
+10945	        PASS [   0.085s] (10006/10205) ty_test::mdtest ruff_pull_types::pylint/too-many-public-methods.md
+10946	        PASS [   0.043s] (10007/10205) ty_test::mdtest ruff_pull_types::pylint/type-name-incorrect-variance.md
+10947	        PASS [   0.158s] (10008/10205) ty_test::mdtest ruff_pull_types::pylint/sys-exit-alias.md
+10948	        PASS [   0.101s] (10009/10205) ty_test::mdtest ruff_pull_types::pylint/too-many-return-statements.md
+10949	        PASS [   0.091s] (10010/10205) ty_test::mdtest ruff_pull_types::pylint/too-many-statements.md
+10950	        PASS [   0.195s] (10011/10205) ty_test::mdtest ruff_pull_types::pylint/subprocess-popen-preexec-fn.md
+10951	        PASS [   0.100s] (10012/10205) ty_test::mdtest ruff_pull_types::pylint/too-many-statements-in-try-clause.md
+10952	        PASS [   0.078s] (10013/10205) ty_test::mdtest ruff_pull_types::pylint/type-param-name-mismatch.md
+10953	        SLOW [> 16.000s] (───────────) ty_test::mdtest mdtest::generics/pep695/functions.md
+10954	        PASS [   0.091s] (10014/10205) ty_test::mdtest ruff_pull_types::pylint/unescaped-backspace-character.md
+10955	        PASS [   0.104s] (10015/10205) ty_test::mdtest ruff_pull_types::pylint/unexpected-special-method-signature.md
+10956	        PASS [   0.104s] (10016/10205) ty_test::mdtest ruff_pull_types::pylint/unnecessary-direct-lambda-call.md
+10957	        PASS [   0.095s] (10017/10205) ty_test::mdtest ruff_pull_types::pylint/unreachable-code.md
+10958	        PASS [   0.098s] (10018/10205) ty_test::mdtest ruff_pull_types::pylint/useless-return.md
+10959	        PASS [   0.158s] (10019/10205) ty_test::mdtest ruff_pull_types::pylint/unnecessary-dict-index-lookup.md
+10960	        PASS [   0.106s] (10020/10205) ty_test::mdtest ruff_pull_types::pylint/useless-with-lock.md
+10961	        PASS [   0.138s] (10021/10205) ty_test::mdtest ruff_pull_types::pylint/unused-self.md
+10962	        PASS [   0.166s] (10022/10205) ty_test::mdtest ruff_pull_types::pylint/unnecessary-list-index-lookup.md
+10963	        PASS [   0.101s] (10023/10205) ty_test::mdtest ruff_pull_types::pylint/yield-from-in-async-function.md
+10964	        PASS [   0.182s] (10024/10205) ty_test::mdtest ruff_pull_types::pylint/unnecessary-dunder-call.md
+10965	        PASS [   0.093s] (10025/10205) ty_test::mdtest ruff_pull_types::pylint/yield-in-init.md
+10966	        PASS [   0.184s] (10026/10205) ty_test::mdtest ruff_pull_types::pylint/unnecessary-lambda.md
+10967	        PASS [   0.105s] (10027/10205) ty_test::mdtest ruff_pull_types::pyupgrade/datetime-timezone-utc.md
+10968	        PASS [   0.174s] (10028/10205) ty_test::mdtest ruff_pull_types::pylint/useless-else-on-loop.md
+10969	        PASS [   0.125s] (10029/10205) ty_test::mdtest ruff_pull_types::pyupgrade/deprecated-abc-decorator.md
+10970	        PASS [   0.193s] (10030/10205) ty_test::mdtest ruff_pull_types::pylint/useless-exception-statement.md
+10971	        PASS [   0.110s] (10031/10205) ty_test::mdtest ruff_pull_types::pyupgrade/deprecated-c-element-tree.md
+10972	        PASS [   0.100s] (10032/10205) ty_test::mdtest ruff_pull_types::pyupgrade/deprecated-mock-import.md
+10973	        PASS [   0.088s] (10033/10205) ty_test::mdtest ruff_pull_types::pyupgrade/extraneous-parentheses-whitespace.md
+10974	        PASS [   0.098s] (10034/10205) ty_test::mdtest ruff_pull_types::pyupgrade/deprecated-unittest-alias.md
+10975	        PASS [   0.088s] (10035/10205) ty_test::mdtest ruff_pull_types::pyupgrade/functional-typed-dict.md
+10976	        PASS [   0.094s] (10036/10205) ty_test::mdtest ruff_pull_types::pyupgrade/functional-named-tuple.md
+10977	        PASS [   0.139s] (10037/10205) ty_test::mdtest ruff_pull_types::pyupgrade/deprecated-import.md
+10978	        PASS [   0.284s] (10038/10205) ty_test::mdtest ruff_pull_types::pylint/unspecified-encoding.md
+10979	        PASS [   0.118s] (10039/10205) ty_test::mdtest ruff_pull_types::pyupgrade/lru-cache-call-without-arguments.md
+10980	        PASS [   0.142s] (10040/10205) ty_test::mdtest ruff_pull_types::pyupgrade/extraneous-parentheses.md
+10981	        PASS [   0.122s] (10041/10205) ty_test::mdtest ruff_pull_types::pyupgrade/manual-str-enum.md
+10982	        PASS [   0.138s] (10042/10205) ty_test::mdtest ruff_pull_types::pyupgrade/lru-cache-with-maxsize-none.md
+10983	        PASS [   0.089s] (10043/10205) ty_test::mdtest ruff_pull_types::pyupgrade/non-pep646-unpack.md
+10984	        PASS [   0.124s] (10044/10205) ty_test::mdtest ruff_pull_types::pyupgrade/non-pep585-annotation.md
+10985	        PASS [   0.115s] (10045/10205) ty_test::mdtest ruff_pull_types::pyupgrade/non-pep604-annotation-optional.md
+10986	        PASS [   0.090s] (10046/10205) ty_test::mdtest ruff_pull_types::pyupgrade/non-pep695-type-alias.md
+10987	        PASS [   0.118s] (10047/10205) ty_test::mdtest ruff_pull_types::pyupgrade/non-pep695-generic-function.md
+10988	        PASS [   0.140s] (10048/10205) ty_test::mdtest ruff_pull_types::pyupgrade/non-pep604-annotation-union.md
+10989	        PASS [   0.140s] (10049/10205) ty_test::mdtest ruff_pull_types::pyupgrade/non-pep695-generic-class.md
+10990	        PASS [   0.105s] (10050/10205) ty_test::mdtest ruff_pull_types::pyupgrade/outdated-version-block-whitespace.md
+10991	        PASS [   0.134s] (10051/10205) ty_test::mdtest ruff_pull_types::pyupgrade/os-error-alias.md
+10992	        PASS [   0.150s] (10052/10205) ty_test::mdtest ruff_pull_types::pyupgrade/open-alias.md
+10993	        PASS [   0.095s] (10053/10205) ty_test::mdtest ruff_pull_types::pyupgrade/str-format-whitespace.md
+10994	        PASS [   0.155s] (10054/10205) ty_test::mdtest ruff_pull_types::pyupgrade/pep-695.md
+10995	        PASS [   0.132s] (10055/10205) ty_test::mdtest ruff_pull_types::pyupgrade/private-type-parameter.md
+10996	        PASS [   0.155s] (10056/10205) ty_test::mdtest ruff_pull_types::pyupgrade/printf-string-formatting.md
+10997	        PASS [   0.095s] (10057/10205) ty_test::mdtest ruff_pull_types::pyupgrade/type-of-primitive.md
+10998	        PASS [   0.096s] (10058/10205) ty_test::mdtest ruff_pull_types::pyupgrade/typing-text-str-alias.md
+10999	        PASS [   0.092s] (10059/10205) ty_test::mdtest ruff_pull_types::pyupgrade/unicode-kind-prefix.md
+11000	        PASS [   0.212s] (10060/10205) ty_test::mdtest ruff_pull_types::pyupgrade/outdated-version-block.md
+11001	        PASS [   0.077s] (10061/10205) ty_test::mdtest ruff_pull_types::pyupgrade/unnecessary-class-parentheses.md
+11002	        PASS [   0.144s] (10062/10205) ty_test::mdtest ruff_pull_types::pyupgrade/subprocess-run-with-universal-newlines.md
+11003	        PASS [   0.195s] (10063/10205) ty_test::mdtest ruff_pull_types::pyupgrade/redundant-open-modes.md
+11004	        PASS [   0.175s] (10064/10205) ty_test::mdtest ruff_pull_types::pyupgrade/subprocess-run-with-piped-stdout-and-stderr.md
+11005	        PASS [   0.105s] (10065/10205) ty_test::mdtest ruff_pull_types::pyupgrade/unnecessary-encode-utf8.md
+11006	        PASS [   0.115s] (10066/10205) ty_test::mdtest ruff_pull_types::pyupgrade/unnecessary-default-type-arguments.md
+11007	        PASS [   0.098s] (10067/10205) ty_test::mdtest ruff_pull_types::pyupgrade/unnecessary-future-import.md
+11008	        PASS [   0.165s] (10068/10205) ty_test::mdtest ruff_pull_types::pyupgrade/unnecessary-builtin-import.md
+11009	        PASS [   0.082s] (10069/10205) ty_test::mdtest ruff_pull_types::pyupgrade/useless-class-metaclass-type.md
+11010	        PASS [   0.233s] (10070/10205) ty_test::mdtest ruff_pull_types::pyupgrade/str-format.md
+11011	        PASS [   0.083s] (10071/10205) ty_test::mdtest ruff_pull_types::pyupgrade/useless-object-inheritance.md
+11012	        PASS [   0.094s] (10072/10205) ty_test::mdtest ruff_pull_types::pyupgrade/useless-metaclass-type.md
+11013	        PASS [   0.262s] (10073/10205) ty_test::mdtest ruff_pull_types::pyupgrade/redundant-super-arguments.md
+11014	        SLOW [>  8.000s] (───────────) ty_test::mdtest mdtest::type_properties/constraints.md
+11015	        PASS [   0.091s] (10074/10205) ty_test::mdtest ruff_pull_types::pyupgrade/while-one.md
+11016	        PASS [   0.154s] (10075/10205) ty_test::mdtest ruff_pull_types::pyupgrade/unnecessary-positional-str-format-indices.md
+11017	        PASS [   0.091s] (10076/10205) ty_test::mdtest ruff_pull_types::refurb/consecutive-global-or-nonlocal-statements.md
+11018	        PASS [   0.115s] (10077/10205) ty_test::mdtest ruff_pull_types::refurb/bit-count.md
+11019	        PASS [   0.148s] (10078/10205) ty_test::mdtest ruff_pull_types::pyupgrade/yield-in-for-loop.md
+11020	        PASS [   0.084s] (10079/10205) ty_test::mdtest ruff_pull_types::refurb/hardcoded-math-constant.md
+11021	        PASS [   0.209s] (10080/10205) ty_test::mdtest ruff_pull_types::pyupgrade/unnecessary-literal-constructor.md
+11022	        PASS [   0.091s] (10081/10205) ty_test::mdtest ruff_pull_types::refurb/hardcoded-string-charset.md
+11023	        PASS [   0.075s] (10082/10205) ty_test::mdtest ruff_pull_types::refurb/if-expr-min-max.md
+11024	        PASS [   0.114s] (10083/10205) ty_test::mdtest ruff_pull_types::refurb/delete-full-slice.md
+11025	        PASS [   0.128s] (10084/10205) ty_test::mdtest ruff_pull_types::refurb/fromisoformat-replace-z.md
+11026	        PASS [   0.167s] (10085/10205) ty_test::mdtest ruff_pull_types::refurb/check-and-remove-from-set.md
+11027	        PASS [   0.134s] (10086/10205) ty_test::mdtest ruff_pull_types::refurb/hashlib-digest-hex.md
+11028	        PASS [   0.091s] (10087/10205) ty_test::mdtest ruff_pull_types::refurb/if-expr-with-body-as-condition.md
+11029	        PASS [   0.103s] (10088/10205) ty_test::mdtest ruff_pull_types::refurb/isinstance-type-none.md
+11030	        PASS [   0.120s] (10089/10205) ty_test::mdtest ruff_pull_types::refurb/int-on-sliced-str.md
+11031	        PASS [   0.206s] (10090/10205) ty_test::mdtest ruff_pull_types::refurb/for-loop-set-mutations.md
+11032	        PASS [   0.102s] (10091/10205) ty_test::mdtest ruff_pull_types::refurb/print-empty-string.md
+11033	        PASS [   0.116s] (10092/10205) ty_test::mdtest ruff_pull_types::refurb/meta-class-abc-meta.md
+11034	        PASS [   0.149s] (10093/10205) ty_test::mdtest ruff_pull_types::refurb/implicit-cwd.md
+11035	        PASS [   0.235s] (10094/10205) ty_test::mdtest ruff_pull_types::refurb/for-loop-writes.md
+11036	        PASS [   0.111s] (10095/10205) ty_test::mdtest ruff_pull_types::refurb/redundant-log-base.md
+11037	        PASS [   0.112s] (10096/10205) ty_test::mdtest ruff_pull_types::refurb/regex-flag-alias.md
+11038	        PASS [   0.174s] (10097/10205) ty_test::mdtest ruff_pull_types::refurb/list-reverse-copy.md
+11039	        PASS [   0.192s] (10098/10205) ty_test::mdtest ruff_pull_types::refurb/manual-path-write.md
+11040	        PASS [   0.100s] (10099/10205) ty_test::mdtest ruff_pull_types::refurb/slice-copy.md
+11041	        PASS [   0.194s] (10100/10205) ty_test::mdtest ruff_pull_types::refurb/readlines-in-for.md
+11042	        PASS [   0.190s] (10101/10205) ty_test::mdtest ruff_pull_types::refurb/reimplemented-operator.md
+11043	        PASS [   0.152s] (10102/10205) ty_test::mdtest ruff_pull_types::refurb/reimplemented-starmap.md
+11044	        PASS [   0.241s] (10103/10205) ty_test::mdtest ruff_pull_types::refurb/manual-path-read.md
+11045	        PASS [   0.133s] (10104/10205) ty_test::mdtest ruff_pull_types::refurb/sorted-min-max.md
+11046	        PASS [   0.165s] (10105/10205) ty_test::mdtest ruff_pull_types::refurb/repeated-append.md
+11047	        PASS [   0.106s] (10106/10205) ty_test::mdtest ruff_pull_types::refurb/type-none-comparison.md
+11048	        PASS [   0.173s] (10107/10205) ty_test::mdtest ruff_pull_types::refurb/slice-to-remove-prefix-or-suffix.md
+11049	        PASS [   0.092s] (10108/10205) ty_test::mdtest ruff_pull_types::ruff/assert-with-print-message.md
+11050	        PASS [   0.186s] (10109/10205) ty_test::mdtest ruff_pull_types::refurb/subclass-builtin.md
+11051	        PASS [   0.099s] (10110/10205) ty_test::mdtest ruff_pull_types::ruff/assignment-in-assert.md
+11052	        PASS [   0.228s] (10111/10205) ty_test::mdtest ruff_pull_types::refurb/single-item-membership-test.md
+11053	        PASS [   0.167s] (10112/10205) ty_test::mdtest ruff_pull_types::refurb/unnecessary-enumerate.md
+11054	        PASS [   0.181s] (10113/10205) ty_test::mdtest ruff_pull_types::refurb/unnecessary-from-float.md
+11055	        PASS [   0.159s] (10114/10205) ty_test::mdtest ruff_pull_types::refurb/verbose-decimal-constructor.md
+11056	        PASS [   0.104s] (10115/10205) ty_test::mdtest ruff_pull_types::ruff/dataclass-enum.md
+11057	        SLOW [> 17.000s] (───────────) ty_test::mdtest mdtest::generics/pep695/functions.md
+11058	        PASS [   0.141s] (10116/10205) ty_test::mdtest ruff_pull_types::ruff/collection-literal-concatenation.md
+11059	        PASS [   0.129s] (10117/10205) ty_test::mdtest ruff_pull_types::ruff/decimal-from-float-literal.md
+11060	        PASS [   0.150s] (10118/10205) ty_test::mdtest ruff_pull_types::ruff/class-with-mixed-type-vars.md
+11061	        PASS [   0.107s] (10119/10205) ty_test::mdtest ruff_pull_types::ruff/duplicate-entry-in-dunder-all.md
+11062	        PASS [   0.109s] (10120/10205) ty_test::mdtest ruff_pull_types::ruff/empty-percent-format-cell.md
+11063	        PASS [   0.097s] (10121/10205) ty_test::mdtest ruff_pull_types::ruff/f-string-percent-format.md
+11064	        PASS [   0.073s] (10122/10205) ty_test::mdtest ruff_pull_types::ruff/if-expr-with-identical-branches.md
+11065	        PASS [   0.128s] (10123/10205) ty_test::mdtest ruff_pull_types::ruff/explicit-f-string-type-conversion.md
+11066	        PASS [   0.186s] (10124/10205) ty_test::mdtest ruff_pull_types::ruff/default-factory-kwarg.md
+11067	        PASS [   0.012s] (10125/10205) ty_test::mdtest ruff_pull_types::ruff/invalid-pyproject-toml.md
+11068	        PASS [   0.244s] (10126/10205) ty_test::mdtest ruff_pull_types::ruff/asyncio-dangling-task.md
+11069	        PASS [   0.082s] (10127/10205) ty_test::mdtest ruff_pull_types::ruff/indented-form-feed.md
+11070	        PASS [   0.121s] (10128/10205) ty_test::mdtest ruff_pull_types::ruff/if-key-in-dict-del.md
+11071	        PASS [   0.124s] (10129/10205) ty_test::mdtest ruff_pull_types::ruff/implicit-class-var-in-dataclass.md
+11072	        PASS [   0.113s] (10130/10205) ty_test::mdtest ruff_pull_types::ruff/incorrectly-parenthesized-tuple-in-subscript.md
+11073	        PASS [   0.178s] (10131/10205) ty_test::mdtest ruff_pull_types::ruff/float-equality-comparison.md
+11074	        PASS [   0.221s] (10132/10205) ty_test::mdtest ruff_pull_types::ruff/falsy-dict-get-fallback.md
+11075	        PASS [   0.139s] (10133/10205) ty_test::mdtest ruff_pull_types::ruff/invalid-formatter-suppression-comment.md
+11076	        PASS [   0.166s] (10134/10205) ty_test::mdtest ruff_pull_types::ruff/in-empty-collection.md
+11077	        PASS [   0.083s] (10135/10205) ty_test::mdtest ruff_pull_types::ruff/needless-else.md
+11078	        PASS [   0.167s] (10136/10205) ty_test::mdtest ruff_pull_types::ruff/invalid-index-type.md
+11079	        PASS [   0.079s] (10137/10205) ty_test::mdtest ruff_pull_types::ruff/never-union.md
+11080	        PASS [   0.161s] (10138/10205) ty_test::mdtest ruff_pull_types::ruff/logging-eager-conversion.md
+11081	        PASS [   0.131s] (10139/10205) ty_test::mdtest ruff_pull_types::ruff/method-receiver-default.md
+11082	        PASS [   0.315s] (10140/10205) ty_test::mdtest ruff_pull_types::ruff/fallible-context-manager.md
+11083	        PASS [   0.195s] (10141/10205) ty_test::mdtest ruff_pull_types::ruff/map-int-version-parsing.md
+11084	        PASS [   0.142s] (10142/10205) ty_test::mdtest ruff_pull_types::ruff/mutable-fromkeys-value.md
+11085	        FAIL [  17.325s] (10143/10205) ty_test::mdtest mdtest::generics/pep695/functions.md
+11086	  stdout ───
+11087
+11088	    running 1 test
+11089	##[error]unexpected error: [invalid-argument-type] "Argument is incorrect: Expected `int`, found `Literal["a"]`"
+11090	    test mdtest::generics/pep695/functions.md ... FAILED
+11091
+11092	    failures:
+11093
+11094	    ---- mdtest::generics/pep695/functions.md ----
+11095
+11096
+11097	    functions.md - Generic functions: P… - Constrained callback… (eb39950402e0f290)
+11098
+11099	    crates/ty_python_semantic/resources/mdtest/generics/pep695/functions.md:2401 unexpected error: [invalid-argument-type] "Argument is incorrect: Expected `int`, found `Literal["a"]`"
+11100
+11101	    To rerun this specific test, set the environment variable: MDTEST_TEST_FILTER='functions.md - Generic functions: P… - Constrained callback… (eb39950402e0f290)'
+11102	    MDTEST_TEST_FILTER='functions.md - Generic functions: P… - Constrained callback… (eb39950402e0f290)' cargo test -p ty_python_semantic --test mdtest -- generics/pep695/functions.md
+11103
+11104	    --------------------------------------------------
+11105
+11106
+11107
+11108	    failures:
+11109	        mdtest::generics/pep695/functions.md
+11110
+11111	    test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 17.31s
+11112
+11113
+11114	        PASS [   0.114s] (10144/10205) ty_test::mdtest ruff_pull_types::ruff/non-string-literal-as-assert-message.md
+11115	        PASS [   0.040s] (10145/10205) ty_test::mdtest ruff_pull_types::ruff/pytest-fixture-autouse.md
+11116	        PASS [   0.184s] (10146/10205) ty_test::mdtest ruff_pull_types::ruff/mutable-dataclass-field-default.md
+11117	        PASS [   0.109s] (10147/10205) ty_test::mdtest ruff_pull_types::ruff/none-not-at-end-of-union.md
+11118	        PASS [   0.218s] (10148/10205) ty_test::mdtest ruff_pull_types::ruff/mutable-class-default.md
+11119	        PASS [   0.355s] (10149/10205) ty_test::mdtest ruff_pull_types::ruff/function-call-in-dataclass-field-default.md
+11120	        PASS [   0.159s] (10150/10205) ty_test::mdtest ruff_pull_types::ruff/non-octal-permissions.md
+11121	        PASS [   0.113s] (10151/10205) ty_test::mdtest ruff_pull_types::ruff/noqa-comments.md
+11122	        PASS [   0.015s] (10152/10205) ty_test::mdtest ruff_pull_types::ruff/rule-codes-in-selectors.md
+11123	        PASS [   0.017s] (10153/10205) ty_test::mdtest ruff_pull_types::ruff/renamed-rule.md
+11124	        PASS [   0.184s] (10154/10205) ty_test::mdtest ruff_pull_types::ruff/non-empty-init-module.md
+11125	        PASS [   0.016s] (10155/10205) ty_test::mdtest ruff_pull_types::ruff/suppression-directives.md
+11126	        PASS [   0.029s] (10156/10205) ty_test::mdtest ruff_pull_types::ruff/rule-codes-in-suppression-comments.md
+11127	        PASS [   0.138s] (10157/10205) ty_test::mdtest ruff_pull_types::ruff/possibly-missing-f-string-prefix.md
+11128	        PASS [   0.113s] (10158/10205) ty_test::mdtest ruff_pull_types::ruff/property-without-return.md
+11129	        PASS [   0.157s] (10159/10205) ty_test::mdtest ruff_pull_types::ruff/os-path-commonprefix.md
+11130	        PASS [   0.115s] (10160/10205) ty_test::mdtest ruff_pull_types::ruff/pytest-legacy-callable-form.md
+11131	        PASS [   0.162s] (10161/10205) ty_test::mdtest ruff_pull_types::ruff/post-init-default.md
+11132	        PASS [   0.121s] (10162/10205) ty_test::mdtest ruff_pull_types::ruff/pytest-raises-ambiguous-pattern.md
+11133	        PASS [   0.128s] (10163/10205) ty_test::mdtest ruff_pull_types::ruff/quadratic-list-summation.md
+11134	        PASS [   0.114s] (10164/10205) ty_test::mdtest ruff_pull_types::ruff/redundant-bool-literal.md
+11135	        PASS [   0.122s] (10165/10205) ty_test::mdtest ruff_pull_types::ruff/renamed-rule-in-suppression-comment.md
+11136	        PASS [   0.135s] (10166/10205) ty_test::mdtest ruff_pull_types::ruff/starmap-zip-whitespace.md
+11137	        PASS [   0.131s] (10167/10205) ty_test::mdtest ruff_pull_types::ruff/unclear-boolean-precedence.md
+11138	        PASS [   0.106s] (10168/10205) ty_test::mdtest ruff_pull_types::ruff/unnecessary-if.md
+11139	        PASS [   0.099s] (10169/10205) ty_test::mdtest ruff_pull_types::ruff/unnecessary-nested-literal.md
+11140	        PASS [   0.177s] (10170/10205) ty_test::mdtest ruff_pull_types::ruff/starmap-zip.md
+11141	        PASS [   0.126s] (10171/10205) ty_test::mdtest ruff_pull_types::ruff/unnecessary-key-check.md
+11142	        PASS [   0.169s] (10172/10205) ty_test::mdtest ruff_pull_types::ruff/unnecessary-assign-before-yield.md
+11143	        PASS [   0.193s] (10173/10205) ty_test::mdtest ruff_pull_types::ruff/tarfile-ignore-zeros-true.md
+11144	        SLOW [>  9.000s] (───────────) ty_test::mdtest mdtest::type_properties/constraints.md
+11145	        PASS [   0.181s] (10174/10205) ty_test::mdtest ruff_pull_types::ruff/unnecessary-empty-iterable-within-deque-call.md
+11146	        PASS [   0.222s] (10175/10205) ty_test::mdtest ruff_pull_types::ruff/shared-clock-mock.md
+11147	        PASS [   0.176s] (10176/10205) ty_test::mdtest ruff_pull_types::ruff/unnecessary-iterable-allocation-for-first-element.md
+11148	        PASS [   0.149s] (10177/10205) ty_test::mdtest ruff_pull_types::ruff/unnecessary-regular-expression-compile.md
+11149	        PASS [   0.012s] (10178/10205) ty_test::mdtest ruff_pull_types::test-rules/panicy-test-rule.md
+11150	        PASS [   0.158s] (10179/10205) ty_test::mdtest ruff_pull_types::ruff/unnecessary-regular-expression.md
+11151	        PASS [   0.032s] (10180/10205) ty_test::mdtest ruff_pull_types::suppression/noqa.md
+11152	        PASS [   0.170s] (10181/10205) ty_test::mdtest ruff_pull_types::ruff/unnecessary-round.md
+11153	        PASS [   0.081s] (10182/10205) ty_test::mdtest ruff_pull_types::ruff/useless-finally.md
+11154	        PASS [   0.175s] (10183/10205) ty_test::mdtest ruff_pull_types::ruff/unraw-re-pattern.md
+11155	        PASS [   0.156s] (10184/10205) ty_test::mdtest ruff_pull_types::ruff/unsorted-dunder-all.md
+11156	        PASS [   0.281s] (10185/10205) ty_test::mdtest ruff_pull_types::ruff/unnecessary-cast-to-int.md
+11157	        PASS [   0.161s] (10186/10205) ty_test::mdtest ruff_pull_types::ruff/unsorted-dunder-slots.md
+11158	        PASS [   0.146s] (10187/10205) ty_test::mdtest ruff_pull_types::ruff/unused-suppression-comment.md
+11159	        PASS [   0.091s] (10188/10205) ty_test::mdtest ruff_pull_types::tryceratops/raise-exception-or-base-exception.md
+11160	        PASS [   0.008s] (10189/10205) ty_vendored tests::typeshed_vfs_consistent_with_vendored_stubs
+11161	        PASS [   0.170s] (10190/10205) ty_test::mdtest ruff_pull_types::ruff/unused-async.md
+11162	        PASS [   0.103s] (10191/10205) ty_test::mdtest ruff_pull_types::tryceratops/logging-error-instead-of-exception.md
+11163	        PASS [   0.004s] (10192/10205) ty_vendored tests::typeshed_zip_created_at_build_time
+11164	        PASS [   0.170s] (10193/10205) ty_test::mdtest ruff_pull_types::ruff/unused-unpacked-variable.md
+11165	        PASS [   0.102s] (10194/10205) ty_test::mdtest ruff_pull_types::tryceratops/raise-within-try.md
+11166	        PASS [   0.105s] (10195/10205) ty_test::mdtest ruff_pull_types::tryceratops/raise-exception-with-message.md
+11167	        PASS [   0.157s] (10196/10205) ty_test::mdtest ruff_pull_types::ruff/zip-instead-of-pairwise.md
+11168	        PASS [   0.173s] (10197/10205) ty_test::mdtest ruff_pull_types::suppression/ignore.md
+11169	        PASS [   0.087s] (10198/10205) ty_test::mdtest ruff_pull_types::tryceratops/useless-try-except.md
+11170	        PASS [   0.104s] (10199/10205) ty_test::mdtest ruff_pull_types::tryceratops/try-consider-else.md
+11171	        PASS [   0.220s] (10200/10205) ty_test::mdtest ruff_pull_types::ruff/used-dummy-variable.md
+11172	        PASS [   0.143s] (10201/10205) ty_test::mdtest ruff_pull_types::tryceratops/redundant-exception-in-logging-message.md
+11173	        PASS [   0.121s] (10202/10205) ty_test::mdtest ruff_pull_types::tryceratops/verbose-raise.md
+11174	        PASS [   0.130s] (10203/10205) ty_test::mdtest ruff_pull_types::typing.md
+11175	        PASS [   0.177s] (10204/10205) ty_test::mdtest ruff_pull_types::tryceratops/type-check-without-type-error.md
+11176	        SLOW [> 10.000s] (───────────) ty_test::mdtest mdtest::type_properties/constraints.md
+11177	        SLOW [> 11.000s] (───────────) ty_test::mdtest mdtest::type_properties/constraints.md
+11178	        PASS [  11.679s] (10205/10205) ty_test::mdtest mdtest::type_properties/constraints.md
+11179	────────────
+11180	     Summary [  56.514s] 10205 tests run: 10203 passed (88 slow), 2 failed, 45 skipped
+11181	        SLOW [   1.022s] ( 1449/10205) ruff_annotate_snippets::examples highlight_source
+11182	        SLOW [   1.088s] ( 1501/10205) ruff_annotate_snippets::examples footer
+11183	        SLOW [   1.152s] ( 1573/10205) ruff_annotate_snippets::examples expected_type
+11184	        SLOW [   1.217s] ( 1650/10205) ruff_annotate_snippets::examples multislice
+11185	        SLOW [   1.295s] ( 1760/10205) ruff_annotate_snippets::examples custom_level
+11186	        SLOW [   1.379s] ( 1866/10205) ruff_annotate_snippets::examples highlight_message
+11187	        SLOW [   1.472s] ( 1986/10205) ruff_annotate_snippets::examples multi_suggestion
+11188	        SLOW [   1.557s] ( 2145/10205) ruff_annotate_snippets::examples struct_name_as_context
+11189	        SLOW [   1.662s] ( 2310/10205) ruff_annotate_snippets::examples id_hyperlink
+11190	        SLOW [   1.245s] ( 5289/10205) ruff_python_literal escape::unicode_escape_tests::canonical_equivalents_have_distinct_normalized_displays
+11191	        SLOW [  13.619s] ( 6776/10205) ruff_python_literal escape::unicode_escape_tests::display_representations_are_normalized
+11192	        SLOW [   2.043s] ( 8855/10205) ty_server::e2e pull_diagnostics::invalid_syntax_with_syntax_errors_disabled
+11193	        SLOW [   2.115s] ( 8856/10205) ty_server::e2e pull_diagnostics::closing_deleted_file_clears_diagnostics_before_watcher_notification
+11194	        SLOW [   2.029s] ( 8858/10205) ty_server::e2e pull_diagnostics::workspace_diagnostic_long_polling_responds_on_shutdown
+11195	        SLOW [   2.041s] ( 8859/10205) ty_server::e2e pull_diagnostics::workspace_diagnostic_long_polling_responds_on_cancellation
+11196	        SLOW [   2.042s] ( 8860/10205) ty_server::e2e pull_diagnostics::workspace_diagnostic_long_polling_responds_on_change
+11197	        SLOW [   2.110s] ( 8862/10205) ty_server::e2e pull_diagnostics::workspace_diagnostic_caching_unchanged_with_colon_in_path
+11198	        SLOW [   1.452s] ( 8882/10205) ty_test::corpus linter_no_panic::test_case_4_p_expects
+11199	        SLOW [   2.033s] ( 8911/10205) ty_server::e2e workspace_folders::remove_only_workspace
+11200	        SLOW [   6.792s] ( 8915/10205) ty_python_semantic reachability::tests::late_capture_in_large_match
+11201	        SLOW [   1.630s] ( 8920/10205) ty_test::corpus parser_no_panic
+11202	        SLOW [   1.291s] ( 8973/10205) ty_test::corpus typeshed_no_panic::test_case_5_a_z_expects
+11203	        SLOW [   1.963s] ( 8979/10205) ty_test::corpus typeshed_no_panic::test_case_1_a_e_expects
+11204	        SLOW [   2.577s] ( 9015/10205) ty_test::corpus linter_no_panic::test_case_2_f_expects
+11205	        SLOW [   2.054s] ( 9041/10205) ty_test::corpus typeshed_no_panic::test_case_4_q_z_expects
+11206	        SLOW [   4.055s] ( 9050/10205) ty_server::e2e pull_diagnostics::workspace_diagnostic_long_polling_suspend_change_suspend_cycle
+11207	        SLOW [   1.174s] ( 9081/10205) ty_test::mdtest mdtest::annotations/self.md
+11208	        SLOW [   1.096s] ( 9105/10205) ty_test::mdtest mdtest::call/type.md
+11209	        SLOW [   1.516s] ( 9108/10205) ty_test::mdtest mdtest::call/function.md
+11210	        SLOW [   1.506s] ( 9109/10205) ty_test::mdtest mdtest::call/methods.md
+11211	        SLOW [   2.160s] ( 9118/10205) ty_test::mdtest mdtest::call/constructor.md
+11212	        SLOW [   2.026s] ( 9120/10205) ty_test::mdtest mdtest::call/overloads.md
+11213	        SLOW [   1.085s] ( 9124/10205) ty_test::mdtest mdtest::cycle/implicit_instance_attributes.md
+11214	        SLOW [   2.597s] ( 9136/10205) ty_test::mdtest mdtest::call/functools_partial.md
+11215	        SLOW [   1.577s] ( 9144/10205) ty_test::mdtest mdtest::cycle/basic.md
+11216	        SLOW [   1.291s] ( 9151/10205) ty_test::mdtest mdtest::deprecated.md
+11217	        SLOW [   1.313s] ( 9154/10205) ty_test::mdtest mdtest::descriptor_protocol.md
+11218	        SLOW [   1.810s] ( 9161/10205) ty_test::mdtest mdtest::dataclasses/dataclass_transform.md
+11219	        SLOW [   1.807s] ( 9166/10205) ty_test::mdtest mdtest::dataclasses/dataclasses.md
+11220	        SLOW [   3.835s] ( 9168/10205) ty_test::mdtest mdtest::attributes.md
+11221	        SLOW [   4.868s] ( 9185/10205) ty_test::mdtest mdtest::bidirectional.md
+11222	        SLOW [   1.048s] ( 9190/10205) ty_test::mdtest mdtest::function/return_type_inference.md
+11223	        SLOW [   1.606s] ( 9191/10205) ty_test::mdtest mdtest::external/sqlmodel.md
+11224	        SLOW [   1.661s] ( 9192/10205) ty_test::mdtest mdtest::external/sqlalchemy.md
+11225	        SLOW [   1.712s] ( 9193/10205) ty_test::mdtest mdtest::external/pytest.md
+11226	        SLOW [   1.240s] ( 9194/10205) ty_test::mdtest mdtest::generics/legacy/typevartuple.md
+11227	        SLOW [   1.188s] ( 9196/10205) ty_test::mdtest mdtest::generics/legacy/variables.md
+11228	        SLOW [   3.079s] ( 9197/10205) ty_test::mdtest mdtest::enums.md
+11229	        SLOW [   1.092s] ( 9198/10205) ty_test::mdtest mdtest::generics/legacy/variance.md
+11230	        SLOW [   2.542s] ( 9202/10205) ty_test::mdtest mdtest::generics/legacy/callables.md
+11231	        SLOW [   2.556s] ( 9203/10205) ty_test::mdtest mdtest::generics/legacy/paramspec.md
+11232	        SLOW [   1.172s] ( 9205/10205) ty_test::mdtest mdtest::generics/pep695/variables.md
+11233	        SLOW [   1.262s] ( 9207/10205) ty_test::mdtest mdtest::generics/pep695/variance.md
+11234	        SLOW [   2.538s] ( 9217/10205) ty_test::mdtest mdtest::generics/pep695/callables.md
+11235	        SLOW [   2.057s] ( 9218/10205) ty_test::mdtest mdtest::generics/pep695/typevartuple.md
+11236	        SLOW [   1.701s] ( 9228/10205) ty_test::mdtest mdtest::ide_support/all_members.md
+11237	        SLOW [   4.972s] ( 9232/10205) ty_test::mdtest mdtest::external/pydantic.md
+11238	        SLOW [   3.217s] ( 9244/10205) ty_test::mdtest mdtest::generics/pep695/paramspec.md
+11239	        SLOW [   4.886s] ( 9255/10205) ty_test::mdtest mdtest::generics/legacy/classes.md
+11240	        SLOW [   1.165s] ( 9259/10205) ty_test::mdtest mdtest::intersection_types.md
+11241	        SLOW [   3.066s] ( 9263/10205) ty_test::mdtest mdtest::implicit_type_aliases.md
+11242	        SLOW [   4.612s] ( 9265/10205) ty_test::mdtest mdtest::generics/pep695/classes.md
+11243	        SLOW [   1.312s] ( 9274/10205) ty_test::mdtest mdtest::loops/while_loop.md
+11244	        SLOW [   1.279s] ( 9275/10205) ty_test::mdtest mdtest::metaclass.md
+11245	        SLOW [   1.552s] ( 9277/10205) ty_test::mdtest mdtest::loops/for.md
+11246	        SLOW [   2.143s] ( 9279/10205) ty_test::mdtest mdtest::liskov.md
+11247	        SLOW [   1.756s] ( 9282/10205) ty_test::mdtest mdtest::named_tuple.md
+11248	        SLOW [   1.648s] ( 9290/10205) ty_test::mdtest mdtest::narrow/conditionals/in.md
+11249	        SLOW [   1.053s] ( 9292/10205) ty_test::mdtest mdtest::narrow/type_guards.md
+11250	        SLOW [   8.507s] ( 9293/10205) ty_test::mdtest mdtest::external/django_reverse_relations.md
+11251	        SLOW [   1.764s] ( 9297/10205) ty_test::mdtest mdtest::narrow/isinstance.md
+11252	        SLOW [   2.353s] ( 9306/10205) ty_test::mdtest mdtest::narrow/conditionals/eq.md
+11253	        SLOW [   1.279s] ( 9317/10205) ty_test::mdtest mdtest::pep613_type_aliases.md
+11254	        SLOW [   1.564s] ( 9321/10205) ty_test::mdtest mdtest::overloads.md
+11255	        SLOW [   9.685s] ( 9335/10205) ty_test::mdtest mdtest::external/django.md
+11256	        SLOW [   1.772s] ( 9337/10205) ty_test::mdtest mdtest::pep695_type_aliases.md
+11257	        SLOW [   2.798s] ( 9346/10205) ty_test::mdtest mdtest::narrow/match.md
+11258	        SLOW [   1.137s] ( 9370/10205) ty_test::mdtest mdtest::statically_known_branches.md
+11259	        SLOW [   2.046s] ( 9371/10205) ty_test::mdtest mdtest::redundant_condition.md
+11260	        SLOW [   2.588s] ( 9390/10205) ty_test::mdtest mdtest::regression/constraint_set_ordering.md
+11261	        SLOW [   1.073s] ( 9396/10205) ty_test::mdtest mdtest::type_properties/is_assignable_to.md
+11262	        SLOW [   1.256s] ( 9402/10205) ty_test::mdtest mdtest::type_properties/is_subtype_of.md
+11263	        SLOW [   1.664s] ( 9501/10205) ty_test::mdtest mdtest::unpacking.md
+11264	        SLOW [   2.710s] ( 9524/10205) ty_test::mdtest mdtest::type_properties/materialization.md
+11265	        SLOW [   5.278s] ( 9527/10205) ty_test::mdtest mdtest::protocols.md
+11266	        SLOW [   1.342s] ( 9692/10205) ty_test::mdtest ruff_pull_types::flake8-comprehensions/unnecessary-map.md
+11267	        SLOW [   5.923s] ( 9915/10205) ty_test::mdtest mdtest::typed_dict.md
+11268	        SLOW [  11.679s] (10205/10205) ty_test::mdtest mdtest::type_properties/constraints.md
+11269	        FAIL [  16.743s] ( 9979/10205) ty_test::mdtest mdtest::generics/legacy/functions.md
+11270	        FAIL [  17.325s] (10143/10205) ty_test::mdtest mdtest::generics/pep695/functions.md
+11271	error: test run failed
+11272	Snapshot test passes but the existing value is in a legacy format. Please run `cargo insta test --force-update-snapshots` to update to a newer format. Snapshot contents:
+11273	def messy_function(  a,  b,c   ):
+11274	return a+b+c
+11275	def another_function(x, y, z):
+11276	result = x + y + z
+11277	return result
+11278	x = 1  # ty: ignore[unresolved-reference]
+11279	y = 2
+11280	x = 1
+11281	x: int = 'wrong'
+11282	print(missing)  # ty: ignore[unresolved-reference]
+11283	Parent
+11284	main.py:1:8: error[import-not-found] Cannot resolve imported module `dependency`
+11285	info: no snapshots to review
+11286	##[error]Process completed with exit code 1.
+11287	Post job cleanup.
+11288	##[start-action display=Run astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951;id=__20e29e5d-220c-4c41-849b-ee663a5801fd.__astral-sh_setup-uv]
+11289	##[end-action id=__20e29e5d-220c-4c41-849b-ee663a5801fd.__astral-sh_setup-uv;outcome=skipped;conclusion=skipped;duration_ms=0]
+11290	Post job cleanup.
+11291	[command]/usr/bin/git version
+11292	git version 2.55.0
+11293	Temporarily overriding HOME='/home/runner/work/_temp/bcc2b80d-f5a2-44ee-9676-c499aef7cc19' before making global git config changes
+11294	Adding repository directory to the temporary git global config as a safe directory
+11295	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/ruff/ruff
+11296	Removing SSH command configuration
+11297	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+11298	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+11299	Removing HTTP extra header
+11300	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+11301	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+11302	Removing includeIf entries pointing to credentials config files
+11303	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+11304	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+11305	Cleaning up orphan processes

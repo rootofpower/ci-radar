@@ -7,6 +7,7 @@ from sqlalchemy.orm import Session
 
 from ci_radar import worker
 from ci_radar.db.models import Repository, Task, WebhookDelivery
+from ci_radar.github.client import RateLimitedError
 from ci_radar.ingest.webhook import PROCESS_DELIVERY
 
 pytestmark = pytest.mark.db
@@ -53,7 +54,20 @@ def test_a_task_fails_for_good_after_the_last_attempt(engine: Engine):
     assert task.finished_at is not None
 
 
-def test_a_malformed_payload_is_not_retried(engine: Engine):
+def test_a_rate_limit_postpones_the_task_without_using_an_attempt(engine: Engine):
+    def limited(session: Session, payload: dict[str, Any]) -> None:
+        raise RateLimitedError(600)
+
+    add_task(engine)
+
+    worker.run_one(engine, {"test": limited})
+
+    task = get_task(engine)
+    assert (task.status, task.attempts) == ("pending", 0)
+    assert (task.run_after - task.created_at).total_seconds() == pytest.approx(600, abs=5)
+
+
+def test_a_malformed_payload_is_not_retried(engine: Engine, handlers: dict[str, worker.Handler]):
     delivery_id = "00000000-0000-0000-0000-000000000001"
     with Session(engine) as session, session.begin():
         session.add(
@@ -61,7 +75,7 @@ def test_a_malformed_payload_is_not_retried(engine: Engine):
         )
     add_task(engine, PROCESS_DELIVERY, delivery_id=delivery_id)
 
-    worker.run_one(engine)
+    worker.run_one(engine, handlers)
 
     task = get_task(engine)
     assert (task.status, task.attempts) == ("failed", 1)
@@ -99,13 +113,13 @@ def test_run_forever_works_until_stopped(engine: Engine, monkeypatch: pytest.Mon
     stop = threading.Event()
     results = [True, False]
 
-    def fake_run_one(engine: Engine) -> bool:
+    def fake_run_one(engine: Engine, handlers: object) -> bool:
         if len(results) == 1:
             stop.set()
         return results.pop(0)
 
     monkeypatch.setattr(worker, "run_one", fake_run_one)
 
-    worker.run_forever(engine, stop, retention_days=14, poll_seconds=0.01)
+    worker.run_forever(engine, {}, stop, retention_days=14, poll_seconds=0.01)
 
     assert results == []

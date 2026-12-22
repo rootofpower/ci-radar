@@ -1,0 +1,5 @@
+0	The job has exceeded the maximum execution time of 10m0s
+0	Process completed with exit code 1.
+0	ERR_PARSE: ❌ Detection result file not found at: /tmp/gh-aw/threat-detection/detection_result.json
+0	Process completed with exit code 2.
+0	The operation was canceled.

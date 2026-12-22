@@ -1,0 +1,266 @@
+0	Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-go@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+0	Process completed with exit code 1.
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261207.648
+5	Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+6	Build Date: 2026-12-07T12:11:09Z
+7	Worker ID: {2288336f-8b24-4ae8-ab96-1baabac4b464}
+8	Region: centralus
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	26.04.1
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-26.04
+18	Version: 20261214.36.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Contents: read
+24	Metadata: read
+25	##[endgroup]
+26	Secret source: None
+27	Cache mode: write
+28	Prepare workflow directory
+29	Prepare all required actions
+30	Getting action download info
+31	Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+32	Download action repository 'actions/setup-go@v5' (SHA:40f1582b2485089dde7abd97c1529aa768e1baff)
+33	Complete job name: extras (latest)
+34	##[group]Run actions/checkout@v4
+35	with:
+36	  repository: grpc/grpc-go
+37	  token: [REDACTED]
+38	  ssh-strict: true
+39	  ssh-user: git
+40	  persist-credentials: true
+41	  clean: true
+42	  sparse-checkout-cone-mode: true
+43	  fetch-depth: 1
+44	  fetch-tags: false
+45	  show-progress: true
+46	  lfs: false
+47	  submodules: false
+48	  set-safe-directory: true
+49	  allow-unsafe-pr-checkout: false
+50	env:
+51	  GO111MODULE: on
+52	##[endgroup]
+53	Syncing repository: grpc/grpc-go
+54	##[group]Getting Git version info
+55	Working directory is '/home/runner/work/grpc-go/grpc-go'
+56	[command]/usr/bin/git version
+57	git version 2.56.1
+58	##[endgroup]
+59	Temporarily overriding HOME='/home/runner/work/_temp/5956e94d-5eb6-4e94-8e04-d3f8ddf8350a' before making global git config changes
+60	Adding repository directory to the temporary git global config as a safe directory
+61	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/grpc-go/grpc-go
+62	Deleting the contents of '/home/runner/work/grpc-go/grpc-go'
+63	##[group]Initializing the repository
+64	[command]/usr/bin/git init /home/runner/work/grpc-go/grpc-go
+65	hint: Using 'master' as the name for the initial branch. This default branch name
+66	hint: will change to "main" in Git 3.0. To configure the initial branch name
+67	hint: to use in all of your new repositories, which will suppress this warning,
+68	hint: call:
+69	hint:
+70	hint: 	git config --global init.defaultBranch <name>
+71	hint:
+72	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+73	hint: 'development'. The just-created branch can be renamed via this command:
+74	hint:
+75	hint: 	git branch -m <name>
+76	hint:
+77	hint: Disable this message with "git config set advice.defaultBranchName false"
+78	Initialized empty Git repository in /home/runner/work/grpc-go/grpc-go/.git/
+79	[command]/usr/bin/git remote add origin https://github.com/grpc/grpc-go
+80	##[endgroup]
+81	##[group]Disabling automatic garbage collection
+82	[command]/usr/bin/git config --local gc.auto 0
+83	##[endgroup]
+84	##[group]Setting up auth
+85	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+86	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+87	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+88	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+89	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+90	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+91	[command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+92	##[endgroup]
+93	##[group]Fetching the repository
+94	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +f233d260a851a5f2bb68d4345c72ae4960862f60:refs/remotes/pull/9514/merge
+95	From https://github.com/grpc/grpc-go
+96	 * [new ref]         f233d260a851a5f2bb68d4345c72ae4960862f60 -> pull/9514/merge
+97	##[endgroup]
+98	##[group]Determining the checkout info
+99	##[endgroup]
+100	[command]/usr/bin/git sparse-checkout disable
+101	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+102	##[group]Checking out the ref
+103	[command]/usr/bin/git checkout --progress --force refs/remotes/pull/9514/merge
+104	Note: switching to 'refs/remotes/pull/9514/merge'.
+105
+106	You are in 'detached HEAD' state. You can look around, make experimental
+107	changes and commit them, and you can discard any commits you make in this
+108	state without impacting any branches by switching back to a branch.
+109
+110	If you want to create a new branch to retain commits you create, you may
+111	do so (now or later) by using -c with the switch command. Example:
+112
+113	  git switch -c <new-branch-name>
+114
+115	Or undo this operation with:
+116
+117	  git switch -
+118
+119	Turn off this advice by setting config variable advice.detachedHead to false
+120
+121	HEAD is now at f233d26 Merge 0f6719b217f7e41800aad1483a15ba344635c646 into 629cc7282f501726868f232a7cb1fcc0a7e00985
+122	##[endgroup]
+123	[command]/usr/bin/git log -1 --format=%H
+124	f233d260a851a5f2bb68d4345c72ae4960862f60
+125	##[group]Run actions/setup-go@v5
+126	with:
+127	  go-version: 1.27
+128	  cache-dependency-path: **/*go.sum
+129	  check-latest: false
+130	  token: [REDACTED]
+131	  cache: true
+132	env:
+133	  GO111MODULE: on
+134	##[endgroup]
+135	Setup go version spec 1.27
+136	Found in cache @ /opt/hostedtoolcache/go/1.27.5/x64
+137	(node:2128) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+138	(Use `node --trace-deprecation ...` to show where the warning was created)
+139	Added go to the path
+140	Successfully set up Go version 1.27
+141	[command]/opt/hostedtoolcache/go/1.27.5/x64/bin/go env GOMODCACHE
+142	[command]/opt/hostedtoolcache/go/1.27.5/x64/bin/go env GOCACHE
+143	/home/runner/go/pkg/mod
+144	/home/runner/.cache/go-build
+145	Cache hit for: setup-go-Linux-x64-ubuntu26-go-1.27.5-47bad319f85f4538aa6d6475a64b33e009fbf7e1d6d61d538416925c310436a0
+146	(node:2128) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+147	Received 117440512 of 386319105 (30.4%), 111.9 MBs/sec
+148	Received 268435456 of 386319105 (69.5%), 127.2 MBs/sec
+149	Received 386319105 of 386319105 (100.0%), 129.6 MBs/sec
+150	Cache Size: ~368 MB (386319105 B)
+151	[command]/usr/bin/tar -xf /home/runner/work/_temp/aca637b3-bd6e-497b-bbd7-23d2f5e64ca4/cache.tzst -P -C /home/runner/work/grpc-go/grpc-go --use-compress-program unzstd
+152	Cache restored successfully
+153	Cache restored from key: setup-go-Linux-x64-ubuntu26-go-1.27.5-47bad319f85f4538aa6d6475a64b33e009fbf7e1d6d61d538416925c310436a0
+154	go version go1.27.5 linux/amd64
+155
+156	##[group]go env
+157	AR='ar'
+158	CC='gcc'
+159	CGO_CFLAGS='-O2 -g'
+160	CGO_CPPFLAGS=''
+161	CGO_CXXFLAGS='-O2 -g'
+162	CGO_ENABLED='1'
+163	CGO_FFLAGS='-O2 -g'
+164	CGO_LDFLAGS='-O2 -g'
+165	CXX='g++'
+166	GCCGO='gccgo'
+167	GO111MODULE='on'
+168	GOAMD64='v1'
+169	GOARCH='amd64'
+170	GOAUTH='netrc'
+171	GOBIN='/home/runner/go/bin'
+172	GOCACHE='/home/runner/.cache/go-build'
+173	GOCACHEPROG=''
+174	GODEBUG=''
+175	GOENV='/home/runner/.config/go/env'
+176	GOEXE=''
+177	GOEXPERIMENT=''
+178	GOFIPS140='off'
+179	GOFLAGS=''
+180	GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build2039440458=/tmp/go-build -gno-record-gcc-switches'
+181	GOHOSTARCH='amd64'
+182	GOHOSTOS='linux'
+183	GOINSECURE=''
+184	GOMOD='/home/runner/work/grpc-go/grpc-go/go.mod'
+185	GOMODCACHE='/home/runner/go/pkg/mod'
+186	GONOPROXY=''
+187	GONOSUMDB=''
+188	GOOS='linux'
+189	GOPACKAGESDRIVER=''
+190	GOPATH='/home/runner/go'
+191	GOPRIVATE=''
+192	GOPROXY='https://proxy.golang.org,direct'
+193	GOROOT='/opt/hostedtoolcache/go/1.27.5/x64'
+194	GOSUMDB='sum.golang.org'
+195	GOTELEMETRY='local'
+196	GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+197	GOTMPDIR=''
+198	GOTOOLCHAIN='auto'
+199	GOTOOLDIR='/opt/hostedtoolcache/go/1.27.5/x64/pkg/tool/linux_amd64'
+200	GOVCS=''
+201	GOVERSION='go1.27.5'
+202	GOWORK=''
+203	PKG_CONFIG='pkg-config'
+204
+205	##[endgroup]
+206	##[group]Run export TERM=${TERM:-xterm}
+207	export TERM=${TERM:-xterm}
+208	go version
+209	echo -e "\n-- Running Examples --"
+210	examples/examples_test.sh
+211	echo -e "\n-- Running AdvancedTLS Examples --"
+212	security/advancedtls/examples/examples_test.sh
+213	echo -e "\n-- Running Interop Test --"
+214	interop/interop_test.sh
+215	echo -e "\n-- Running xDS E2E Test --"
+216	internal/xds/test/e2e/run.sh
+217	echo -e "\n-- Running protoc-gen-go-grpc test --"
+218	./scripts/vet-proto.sh -install
+219	cmd/protoc-gen-go-grpc/protoc-gen-go-grpc_test.sh
+220	shell: /usr/bin/bash -e {0}
+221	env:
+222	  GO111MODULE: on
+223	##[endgroup]
+224	go version go1.27.5 linux/amd64
+225
+226	-- Running Examples --
+227	 testing: helloworld
+228	 successfully built server
+229	 waiting for server to start
+230	 server started
+231	 successfully built client
+232	 client successfully communicated with server
+233	 server log contains expected output: Received: world
+234	 client log contains expected output: Greeting: Hello world
+235
+236	 testing: route_guide
+237	 successfully built server
+238	 waiting for server to start
+239	 server started
+240	 successfully built client
+241	 client successfully communicated with server
+242	 client log contains expected output: Feature: name: "", point:(416851321, -742674555)
+243
+244	 testing: features/advancedtls
+245	 successfully built server
+246	 waiting for server to start
+247	 cannot determine if server started
+248	##[error]Process completed with exit code 1.
+249	Post job cleanup.
+250	[command]/usr/bin/git version
+251	git version 2.56.1
+252	Temporarily overriding HOME='/home/runner/work/_temp/2b7a6b7c-fc1b-4636-a365-3119ba129f78' before making global git config changes
+253	Adding repository directory to the temporary git global config as a safe directory
+254	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/grpc-go/grpc-go
+255	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+256	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+257	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+258	http.https://github.com/.extraheader
+259	[command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+260	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+261	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+262	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+263	Cleaning up orphan processes
+264	##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-go@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

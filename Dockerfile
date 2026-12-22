@@ -51,8 +51,10 @@ LABEL org.opencontainers.image.source="https://github.com/rootofpower/ci-radar" 
       org.opencontainers.image.licenses="Apache-2.0"
 
 COPY --from=build /app /app
+COPY rules /rules
 
 ENV PATH="/app/bin:${PATH}" \
+    CI_RADAR_RULES_DIR=/rules \
     PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1
 

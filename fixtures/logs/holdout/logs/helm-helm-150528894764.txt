@@ -1,0 +1,391 @@
+0	Process completed with exit code 2.
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261111.635
+5	Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+6	Build Date: 2026-11-11T01:49:01Z
+7	Worker ID: {73840f8e-9933-443f-96ce-8afc0a0597a7}
+8	Region: centralus
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	26.04.1
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-26.04
+18	Version: 20261129.15.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Contents: read
+24	Metadata: read
+25	##[endgroup]
+26	Secret source: None
+27	Cache mode: write
+28	Prepare workflow directory
+29	Prepare all required actions
+30	Getting action download info
+31	Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+32	Download action repository 'actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5' (SHA:d8cbb8045d7f43706b9177cceb36c1f91a6644d5)
+33	Complete job name: build
+34	##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+35	with:
+36	  repository: helm/helm
+37	  token: [REDACTED]
+38	  ssh-strict: true
+39	  ssh-user: git
+40	  persist-credentials: true
+41	  clean: true
+42	  sparse-checkout-cone-mode: true
+43	  fetch-depth: 1
+44	  fetch-tags: false
+45	  show-progress: true
+46	  lfs: false
+47	  submodules: false
+48	  set-safe-directory: true
+49	  allow-unsafe-pr-checkout: false
+50	##[endgroup]
+51	Syncing repository: helm/helm
+52	##[group]Getting Git version info
+53	Working directory is '/home/runner/work/helm/helm'
+54	[command]/usr/bin/git version
+55	git version 2.56.1
+56	##[endgroup]
+57	Temporarily overriding HOME='/home/runner/work/_temp/41ef820a-1ff1-4bb5-8cb8-b91df7a0bda5' before making global git config changes
+58	Adding repository directory to the temporary git global config as a safe directory
+59	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/helm/helm
+60	Deleting the contents of '/home/runner/work/helm/helm'
+61	##[group]Determining repository object format
+62	##[endgroup]
+63	##[group]Initializing the repository
+64	[command]/usr/bin/git init /home/runner/work/helm/helm
+65	hint: Using 'master' as the name for the initial branch. This default branch name
+66	hint: will change to "main" in Git 3.0. To configure the initial branch name
+67	hint: to use in all of your new repositories, which will suppress this warning,
+68	hint: call:
+69	hint:
+70	hint: 	git config --global init.defaultBranch <name>
+71	hint:
+72	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+73	hint: 'development'. The just-created branch can be renamed via this command:
+74	hint:
+75	hint: 	git branch -m <name>
+76	hint:
+77	hint: Disable this message with "git config set advice.defaultBranchName false"
+78	Initialized empty Git repository in /home/runner/work/helm/helm/.git/
+79	[command]/usr/bin/git remote add origin https://github.com/helm/helm
+80	##[endgroup]
+81	##[group]Disabling automatic garbage collection
+82	[command]/usr/bin/git config --local gc.auto 0
+83	##[endgroup]
+84	##[group]Setting up auth
+85	Removing SSH command configuration
+86	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+87	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+88	Removing HTTP extra header
+89	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+90	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+91	Removing includeIf entries pointing to credentials config files
+92	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+93	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+94	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-8f3c150c-8f95-4a07-bc0a-92a6e176ba3a.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+95	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/helm/helm/.git.path /home/runner/work/_temp/git-credentials-8f3c150c-8f95-4a07-bc0a-92a6e176ba3a.config
+96	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/helm/helm/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-8f3c150c-8f95-4a07-bc0a-92a6e176ba3a.config
+97	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-8f3c150c-8f95-4a07-bc0a-92a6e176ba3a.config
+98	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-8f3c150c-8f95-4a07-bc0a-92a6e176ba3a.config
+99	##[endgroup]
+100	##[group]Fetching the repository
+101	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +795abfdbff7ea34eed1889cb3f31e8c072b6e99d:refs/remotes/pull/33036/merge
+102	From https://github.com/helm/helm
+103	 * [new ref]         795abfdbff7ea34eed1889cb3f31e8c072b6e99d -> pull/33036/merge
+104	##[endgroup]
+105	##[group]Determining the checkout info
+106	##[endgroup]
+107	[command]/usr/bin/git sparse-checkout disable
+108	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+109	##[group]Checking out the ref
+110	[command]/usr/bin/git checkout --progress --force refs/remotes/pull/33036/merge
+111	Note: switching to 'refs/remotes/pull/33036/merge'.
+112
+113	You are in 'detached HEAD' state. You can look around, make experimental
+114	changes and commit them, and you can discard any commits you make in this
+115	state without impacting any branches by switching back to a branch.
+116
+117	If you want to create a new branch to retain commits you create, you may
+118	do so (now or later) by using -c with the switch command. Example:
+119
+120	  git switch -c <new-branch-name>
+121
+122	Or undo this operation with:
+123
+124	  git switch -
+125
+126	Turn off this advice by setting config variable advice.detachedHead to false
+127
+128	HEAD is now at 795abfd Merge ddb18d3546c0764a4beeeca00372816b8b457d95 into d17e603d477414c0a99a15f561a834a710d6853c
+129	##[endgroup]
+130	[command]/usr/bin/git log -1 --format=%H
+131	795abfdbff7ea34eed1889cb3f31e8c072b6e99d
+132	##[group]Run cat ".github/env" >> "$GITHUB_ENV"
+133	cat ".github/env" >> "$GITHUB_ENV"
+134	shell: /usr/bin/bash -e {0}
+135	##[endgroup]
+136	##[group]Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5
+137	with:
+138	  go-version: 1.27
+139	  check-latest: true
+140	  token: [REDACTED]
+141	  cache: true
+142	env:
+143	  GOLANG_VERSION: 1.27
+144	  GOLANGCI_LINT_VERSION: v2.14.0
+145	##[endgroup]
+146	##[group]Installed version
+147	Setup go version spec 1.27
+148	Attempting to resolve the latest version from the manifest...
+149	matching 1.27...
+150	Resolved as '1.27.5'
+151	Attempting to download 1.27.5...
+152	matching 1.27.5...
+153	Acquiring 1.27.5 from https://github.com/actions/go-versions/releases/download/1.27.5-48338844906/go-1.27.5-linux-x64.tar.gz
+154	Extracting Go...
+155	[command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/43d0f734-d4f2-4086-9434-98f4fd9112ea -f /home/runner/work/_temp/044043a4-c9a3-493e-91ea-8a5b05bfc905
+156	Successfully extracted go to /home/runner/work/_temp/43d0f734-d4f2-4086-9434-98f4fd9112ea
+157	Adding to the cache ...
+158	Successfully cached go to /opt/hostedtoolcache/go/1.27.5/x64
+159	Added go to the path
+160	Successfully set up Go version 1.27
+161	##[endgroup]
+162	[command]/opt/hostedtoolcache/go/1.27.5/x64/bin/go env GOMODCACHE
+163	[command]/opt/hostedtoolcache/go/1.27.5/x64/bin/go env GOCACHE
+164	/home/runner/go/pkg/mod
+165	/home/runner/.cache/go-build
+166	Cache hit for: setup-go-Linux-x64-ubuntu26-go-1.27.5-06395843ebb44a1d0ac088cac31f4ab2ea3cab1574673b3d539f1326376cd75f
+167	Received 79691776 of 342150594 (23.3%), 75.9 MBs/sec
+168	Received 293601280 of 342150594 (85.8%), 139.9 MBs/sec
+169	Received 342150594 of 342150594 (100.0%), 148.9 MBs/sec
+170	Cache Size: ~326 MB (342150594 B)
+171	[command]/usr/bin/tar -xf /home/runner/work/_temp/6956313a-7e17-4791-b8f5-5d71de19a881/cache.tzst -P -C /home/runner/work/helm/helm --use-compress-program unzstd
+172	Cache restored successfully
+173	Cache restored from key: setup-go-Linux-x64-ubuntu26-go-1.27.5-06395843ebb44a1d0ac088cac31f4ab2ea3cab1574673b3d539f1326376cd75f
+174	go version go1.27.5 linux/amd64
+175
+176	##[group]go env
+177	AR='ar'
+178	CC='gcc'
+179	CGO_CFLAGS='-O2 -g'
+180	CGO_CPPFLAGS=''
+181	CGO_CXXFLAGS='-O2 -g'
+182	CGO_ENABLED='1'
+183	CGO_FFLAGS='-O2 -g'
+184	CGO_LDFLAGS='-O2 -g'
+185	CXX='g++'
+186	GCCGO='gccgo'
+187	GO111MODULE=''
+188	GOAMD64='v1'
+189	GOARCH='amd64'
+190	GOAUTH='netrc'
+191	GOBIN='/home/runner/go/bin'
+192	GOCACHE='/home/runner/.cache/go-build'
+193	GOCACHEPROG=''
+194	GODEBUG=''
+195	GOENV='/home/runner/.config/go/env'
+196	GOEXE=''
+197	GOEXPERIMENT=''
+198	GOFIPS140='off'
+199	GOFLAGS=''
+200	GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build2572997823=/tmp/go-build -gno-record-gcc-switches'
+201	GOHOSTARCH='amd64'
+202	GOHOSTOS='linux'
+203	GOINSECURE=''
+204	GOMOD='/home/runner/work/helm/helm/go.mod'
+205	GOMODCACHE='/home/runner/go/pkg/mod'
+206	GONOPROXY=''
+207	GONOSUMDB=''
+208	GOOS='linux'
+209	GOPACKAGESDRIVER=''
+210	GOPATH='/home/runner/go'
+211	GOPRIVATE=''
+212	GOPROXY='https://proxy.golang.org,direct'
+213	GOROOT='/opt/hostedtoolcache/go/1.27.5/x64'
+214	GOSUMDB='sum.golang.org'
+215	GOTELEMETRY='local'
+216	GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+217	GOTMPDIR=''
+218	GOTOOLCHAIN='local'
+219	GOTOOLDIR='/opt/hostedtoolcache/go/1.27.5/x64/pkg/tool/linux_amd64'
+220	GOVCS=''
+221	GOVERSION='go1.27.5'
+222	GOWORK=''
+223	PKG_CONFIG='pkg-config'
+224
+225	##[endgroup]
+226	##[group]Run make test-source-headers
+227	make test-source-headers
+228	shell: /usr/bin/bash -e {0}
+229	env:
+230	  GOLANG_VERSION: 1.27
+231	  GOLANGCI_LINT_VERSION: v2.14.0
+232	  GOTOOLCHAIN: local
+233	##[endgroup]
+234	##[group]Run go mod tidy -diff
+235	go mod tidy -diff
+236	shell: /usr/bin/bash -e {0}
+237	env:
+238	  GOLANG_VERSION: 1.27
+239	  GOLANGCI_LINT_VERSION: v2.14.0
+240	  GOTOOLCHAIN: local
+241	##[endgroup]
+242	go: downloading github.com/AdaLogics/go-fuzz-headers v0.0.0-20230811130428-ced1acdcaa24
+243	go: downloading github.com/DATA-DOG/go-sqlmock v1.5.2
+244	go: downloading github.com/mattn/go-shellwords v1.0.17
+245	go: downloading github.com/foxcpp/go-mockdns v1.3.0
+246	go: downloading github.com/google/go-cmp v0.7.0
+247	go: downloading github.com/go-sql-driver/mysql v1.8.1
+248	go: downloading github.com/mattn/go-sqlite3 v1.14.22
+249	go: downloading github.com/dlclark/regexp2 v1.11.0
+250	go: downloading gopkg.in/check.v1 v1.0.0-20201130134442-10cb98267c6c
+251	go: downloading github.com/inconshreveable/mousetrap v1.1.0
+252	go: downloading github.com/creack/pty v1.1.18
+253	go: downloading github.com/onsi/gomega v1.42.1
+254	go: downloading go.uber.org/goleak v1.3.0
+255	go: downloading github.com/onsi/ginkgo/v2 v2.32.0
+256	go: downloading github.com/go-jose/go-jose/v4 v4.1.9
+257	go: downloading github.com/miekg/dns v1.1.57
+258	go: downloading github.com/poy/onpar v1.1.2
+259	go: downloading filippo.io/edwards25519 v1.1.0
+260	go: downloading gopkg.in/yaml.v3 v3.0.1
+261	go: downloading github.com/frankban/quicktest v1.14.6
+262	go: downloading github.com/stretchr/objx v0.5.3
+263	go: downloading github.com/kr/pretty v0.3.1
+264	go: downloading github.com/Azure/go-ansiterm v0.0.0-20250102033503-faa5f7b0171c
+265	go: downloading github.com/go-logr/zapr v1.3.0
+266	go: downloading go.uber.org/zap v1.27.1
+267	go: downloading golang.org/x/tools v0.52.0
+268	go: downloading github.com/go-openapi/testify/v2 v2.6.1
+269	go: downloading github.com/sergi/go-diff v1.4.0
+270	go: downloading github.com/kr/text v0.2.0
+271	go: downloading github.com/rogpeppe/go-internal v1.14.1
+272	go: downloading github.com/alicebob/miniredis/v2 v2.35.0
+273	go: downloading github.com/bsm/ginkgo/v2 v2.12.0
+274	go: downloading github.com/bsm/gomega v1.27.10
+275	go: downloading go.opentelemetry.io/otel/metric/x v0.69.0
+276	go: downloading go.uber.org/multierr v1.11.0
+277	go: downloading github.com/go-openapi/swag/jsonutils/fixtures_test v0.29.1
+278	go: downloading github.com/go-openapi/testify/enable/yaml/v2 v2.6.1
+279	go: downloading github.com/yuin/gopher-lua v1.1.1
+280	go: downloading go.opentelemetry.io/otel/sdk/log/logtest v0.21.0
+281	go: downloading github.com/kylelemons/godebug v1.1.0
+282	go: downloading github.com/go-task/slim-sprig/v3 v3.0.0
+283	go: downloading github.com/google/pprof v0.0.0-20260402051712-545e8a4df936
+284	go: downloading golang.org/x/mod v0.42.0
+285	go: downloading github.com/golang/protobuf v1.5.4
+286	go: downloading gonum.org/v1/gonum v0.17.0
+287	##[group]Run make test-coverage
+288	make test-coverage
+289	shell: /usr/bin/bash -e {0}
+290	env:
+291	  GOLANG_VERSION: 1.27
+292	  GOLANGCI_LINT_VERSION: v2.14.0
+293	  GOTOOLCHAIN: local
+294	##[endgroup]
+295
+296	==> Running unit tests with coverage: ./... <==
+297	ok  	helm.sh/helm/v4/cmd/helm	0.071s	coverage: 66.7% of statements
+298	ok  	helm.sh/helm/v4/internal/chart/v3	0.008s	coverage: 86.7% of statements
+299	ok  	helm.sh/helm/v4/internal/chart/v3/lint	0.039s	coverage: 86.7% of statements
+300	ok  	helm.sh/helm/v4/internal/chart/v3/lint/rules	0.033s	coverage: 87.6% of statements
+301	ok  	helm.sh/helm/v4/internal/chart/v3/lint/support	0.003s	coverage: 100.0% of statements
+302	ok  	helm.sh/helm/v4/internal/chart/v3/loader	0.063s	coverage: 86.7% of statements
+303	ok  	helm.sh/helm/v4/internal/chart/v3/util	0.062s	coverage: 79.4% of statements
+304	ok  	helm.sh/helm/v4/internal/cli/output	0.004s	coverage: 100.0% of statements
+305	ok  	helm.sh/helm/v4/internal/copystructure	0.004s	coverage: 89.5% of statements
+306	ok  	helm.sh/helm/v4/internal/fileutil	0.013s	coverage: 69.2% of statements
+307	?   	helm.sh/helm/v4/internal/gates	[no test files]
+308	ok  	helm.sh/helm/v4/internal/logging	0.004s	coverage: 95.2% of statements
+309	ok  	helm.sh/helm/v4/internal/monocular	0.008s	coverage: 71.4% of statements
+310	ok  	helm.sh/helm/v4/internal/plugin	5.319s	coverage: 57.4% of statements
+311		helm.sh/helm/v4/internal/plugin/cache		coverage: 0.0% of statements
+312	ok  	helm.sh/helm/v4/internal/plugin/installer	1.447s	coverage: 71.8% of statements
+313		helm.sh/helm/v4/internal/plugin/schema		coverage: 0.0% of statements
+314	ok  	helm.sh/helm/v4/internal/release/v2	0.008s	coverage: 63.5% of statements
+315	ok  	helm.sh/helm/v4/internal/release/v2/util	0.010s	coverage: 91.7% of statements
+316	ok  	helm.sh/helm/v4/internal/resolver	0.013s	coverage: 71.9% of statements
+317	ok  	helm.sh/helm/v4/internal/statusreaders	0.015s	coverage: 70.3% of statements
+318	ok  	helm.sh/helm/v4/internal/storage/driver	0.046s	coverage: 75.4% of statements
+319	ok  	helm.sh/helm/v4/internal/sympath	0.004s	coverage: 71.1% of statements
+320		helm.sh/helm/v4/internal/test		coverage: 0.0% of statements
+321		helm.sh/helm/v4/internal/test/ensure		coverage: 0.0% of statements
+322	ok  	helm.sh/helm/v4/internal/third_party/dep/fs	0.006s	coverage: 44.9% of statements
+323		helm.sh/helm/v4/internal/third_party/k8s.io/kubernetes/deployment/util		coverage: 0.0% of statements
+324	ok  	helm.sh/helm/v4/internal/tlsutil	0.004s	coverage: 79.1% of statements
+325	ok  	helm.sh/helm/v4/internal/urlutil	0.003s	coverage: 91.7% of statements
+326	ok  	helm.sh/helm/v4/internal/version	0.003s	coverage: 66.7% of statements
+327	wrote /tmp/TestInstallReleaseOutputDir3750846914/001/hello/templates/rbac
+328	wrote /tmp/TestInstallReleaseOutputDir3750846914/001/hello/templates/rbac
+329	wrote /tmp/TestInstallReleaseOutputDir3750846914/001/hello/templates/goodbye
+330	wrote /tmp/TestInstallReleaseOutputDir3750846914/001/hello/templates/hello
+331	wrote /tmp/TestInstallReleaseOutputDir3750846914/001/hello/templates/with-partials
+332	wrote /tmp/TestInstallOutputDirWithReleaseName2042399265/001/madra/hello/templates/rbac
+333	wrote /tmp/TestInstallOutputDirWithReleaseName2042399265/001/madra/hello/templates/rbac
+334	wrote /tmp/TestInstallOutputDirWithReleaseName2042399265/001/madra/hello/templates/goodbye
+335	wrote /tmp/TestInstallOutputDirWithReleaseName2042399265/001/madra/hello/templates/hello
+336	wrote /tmp/TestInstallOutputDirWithReleaseName2042399265/001/madra/hello/templates/with-partials
+337	--- FAIL: TestUpgradeRelease_Success (0.10s)
+338	    upgrade_test.go:80:
+339	        	Error Trace:	/home/runner/work/helm/helm/pkg/action/upgrade_test.go:80
+340	        	Error:      	Not equal:
+341	        	            	expected: "deployed"
+342	        	            	actual  : "failed"
+343
+344	        	            	Diff:
+345	        	            	--- Expected
+346	        	            	+++ Actual
+347	        	            	@@ -1,2 +1,2 @@
+348	        	            	-(common.Status) (len=8) "deployed"
+349	        	            	+(common.Status) (len=6) "failed"
+350
+351	        	Test:       	TestUpgradeRelease_Success
+352	FAIL
+353	coverage: 71.3% of statements
+354	FAIL	helm.sh/helm/v4/pkg/action	27.484s
+355	FAIL
+356	make: *** [Makefile:113: test-coverage] Error 1
+357	##[error]Process completed with exit code 2.
+358	Post job cleanup.
+359	[command]/usr/bin/git version
+360	git version 2.56.1
+361	Temporarily overriding HOME='/home/runner/work/_temp/d74f52db-f032-4c58-b1de-d17d5dd0ccff' before making global git config changes
+362	Adding repository directory to the temporary git global config as a safe directory
+363	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/helm/helm
+364	Removing SSH command configuration
+365	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+366	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+367	Removing HTTP extra header
+368	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+369	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+370	Removing includeIf entries pointing to credentials config files
+371	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+372	includeif.gitdir:/home/runner/work/helm/helm/.git.path
+373	includeif.gitdir:/home/runner/work/helm/helm/.git/worktrees/*.path
+374	includeif.gitdir:/github/workspace/.git.path
+375	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+376	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/helm/helm/.git.path
+377	/home/runner/work/_temp/git-credentials-8f3c150c-8f95-4a07-bc0a-92a6e176ba3a.config
+378	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/helm/helm/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-8f3c150c\-8f95\-4a07\-bc0a\-92a6e176ba3a\.config
+379	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/helm/helm/.git/worktrees/*.path
+380	/home/runner/work/_temp/git-credentials-8f3c150c-8f95-4a07-bc0a-92a6e176ba3a.config
+381	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/helm/helm/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-8f3c150c\-8f95\-4a07\-bc0a\-92a6e176ba3a\.config
+382	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+383	/github/runner_temp/git-credentials-8f3c150c-8f95-4a07-bc0a-92a6e176ba3a.config
+384	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-8f3c150c\-8f95\-4a07\-bc0a\-92a6e176ba3a\.config
+385	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+386	/github/runner_temp/git-credentials-8f3c150c-8f95-4a07-bc0a-92a6e176ba3a.config
+387	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-8f3c150c\-8f95\-4a07\-bc0a\-92a6e176ba3a\.config
+388	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+389	Removing credentials config '/home/runner/work/_temp/git-credentials-8f3c150c-8f95-4a07-bc0a-92a6e176ba3a.config'
+390	Cleaning up orphan processes

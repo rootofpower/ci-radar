@@ -1,0 +1,401 @@
+0	Process completed with exit code 101.
+30	Prepare workflow directory
+31	Prepare all required actions
+32	Getting action download info
+33	Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+34	Download action repository 'Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0' (SHA:d1527c8f67ef9af357290475d4af4b0fab8f12e0)
+35	Complete job name: cargo clippy
+36	##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+37	with:
+38	  persist-credentials: false
+39	  repository: astral-sh/ruff
+40	  token: [REDACTED]
+41	  ssh-strict: true
+42	  ssh-user: git
+43	  clean: true
+44	  sparse-checkout-cone-mode: true
+45	  fetch-depth: 1
+46	  fetch-tags: false
+47	  show-progress: true
+48	  lfs: false
+49	  submodules: false
+50	  set-safe-directory: true
+51	  allow-unsafe-pr-checkout: false
+52	env:
+53	  UV_LOCKED: 1
+54	  CARGO_INCREMENTAL: 0
+55	  CARGO_NET_RETRY: 10
+56	  CARGO_PROFILE_DEV_LTO: false
+57	  CARGO_PROFILE_DEV_OPT_LEVEL: 0
+58	  CARGO_TERM_COLOR: always
+59	  HAWK_VERSION: 0.1.18
+60	  RUSTUP_MAX_RETRIES: 10
+61	  PACKAGE_NAME: ruff
+62	  PYTHON_VERSION: 3.14
+63	  FUZZ_CORPUS_SEEDS: 0-20000
+64	  NEXTEST_PROFILE: ci
+65	  INSTA_WORKSPACE_ROOT: /home/runner/work/ruff/ruff
+66	  MDTEST_EXTERNAL: 1
+67	  CARGO_BUILD_WARNINGS: deny
+68	##[endgroup]
+69	Syncing repository: astral-sh/ruff
+70	##[group]Getting Git version info
+71	Working directory is '/home/runner/work/ruff/ruff'
+72	[command]/usr/bin/git version
+73	git version 2.56.1
+74	##[endgroup]
+75	Temporarily overriding HOME='/home/runner/work/_temp/219e4334-69a8-47de-9a5d-29bb0d88b68e' before making global git config changes
+76	Adding repository directory to the temporary git global config as a safe directory
+77	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/ruff/ruff
+78	Deleting the contents of '/home/runner/work/ruff/ruff'
+79	##[group]Determining repository object format
+80	##[endgroup]
+81	##[group]Initializing the repository
+82	[command]/usr/bin/git init /home/runner/work/ruff/ruff
+83	hint: Using 'master' as the name for the initial branch. This default branch name
+84	hint: will change to "main" in Git 3.0. To configure the initial branch name
+85	hint: to use in all of your new repositories, which will suppress this warning,
+86	hint: call:
+87	hint:
+88	hint: 	git config --global init.defaultBranch <name>
+89	hint:
+90	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+91	hint: 'development'. The just-created branch can be renamed via this command:
+92	hint:
+93	hint: 	git branch -m <name>
+94	hint:
+95	hint: Disable this message with "git config set advice.defaultBranchName false"
+96	Initialized empty Git repository in /home/runner/work/ruff/ruff/.git/
+97	[command]/usr/bin/git remote add origin https://github.com/astral-sh/ruff
+98	##[endgroup]
+99	##[group]Disabling automatic garbage collection
+100	[command]/usr/bin/git config --local gc.auto 0
+101	##[endgroup]
+102	##[group]Setting up auth
+103	Removing SSH command configuration
+104	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+105	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+106	Removing HTTP extra header
+107	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+108	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+109	Removing includeIf entries pointing to credentials config files
+110	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+111	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+112	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-8bd08767-c6e2-4c80-af76-308646734291.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+113	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/ruff/ruff/.git.path /home/runner/work/_temp/git-credentials-8bd08767-c6e2-4c80-af76-308646734291.config
+114	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/ruff/ruff/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-8bd08767-c6e2-4c80-af76-308646734291.config
+115	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-8bd08767-c6e2-4c80-af76-308646734291.config
+116	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-8bd08767-c6e2-4c80-af76-308646734291.config
+117	##[endgroup]
+118	##[group]Fetching the repository
+119	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +827202f71903ba6b4fa5a8f4dba57c9acceba107:refs/remotes/pull/32119/merge
+120	From https://github.com/astral-sh/ruff
+121	 * [new ref]         827202f71903ba6b4fa5a8f4dba57c9acceba107 -> pull/32119/merge
+122	##[endgroup]
+123	##[group]Determining the checkout info
+124	##[endgroup]
+125	[command]/usr/bin/git sparse-checkout disable
+126	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+127	##[group]Checking out the ref
+128	[command]/usr/bin/git checkout --progress --force refs/remotes/pull/32119/merge
+129	Note: switching to 'refs/remotes/pull/32119/merge'.
+130
+131	You are in 'detached HEAD' state. You can look around, make experimental
+132	changes and commit them, and you can discard any commits you make in this
+133	state without impacting any branches by switching back to a branch.
+134
+135	If you want to create a new branch to retain commits you create, you may
+136	do so (now or later) by using -c with the switch command. Example:
+137
+138	  git switch -c <new-branch-name>
+139
+140	Or undo this operation with:
+141
+142	  git switch -
+143
+144	Turn off this advice by setting config variable advice.detachedHead to false
+145
+146	HEAD is now at 827202f Merge 344f30feb12d80334083f140741f6983dfda1407 into 33468a04038cd3b3925120249c83aab13998e788
+147	##[endgroup]
+148	[command]/usr/bin/git log -1 --format=%H
+149	827202f71903ba6b4fa5a8f4dba57c9acceba107
+150	##[group]Removing auth
+151	Removing SSH command configuration
+152	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+153	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+154	Removing HTTP extra header
+155	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+156	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+157	Removing includeIf entries pointing to credentials config files
+158	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+159	includeif.gitdir:/home/runner/work/ruff/ruff/.git.path
+160	includeif.gitdir:/home/runner/work/ruff/ruff/.git/worktrees/*.path
+161	includeif.gitdir:/github/workspace/.git.path
+162	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+163	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/ruff/ruff/.git.path
+164	/home/runner/work/_temp/git-credentials-8bd08767-c6e2-4c80-af76-308646734291.config
+165	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/ruff/ruff/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-8bd08767\-c6e2\-4c80\-af76\-308646734291\.config
+166	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/ruff/ruff/.git/worktrees/*.path
+167	/home/runner/work/_temp/git-credentials-8bd08767-c6e2-4c80-af76-308646734291.config
+168	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/ruff/ruff/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-8bd08767\-c6e2\-4c80\-af76\-308646734291\.config
+169	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+170	/github/runner_temp/git-credentials-8bd08767-c6e2-4c80-af76-308646734291.config
+171	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-8bd08767\-c6e2\-4c80\-af76\-308646734291\.config
+172	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+173	/github/runner_temp/git-credentials-8bd08767-c6e2-4c80-af76-308646734291.config
+174	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-8bd08767\-c6e2\-4c80\-af76\-308646734291\.config
+175	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+176	Removing credentials config '/home/runner/work/_temp/git-credentials-8bd08767-c6e2-4c80-af76-308646734291.config'
+177	##[endgroup]
+178	##[group]Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0
+179	with:
+180	  save-if: false
+181	  prefix-key: v0-rust
+182	  add-job-id-key: true
+183	  add-rust-environment-hash-key: true
+184	  cache-targets: true
+185	  cache-all-crates: false
+186	  cache-workspace-crates: false
+187	  cache-provider: github
+188	  cache-bin: true
+189	  lookup-only: false
+190	  cmd-format: {0}
+191	env:
+192	  UV_LOCKED: 1
+193	  CARGO_INCREMENTAL: 0
+194	  CARGO_NET_RETRY: 10
+195	  CARGO_PROFILE_DEV_LTO: false
+196	  CARGO_PROFILE_DEV_OPT_LEVEL: 0
+197	  CARGO_TERM_COLOR: always
+198	  HAWK_VERSION: 0.1.18
+199	  RUSTUP_MAX_RETRIES: 10
+200	  PACKAGE_NAME: ruff
+201	  PYTHON_VERSION: 3.14
+202	  FUZZ_CORPUS_SEEDS: 0-20000
+203	  NEXTEST_PROFILE: ci
+204	  INSTA_WORKSPACE_ROOT: /home/runner/work/ruff/ruff
+205	  MDTEST_EXTERNAL: 1
+206	  CARGO_BUILD_WARNINGS: deny
+207	##[endgroup]
+208	##[group]Cache Configuration
+209	Cache Provider:
+210	    github
+211	Workspaces:
+212	    /home/runner/work/ruff/ruff
+213	Cache Paths:
+214	    /home/runner/.cargo/bin
+215	    /home/runner/.cargo/.crates.toml
+216	    /home/runner/.cargo/.crates2.json
+217	    /home/runner/.cargo/registry
+218	    /home/runner/.cargo/git
+219	    /home/runner/work/ruff/ruff/target
+220	Restore Key:
+221	    v0-rust-cargo-clippy-Linux-x64-84d98516
+222	Cache Key:
+223	    v0-rust-cargo-clippy-Linux-x64-84d98516-1e2b81db
+224	.. Prefix:
+225	  - v0-rust-cargo-clippy-Linux-x64
+226	.. Environment considered:
+227	  - Rust Versions:
+228	    - 1.100.0 x86_64-unknown-linux-gnu 0ef1bc386059596dada8fb65b50425aab2ea637a
+229	    - 1.100.1 x86_64-unknown-linux-gnu 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+230	  - CARGO_BUILD_WARNINGS
+231	  - CARGO_INCREMENTAL
+232	  - CARGO_NET_RETRY
+233	  - CARGO_PROFILE_DEV_LTO
+234	  - CARGO_PROFILE_DEV_OPT_LEVEL
+235	  - CARGO_TERM_COLOR
+236	  - RUSTUP_MAX_RETRIES
+237	.. Lockfiles considered:
+238	  - /home/runner/work/ruff/ruff/.cargo/config.toml
+239	  - /home/runner/work/ruff/ruff/Cargo.lock
+240	  - /home/runner/work/ruff/ruff/crates/mdtest/Cargo.toml
+241	  - /home/runner/work/ruff/ruff/crates/ruff_annotate_snippets/Cargo.toml
+242	  - /home/runner/work/ruff/ruff/crates/ruff_benchmark/Cargo.toml
+243	  - /home/runner/work/ruff/ruff/crates/ruff_cache/Cargo.toml
+244	  - /home/runner/work/ruff/ruff/crates/ruff_command_line/Cargo.toml
+245	  - /home/runner/work/ruff/ruff/crates/ruff_db/Cargo.toml
+246	  - /home/runner/work/ruff/ruff/crates/ruff_dev/Cargo.toml
+247	  - /home/runner/work/ruff/ruff/crates/ruff_diagnostics/Cargo.toml
+248	  - /home/runner/work/ruff/ruff/crates/ruff_formatter/Cargo.toml
+249	  - /home/runner/work/ruff/ruff/crates/ruff_graph/Cargo.toml
+250	  - /home/runner/work/ruff/ruff/crates/ruff_index/Cargo.toml
+251	  - /home/runner/work/ruff/ruff/crates/ruff_linter/Cargo.toml
+252	  - /home/runner/work/ruff/ruff/crates/ruff_macros/Cargo.toml
+253	  - /home/runner/work/ruff/ruff/crates/ruff_markdown/Cargo.toml
+254	  - /home/runner/work/ruff/ruff/crates/ruff_mdtest/Cargo.toml
+255	  - /home/runner/work/ruff/ruff/crates/ruff_memory_usage/Cargo.toml
+256	  - /home/runner/work/ruff/ruff/crates/ruff_notebook/Cargo.toml
+257	  - /home/runner/work/ruff/ruff/crates/ruff_options_metadata/Cargo.toml
+258	  - /home/runner/work/ruff/ruff/crates/ruff_python_ast_integration_tests/Cargo.toml
+259	  - /home/runner/work/ruff/ruff/crates/ruff_python_ast/Cargo.toml
+260	  - /home/runner/work/ruff/ruff/crates/ruff_python_codegen/Cargo.toml
+261	  - /home/runner/work/ruff/ruff/crates/ruff_python_edits/Cargo.toml
+262	  - /home/runner/work/ruff/ruff/crates/ruff_python_formatter/Cargo.toml
+263	  - /home/runner/work/ruff/ruff/crates/ruff_python_importer/Cargo.toml
+264	  - /home/runner/work/ruff/ruff/crates/ruff_python_index/Cargo.toml
+265	  - /home/runner/work/ruff/ruff/crates/ruff_python_literal/Cargo.toml
+266	  - /home/runner/work/ruff/ruff/crates/ruff_python_parser/Cargo.toml
+267	  - /home/runner/work/ruff/ruff/crates/ruff_python_semantic/Cargo.toml
+268	  - /home/runner/work/ruff/ruff/crates/ruff_python_stdlib/Cargo.toml
+269	  - /home/runner/work/ruff/ruff/crates/ruff_python_trivia_integration_tests/Cargo.toml
+270	  - /home/runner/work/ruff/ruff/crates/ruff_python_trivia/Cargo.toml
+271	  - /home/runner/work/ruff/ruff/crates/ruff_ranged_value/Cargo.toml
+272	  - /home/runner/work/ruff/ruff/crates/ruff_server/Cargo.toml
+273	  - /home/runner/work/ruff/ruff/crates/ruff_source_file/Cargo.toml
+274	  - /home/runner/work/ruff/ruff/crates/ruff_text_size/Cargo.toml
+275	  - /home/runner/work/ruff/ruff/crates/ruff_unicode_names2_generator/Cargo.toml
+276	  - /home/runner/work/ruff/ruff/crates/ruff_unicode_names2/Cargo.toml
+277	  - /home/runner/work/ruff/ruff/crates/ruff_wasm/Cargo.toml
+278	  - /home/runner/work/ruff/ruff/crates/ruff_workspace/Cargo.toml
+279	  - /home/runner/work/ruff/ruff/crates/ruff/Cargo.toml
+280	  - /home/runner/work/ruff/ruff/crates/toml_wasm/Cargo.toml
+281	  - /home/runner/work/ruff/ruff/crates/ty_combine/Cargo.toml
+282	  - /home/runner/work/ruff/ruff/crates/ty_completion_bench/Cargo.toml
+283	  - /home/runner/work/ruff/ruff/crates/ty_completion_eval/Cargo.toml
+284	  - /home/runner/work/ruff/ruff/crates/ty_ide/Cargo.toml
+285	  - /home/runner/work/ruff/ruff/crates/ty_module_resolver/Cargo.toml
+286	  - /home/runner/work/ruff/ruff/crates/ty_project/Cargo.toml
+287	  - /home/runner/work/ruff/ruff/crates/ty_python_core/Cargo.toml
+288	  - /home/runner/work/ruff/ruff/crates/ty_python_semantic/Cargo.toml
+289	  - /home/runner/work/ruff/ruff/crates/ty_server/Cargo.toml
+290	  - /home/runner/work/ruff/ruff/crates/ty_site_packages/Cargo.toml
+291	  - /home/runner/work/ruff/ruff/crates/ty_static/Cargo.toml
+292	  - /home/runner/work/ruff/ruff/crates/ty_test/Cargo.toml
+293	  - /home/runner/work/ruff/ruff/crates/ty_vendored/Cargo.toml
+294	  - /home/runner/work/ruff/ruff/crates/ty_wasm/Cargo.toml
+295	  - /home/runner/work/ruff/ruff/crates/ty/Cargo.toml
+296	  - /home/runner/work/ruff/ruff/rust-toolchain.toml
+297	##[endgroup]
+298
+299	... Restoring cache ...
+300	Cache hit for restore-key: v0-rust-cargo-clippy-Linux-x64-84d98516-d049d2bf
+301	Received 264241152 of 563281570 (46.9%), 252.0 MBs/sec
+302	Received 563281570 of 563281570 (100.0%), 271.3 MBs/sec
+303	Cache Size: ~537 MB (563281570 B)
+304	[command]/usr/bin/tar -xf /home/runner/work/_temp/f1fe887f-7371-418e-be60-31da67ff6fa5/cache.tzst -P -C /home/runner/work/ruff/ruff --use-compress-program unzstd
+305	Cache restored successfully
+306	Restored from cache key "v0-rust-cargo-clippy-Linux-x64-84d98516-d049d2bf" full match: false.
+307	##[group]Run rustup component add clippy
+308	rustup component add clippy
+309	rustup target add wasm32-unknown-unknown
+310	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+311	env:
+312	  UV_LOCKED: 1
+313	  CARGO_INCREMENTAL: 0
+314	  CARGO_NET_RETRY: 10
+315	  CARGO_PROFILE_DEV_LTO: false
+316	  CARGO_PROFILE_DEV_OPT_LEVEL: 0
+317	  CARGO_TERM_COLOR: always
+318	  HAWK_VERSION: 0.1.18
+319	  RUSTUP_MAX_RETRIES: 10
+320	  PACKAGE_NAME: ruff
+321	  PYTHON_VERSION: 3.14
+322	  FUZZ_CORPUS_SEEDS: 0-20000
+323	  NEXTEST_PROFILE: ci
+324	  INSTA_WORKSPACE_ROOT: /home/runner/work/ruff/ruff
+325	  MDTEST_EXTERNAL: 1
+326	  CARGO_BUILD_WARNINGS: deny
+327	  CACHE_ON_FAILURE: false
+328	##[endgroup]
+329	info: downloading component clippy
+330	info: downloading component rust-std
+331	##[group]Run cargo clippy --workspace --all-targets --all-features --locked
+332	cargo clippy --workspace --all-targets --all-features --locked
+333	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+334	env:
+335	  UV_LOCKED: 1
+336	  CARGO_INCREMENTAL: 0
+337	  CARGO_NET_RETRY: 10
+338	  CARGO_PROFILE_DEV_LTO: false
+339	  CARGO_PROFILE_DEV_OPT_LEVEL: 0
+340	  CARGO_TERM_COLOR: always
+341	  HAWK_VERSION: 0.1.18
+342	  RUSTUP_MAX_RETRIES: 10
+343	  PACKAGE_NAME: ruff
+344	  PYTHON_VERSION: 3.14
+345	  FUZZ_CORPUS_SEEDS: 0-20000
+346	  NEXTEST_PROFILE: ci
+347	  INSTA_WORKSPACE_ROOT: /home/runner/work/ruff/ruff
+348	  MDTEST_EXTERNAL: 1
+349	  CARGO_BUILD_WARNINGS: deny
+350	  CACHE_ON_FAILURE: false
+351	##[endgroup]
+352	    Updating crates.io index
+353	    Checking ruff_text_size v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_text_size)
+354	    Checking ruff_cache v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_cache)
+355	   Compiling ruff_unicode_names2_generator v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_unicode_names2_generator)
+356	   Compiling ruff_source_file v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_source_file)
+357	    Checking ruff_annotate_snippets v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_annotate_snippets)
+358	   Compiling ruff_python_trivia v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_python_trivia)
+359	    Checking ruff_diagnostics v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_diagnostics)
+360	    Checking ruff_memory_usage v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_memory_usage)
+361	    Checking ruff_python_stdlib v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_python_stdlib)
+362	   Compiling ruff_unicode_names2 v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_unicode_names2)
+363	    Checking ruff_notebook v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_notebook)
+364	   Compiling ruff_macros v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_macros)
+365	    Checking ruff_options_metadata v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_options_metadata)
+366	   Compiling ty_vendored v0.0.25 (/home/runner/work/ruff/ruff/crates/ty_vendored)
+367	   Compiling ruff v0.17.8 (/home/runner/work/ruff/ruff/crates/ruff)
+368	   Compiling ty v0.0.0 (/home/runner/work/ruff/ruff/crates/ty)
+369	    Checking ruff_python_ast_integration_tests v0.0.0 (/home/runner/work/ruff/ruff/crates/ruff_python_ast_integration_tests)
+370	   Compiling ty_wasm v0.0.0 (/home/runner/work/ruff/ruff/crates/ty_wasm)
+371	    Checking ruff_python_trivia_integration_tests v0.0.0 (/home/runner/work/ruff/ruff/crates/ruff_python_trivia_integration_tests)
+372	    Checking ruff_python_ast v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_python_ast)
+373	    Checking ty_static v0.0.25 (/home/runner/work/ruff/ruff/crates/ty_static)
+374	    Checking ruff_index v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_index)
+375	    Checking ruff_formatter v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_formatter)
+376	    Checking ruff_command_line v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_command_line)
+377	    Checking toml_wasm v0.0.0 (/home/runner/work/ruff/ruff/crates/toml_wasm)
+378	    Checking ruff_python_parser v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_python_parser)
+379	    Checking ruff_python_literal v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_python_literal)
+380	    Checking ruff_python_edits v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_python_edits)
+381	    Checking ruff_python_index v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_python_index)
+382	    Checking ruff_db v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_db)
+383	    Checking ruff_python_codegen v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_python_codegen)
+384	    Checking ruff_python_importer v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_python_importer)
+385	    Checking ruff_python_semantic v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_python_semantic)
+386	    Checking ruff_ranged_value v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_ranged_value)
+387	    Checking ty_module_resolver v0.0.25 (/home/runner/work/ruff/ruff/crates/ty_module_resolver)
+388	    Checking ty_site_packages v0.0.25 (/home/runner/work/ruff/ruff/crates/ty_site_packages)
+389	    Checking ruff_python_formatter v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_python_formatter)
+390	    Checking ty_combine v0.0.25 (/home/runner/work/ruff/ruff/crates/ty_combine)
+391	    Checking ruff_linter v0.17.8 (/home/runner/work/ruff/ruff/crates/ruff_linter)
+392	    Checking ty_python_core v0.0.25 (/home/runner/work/ruff/ruff/crates/ty_python_core)
+393	    Checking mdtest v0.0.0 (/home/runner/work/ruff/ruff/crates/mdtest)
+394	    Checking ty_python_semantic v0.0.25 (/home/runner/work/ruff/ruff/crates/ty_python_semantic)
+395	    Checking ruff_graph v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_graph)
+396	    Checking ruff_workspace v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_workspace)
+397	    Checking ruff_markdown v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_markdown)
+398	    Checking ruff_server v0.0.25 (/home/runner/work/ruff/ruff/crates/ruff_server)
+399	    Checking ruff_mdtest v0.0.0 (/home/runner/work/ruff/ruff/crates/ruff_mdtest)
+400	warning: redundant closure
+401	  --> crates/ruff_mdtest/src/lib.rs:53:27
+402	   |
+403	53 |                 .flat_map(|file| file.blocks());
+404	   |                           ^^^^^^^^^^^^^^^^^^^^ help: replace the closure with the method itself: `mdtest::parser::EmbeddedFile::blocks`
+405	   |
+406	   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#redundant_closure_for_method_calls
+407	   = note: `-W clippy::redundant-closure-for-method-calls` implied by `-W clippy::pedantic`
+408	   = help: to override `-W clippy::pedantic` add `#[allow(clippy::redundant_closure_for_method_calls)]`
+409
+410	error: `ruff_mdtest` (lib) generated 1 warning (run `cargo clippy --fix --lib -p ruff_mdtest -- ` to apply 1 suggestion)
+411	error: warnings are denied by `build.warnings` configuration
+412	warning: build failed, waiting for other jobs to finish...
+413	##[error]Process completed with exit code 101.
+414	Post job cleanup.
+415	[command]/usr/bin/git version
+416	git version 2.56.1
+417	Temporarily overriding HOME='/home/runner/work/_temp/282e329d-188c-42b2-bcd5-6021584b1025' before making global git config changes
+418	Adding repository directory to the temporary git global config as a safe directory
+419	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/ruff/ruff
+420	Removing SSH command configuration
+421	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+422	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+423	Removing HTTP extra header
+424	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+425	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+426	Removing includeIf entries pointing to credentials config files
+427	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+428	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+429	Cleaning up orphan processes

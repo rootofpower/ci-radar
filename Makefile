@@ -9,7 +9,7 @@ IMAGE   ?= ci-radar:local
 # PEP 440 version from git tags, computed exactly like the package build does.
 VERSION ?= $(shell uvx --quiet --from hatchling --with hatch-vcs hatchling version 2>/dev/null || echo 0.0.0)
 
-.PHONY: help install fmt lint typecheck test check image up down logs replay demo clean
+.PHONY: help install fmt lint typecheck test check image up down logs replay label demo clean
 
 help: ## Show this help
 	@grep -hE '^[a-z-]+:.*## ' $(MAKEFILE_LIST) | awk -F':.*## ' '{printf "  \033[36m%-10s\033[0m %s\n", $$1, $$2}'
@@ -49,6 +49,9 @@ logs: ## Follow the logs of the local stack
 
 replay: ## Send the webhook fixtures to the local stack
 	CI_RADAR_WEBHOOK_SECRET=$${CI_RADAR_WEBHOOK_SECRET:-ci-radar-local-secret} uv run scripts/replay.py
+
+label: ## Label the holdout logs by hand (saves after every answer)
+	uv run scripts/label.py holdout
 
 demo: up ## Full demo on fixtures without a GitHub token (complete from Milestone 4)
 	@echo "The demo is the bare stack for now; try: make replay. Dashboards arrive in M4."

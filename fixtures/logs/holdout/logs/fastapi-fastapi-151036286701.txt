@@ -1,0 +1,402 @@
+0	Process completed with exit code 1.
+0	Process completed with exit code 1.
+2042	      Built fastapi @ file:///home/runner/work/fastapi/fastapi
+2043	 Downloaded zensical
+2044	      Built jieba==0.42.1
+2045	Prepared 165 packages in 2.62s
+2046	Installed 165 packages in 540ms
+2047	 + a2wsgi==1.10.10
+2048	 + annotated-doc==0.0.7
+2049	 + annotated-types==0.7.0
+2050	 + anyio==4.16.0
+2051	 + argon2-cffi==25.1.0
+2052	 + argon2-cffi-bindings==25.1.0
+2053	 + asgiref==3.12.1
+2054	 + ast-serialize==0.13.1
+2055	 + asttokens==3.0.1
+2056	 + attrs==25.4.0
+2057	 + black==26.10.1
+2058	 + blinker==1.9.0
+2059	 + cairocffi==1.7.1
+2060	 + cairosvg==2.9.1
+2061	 + certifi==2026.10.19
+2062	 + cffi==2.1.1
+2063	 + charset-normalizer==3.4.4
+2064	 + click==8.2.1
+2065	 + coverage==7.17.2
+2066	 + cross-web==0.7.0
+2067	 + cryptography==50.0.0
+2068	 + cssselect2==0.8.0
+2069	 + cyclic==1.0.0
+2070	 + deepmerge==4.0.1
+2071	 + defusedxml==0.7.1
+2072	 + dirty-equals==0.11
+2073	 + dnspython==2.9.2
+2074	 + email-validator==2.3.0
+2075	 + execnet==2.1.2
+2076	 + executing==2.2.1
+2077	 + fastapi==0.168.0 (from file:///home/runner/work/fastapi/fastapi)
+2078	 + fastapi-cli==0.0.32
+2079	 + fastapi-cloud-cli==0.11.0
+2080	 + fastar==0.12.0
+2081	 + flask==3.1.3
+2082	 + genai-prices==0.1.9
+2083	 + ghp-import==2.1.0
+2084	 + gitdb==4.0.12
+2085	 + gitpython==3.2.1
+2086	 + googleapis-common-protos==1.72.0
+2087	 + graphql-core==3.3.1
+2088	 + greenlet==3.5.6
+2089	 + griffe-typingdoc==0.3.2
+2090	 + griffe-warnings-deprecated==1.1.2
+2091	 + griffelib==2.0.0
+2092	 + h11==0.16.0
+2093	 + httpcore==1.0.9
+2094	 + httpcore2==2.16.2
+2095	 + httptools==0.9.0
+2096	 + httpx==0.28.1
+2097	 + httpx2==2.16.2
+2098	 + idna==3.18
+2099	 + iniconfig==2.3.0
+2100	 + inline-snapshot==0.37.0
+2101	 + itsdangerous==2.2.0
+2102	 + jieba==0.42.1
+2103	 + jinja2==3.1.6
+2104	 + jiter==0.16.0
+2105	 + librt==0.16.0
+2106	 + logfire==6.0.1
+2107	 + logfire-api==4.22.0
+2108	 + logfire-cli==0.1.21
+2109	 + logfire-sdk==6.0.1
+2110	 + markdown==3.10.1
+2111	 + markdown-include-variants==0.0.11
+2112	 + markdown-it-py==4.0.0
+2113	 + markupsafe==3.0.4
+2114	 + mdurl==0.1.2
+2115	 + mdx-include==1.4.2
+2116	 + mergedeep==1.3.4
+2117	 + mkdocs==1.6.1
+2118	 + mkdocs-autorefs==1.4.3
+2119	 + mkdocs-get-deps==0.2.0
+2120	 + mkdocstrings==1.0.4
+2121	 + mkdocstrings-python==2.0.3
+2122	 + mypy==2.4.1
+2123	 + mypy-extensions==1.1.0
+2124	 + openai==3.22.1
+2125	 + opentelemetry-api==1.45.2
+2126	 + opentelemetry-exporter-http-transport==0.66b2
+2127	 + opentelemetry-exporter-otlp-common==0.66b2
+2128	 + opentelemetry-exporter-otlp-proto-common==1.45.2
+2129	 + opentelemetry-exporter-otlp-proto-http==1.45.2
+2130	 + opentelemetry-instrumentation==0.66b2
+2131	 + opentelemetry-instrumentation-asgi==0.66b2
+2132	 + opentelemetry-instrumentation-fastapi==0.66b2
+2133	 + opentelemetry-proto==1.45.2
+2134	 + opentelemetry-sdk==1.45.2
+2135	 + opentelemetry-semantic-conventions==0.66b2
+2136	 + opentelemetry-util-http==0.66b2
+2137	 + outcome==1.3.0.post0
+2138	 + packaging==25.0
+2139	 + pathspec==1.0.4
+2140	 + pillow==13.0.0
+2141	 + platformdirs==4.5.1
+2142	 + playwright==1.65.2
+2143	 + pluggy==1.6.0
+2144	 + prek==0.5.11
+2145	 + protobuf==6.33.5
+2146	 + psutil==7.2.2
+2147	 + pwdlib==0.3.0
+2148	 + pycparser==3.0
+2149	 + pydantic==2.14.4
+2150	 + pydantic-ai-slim==2.53.0
+2151	 + pydantic-core==2.50.5
+2152	 + pydantic-extra-types==2.11.0
+2153	 + pydantic-graph==2.53.0
+2154	 + pydantic-settings==2.16.3
+2155	 + pygithub==2.10.0
+2156	 + pygments==2.20.0
+2157	 + pyjwt==2.15.1
+2158	 + pymdown-extensions==11.0.1
+2159	 + pynacl==1.6.2
+2160	 + pytest==9.1.1
+2161	 + pytest-codspeed==5.0.4
+2162	 + pytest-cov==7.1.0
+2163	 + pytest-sugar==1.1.1
+2164	 + pytest-timeout==2.4.0
+2165	 + pytest-xdist==3.8.0
+2166	 + python-dateutil==2.9.0.post0
+2167	 + python-dotenv==1.2.2
+2168	 + python-multipart==0.0.34
+2169	 + python-slugify==9.2.0
+2170	 + pytokens==0.4.1
+2171	 + pyyaml==6.0.4
+2172	 + pyyaml-env-tag==1.1
+2173	 + rcslice==1.1.0
+2174	 + regex==2026.1.15
+2175	 + requests==2.33.0
+2176	 + rich==14.3.2
+2177	 + rich-toolkit==0.18.1
+2178	 + rignore==0.8.1
+2179	 + ruff==0.17.6
+2180	 + sentry-sdk==3.0.0
+2181	 + shellingham==1.5.4
+2182	 + six==1.17.0
+2183	 + smmap==5.0.2
+2184	 + sniffio==1.3.1
+2185	 + sortedcontainers==2.4.0
+2186	 + sqlalchemy==2.0.57
+2187	 + sqlmodel==0.0.50
+2188	 + starlette==1.7.0
+2189	 + strawberry-graphql==0.341.3
+2190	 + termcolor==3.3.0
+2191	 + text-unidecode==1.3
+2192	 + tiktoken==0.12.0
+2193	 + tinycss2==1.5.1
+2194	 + tomli==2.4.0
+2195	 + trio==0.32.0
+2196	 + truststore==0.10.4
+2197	 + ty==0.0.110
+2198	 + typer==0.29.2
+2199	 + typing-extensions==4.16.0
+2200	 + typing-inspection==0.4.5
+2201	 + urllib3==2.8.0
+2202	 + uvicorn==0.40.0
+2203	 + uvloop==0.23.0
+2204	 + watchdog==6.0.0
+2205	 + watchfiles==1.3.0
+2206	 + webencodings==0.5.1
+2207	 + websockets==15.0.1
+2208	 + werkzeug==3.1.9
+2209	 + wrapt==1.17.3
+2210	 + zensical==0.0.67
+2211	 + zizmor==1.33.1
+2212	##[group]Run uv run prek run --from-ref origin/${GITHUB_BASE_REF} --to-ref HEAD --show-diff-on-failure
+2213	uv run prek run --from-ref origin/${GITHUB_BASE_REF} --to-ref HEAD --show-diff-on-failure
+2214	shell: /usr/bin/bash -e {0}
+2215	env:
+2216	  CAN_PUSH: false
+2217	  pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2218	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2219	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2220	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2221	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2222	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2223	  UV_PYTHON_INSTALL_DIR: /home/runner/work/_temp/uv-python-dir
+2224	  UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+2225	##[endgroup]
+2226	check for added large files..............................................Passed
+2227	check toml...............................................................Passed
+2228	check yaml...............................................................Passed
+2229	fix end of files.........................................................Passed
+2230	trim trailing whitespace.................................................Passed
+2231	typos....................................................................Passed
+2232	ruff check...............................................................Passed
+2233	ruff format..............................................................Passed
+2234	mypy check...............................................................Passed
+2235	ty check.................................................................Passed
+2236	add-permalinks-pages.................................(no files to check)Skipped
+2237	generate README.md from index.md.........................................Passed
+2238	render sponsor banner partial............................................Passed
+2239	update languages.........................................................Passed
+2240	ensure non-translated files are not modified.............................Passed
+2241	fix translations.........................................................Failed
+2242	- hook id: fix-translations
+2243	- exit code: 1
+2244	- files were modified by this hook
+2245
+2246	  Fixing markdown links in: docs/uz/docs/deployment/docker.md
+2247	  ╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+2248	  │ /home/runner/work/fastapi/fastapi/./scripts/translation_fixer.py:125 in      │
+2249	  │ fix_pages                                                                    │
+2250	  │                                                                              │
+2251	  │   122 ):                                                                     │
+2252	  │   123 │   all_good = True                                                    │
+2253	  │   124 │   for path in doc_paths:                                             │
+2254	  │ ❱ 125 │   │   res = process_one_page(path)                                   │
+2255	  │   126 │   │   all_good = all_good and res                                    │
+2256	  │   127 │                                                                      │
+2257	  │   128 │   if not all_good:                                                   │
+2258	  │                                                                              │
+2259	  │ /home/runner/work/fastapi/fastapi/./scripts/translation_fixer.py:82 in       │
+2260	  │ process_one_page                                                             │
+2261	  │                                                                              │
+2262	  │    79 │   │   en_doc_path = Path("docs") / "en" / Path(*path.parts[2:])      │
+2263	  │    80 │   │                                                                  │
+2264	  │    81 │   │   doc_lines = path.read_text(encoding="utf-8").splitlines()      │
+2265	  │ ❱  82 │   │   en_doc_lines =                                                 │
+2266	  │       en_doc_path.read_text(encoding="utf-8").splitlines()                   │
+2267	  │    83 │   │                                                                  │
+2268	  │    84 │   │   doc_lines = check_translation(                                 │
+2269	  │    85 │   │   │   doc_lines=doc_lines,                                       │
+2270	  │                                                                              │
+2271	  │ /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/pathlib.py:1058 in    │
+2272	  │ read_text                                                                    │
+2273	  │                                                                              │
+2274	  │   1055 │   │   Open the file in text mode, read it, and close the file.      │
+2275	  │   1056 │   │   """                                                           │
+2276	  │   1057 │   │   encoding = io.text_encoding(encoding)                         │
+2277	  │ ❱ 1058 │   │   with self.open(mode='r', encoding=encoding, errors=errors) as │
+2278	  │        f:                                                                    │
+2279	  │   1059 │   │   │   return f.read()                                           │
+2280	  │   1060 │                                                                     │
+2281	  │   1061 │   def write_bytes(self, data):                                      │
+2282	  │                                                                              │
+2283	  │ /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/pathlib.py:1044 in    │
+2284	  │ open                                                                         │
+2285	  │                                                                              │
+2286	  │   1041 │   │   """                                                           │
+2287	  │   1042 │   │   if "b" not in mode:                                           │
+2288	  │   1043 │   │   │   encoding = io.text_encoding(encoding)                     │
+2289	  │ ❱ 1044 │   │   return io.open(self, mode, buffering, encoding, errors,       │
+2290	  │        newline)                                                              │
+2291	  │   1045 │                                                                     │
+2292	  │   1046 │   def read_bytes(self):                                             │
+2293	  │   1047 │   │   """                                                           │
+2294	  ╰──────────────────────────────────────────────────────────────────────────────╯
+2295	  FileNotFoundError: [Errno 2] No such file or directory:
+2296	  'docs/en/docs/advanced/events.md'
+2297	  ╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+2298	  │ /home/runner/work/fastapi/fastapi/./scripts/translation_fixer.py:125 in      │
+2299	  │ fix_pages                                                                    │
+2300	  │                                                                              │
+2301	  │   122 ):                                                                     │
+2302	  │   123 │   all_good = True                                                    │
+2303	  │   124 │   for path in doc_paths:                                             │
+2304	  │ ❱ 125 │   │   res = process_one_page(path)                                   │
+2305	  │   126 │   │   all_good = all_good and res                                    │
+2306	  │   127 │                                                                      │
+2307	  │   128 │   if not all_good:                                                   │
+2308	  │                                                                              │
+2309	  │ /home/runner/work/fastapi/fastapi/./scripts/translation_fixer.py:82 in       │
+2310	  │ process_one_page                                                             │
+2311	  │                                                                              │
+2312	  │    79 │   │   en_doc_path = Path("docs") / "en" / Path(*path.parts[2:])      │
+2313	  │    80 │   │                                                                  │
+2314	  │    81 │   │   doc_lines = path.read_text(encoding="utf-8").splitlines()      │
+2315	  │ ❱  82 │   │   en_doc_lines =                                                 │
+2316	  │       en_doc_path.read_text(encoding="utf-8").splitlines()                   │
+2317	  │    83 │   │                                                                  │
+2318	  │    84 │   │   doc_lines = check_translation(                                 │
+2319	  │    85 │   │   │   doc_lines=doc_lines,                                       │
+2320	  │                                                                              │
+2321	  │ /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/pathlib.py:1058 in    │
+2322	  │ read_text                                                                    │
+2323	  │                                                                              │
+2324	  │   1055 │   │   Open the file in text mode, read it, and close the file.      │
+2325	  │   1056 │   │   """                                                           │
+2326	  │   1057 │   │   encoding = io.text_encoding(encoding)                         │
+2327	  │ ❱ 1058 │   │   with self.open(mode='r', encoding=encoding, errors=errors) as │
+2328	  │        f:                                                                    │
+2329	  │   1059 │   │   │   return f.read()                                           │
+2330	  │   1060 │                                                                     │
+2331	  │   1061 │   def write_bytes(self, data):                                      │
+2332	  │                                                                              │
+2333	  │ /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/pathlib.py:1044 in    │
+2334	  │ open                                                                         │
+2335	  │                                                                              │
+2336	  │   1041 │   │   """                                                           │
+2337	  │   1042 │   │   if "b" not in mode:                                           │
+2338	  │   1043 │   │   │   encoding = io.text_encoding(encoding)                     │
+2339	  │ ❱ 1044 │   │   return io.open(self, mode, buffering, encoding, errors,       │
+2340	  │        newline)                                                              │
+2341	  │   1045 │                                                                     │
+2342	  │   1046 │   def read_bytes(self):                                             │
+2343	  │   1047 │   │   """                                                           │
+2344	  ╰──────────────────────────────────────────────────────────────────────────────╯
+2345	  FileNotFoundError: [Errno 2] No such file or directory:
+2346	  'docs/en/docs/advanced/testing-events.md'
+2347	  Error processing docs/uz/docs/tutorial/dependencies/dependencies-with-yield.md: Number of code include placeholders does not match the number of code includes in the original document (11 vs 12)
+2348	  Error processing docs/uz/docs/advanced/async-tests.md: Number of markdown links does not match the number in the original document (5 vs 6)
+2349	  Fixing code includes in: docs/uz/docs/tutorial/sql-databases.md
+2350	  Error processing docs/uz/docs/tutorial/sql-databases.md: Number of markdown links does not match the number in the original document (8 vs 9)
+2351	add date to latest release header....................(no files to check)Skipped
+2352	zizmor...............................................(no files to check)Skipped
+2353
+2354	hint: Some hooks made changes to the files.
+2355	If you are seeing this message in CI, reproduce locally with: `prek run --all-files`
+2356	To run prek as part of Git workflow, use `prek install` to set up Git shims.
+2357
+2358	All changes made by hooks:
+2359	diff --git a/docs/uz/docs/deployment/docker.md b/docs/uz/docs/deployment/docker.md
+2360	index 3396c8e57..1055c117c 100644
+2361	--- a/docs/uz/docs/deployment/docker.md
+2362	+++ b/docs/uz/docs/deployment/docker.md
+2363	@@ -250,7 +250,7 @@ CMD ["fastapi", "run", "app/main.py", "--port", "80"]
+2364	 CMD fastapi run app/main.py --port 80
+2365	 ```
+2366
+2367	-FastAPI töğri yakunlanişi va [lifespan hodisalari](../advanced/events.md) bajarilişi uçun **exec form** ni işlating.
+2368	+FastAPI töğri yakunlanişi va [lifespan hodisalari](../advanced/lifespan.md) bajarilişi uçun **exec form** ni işlating.
+2369
+2370	 Tafsilotlar [Docker ning shell form va exec form haqidagi hujjatlarida](https://docs.docker.com/reference/dockerfile/#shell-and-exec-form) berilgan.
+2371
+2372	##[error]Process completed with exit code 1.
+2373	##[group]Run if [[ -n "$(git status --porcelain)" ]]; then
+2374	if [[ -n "$(git status --porcelain)" ]]; then
+2375	  echo "changed=true" >> "$GITHUB_OUTPUT"
+2376	else
+2377	  echo "changed=false" >> "$GITHUB_OUTPUT"
+2378	fi
+2379	shell: /usr/bin/bash -e {0}
+2380	env:
+2381	  CAN_PUSH: false
+2382	  pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2383	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2384	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2385	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2386	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2387	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2388	  UV_PYTHON_INSTALL_DIR: /home/runner/work/_temp/uv-python-dir
+2389	  UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+2390	##[endgroup]
+2391	##[group]Run pre-commit-ci/lite-action@v1.2.0
+2392	with:
+2393	  msg: 🎨 Auto format
+2394	env:
+2395	  CAN_PUSH: false
+2396	  pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2397	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2398	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2399	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2400	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2401	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2402	  UV_PYTHON_INSTALL_DIR: /home/runner/work/_temp/uv-python-dir
+2403	  UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+2404	##[endgroup]
+2405	docs/uz/docs/deployment/docker.md: needs update
+2406	fetching pr...
+2407	saving artifact...
+2408	artifact published!
+2409	##[group]Run exit 1
+2410	exit 1
+2411	shell: /usr/bin/bash -e {0}
+2412	env:
+2413	  CAN_PUSH: false
+2414	  pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2415	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2416	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2417	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2418	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2419	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2420	  UV_PYTHON_INSTALL_DIR: /home/runner/work/_temp/uv-python-dir
+2421	  UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+2422	  PRE_COMMIT_CI_LITE_ARTIFACT: true
+2423	##[endgroup]
+2424	##[error]Process completed with exit code 1.
+2425	Post job cleanup.
+2426	Post job cleanup.
+2427	[command]/usr/bin/git version
+2428	git version 2.56.1
+2429	Temporarily overriding HOME='/home/runner/work/_temp/07c0ed3d-83a8-4bee-9cdc-388499ab8de0' before making global git config changes
+2430	Adding repository directory to the temporary git global config as a safe directory
+2431	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/fastapi/fastapi
+2432	Removing SSH command configuration
+2433	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2434	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2435	Removing HTTP extra header
+2436	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2437	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2438	Removing includeIf entries pointing to credentials config files
+2439	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2440	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2441	Cleaning up orphan processes

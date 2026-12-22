@@ -74,6 +74,11 @@ class JobPayload(BaseModel):
         )
 
 
+class AnnotationPayload(BaseModel):
+    title: str | None = None
+    message: str
+
+
 class WorkflowRunEvent(BaseModel):
     workflow_run: RunPayload
     repository: RepositoryPayload

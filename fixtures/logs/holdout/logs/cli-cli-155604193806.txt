@@ -1,0 +1,410 @@
+0	Process completed with exit code 1.
+0	ERR_SYSTEM: ❌ Detection result file not found at: /tmp/gh-aw/threat-detection/detection_result.json
+0	Process completed with exit code 127.
+0	Process completed with exit code 28.
+753	  Found candidate: /opt/hostedtoolcache/copilot-cli/1.0.115/x64/bin/copilot (version: 1.0.115, arch: x64)
+754	  Skipping candidate (version mismatch: want 1.0.103, got 1.0.115)
+755	  No compatible toolcache entry found
+756	Downloading checksums from https://github.com/github/copilot-cli/releases/download/v1.0.103/SHA256SUMS.txt...
+757	curl: (28) Connection timed out after 300355 milliseconds
+758	##[error]Process completed with exit code 28.
+770	  GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+771	  GH_AW_OTLP_IF_MISSING: ignore
+772	  GITHUB_AW_OTEL_TRACE_ID: bef0e49dccfb1b78439ee5988a885322
+773	  GITHUB_AW_OTEL_PARENT_SPAN_ID: 87833cc34386fd6b
+774	  GITHUB_AW_OTEL_JOB_START_MS: 1797646857053
+775	  GH_AW_PROMPT: /tmp/gh-aw/aw-prompts/prompt.txt
+776	##[endgroup]
+777	Installing threat-detect with compiler-pinned checksum verification (version: v0.5.3, os: Linux, arch: x86_64)
+778	Downloading binary from "https://github.com/github/gh-aw-threat-detection/releases/download/v0.5.3/threat-detect-linux-amd64"...
+779	Verifying SHA256 checksum for threat-detect-linux-amd64...
+780	✓ Checksum verification passed for threat-detect-linux-amd64
+781	threat-detect v0.5.3
+782	✓ threat-detect installation complete
+783	##[group]Run mkdir -p "/tmp/gh-aw/threat-detection"
+784	mkdir -p "/tmp/gh-aw/threat-detection"
+785	evidence_tmp="/tmp/gh-aw/threat-detection/execution.json.tmp"
+786	printf '{"version":1,"component":"detection","run_id":%s,"run_attempt":%s,"state":"started"}\n' "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" > "$evidence_tmp"
+787	mv "$evidence_tmp" "/tmp/gh-aw/threat-detection/execution.json"
+788	export GH_AW_AWF_EXECUTION_COMPONENT="detection"
+789	export GH_AW_AWF_EXECUTION_EVIDENCE_FILE="/tmp/gh-aw/threat-detection/execution.json"
+790	set -o pipefail
+791	printf '%s' "$(date +%s%3N)" > /tmp/gh-aw/agent_cli_start_ms.txt
+792	GH_AW_COPILOT_SRC="$(command -v copilot 2>/dev/null || true)"
+793	if [ -z "$GH_AW_COPILOT_SRC" ] || [ ! -x "$GH_AW_COPILOT_SRC" ]; then
+794	  echo "GitHub Copilot CLI executable not found on PATH after installation" >&2
+795	  exit 127
+796	fi
+797	GH_AW_COPILOT_BIN="${RUNNER_TEMP}/gh-aw/bin/copilot"
+798	mkdir -p "${RUNNER_TEMP}/gh-aw/bin"
+799	if [ "$GH_AW_COPILOT_SRC" != "$GH_AW_COPILOT_BIN" ]; then
+800	  cp "$GH_AW_COPILOT_SRC" "$GH_AW_COPILOT_BIN"
+801	fi
+802	chmod 755 "$GH_AW_COPILOT_BIN"
+803
+804	(umask 177 && touch /tmp/gh-aw/threat-detection/detection.log)
+805	GH_AW_MAX_AI_CREDITS="${GH_AW_MAX_AI_CREDITS:-400}"
+806	if [[ ! "$GH_AW_MAX_AI_CREDITS" =~ ^[0-9]+$ ]]; then
+807	  GH_AW_MAX_AI_CREDITS="400"
+808	fi
+809
+810	if [[ "${GH_AW_ADMISSION_RESULT:-}" == "admitted" && -n "${GH_AW_ADMISSION_MAX_AI_CREDITS:-}" ]]; then
+811	  if [[ ! "$GH_AW_ADMISSION_MAX_AI_CREDITS" =~ ^[1-9][0-9]{0,9}$ ]] || (( GH_AW_ADMISSION_MAX_AI_CREDITS > 2147483647 )); then
+812	    echo "ERR_ADMISSION: Invalid runtime admission allowance." >&2
+813	    exit 1
+814	  fi
+815	  GH_AW_MAX_AI_CREDITS="$GH_AW_ADMISSION_MAX_AI_CREDITS"
+816	  echo "Admission allowance applied (value withheld)."
+817	else
+818	  echo "No component admission allowance; retaining existing budget policy (value withheld)."
+819	fi
+820	unset GH_AW_ADMISSION_RESULT GH_AW_ADMISSION_MAX_AI_CREDITS
+821	printf '%s\n' "{\"\$schema\":\"https://github.com/github/gh-aw-firewall/releases/download/v0.29.0/awf-config.schema.json\",\"apiProxy\":{\"enabled\":true,\"enableTokenSteering\":true,\"maxRuns\":500,\"maxAiCredits\":${GH_AW_MAX_AI_CREDITS},\"maxCacheMisses\":5,\"models\":{\"agent\":[\"sonnet-6x\",\"gpt-6\",\"gpt-5.4\",\"gpt-5.5\",\"gpt-5.6\",\"gpt-5.3\",\"gemini-pro\",\"any\"],\"antigravity\":[\"copilot/antigravity*\",\"google/antigravity*\",\"gemini/antigravity*\"],\"any\":[\"copilot/*\",\"anthropic/*\",\"openai/*\",\"google/*\",\"gemini/*\"],\"auto\":[\"copilot/auto\",\"large\"],\"claude\":[\"agent\"],\"codex\":[\"agent\"],\"coding\":[\"copilot/gpt-5*codex*\",\"openai/gpt-5*codex*\",\"gpt-5-codex\",\"kimi\"],\"computer-use\":[\"copilot/*computer-use*\",\"google/*computer-use*\",\"gemini/*computer-use*\",\"openai/*computer-use*\"],\"copilot\":[\"agent\"],\"deep-research\":[\"copilot/deep-research*\",\"copilot/o3-deep-research*\",\"copilot/o4-mini-deep-research*\",\"google/deep-researc
+822	cp "${RUNNER_TEMP}/gh-aw/awf-config.json" /tmp/gh-aw/awf-config.json
+823	export GH_AW_MODELS_JSON_PATH="/tmp/gh-aw/models.json"
+824	GH_AW_DOCKER_HOST=""
+825	if [[ "${DOCKER_HOST:-}" =~ ^tcp:// ]]; then
+826	  GH_AW_DOCKER_HOST="${DOCKER_HOST}"
+827	fi
+828	if [[ "${DOCKER_HOST:-}" =~ ^tcp:// ]]; then
+829	  _GH_AW_CHROOT_JSON=$(jq -c --arg src "${RUNNER_TEMP}/gh-aw" --arg user "$(id -un)" --argjson uid "$(id -u)" --argjson gid "$(id -g)" --arg home "${RUNNER_TEMP}/gh-aw/home" '.chroot={"binariesSourcePath":$src,"identity":{"user":$user,"uid":$uid,"gid":$gid,"home":$home}}' "${RUNNER_TEMP}/gh-aw/awf-config.json") || { echo "chroot config patch failed" >&2; exit 1; }
+830	  printf '%s\n' "$_GH_AW_CHROOT_JSON" > "${RUNNER_TEMP}/gh-aw/awf-config.json"
+831	fi
+832	GH_AW_TOOL_CACHE_MOUNT=""
+833	GH_AW_TOOL_CACHE="${RUNNER_TOOL_CACHE:?RUNNER_TOOL_CACHE must be set}"
+834	if [ -d "$GH_AW_TOOL_CACHE" ]; then
+835	  if [[ "$GH_AW_TOOL_CACHE" != /opt/* ]]; then
+836	    GH_AW_TOOL_CACHE_MOUNT="$GH_AW_TOOL_CACHE:$GH_AW_TOOL_CACHE:ro"
+837	  fi
+838	fi
+839	# shellcheck disable=SC1003,SC2016,SC2086
+840	awf --config "${RUNNER_TEMP}/gh-aw/awf-config.json" --container-workdir "${GITHUB_WORKSPACE}" --mount "${RUNNER_TEMP}/gh-aw:${RUNNER_TEMP}/gh-aw:ro" --mount "${RUNNER_TEMP}/gh-aw:/host${RUNNER_TEMP}/gh-aw:ro" ${GH_AW_TOOL_CACHE_MOUNT:+--mount "$GH_AW_TOOL_CACHE_MOUNT"} ${GH_AW_DOCKER_HOST:+--docker-host "$GH_AW_DOCKER_HOST"} --env-all --exclude-env ACTIONS_ID_TOKEN_REQUEST_TOKEN --exclude-env ACTIONS_ID_TOKEN_REQUEST_URL --exclude-env COPILOT_GITHUB_TOKEN --exclude-env GH_AW_OTLP_ALL_HEADERS --exclude-env GH_AW_OTLP_ENDPOINTS --exclude-env OTEL_EXPORTER_OTLP_ENDPOINT --exclude-env OTEL_EXPORTER_OTLP_HEADERS --mount /tmp/gh-aw:/tmp/gh-aw:rw --mount /tmp/gh-aw/threat-detection:/tmp/gh-aw/threat-detection:rw --log-level info --session-state-dir /tmp/gh-aw/sandbox/agent/session-state --skip-pull \
+841	  -- /bin/bash -c 'set +o histexpand; export PATH="${RUNNER_TEMP}/gh-aw/bin:$PATH" && : "${RUNNER_TOOL_CACHE:?RUNNER_TOOL_CACHE must be set}"; GH_AW_TOOL_CACHE="$RUNNER_TOOL_CACHE"; GH_AW_TOOL_BINS="$(find "$GH_AW_TOOL_CACHE" -maxdepth 5 -type d -name bin 2>/dev/null | tr "\n" ":")"; GH_AW_TOOL_BINS="${GH_AW_TOOL_BINS%:}"; export PATH="$PATH${GH_AW_TOOL_BINS:+:}$GH_AW_TOOL_BINS"; [ -n "$GOROOT" ] && export PATH="$GOROOT/bin:$PATH" || true; [ -n "$ERLANG_HOME" ] && export PATH="$ERLANG_HOME/bin:$PATH" || true && threat-detect --engine copilot --output /tmp/gh-aw/threat-detection/detection_result.json /tmp/gh-aw/threat-detection' 2>&1 | tee -a /tmp/gh-aw/threat-detection/detection.log
+842	shell: /usr/bin/bash -e {0}
+843	env:
+844	  GHMOCK_GRAPHQL_SCHEMA: /opt/ghmock/schemas/schema.docs.graphql
+845	  GHMOCK_REST_SCHEMA: /opt/ghmock/schemas/api.github.com.json
+846	  GH_AW_RUNTIME_FEATURES: issue_intents
+847	  OTEL_EXPORTER_OTLP_ENDPOINT:
+848	  OTEL_SERVICE_NAME: gh-aw.issue-triage
+849	  OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Issue%20Triage%20%28skills-driven%29,gh-aw.repository=cli/cli,gh-aw.run.id=50430577146,github.run_id=50430577146,gh-aw.engine.id=copilot
+850	  OTEL_EXPORTER_OTLP_HEADERS:
+851	  GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+852	  GH_AW_OTLP_IF_MISSING: ignore
+853	  GITHUB_AW_OTEL_TRACE_ID: bef0e49dccfb1b78439ee5988a885322
+854	  GITHUB_AW_OTEL_PARENT_SPAN_ID: 87833cc34386fd6b
+855	  GITHUB_AW_OTEL_JOB_START_MS: 1797646857053
+856	  GH_AW_PROMPT: /tmp/gh-aw/aw-prompts/prompt.txt
+857	  AWF_REFLECT_ENABLED: 1
+858	  COPILOT_AGENT_RUNNER_TYPE: STANDALONE
+859	  COPILOT_DUMMY_BYOK: dummy-byok-key-for-offline-mode
+860	  COPILOT_GITHUB_TOKEN: [REDACTED]
+861	  COPILOT_MODEL: gpt-5.3-codex
+862	  GH_AW_HARNESS_MAX_RETRIES: 0
+863	  GH_AW_LLM_PROVIDER: github
+864	  GH_AW_MAX_AI_CREDITS: 400
+865	  GH_AW_MAX_TURNS:
+866	  GH_AW_MODEL_FALLBACK: gpt-5.3-codex
+867	  GH_AW_PHASE: detection
+868	  GH_AW_TIMEOUT_MINUTES: 10
+869	  GH_AW_VERSION: v1.0.1
+870	  GITHUB_API_URL: https://api.github.com
+871	  GITHUB_AW: true
+872	  GITHUB_COPILOT_INTEGRATION_ID: agentic-workflows
+873	  GITHUB_COPILOT_PROMPT_MODE_EXTENSIONS: false
+874	  GITHUB_HEAD_REF:
+875	  GITHUB_REF_NAME: trunk
+876	  GITHUB_SERVER_URL: https://github.com
+877	  GITHUB_STEP_SUMMARY: /tmp/gh-aw/agent-step-summary.md
+878	  GITHUB_WORKSPACE: /home/runner/work/cli/cli
+879	  GIT_AUTHOR_EMAIL: [REDACTED]
+880	  GIT_AUTHOR_NAME: github-actions[bot]
+881	  GIT_COMMITTER_EMAIL: [REDACTED]
+882	  GIT_COMMITTER_NAME: github-actions[bot]
+883	  RUNNER_TEMP: /home/runner/work/_temp
+884	  S2STOKENS: true
+885	  TRACEPARENT: 00-bef0e49dccfb1b78439ee5988a885322-87833cc34386fd6b-01
+886	  WORKFLOW_NAME: Issue Triage (skills-driven)
+887	  WORKFLOW_DESCRIPTION: Agentic issue-triage for GitHub CLI. On newly opened issues it follows the
+888	team's shared triage skills (hosted in desktop/gh-cli-and-desktop-shared-workflows)
+889	and applies the minimal correct end-state labels (with rationale and confidence
+890	in reports), plus one short, plain-language comment.
+891	Separate issue artifacts hold duplicate analysis, label reasoning, reproduction
+892	logs, and investigation notes. Bug reports include a minimal observed reproduction.
+893	Confirmed duplicates stop before further investigation. The objective is to drive the
+894	issue to a state where the needs-triage label is automatically removed.
+895
+896	Spam keeps its separate `suspected-spam` action so the shared close-suspected-spam
+897	job can comment and close without a triage report.
+898	  HAS_PATCH: false
+899	  GH_AW_DETECTION_CONTINUE_ON_ERROR: false
+900	##[endgroup]
+901	GitHub Copilot CLI executable not found on PATH after installation
+902	##[error]Process completed with exit code 127.
+903	##[group]Run mkdir -p /tmp/gh-aw/threat-detection/sandbox/firewall
+904	mkdir -p /tmp/gh-aw/threat-detection/sandbox/firewall
+905	if [ -d /tmp/gh-aw/sandbox/firewall/logs ]; then mkdir -p /tmp/gh-aw/threat-detection/sandbox/firewall/logs && cp -r /tmp/gh-aw/sandbox/firewall/logs/. /tmp/gh-aw/threat-detection/sandbox/firewall/logs/; fi
+906	if [ -d /tmp/gh-aw/sandbox/firewall/audit ]; then mkdir -p /tmp/gh-aw/threat-detection/sandbox/firewall/audit && cp -r /tmp/gh-aw/sandbox/firewall/audit/. /tmp/gh-aw/threat-detection/sandbox/firewall/audit/; fi
+907	shell: /usr/bin/bash -e {0}
+908	env:
+909	  GHMOCK_GRAPHQL_SCHEMA: /opt/ghmock/schemas/schema.docs.graphql
+910	  GHMOCK_REST_SCHEMA: /opt/ghmock/schemas/api.github.com.json
+911	  GH_AW_RUNTIME_FEATURES: issue_intents
+912	  OTEL_EXPORTER_OTLP_ENDPOINT:
+913	  OTEL_SERVICE_NAME: gh-aw.issue-triage
+914	  OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Issue%20Triage%20%28skills-driven%29,gh-aw.repository=cli/cli,gh-aw.run.id=50430577146,github.run_id=50430577146,gh-aw.engine.id=copilot
+915	  OTEL_EXPORTER_OTLP_HEADERS:
+916	  GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+917	  GH_AW_OTLP_IF_MISSING: ignore
+918	  GITHUB_AW_OTEL_TRACE_ID: bef0e49dccfb1b78439ee5988a885322
+919	  GITHUB_AW_OTEL_PARENT_SPAN_ID: 87833cc34386fd6b
+920	  GITHUB_AW_OTEL_JOB_START_MS: 1797646857053
+921	  GH_AW_PROMPT: /tmp/gh-aw/aw-prompts/prompt.txt
+922	##[endgroup]
+923	##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+924	with:
+925	  script: const path = require('path');
+926	const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+927	const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+928	setupGlobals(core, github, context, exec, io, getOctokit);
+929	const { main } = require(path.join(actionsDir, 'redact_secrets.cjs'));
+930	const { persistDetectionMasks } = require(path.join(actionsDir, 'detection_mask_state.cjs'));
+931	await main({ additionalDirectories: ["/tmp/gh-aw/threat-detection/sandbox/firewall"], persistDetectionMasks });
+932
+933	  github-token: [REDACTED]
+934	  debug: false
+935	  user-agent: actions/github-script
+936	  result-encoding: json
+937	  retries: 0
+938	  retry-exempt-status-codes: 400,401,403,404,422
+939	env:
+940	  GHMOCK_GRAPHQL_SCHEMA: /opt/ghmock/schemas/schema.docs.graphql
+941	  GHMOCK_REST_SCHEMA: /opt/ghmock/schemas/api.github.com.json
+942	  GH_AW_RUNTIME_FEATURES: issue_intents
+943	  OTEL_EXPORTER_OTLP_ENDPOINT:
+944	  OTEL_SERVICE_NAME: gh-aw.issue-triage
+945	  OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Issue%20Triage%20%28skills-driven%29,gh-aw.repository=cli/cli,gh-aw.run.id=50430577146,github.run_id=50430577146,gh-aw.engine.id=copilot
+946	  OTEL_EXPORTER_OTLP_HEADERS:
+947	  GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+948	  GH_AW_OTLP_IF_MISSING: ignore
+949	  GITHUB_AW_OTEL_TRACE_ID: bef0e49dccfb1b78439ee5988a885322
+950	  GITHUB_AW_OTEL_PARENT_SPAN_ID: 87833cc34386fd6b
+951	  GITHUB_AW_OTEL_JOB_START_MS: 1797646857053
+952	  GH_AW_PROMPT: /tmp/gh-aw/aw-prompts/prompt.txt
+953	  GH_AW_SECRET_NAMES: GH_AW_DEFAULT_OTLP_ENDPOINT,GH_AW_DEFAULT_OTLP_HEADERS
+954	  SECRET_GH_AW_DEFAULT_OTLP_ENDPOINT:
+955	  SECRET_GH_AW_DEFAULT_OTLP_HEADERS:
+956	##[endgroup]
+957	##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+958	with:
+959	  script: const path = require('path');
+960	const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+961	const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+962	setupGlobals(core, github, context, exec, io, getOctokit);
+963	const { main } = require(path.join(actionsDir, 'parse_token_usage.cjs'));
+964	await main();
+965
+966	  github-token: [REDACTED]
+967	  debug: false
+968	  user-agent: actions/github-script
+969	  result-encoding: json
+970	  retries: 0
+971	  retry-exempt-status-codes: 400,401,403,404,422
+972	env:
+973	  GHMOCK_GRAPHQL_SCHEMA: /opt/ghmock/schemas/schema.docs.graphql
+974	  GHMOCK_REST_SCHEMA: /opt/ghmock/schemas/api.github.com.json
+975	  GH_AW_RUNTIME_FEATURES: issue_intents
+976	  OTEL_EXPORTER_OTLP_ENDPOINT:
+977	  OTEL_SERVICE_NAME: gh-aw.issue-triage
+978	  OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Issue%20Triage%20%28skills-driven%29,gh-aw.repository=cli/cli,gh-aw.run.id=50430577146,github.run_id=50430577146,gh-aw.engine.id=copilot
+979	  OTEL_EXPORTER_OTLP_HEADERS:
+980	  GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+981	  GH_AW_OTLP_IF_MISSING: ignore
+982	  GITHUB_AW_OTEL_TRACE_ID: bef0e49dccfb1b78439ee5988a885322
+983	  GITHUB_AW_OTEL_PARENT_SPAN_ID: 87833cc34386fd6b
+984	  GITHUB_AW_OTEL_JOB_START_MS: 1797646857053
+985	  GH_AW_PROMPT: /tmp/gh-aw/aw-prompts/prompt.txt
+986	  GH_AW_TOKEN_USAGE_SUMMARY_TITLE: Threat Detection Token Usage
+987	  GH_AW_PHASE: detection
+988	  GH_AW_AGENT_USAGE_PATH: /tmp/gh-aw/threat-detection/detection_usage.json
+989	  GH_AW_AGENT_USAGE_JSONL_PATH: /tmp/gh-aw/threat-detection/detection_usage.jsonl
+990	  GH_AW_WRITE_EMPTY_USAGE: true
+991	##[endgroup]
+992	Recorded explicit zero token usage evidence
+993	No token usage data found, skipping summary
+994	##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+995	with:
+996	  script: const path = require('path');
+997	const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+998	const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+999	setupGlobals(core, github, context, exec, io, getOctokit);
+1000	const { main } = require(path.join(actionsDir, 'redact_secrets.cjs'));
+1001	const { persistDetectionMasks } = require(path.join(actionsDir, 'detection_mask_state.cjs'));
+1002	await main({ additionalDirectories: ["/tmp/gh-aw/threat-detection/sandbox/firewall"], persistDetectionMasks });
+1003
+1004	  github-token: [REDACTED]
+1005	  debug: false
+1006	  user-agent: actions/github-script
+1007	  result-encoding: json
+1008	  retries: 0
+1009	  retry-exempt-status-codes: 400,401,403,404,422
+1010	env:
+1011	  GHMOCK_GRAPHQL_SCHEMA: /opt/ghmock/schemas/schema.docs.graphql
+1012	  GHMOCK_REST_SCHEMA: /opt/ghmock/schemas/api.github.com.json
+1013	  GH_AW_RUNTIME_FEATURES: issue_intents
+1014	  OTEL_EXPORTER_OTLP_ENDPOINT:
+1015	  OTEL_SERVICE_NAME: gh-aw.issue-triage
+1016	  OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Issue%20Triage%20%28skills-driven%29,gh-aw.repository=cli/cli,gh-aw.run.id=50430577146,github.run_id=50430577146,gh-aw.engine.id=copilot
+1017	  OTEL_EXPORTER_OTLP_HEADERS:
+1018	  GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+1019	  GH_AW_OTLP_IF_MISSING: ignore
+1020	  GITHUB_AW_OTEL_TRACE_ID: bef0e49dccfb1b78439ee5988a885322
+1021	  GITHUB_AW_OTEL_PARENT_SPAN_ID: 87833cc34386fd6b
+1022	  GITHUB_AW_OTEL_JOB_START_MS: 1797646857053
+1023	  GH_AW_PROMPT: /tmp/gh-aw/aw-prompts/prompt.txt
+1024	  GH_AW_SECRET_NAMES: GH_AW_DEFAULT_OTLP_ENDPOINT,GH_AW_DEFAULT_OTLP_HEADERS
+1025	  SECRET_GH_AW_DEFAULT_OTLP_ENDPOINT:
+1026	  SECRET_GH_AW_DEFAULT_OTLP_HEADERS:
+1027	##[endgroup]
+1028	##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+1029	with:
+1030	  script: const path = require('path');
+1031	const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+1032	const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+1033	setupGlobals(core, github, context, exec, io, getOctokit);
+1034	const { main } = require(path.join(actionsDir, 'render_detection_log.cjs'));
+1035	await main();
+1036
+1037	  github-token: [REDACTED]
+1038	  debug: false
+1039	  user-agent: actions/github-script
+1040	  result-encoding: json
+1041	  retries: 0
+1042	  retry-exempt-status-codes: 400,401,403,404,422
+1043	env:
+1044	  GHMOCK_GRAPHQL_SCHEMA: /opt/ghmock/schemas/schema.docs.graphql
+1045	  GHMOCK_REST_SCHEMA: /opt/ghmock/schemas/api.github.com.json
+1046	  GH_AW_RUNTIME_FEATURES: issue_intents
+1047	  OTEL_EXPORTER_OTLP_ENDPOINT:
+1048	  OTEL_SERVICE_NAME: gh-aw.issue-triage
+1049	  OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Issue%20Triage%20%28skills-driven%29,gh-aw.repository=cli/cli,gh-aw.run.id=50430577146,github.run_id=50430577146,gh-aw.engine.id=copilot
+1050	  OTEL_EXPORTER_OTLP_HEADERS:
+1051	  GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+1052	  GH_AW_OTLP_IF_MISSING: ignore
+1053	  GITHUB_AW_OTEL_TRACE_ID: bef0e49dccfb1b78439ee5988a885322
+1054	  GITHUB_AW_OTEL_PARENT_SPAN_ID: 87833cc34386fd6b
+1055	  GITHUB_AW_OTEL_JOB_START_MS: 1797646857053
+1056	  GH_AW_PROMPT: /tmp/gh-aw/aw-prompts/prompt.txt
+1057	##[endgroup]
+1058	Log is empty, skipping render: /tmp/gh-aw/threat-detection/detection.log
+1059	##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+1060	with:
+1061	  name: detection
+1062	  path: /tmp/gh-aw/threat-detection/detection_result.json
+1063	/tmp/gh-aw/threat-detection/execution.json
+1064	/tmp/gh-aw/threat-detection/detection_usage.json
+1065	/tmp/gh-aw/threat-detection/detection_usage.jsonl
+1066	/tmp/gh-aw/threat-detection/sandbox/firewall/logs/
+1067	/tmp/gh-aw/threat-detection/sandbox/firewall/audit/
+1068
+1069	  if-no-files-found: ignore
+1070	  retention-days: 0
+1071	  compression-level: 6
+1072	  overwrite: false
+1073	  include-hidden-files: false
+1074	  archive: true
+1075	env:
+1076	  GHMOCK_GRAPHQL_SCHEMA: /opt/ghmock/schemas/schema.docs.graphql
+1077	  GHMOCK_REST_SCHEMA: /opt/ghmock/schemas/api.github.com.json
+1078	  GH_AW_RUNTIME_FEATURES: issue_intents
+1079	  OTEL_EXPORTER_OTLP_ENDPOINT:
+1080	  OTEL_SERVICE_NAME: gh-aw.issue-triage
+1081	  OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Issue%20Triage%20%28skills-driven%29,gh-aw.repository=cli/cli,gh-aw.run.id=50430577146,github.run_id=50430577146,gh-aw.engine.id=copilot
+1082	  OTEL_EXPORTER_OTLP_HEADERS:
+1083	  GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+1084	  GH_AW_OTLP_IF_MISSING: ignore
+1085	  GITHUB_AW_OTEL_TRACE_ID: bef0e49dccfb1b78439ee5988a885322
+1086	  GITHUB_AW_OTEL_PARENT_SPAN_ID: 87833cc34386fd6b
+1087	  GITHUB_AW_OTEL_JOB_START_MS: 1797646857053
+1088	  GH_AW_PROMPT: /tmp/gh-aw/aw-prompts/prompt.txt
+1089	##[endgroup]
+1090	Multiple search paths detected. Calculating the least common ancestor of all paths
+1091	The least common ancestor is /tmp/gh-aw/threat-detection. This will be the root directory of the artifact
+1092	With the provided path, there will be 3 files uploaded
+1093	Artifact name is valid!
+1094	Root directory input is valid!
+1095	Uploading artifact: detection.zip
+1096	Beginning upload of artifact content to blob storage
+1097	Uploaded bytes 568
+1098	Finished uploading artifact content to blob storage!
+1099	SHA256 digest of uploaded artifact is 0da2d4a16fb0f3724d5cb170917b12a0dd15ba5066dedecb3fdcf625db82ffd6
+1100	Finalizing artifact upload
+1101	Artifact detection successfully finalized. Artifact ID 17285794324
+1102	Artifact detection has been successfully uploaded! Final size is 568 bytes. Artifact ID is 17285794324
+1103	Artifact download URL: https://github.com/cli/cli/actions/runs/50430577146/artifacts/17285794324
+1104	##[group]Run bash "${RUNNER_TEMP}/gh-aw/actions/conclude_threat_detection.sh" /tmp/gh-aw/threat-detection/detection_result.json
+1105	bash "${RUNNER_TEMP}/gh-aw/actions/conclude_threat_detection.sh" /tmp/gh-aw/threat-detection/detection_result.json
+1106	shell: /usr/bin/bash -e {0}
+1107	env:
+1108	  GHMOCK_GRAPHQL_SCHEMA: /opt/ghmock/schemas/schema.docs.graphql
+1109	  GHMOCK_REST_SCHEMA: /opt/ghmock/schemas/api.github.com.json
+1110	  GH_AW_RUNTIME_FEATURES: issue_intents
+1111	  OTEL_EXPORTER_OTLP_ENDPOINT:
+1112	  OTEL_SERVICE_NAME: gh-aw.issue-triage
+1113	  OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Issue%20Triage%20%28skills-driven%29,gh-aw.repository=cli/cli,gh-aw.run.id=50430577146,github.run_id=50430577146,gh-aw.engine.id=copilot
+1114	  OTEL_EXPORTER_OTLP_HEADERS:
+1115	  GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+1116	  GH_AW_OTLP_IF_MISSING: ignore
+1117	  GITHUB_AW_OTEL_TRACE_ID: bef0e49dccfb1b78439ee5988a885322
+1118	  GITHUB_AW_OTEL_PARENT_SPAN_ID: 87833cc34386fd6b
+1119	  GITHUB_AW_OTEL_JOB_START_MS: 1797646857053
+1120	  GH_AW_PROMPT: /tmp/gh-aw/aw-prompts/prompt.txt
+1121	  RUN_DETECTION: true
+1122	  DETECTION_AGENTIC_EXECUTION_OUTCOME: failure
+1123	  THREAT_DETECT_INSTALL_OUTCOME: success
+1124	  GH_AW_DETECTION_CONTINUE_ON_ERROR: false
+1125	##[endgroup]
+1126	════════════════════════════════════════════════════════
+1127	🛡️  Threat Detection: Parse Results & Conclude
+1128	════════════════════════════════════════════════════════
+1129	📋 RUN_DETECTION env: "true"
+1130	📋 continue-on-error: false
+1131	📋 detection execution outcome: "failure"
+1132	📁 Threat detection directory: /tmp/gh-aw/threat-detection
+1133	📄 Detection log path: /tmp/gh-aw/threat-detection/detection.log
+1134	📄 Structured result path: /tmp/gh-aw/threat-detection/detection_result.json
+1135	📄 Full result path: /tmp/gh-aw/threat-detection/detection_result_full.json
+1136	🔍 Detection is required. Proceeding to parse detection result...
+1137	🔎 Checking for structured result file: /tmp/gh-aw/threat-detection/detection_result.json
+1138	📁 Listing all files in artifact directory for diagnosis: /tmp/gh-aw/threat-detection
+1139	   Found 9 file(s):
+1140	     - agent_output.json
+1141	     - aw-prompts/prompt-import-tree.json
+1142	     - aw-prompts/prompt-template.txt
+1143	     - aw-prompts/prompt.txt
+1144	     - aw_info.json
+1145	     - detection.log
+1146	     - detection_usage.json
+1147	     - detection_usage.jsonl
+1148	     - execution.json
+1149	📊 Detection log stats: 1 lines, 0 bytes
+1150	📄 No lines containing THREAT_DETECTION markers found in 1 lines
+1151	⚠️  Threat Detection Engine Failure — The analysis engine could not complete. This is a tooling failure, not a security finding.
+1152	##[error]ERR_SYSTEM: ❌ Detection result file not found at: /tmp/gh-aw/threat-detection/detection_result.json
+1153	════════════════════════════════════════════════════════
+1154	🛡️  Threat detection conclusion complete.
+1155	════════════════════════════════════════════════════════
+1156	##[error]Process completed with exit code 1.
+1157	Post job cleanup.
+1158	[info] [otlp] sending conclusion span "gh-aw.detection.conclusion" to configured endpoints
+1159	[info] [otlp] conclusion span export attempted
+1160	Cleaning up /tmp/gh-aw...
+1161	Cleaned up /tmp/gh-aw
+1162	No /tmp/awf-*-chroot-home directories found
+1163	No /tmp/awf-chroot-* directories found
+1164	Evaluate and set job outputs
+1165	Set output 'detection_conclusion'
+1166	Set output 'detection_reason'
+1167	Set output 'detection_success'
+1168	Set output 'run_detection'
+1169	Cleaning up orphan processes

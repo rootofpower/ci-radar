@@ -1,0 +1,401 @@
+0	Process completed with exit code 1.
+216	Packages are hard linked from the content-addressable store to the virtual store.
+217	  Content-addressable store is at: /home/runner/setup-pnpm/store/v11
+218	  Virtual store is at:             node_modules/.pnpm
+219	Progress: resolved 1070, reused 947, downloaded 0, added 1070, done
+220	Packages: +1070 (100% reused)
+221	++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+222	.../node_modules/simple-git-hooks postinstall$ node ./postinstall.js
+223	.../node_modules/simple-git-hooks postinstall: [INFO] Successfully set the pre-commit with command: pnpm exec lint-staged --concurrent false
+224	.../node_modules/playwright-chromium install$ node install.js
+225	.../node_modules/playwright-chromium install: Skipping browsers download because `PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD` env variable is set
+226
+227	✓ Lockfile passes supply-chain policies
+228	✓ 1 project script ran: . postinstall
+229	✓ 3 dependencies were built: @parcel/watcher@2.6.0, playwright-chromium@1.66.0 and simple-git-hooks@2.14.0
+230	✓ 6 dependency builds came from the side-effects cache: chokidar@3.6.0, devframe@1.4.0, dotenv-expand@13.0.0 and 3 more
+231	· Lockfile is up to date, resolution step is skipped
+232
+233	Done in 1.2s using pnpm v12.29.0
+234	##[endgroup]
+235	##[group]Run echo "PLAYWRIGHT_BROWSERS_PATH=$HOME/.cache/playwright-bin" >> $GITHUB_ENV
+236	echo "PLAYWRIGHT_BROWSERS_PATH=$HOME/.cache/playwright-bin" >> $GITHUB_ENV
+237	PLAYWRIGHT_VERSION="$(pnpm ls --depth 0 --json -w playwright-chromium | jq --raw-output '.[0].devDependencies["playwright-chromium"].version')"
+238	echo "PLAYWRIGHT_VERSION=$PLAYWRIGHT_VERSION" >> $GITHUB_ENV
+239	shell: /usr/bin/bash -e {0}
+240	env:
+241	  NODE_OPTIONS: --max-old-space-size=6144
+242	  PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: 1
+243	  VITEST_SEGFAULT_RETRY: 3
+244	  PNPM_HOME: /home/runner/setup-pnpm
+245	  PNPM_CONFIG_GLOBAL_SHIMS: {"node":false}
+246	##[endgroup]
+247	[WARN] The following settings in pnpm-workspace.yaml are deprecated and pnpm 13 will not read them: "peerDependencyRules" (use "overrides" with ":peer"), "dedupePeers" (remove it, and set "lockfile.format: v13" if it is true).
+248	##[group]Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
+249	with:
+250	  key: Linux-playwright-bin-v1-1.66.0
+251	  path: /home/runner/.cache/playwright-bin
+252	  restore-keys: Linux-playwright-bin-v1-
+253
+254	  enableCrossOsArchive: false
+255	  fail-on-cache-miss: false
+256	  lookup-only: false
+257	  save-always: false
+258	env:
+259	  NODE_OPTIONS: --max-old-space-size=6144
+260	  PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: 1
+261	  VITEST_SEGFAULT_RETRY: 3
+262	  PNPM_HOME: /home/runner/setup-pnpm
+263	  PNPM_CONFIG_GLOBAL_SHIMS: {"node":false}
+264	  PLAYWRIGHT_BROWSERS_PATH: /home/runner/.cache/playwright-bin
+265	  PLAYWRIGHT_VERSION: 1.66.0
+266	##[endgroup]
+267	Cache hit for: Linux-playwright-bin-v1-1.66.0
+268	Received 8388608 of 320201023 (2.6%), 8.0 MBs/sec
+269	Received 134217728 of 320201023 (41.9%), 63.9 MBs/sec
+270	Received 301989888 of 320201023 (94.3%), 95.9 MBs/sec
+271	Received 320201023 of 320201023 (100.0%), 97.2 MBs/sec
+272	Cache Size: ~305 MB (320201023 B)
+273	[command]/usr/bin/tar -xf /home/runner/work/_temp/7dd365f4-f254-425c-b523-e1f2c14bc8ec/cache.tzst -P -C /home/runner/work/vite/vite --use-compress-program unzstd
+274	Cache restored successfully
+275	Cache restored from key: Linux-playwright-bin-v1-1.66.0
+276	##[group]Run pnpm playwright install chromium
+277	pnpm playwright install chromium
+278	shell: /usr/bin/bash -e {0}
+279	env:
+280	  NODE_OPTIONS: --max-old-space-size=6144
+281	  PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: 1
+282	  VITEST_SEGFAULT_RETRY: 3
+283	  PNPM_HOME: /home/runner/setup-pnpm
+284	  PNPM_CONFIG_GLOBAL_SHIMS: {"node":false}
+285	  PLAYWRIGHT_BROWSERS_PATH: /home/runner/.cache/playwright-bin
+286	  PLAYWRIGHT_VERSION: 1.66.0
+287	##[endgroup]
+288	[WARN] The following settings in pnpm-workspace.yaml are deprecated and pnpm 13 will not read them: "peerDependencyRules" (use "overrides" with ":peer"), "dedupePeers" (remove it, and set "lockfile.format: v13" if it is true).
+289	##[group]Run pnpm run build
+290	pnpm run build
+291	shell: /usr/bin/bash -e {0}
+292	env:
+293	  NODE_OPTIONS: --max-old-space-size=6144
+294	  PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: 1
+295	  VITEST_SEGFAULT_RETRY: 3
+296	  PNPM_HOME: /home/runner/setup-pnpm
+297	  PNPM_CONFIG_GLOBAL_SHIMS: {"node":false}
+298	  PLAYWRIGHT_BROWSERS_PATH: /home/runner/.cache/playwright-bin
+299	  PLAYWRIGHT_VERSION: 1.66.0
+300	##[endgroup]
+301	[WARN] The following settings in pnpm-workspace.yaml are deprecated and pnpm 13 will not read them: "peerDependencyRules" (use "overrides" with ":peer"), "dedupePeers" (remove it, and set "lockfile.format: v13" if it is true).
+302	$ pnpm -r --filter='./packages/*' run build
+303	[WARN] The following settings in pnpm-workspace.yaml are deprecated and pnpm 13 will not read them: "peerDependencyRules" (use "overrides" with ":peer"), "dedupePeers" (remove it, and set "lockfile.format: v13" if it is true).
+304	Scope: 3 of 301 workspace projects
+305	packages/vite build$ premove dist && pnpm build-bundle && pnpm build-types
+306	packages/create-vite build$ tsdown
+307	packages/vite build: [WARN] The following settings in pnpm-workspace.yaml are deprecated and pnpm 13 will not read them: "peerDependencyRules" (use "overrides" with ":peer"), "dedupePeers" (remove it, and set "lockfile.format: v13" if it is true).
+308	packages/vite build: $ rolldown --config rolldown.config.ts
+309	packages/create-vite build: ℹ tsdown v0.23.10 powered by rolldown v1.5.1
+310	packages/create-vite build: ℹ config file: /home/runner/work/vite/vite/packages/create-vite/tsdown.config.ts
+311	packages/create-vite build: ℹ entry: src/index.ts
+312	packages/create-vite build: ℹ target: node20
+313	packages/create-vite build: ℹ tsconfig: tsconfig.json
+314	packages/create-vite build: ℹ Build start
+315	packages/vite build: shimmed: postcss-import/index.js
+316	packages/vite build: shimmed: postcss-import/lib/parse-styles.js
+317	packages/vite build: shimmed: postcss-load-config/src/req.js
+318	packages/create-vite build: ℹ dist/index.js  44.60 kB │ gzip: 15.94 kB
+319	packages/create-vite build: ℹ 1 files, total: 44.60 kB
+320	packages/create-vite build: ✔ Build complete in 106ms
+321	packages/create-vite build: Done
+322	packages/vite build: <DIR>/client/env.mjs  chunk │ size: 0.59 kB
+323	packages/vite build: <DIR>/client/client.mjs  chunk │ size: 42.59 kB
+324	packages/vite build: <DIR>/client/bundledDevClient.mjs  chunk │ size: 60.77 kB
+325	packages/vite build: <DIR>/node/internal.js               chunk │ size:     0.10 kB
+326	packages/vite build: <DIR>/node/index.js                  chunk │ size:     1.42 kB
+327	packages/vite build: <DIR>/node/chunks/lib.js             chunk │ size:    11.60 kB
+328	packages/vite build: <DIR>/node/chunks/postcss-import.js  chunk │ size:    18.36 kB
+329	packages/vite build: <DIR>/node/cli.js                    chunk │ size:    38.13 kB
+330	packages/vite build: <DIR>/node/chunks/lexer.js           chunk │ size:    44.71 kB
+331	packages/vite build: <DIR>/node/chunks/lexer.asm.js       chunk │ size:    67.64 kB
+332	packages/vite build: <DIR>/node/chunks/build.js           chunk │ size:   224.47 kB
+333	packages/vite build: <DIR>/node/chunks/dist.js            chunk │ size:   270.47 kB
+334	packages/vite build: <DIR>/node/chunks/node.js            chunk │ size: 1,427.05 kB
+335	packages/vite build: <DIR>/node/module-runner.js  chunk │ size: 77.54 kB
+336	packages/vite build:
+337	packages/vite build: ✔ rolldown v1.5.1 Finished in 285.78 ms
+338	packages/vite build: [WARN] The following settings in pnpm-workspace.yaml are deprecated and pnpm 13 will not read them: "peerDependencyRules" (use "overrides" with ":peer"), "dedupePeers" (remove it, and set "lockfile.format: v13" if it is true).
+339	packages/vite build: $ pnpm build-types-roll && pnpm build-types-check
+340	packages/vite build: [WARN] The following settings in pnpm-workspace.yaml are deprecated and pnpm 13 will not read them: "peerDependencyRules" (use "overrides" with ":peer"), "dedupePeers" (remove it, and set "lockfile.format: v13" if it is true).
+341	packages/vite build: $ rolldown --config rolldown.dts.config.ts
+342	packages/vite build: <DIR>/internal.d.ts              chunk │ size:   0.14 kB
+343	packages/vite build: <DIR>/chunks/trace-mapping.d.ts  chunk │ size:   3.39 kB
+344	packages/vite build: <DIR>/module-runner.d.ts         chunk │ size:  12.68 kB
+345	packages/vite build: <DIR>/index.d.ts                 chunk │ size: 168.51 kB
+346	packages/vite build:
+347	packages/vite build: ✔ rolldown v1.5.1 Finished in 365.84 ms
+348	packages/vite build: [WARN] The following settings in pnpm-workspace.yaml are deprecated and pnpm 13 will not read them: "peerDependencyRules" (use "overrides" with ":peer"), "dedupePeers" (remove it, and set "lockfile.format: v13" if it is true).
+349	packages/vite build: $ tsc --project tsconfig.check.json
+350	packages/vite build: Done
+351	packages/plugin-legacy build$ tsdown
+352	packages/plugin-legacy build: ℹ tsdown v0.23.10 powered by rolldown v1.5.1
+353	packages/plugin-legacy build: ℹ config file: /home/runner/work/vite/vite/packages/plugin-legacy/tsdown.config.ts
+354	packages/plugin-legacy build: ℹ entry: src/index.ts
+355	packages/plugin-legacy build: ℹ target: node20
+356	packages/plugin-legacy build: ℹ tsconfig: tsconfig.json
+357	packages/plugin-legacy build: ℹ Build start
+358	packages/plugin-legacy build: ℹ dist/index.js    31.23 kB │ gzip: 8.77 kB
+359	packages/plugin-legacy build: ℹ dist/index.d.ts   1.28 kB │ gzip: 0.51 kB
+360	packages/plugin-legacy build: ℹ 2 files, total: 32.52 kB
+361	packages/plugin-legacy build: ✔ Build complete in 72ms
+362	packages/plugin-legacy build: Done
+363	##[group]Run pnpm run test-unit
+364	pnpm run test-unit
+365	shell: /usr/bin/bash -e {0}
+366	env:
+367	  NODE_OPTIONS: --max-old-space-size=6144
+368	  PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: 1
+369	  VITEST_SEGFAULT_RETRY: 3
+370	  PNPM_HOME: /home/runner/setup-pnpm
+371	  PNPM_CONFIG_GLOBAL_SHIMS: {"node":false}
+372	  PLAYWRIGHT_BROWSERS_PATH: /home/runner/.cache/playwright-bin
+373	  PLAYWRIGHT_VERSION: 1.66.0
+374	##[endgroup]
+375	[WARN] The following settings in pnpm-workspace.yaml are deprecated and pnpm 13 will not read them: "peerDependencyRules" (use "overrides" with ":peer"), "dedupePeers" (remove it, and set "lockfile.format: v13" if it is true).
+376	$ vitest run
+377
+378	 RUN  v5.1.2 /home/runner/work/vite/vite
+379
+380	 ✓ packages/vite/src/node/__tests__/utils.spec.ts (144 tests | 1 skipped) 62ms
+381	stderr | packages/vite/src/node/__tests__/config.spec.ts:1018 > mergeConfig > syncs `server.hmr.*` to `server.ws.*`
+382	`server.hmr.protocol/host/port/path/clientPort/timeout/server` is deprecated. Use `server.ws.*` instead. Note that this option may be set by a plugin. Set VITE_DEPRECATION_TRACE=1 to see where it is called.
+383
+384	 ✓ packages/vite/src/node/ssr/__tests__/ssrTransform.spec.ts (78 tests) 398ms
+385	 ✓ packages/vite/src/node/__tests__/config.spec.ts (128 tests) 776ms
+386	stderr | packages/vite/src/node/__tests__/plugins/css.spec.ts:234 > url() > postcss > propagates resolver errors in CSS URLs
+387	`resolve.alias` contains an alias with `customResolver` option. This is deprecated and will be removed in Vite 9. Please use a custom plugin with a resolveId hook and `enforce: 'pre'` instead.
+388
+389	stderr | packages/vite/src/node/__tests__/plugins/css.spec.ts:234 > url() > postcss > propagates resolver errors in nested Sass URLs
+390	`resolve.alias` contains an alias with `customResolver` option. This is deprecated and will be removed in Vite 9. Please use a custom plugin with a resolveId hook and `enforce: 'pre'` instead.
+391
+392	stderr | packages/vite/src/node/__tests__/plugins/css.spec.ts:234 > url() > lightningcss > propagates resolver errors in CSS URLs
+393	`resolve.alias` contains an alias with `customResolver` option. This is deprecated and will be removed in Vite 9. Please use a custom plugin with a resolveId hook and `enforce: 'pre'` instead.
+394
+395	stderr | packages/vite/src/node/__tests__/plugins/css.spec.ts:234 > url() > lightningcss > propagates resolver errors in nested Sass URLs
+396	`resolve.alias` contains an alias with `customResolver` option. This is deprecated and will be removed in Vite 9. Please use a custom plugin with a resolveId hook and `enforce: 'pre'` instead.
+397
+398	stderr | packages/vite/src/node/__tests__/plugins/css.spec.ts:265 > url() > preserves sourcemap positions after restoring nested fragments
+399	The `css.devSourcemap` option is deprecated. Please use `dev.sourcemap.css` instead.
+400
+401	 ✓ packages/vite/src/node/__tests__/plugins/css.spec.ts (73 tests) 841ms
+402	 ✓ packages/vite/src/node/__tests__/dev.spec.ts (20 tests) 391ms
+403	stderr | packages/vite/src/node/ssr/runtime/__tests__/server-bundled-dev.spec.ts > the generation of a pull > before the first output > a query without one goes to the engine as it is
+404	✘ Build error: Build failed with 1 error:
+405
+406	[PARSE_ERROR] Unexpected token
+407	   ╭─[ ../../../../../tmp/vite-bundled-dev-TDocHw/main.js:1:14 ]
+408	   │
+409	 1 │ export const = 1
+410	   │              ┬
+411	   │              ╰──
+412	───╯
+413
+414
+415	stderr | packages/vite/src/node/ssr/runtime/__tests__/server-bundled-dev.spec.ts > the generation of a pull > before the first output > a query without one goes to the engine as it is
+416	7:18:53 AM [vite] (ssr) Internal Server Error
+417	Build failed with 1 error:
+418
+419	[PARSE_ERROR] Unexpected token
+420	   ╭─[ ../../../../../tmp/vite-bundled-dev-TDocHw/main.js:1:14 ]
+421	   │
+422	 1 │ export const = 1
+423	   │              ┬
+424	   │              ╰──
+425	 ✓ packages/vite/src/node/ssr/runtime/__tests__/server-bundled-dev.spec.ts (22 tests) 1198ms
+426	───╯
+427
+428	    at aggregateBindingErrorsIntoJsError (file:///home/runner/work/vite/vite/node_modules/.pnpm/rolldown@1.5.1/node_modules/rolldown/dist/shared/error-CU4ae_tH.mjs:142:18)
+429	    at normalizeBindingResult (file:///home/runner/work/vite/vite/node_modules/.pnpm/rolldown@1.5.1/node_modules/rolldown/dist/shared/error-CU4ae_tH.mjs:114:129)
+430	    at bindingOnOutput (file:///home/runner/work/vite/vite/node_modules/.pnpm/rolldown@1.5.1/node_modules/rolldown/dist/experimental-index.mjs:61:19)
+431
+432	transforming...
+433	✓ 4 modules transformed.
+434	rendering chunks...
+435	transforming...
+436	✓ 4 modules transformed.
+437	rendering chunks...
+438	transforming...
+439	✓ 4 modules transformed.
+440	rendering chunks...
+441	transforming...
+442	✓ 4 modules transformed.
+443	rendering chunks...
+444	 ✓ packages/vite/src/node/__tests__/build.spec.ts (104 tests) 2614ms
+445	 ✓ packages/vite/src/node/server/middlewares/__tests__/indexHtml.spec.ts (29 tests) 460ms
+446	 ✓ packages/vite/src/node/__tests__/plugins/hooks.spec.ts (52 tests) 1039ms
+447	 ✓ packages/vite/src/node/server/__tests__/pluginContainer.spec.ts (28 tests) 205ms
+448	 ✓ packages/vite/src/node/__tests__/scan.spec.ts (17 tests) 1231ms
+449	   ✓ scan jsx-runtime 1027ms
+450	 ✓ packages/vite/src/node/ssr/runtime/__tests__/server-runtime.spec.ts (72 tests | 2 skipped) 2611ms
+451	 ✓ packages/vite/src/node/ssr/runtime/__tests__/server-source-maps.spec.ts (15 tests) 176ms
+452	 ✓ packages/vite/src/module-runner/__tests__/bundledDevRunner.spec.ts (7 tests) 169ms
+453	 ✓ packages/vite/src/node/__tests__/resolve.spec.ts (19 tests) 350ms
+454	stderr | packages/vite/src/node/__tests__/plugins/esbuild.spec.ts
+455	`transformWithEsbuild` is deprecated and will be removed in the future. Please migrate to `transformWithOxc`.
+456
+457	 ✓ packages/vite/src/node/__tests__/plugins/esbuild.spec.ts (22 tests) 20ms
+458	 ✓ packages/vite/src/node/__tests__/plugins/importGlob/parse.spec.ts (24 tests) 22ms
+459	 ✓ packages/vite/src/node/server/middlewares/__tests__/bundledDevPayload.spec.ts (17 tests) 74ms
+460	 ✓ packages/vite/src/node/ssr/__tests__/ssrLoadModule.spec.ts (15 tests | 1 skipped) 500ms
+461	 ✓ packages/vite/src/node/__tests__/html.spec.ts (14 tests) 12ms
+462	 ✓ packages/vite/src/node/__tests__/http.spec.ts (11 tests) 73ms
+463	 ✓ packages/vite/src/node/__tests__/plugins/workerImportMetaUrl.spec.ts (21 tests) 21ms
+464	 ✓ packages/vite/src/node/__tests__/plugins/pluginFilter.spec.ts (35 tests) 9ms
+465	 ✓ packages/vite/src/node/__tests__/plugins/import.spec.ts (13 tests) 16ms
+466	 ✓ packages/vite/src/node/ssr/runtime/__tests__/server-hmr.spec.ts (7 tests) 352ms
+467	 ✓ packages/vite/src/shared/__tests__/bundledDevHmr.spec.ts (8 tests) 7ms
+468	 ✓ packages/vite/src/node/__tests__/plugins/importAnalysisBuild.spec.ts (15 tests) 7ms
+469	 ✓ packages/vite/src/node/__tests__/assetSource.spec.ts (16 tests) 11ms
+470	 ✓ packages/vite/src/node/__tests__/plugins/oxc.spec.ts (16 tests) 17ms
+471	 ✓ packages/vite/src/node/__tests__/commandLock.spec.ts (16 tests) 69ms
+472	 ✓ packages/vite/src/node/__tests__/optimizer/rolldownDepPlugin.spec.ts (12 tests) 7ms
+473	 ✓ packages/vite/src/node/server/__tests__/htmlSafeModulePaths.spec.ts (38 tests) 9ms
+474	 ✓ packages/vite/src/node/__tests__/plugins/define.spec.ts (13 tests) 74ms
+475	 ✓ packages/create-vite/__tests__/cli.spec.ts (34 tests) 2421ms
+476	 ✓ packages/vite/src/node/server/__tests__/watcher.spec.ts (7 tests) 189ms
+477	 ✓ packages/vite/src/node/server/middlewares/__tests__/static.spec.ts (32 tests) 4ms
+478	stdout | packages/vite/src/node/__tests__/shortcuts.spec.ts:77 > bindCLIShortcuts > rebinds shortcuts after server restart
+479	7:18:57 AM [vite] server restarted.
+480
+481	 ✓ packages/vite/src/node/__tests__/shortcuts.spec.ts (3 tests) 78ms
+482	 ✓ packages/vite/src/node/__tests__/environment.spec.ts (5 tests) 383ms
+483	 ✓ packages/vite/src/node/ssr/runtime/__tests__/server-worker-runner.spec.ts (2 tests) 142ms
+484	 ✓ packages/vite/src/shared/__tests__/forwardConsole.spec.ts (6 tests) 107ms
+485	 ✓ packages/vite/src/node/__tests__/plugins/resolve.spec.ts (4 tests) 57ms
+486	 ✓ packages/vite/src/node/server/__tests__/moduleGraph.spec.ts (3 tests) 2ms
+487	 ✓ packages/vite/src/node/server/__tests__/moduleUrl.spec.ts (14 tests) 3ms
+488	 ✓ packages/vite/src/node/__tests__/packages.spec.ts (4 tests) 4ms
+489	 ✓ packages/vite/src/node/server/__tests__/sourcemap.spec.ts (14 tests | 2 skipped) 2ms
+490	 ✓ packages/vite/src/node/__tests__/plugins/index.spec.ts (4 tests) 185ms
+491	 ✓ packages/vite/src/node/__tests__/optimizer/discoverBeforeListen.spec.ts (2 tests) 850ms
+492	   ✓ does not crash when a dep is discovered before the server starts listening 333ms
+493	   ✓ resolves discovered dep processing promise on close before init 517ms
+494	 ✓ packages/vite/src/node/__tests__/plugins/forwardConsole.spec.ts (9 tests) 4ms
+495	 ✓ packages/vite/src/node/__tests__/plugins/assetImportMetaUrl.spec.ts (8 tests) 20ms
+496	 ✓ packages/vite/src/node/__tests__/plugins/importGlob/fixture.spec.ts (4 tests) 29ms
+497	 ✓ packages/vite/src/node/__tests__/runnerImport.spec.ts (5 tests) 61ms
+498	 ✓ packages/vite/src/node/ssr/runtime/__tests__/server-worker-runner.invoke.spec.ts (5 tests) 489ms
+499	 ✓ packages/vite/src/node/__tests__/plugins/dynamicImportVar/parse.spec.ts (11 tests) 7ms
+500	 ✓ packages/vite/src/node/__tests__/sourcemap.spec.ts (5 tests) 1ms
+501	 ✓ packages/vite/src/node/__tests__/plugins/worker.spec.ts (17 tests) 592ms
+502	   ✓ ?worker&url should produce the same hash in client and SSR builds with terser client minifier 420ms
+503	 ✓ packages/vite/src/node/__tests__/env.spec.ts (8 tests) 15ms
+504	 ✓ packages/vite/src/node/server/__tests__/bundledDev.spec.ts (5 tests) 1ms
+505	 ✓ packages/plugin-legacy/src/__tests__/snippets.spec.ts (16 tests) 13ms
+506	 ✓ packages/vite/src/node/__tests__/optimizer/customExtensionBundleClose.spec.ts (1 test) 25ms
+507	 ✓ packages/vite/src/node/__tests__/logger.spec.ts (6 tests) 2ms
+508	 ✓ packages/vite/src/node/__tests__/optimizer/lockfileHash.spec.ts (3 tests) 4ms
+509	 ✓ packages/vite/src/node/__tests__/plugins/terser.spec.ts (4 tests) 382ms
+510	 ✓ packages/vite/src/node/__tests__/optimizer/tsconfig.spec.ts (2 tests) 95ms
+511	 ✓ packages/vite/src/node/__tests__/processStartTime.spec.ts (3 tests) 83ms
+512	 ✓ packages/vite/src/node/ssr/__tests__/ssrStacktrace.spec.ts (3 tests) 46ms
+513	 ✓ packages/vite/src/node/__tests__/optimizer/cacheDir.spec.ts (11 tests) 1ms
+514	 ✓ packages/vite/src/node/server/__tests__/search-root.spec.ts (7 tests) 2ms
+515	 ✓ packages/plugin-legacy/src/__tests__/index.spec.ts (14 tests) 1ms
+516	 ✓ packages/vite/src/node/server/__tests__/hmr.spec.ts (2 tests) 54ms
+517	 ✓ packages/vite/src/node/__tests__/plugins/modulePreloadPolyfill/modulePreloadPolyfill.spec.ts (2 tests) 26ms
+518	 ✓ packages/vite/src/node/__tests__/filterRegex.spec.ts (4 tests) 2ms
+519	 ✓ packages/vite/src/node/__tests__/plugins/importGlob/utils.spec.ts (7 tests) 1ms
+520	 ✓ packages/vite/src/node/__tests__/plugins/cssPreprocessorTeardown.spec.ts (1 test) 202ms
+521	 ✓ packages/vite/src/node/__tests__/optimizer/pluginConverter.spec.ts (1 test) 1ms
+522	 ✓ packages/vite/src/module-runner/__tests__/runner.spec.ts (1 test) 1ms
+523	 ✓ packages/vite/src/node/__tests__/plugins/license.spec.ts (2 tests) 44ms
+524	 ✓ packages/vite/src/node/__tests__/external.spec.ts (2 tests) 6ms
+525	 ✓ packages/vite/src/shared/__tests__/pretty-format.spec.ts (2 tests) 1ms
+526	 ✓ packages/vite/src/node/__tests__/plugins/importGlob/hmr.spec.ts (1 test) 83ms
+527	 ✓ packages/vite/src/node/__tests__/optimizer/resolve.spec.ts (1 test) 1ms
+528	 ✓ packages/vite/src/node/__tests__/constants.spec.ts (1 test) 0ms
+529	 ✓ packages/vite/src/node/__tests__/oxc.spec.ts (1 test) 1ms
+530	 ✓ packages/vite/src/node/server/middlewares/__tests__/hostCheck.spec.ts (1 test) 0ms
+531	 ✓ packages/vite/src/node/server/__tests__/transformRequest.spec.ts (4 tests) 1ms
+532	 ✓ packages/vite/src/node/server/__tests__/safeModulePaths.spec.ts (1 test) 1ms
+533	 ✓ packages/vite/src/node/ssr/runtime/__tests__/server-no-hmr.spec.ts (1 test) 11ms
+534	 ✓ packages/vite/src/node/__tests__/plugins/clientInjections.spec.ts (1 test) 2ms
+535	 ✓ packages/plugin-legacy/src/__tests__/readme.spec.ts (1 test) 1ms
+536
+537	 Test Files  88 passed (88)
+538	      Tests  1433 passed | 6 skipped (1439)
+539	   Start at  07:18:49
+540	   Duration  9.14s (tests 78%, transform 14%, import 8%)
+541
+542	##[group]Run pnpm run test-serve
+543	pnpm run test-serve
+544	shell: /usr/bin/bash -e {0}
+545	env:
+546	  NODE_OPTIONS: --max-old-space-size=6144
+547	  PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: 1
+548	  VITEST_SEGFAULT_RETRY: 3
+549	  PNPM_HOME: /home/runner/setup-pnpm
+550	  PNPM_CONFIG_GLOBAL_SHIMS: {"node":false}
+551	  PLAYWRIGHT_BROWSERS_PATH: /home/runner/.cache/playwright-bin
+552	  PLAYWRIGHT_VERSION: 1.66.0
+553	##[endgroup]
+554	[WARN] The following settings in pnpm-workspace.yaml are deprecated and pnpm 13 will not read them: "peerDependencyRules" (use "overrides" with ":peer"), "dedupePeers" (remove it, and set "lockfile.format: v13" if it is true).
+555	$ vitest run -c vitest.config.e2e.ts --project serve
+556
+557	 RUN  v5.1.2 /home/runner/work/vite/vite
+558
+559	(node:3875) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+560	(Use `node --trace-deprecation ...` to show where the warning was created)
+561	stderr | playground/tsconfig-json/__tests__/tsconfig-json.spec.ts > transformWithEsbuild > merge tsconfigRaw object
+562	`transformWithEsbuild` is deprecated and will be removed in the future. Please migrate to `transformWithOxc`.
+563
+564	········-···················--························-······································--·················x------·············--···············································································--------··--···········-······················-------···································--····-··················-·························································-·····-··················-···························-·-···-···························---····-···················----······-···········································-········--····················-········-·····················--·····--··································-··········-···········--···················--·······················--------··---·----------------··········-····--··-············-·····················································································--·················-·-··--···········--·····-············-·······-----······--·················--·······················----··
+565	✓ 11 modules transformed.
+566	rendering chunks...
+567	computing gzip size...
+568	··-··-···········---··················································--·-···············-·······-·······--·-··---···············--········································································--··············--·······-····--·····-·········---···-·--·······-·························--------····--------·-··············-···--·····---··-····-··-···-···-············································································--····························-···········-······························-·····---·-
+569
+570	⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+571
+572	 FAIL   serve  playground/assets/__tests__/assets.spec.ts > new URL(..., import.meta.url) (multiline)
+573	AssertionError: expected '' to match '/foo/bar/nested/asset.png'
+574
+575	- Expected
+576	+ Received
+577
+578	- /foo/bar/nested/asset.png
+579
+580	 ❯ playground/assets/__tests__/assets.spec.ts:799:64
+581	    797|     : '/foo/bar/nested/asset.png'
+582
+583	    798|
+584	 Test Files  1 failed | 98 passed | 19 skipped (118)
+585	    799|   expect(await page.textContent('.import-meta-url-multiline')).toMatch(
+586	      Tests  1 failed | 1347 passed | 199 skipped (1547)
+587	       |                                                                ^
+588	    800|     assetMatch,
+589	    801|   )
+590
+591	⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+592
+593	   Start at  07:18:59
+594	   Duration  44.16s (tests 97%, setup 2%, transform 1%)
+595
+596	[ELIFECYCLE] Command failed with exit code 1.
+597	##[error]Process completed with exit code 1.
+598	Post job cleanup.
+599	The store has not been written to since it was restored, not saving cache.
+600	Post job cleanup.
+601	[command]/usr/bin/git version
+602	git version 2.56.1
+603	Temporarily overriding HOME='/home/runner/work/_temp/0ab311ab-5c33-4f37-811a-179c67bab8ce' before making global git config changes
+604	Adding repository directory to the temporary git global config as a safe directory
+605	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/vite/vite
+606	Removing SSH command configuration
+607	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+608	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+609	Removing HTTP extra header
+610	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+611	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+612	Removing includeIf entries pointing to credentials config files
+613	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+614	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+615	Cleaning up orphan processes

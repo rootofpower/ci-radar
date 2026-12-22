@@ -1,0 +1,402 @@
+0	Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-go@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+0	Process completed with exit code 1.
+356	ok  	google.golang.org/grpc/internal/proxyattributes	0.068s	coverage: 0.6% of statements in ./...
+357	ok  	google.golang.org/grpc/internal/resolver	0.220s	coverage: 0.6% of statements in ./...
+358	ok  	google.golang.org/grpc/internal/resolver/delegatingresolver	0.163s	coverage: 1.3% of statements in ./...
+359	ok  	google.golang.org/grpc/internal/resolver/dns	0.268s	coverage: 1.8% of statements in ./...
+360	?   	google.golang.org/grpc/internal/resolver/dns/internal	[no test files]
+361		google.golang.org/grpc/internal/resolver/passthrough		coverage: 0.0% of statements
+362		google.golang.org/grpc/internal/resolver/unix		coverage: 0.0% of statements
+363		google.golang.org/grpc/internal/ringhash		coverage: 0.0% of statements
+364	ok  	google.golang.org/grpc/internal/serviceconfig	0.068s	coverage: 0.4% of statements in ./...
+365	ok  	google.golang.org/grpc/internal/stats	0.074s	coverage: 3.6% of statements in ./...
+366	ok  	google.golang.org/grpc/internal/status	0.066s	coverage: 0.1% of statements in ./...
+367		google.golang.org/grpc/internal/stubserver		coverage: 0.0% of statements
+368		google.golang.org/grpc/internal/syscall		coverage: 0.0% of statements
+369	ok  	google.golang.org/grpc/internal/testutils	0.103s	coverage: 0.8% of statements in ./...
+370		google.golang.org/grpc/internal/testutils/fakegrpclb		coverage: 0.0% of statements
+371		google.golang.org/grpc/internal/testutils/pickfirst		coverage: 0.0% of statements
+372		google.golang.org/grpc/internal/testutils/proxyserver		coverage: 0.0% of statements
+373		google.golang.org/grpc/internal/testutils/rls		coverage: 0.0% of statements
+374		google.golang.org/grpc/internal/testutils/roundrobin		coverage: 0.0% of statements
+375		google.golang.org/grpc/internal/testutils/stats		coverage: 0.0% of statements
+376		google.golang.org/grpc/internal/testutils/xds/e2e		coverage: 0.0% of statements
+377		google.golang.org/grpc/internal/testutils/xds/e2e/setup		coverage: 0.0% of statements
+378		google.golang.org/grpc/internal/testutils/xds/fakeserver		coverage: 0.0% of statements
+379	ok  	google.golang.org/grpc/internal/transport	15.047s	coverage: 15.4% of statements in ./...
+380	?   	google.golang.org/grpc/internal/transport/internal	[no test files]
+381		google.golang.org/grpc/internal/transport/networktype		coverage: 0.0% of statements
+382	ok  	google.golang.org/grpc/internal/transport/readyreader	0.126s	coverage: 0.9% of statements in ./...
+383	ok  	google.golang.org/grpc/internal/wrr	0.077s	coverage: 0.5% of statements in ./...
+384	ok  	google.golang.org/grpc/internal/xds	0.083s	coverage: 0.5% of statements in ./...
+385	?   	google.golang.org/grpc/internal/xds/balancer	[no test files]
+386	ok  	google.golang.org/grpc/internal/xds/balancer/cdsbalancer	0.696s	coverage: 23.0% of statements in ./...
+387	ok  	google.golang.org/grpc/internal/xds/balancer/cdsbalancer/e2e_test	9.790s	coverage: 21.9% of statements in ./...
+388	ok  	google.golang.org/grpc/internal/xds/balancer/clusterimpl	0.086s	coverage: 3.3% of statements in ./...
+389	?   	google.golang.org/grpc/internal/xds/balancer/clusterimpl/internal	[no test files]
+390	ok  	google.golang.org/grpc/internal/xds/balancer/clusterimpl/tests	4.334s	coverage: 24.1% of statements in ./...
+391	ok  	google.golang.org/grpc/internal/xds/balancer/clustermanager	0.615s	coverage: 3.2% of statements in ./...
+392	ok  	google.golang.org/grpc/internal/xds/balancer/clustermanager/e2e_test	0.184s	coverage: 19.6% of statements in ./...
+393		google.golang.org/grpc/internal/xds/balancer/loadstore		coverage: 0.0% of statements
+394	ok  	google.golang.org/grpc/internal/xds/balancer/outlierdetection	0.332s	coverage: 13.0% of statements in ./...
+395	ok  	google.golang.org/grpc/internal/xds/balancer/outlierdetection/e2e_test	0.672s	coverage: 11.5% of statements in ./...
+396	ok  	google.golang.org/grpc/internal/xds/balancer/priority	2.919s	coverage: 3.2% of statements in ./...
+397	ok  	google.golang.org/grpc/internal/xds/balancer/wrrlocality	0.073s	coverage: 0.9% of statements in ./...
+398	ok  	google.golang.org/grpc/internal/xds/bootstrap	0.164s	coverage: 2.1% of statements in ./...
+399	ok  	google.golang.org/grpc/internal/xds/bootstrap/jwtcreds	0.074s	coverage: 0.7% of statements in ./...
+400	ok  	google.golang.org/grpc/internal/xds/bootstrap/tlscreds	0.339s	coverage: 10.9% of statements in ./...
+401	?   	google.golang.org/grpc/internal/xds/clients	[no test files]
+402	ok  	google.golang.org/grpc/internal/xds/clients/grpctransport	0.664s	coverage: 10.1% of statements in ./...
+403	ok  	google.golang.org/grpc/internal/xds/clients/internal	0.087s	coverage: 0.5% of statements in ./...
+404	ok  	google.golang.org/grpc/internal/xds/clients/internal/backoff	0.088s	coverage: 0.5% of statements in ./...
+405	ok  	google.golang.org/grpc/internal/xds/clients/internal/buffer	0.120s	coverage: 0.5% of statements in ./...
+406		google.golang.org/grpc/internal/xds/clients/internal/pretty		coverage: 0.0% of statements
+407	ok  	google.golang.org/grpc/internal/xds/clients/internal/syncutil	0.149s	coverage: 0.6% of statements in ./...
+408		google.golang.org/grpc/internal/xds/clients/internal/testutils		coverage: 0.0% of statements
+409		google.golang.org/grpc/internal/xds/clients/internal/testutils/e2e		coverage: 0.0% of statements
+410		google.golang.org/grpc/internal/xds/clients/internal/testutils/fakeserver		coverage: 0.0% of statements
+411		google.golang.org/grpc/internal/xds/clients/internal/testutils/faketransport		coverage: 0.0% of statements
+412	ok  	google.golang.org/grpc/internal/xds/clients/lrsclient	3.582s	coverage: 10.6% of statements in ./...
+413	?   	google.golang.org/grpc/internal/xds/clients/lrsclient/internal	[no test files]
+414	ok  	google.golang.org/grpc/internal/xds/clients/xdsclient	0.319s	coverage: 11.3% of statements in ./...
+415	?   	google.golang.org/grpc/internal/xds/clients/xdsclient/internal	[no test files]
+416		google.golang.org/grpc/internal/xds/clients/xdsclient/internal/xdsresource		coverage: 0.0% of statements
+417	?   	google.golang.org/grpc/internal/xds/clients/xdsclient/metrics	[no test files]
+418	ok  	google.golang.org/grpc/internal/xds/clients/xdsclient/test	14.100s	coverage: 13.8% of statements in ./...
+419		google.golang.org/grpc/internal/xds/clusterspecifier		coverage: 0.0% of statements
+420	ok  	google.golang.org/grpc/internal/xds/clusterspecifier/rls	0.124s	coverage: 1.9% of statements in ./...
+421	ok  	google.golang.org/grpc/internal/xds/credentials	0.266s	coverage: 2.3% of statements in ./...
+422	ok  	google.golang.org/grpc/internal/xds/grpcservice	0.181s	coverage: 11.2% of statements in ./...
+423	ok  	google.golang.org/grpc/internal/xds/httpfilter	0.108s	coverage: 1.6% of statements in ./...
+424	ok  	google.golang.org/grpc/internal/xds/httpfilter/ext_authz	1.081s	coverage: 22.0% of statements in ./...
+425		google.golang.org/grpc/internal/xds/httpfilter/ext_authz/internal		coverage: 0.0% of statements
+426	--- FAIL: Test (3.01s)
+427	    --- FAIL: Test/UnaryMetrics (0.08s)
+428	        tlogger.go:133: INFO server.go:745 [core] [Server #1516] Server created  (t=+292.429µs)
+429	        tlogger.go:133: INFO server.go:745 [core] [Server #1517] Server created  (t=+441.87µs)
+430	        tlogger.go:133: INFO server.go:745 [core] [Server #1518] Server created  (t=+619.083µs)
+431	        tlogger.go:133: INFO clientconn.go:1876 [core] original dial target is: "xds:///test-service"  (t=+1.471604ms)
+432	        tlogger.go:133: INFO clientconn.go:524 [core] [Channel #1519] Channel created for target "xds:///test-service"  (t=+1.502221ms)
+433	        tlogger.go:133: INFO clientconn.go:255 [core] [Channel #1519] parsed dial target is: resolver.Target{URL:url.URL{Scheme:"xds", Opaque:"", User:(*url.Userinfo)(nil), Host:"", Path:"/test-service", Fragment:"", RawQuery:"", RawPath:"", RawFragment:"", ForceQuery:false, OmitHost:false}}  (t=+1.531045ms)
+434	        tlogger.go:133: INFO clientconn.go:256 [core] [Channel #1519] Channel authority set to "test-service"  (t=+1.553547ms)
+435	        tlogger.go:133: INFO clientconn.go:628 [core] [Channel #1519] Channel Connectivity change to CONNECTING  (t=+1.590347ms)
+436	        tlogger.go:133: INFO server.go:951 [core] [Server #1516 ListenSocket #1520] ListenSocket created  (t=+1.654497ms)
+437	        tlogger.go:133: INFO server.go:951 [core] [Server #1517 ListenSocket #1521] ListenSocket created  (t=+1.711224ms)
+438	        tlogger.go:133: INFO server.go:951 [core] [Server #1518 ListenSocket #1522] ListenSocket created  (t=+1.782227ms)
+439	        tlogger.go:133: INFO pool.go:326 [xds] xDS node ID: df1eb7ea-8a68-42ca-b2ca-4860712ac7c1  (t=+1.976662ms)
+440	        tlogger.go:133: INFO xds_resolver.go:162 [xds] [xds-resolver 0xfe879f8c580] Creating resolver for target: xds:///test-service  (t=+2.017509ms)
+441	        tlogger.go:133: INFO clientconn.go:1876 [core] original dial target is: "passthrough:///127.0.0.1:41071"  (t=+2.07664ms)
+442	        tlogger.go:133: INFO clientconn.go:524 [core] [Channel #1523] Channel created for target "passthrough:///127.0.0.1:41071"  (t=+2.099673ms)
+443	        tlogger.go:133: INFO clientconn.go:255 [core] [Channel #1523] parsed dial target is: resolver.Target{URL:url.URL{Scheme:"passthrough", Opaque:"", User:(*url.Userinfo)(nil), Host:"", Path:"/127.0.0.1:41071", Fragment:"", RawQuery:"", RawPath:"", RawFragment:"", ForceQuery:false, OmitHost:false}}  (t=+2.130351ms)
+444	        tlogger.go:133: INFO clientconn.go:256 [core] [Channel #1523] Channel authority set to "127.0.0.1:41071"  (t=+2.16742ms)
+445	        tlogger.go:133: INFO clientconn.go:429 [core] [Channel #1519] Channel exiting idle mode  (t=+2.231972ms)
+446	        tlogger.go:133: INFO clientconn.go:628 [core] [Channel #1523] Channel Connectivity change to CONNECTING  (t=+2.291744ms)
+447	        tlogger.go:133: INFO balancer_wrapper.go:121 [core] [Channel #1523] Channel switches to new LB policy "pick_first"  (t=+2.332801ms)
+448	        tlogger.go:133: INFO clientconn.go:962 [core] [Channel #1523 SubChannel #1524] Subchannel created  (t=+2.398895ms)
+449	        tlogger.go:133: INFO clientconn.go:429 [core] [Channel #1523] Channel exiting idle mode  (t=+2.435444ms)
+450	        tlogger.go:133: INFO clientconn.go:1355 [core] [Channel #1523 SubChannel #1524] Subchannel Connectivity change to CONNECTING  (t=+2.793376ms)
+451	        tlogger.go:133: INFO clientconn.go:1523 [core] [Channel #1523 SubChannel #1524] Subchannel picks a new address "127.0.0.1:41071" to connect  (t=+2.822551ms)
+452	        tlogger.go:133: INFO clientconn.go:1355 [core] [Channel #1523 SubChannel #1524] Subchannel Connectivity change to READY  (t=+3.82733ms)
+453	        tlogger.go:133: INFO clientconn.go:628 [core] [Channel #1523] Channel Connectivity change to READY  (t=+3.88556ms)
+454	        tlogger.go:133: INFO clientconn.go:1876 [core] original dial target is: "127.0.0.1:34043"  (t=+8.616311ms)
+455	        tlogger.go:133: INFO clientconn.go:524 [core] [Channel #1527] Channel created for target "127.0.0.1:34043"  (t=+8.656356ms)
+456	        tlogger.go:133: INFO clientconn.go:255 [core] [Channel #1527] parsed dial target is: resolver.Target{URL:url.URL{Scheme:"dns", Opaque:"", User:(*url.Userinfo)(nil), Host:"", Path:"/127.0.0.1:34043", Fragment:"", RawQuery:"", RawPath:"", RawFragment:"", ForceQuery:false, OmitHost:false}}  (t=+8.683357ms)
+457	        tlogger.go:133: INFO clientconn.go:256 [core] [Channel #1527] Channel authority set to "127.0.0.1:34043"  (t=+8.703074ms)
+458	        tlogger.go:133: INFO balancer_wrapper.go:121 [core] [Channel #1519] Channel switches to new LB policy "xds_cluster_manager_experimental"  (t=+8.837316ms)
+459	        tlogger.go:133: INFO clustermanager.go:56 [xds] [xds-cluster-manager-lb 0xfe879ab84c0] Created  (t=+8.86066ms)
+460	        tlogger.go:133: INFO balancergroup.go:274 [xds] [xds-cluster-manager-lb 0xfe879ab84c0] Adding child policy of type "cds_experimental" for child "cluster:cluster-test-service"  (t=+8.873073ms)
+461	        tlogger.go:133: INFO balancergroup.go:102 [xds] [xds-cluster-manager-lb 0xfe879ab84c0] Creating child policy of type "cds_experimental" for child "cluster:cluster-test-service"  (t=+8.882441ms)
+462	        tlogger.go:133: INFO cdsbalancer.go:83 [xds] [cds-lb 0xfe879fecd20] Created  (t=+8.89279ms)
+463	        tlogger.go:133: INFO cdsbalancer.go:173 [xds] [cds-lb 0xfe879fecd20] Received balancer config update: {
+464	              "LoadBalancingConfig": null,
+465	              "cluster": "cluster-test-service",
+466	              "isDynamic": false
+467	            }  (t=+8.909622ms)
+468	        tlogger.go:133: INFO balancer.go:94 [xds] [outlier-detection-lb 0xfe879ace000] Created  (t=+8.939889ms)
+469	        tlogger.go:133: INFO clusterimpl.go:89 [xds] [xds-cluster-impl-lb 0xfe879a6c7e0] Created  (t=+9.07907ms)
+470	        tlogger.go:133: INFO clusterimpl.go:101 [xds] [xds-cluster-impl-lb 0xfe879a6c7e0] xDS credentials in use: false  (t=+9.097084ms)
+471	        tlogger.go:133: INFO balancer.go:76 [xds] [priority-lb 0xfe879e9aa10] Created  (t=+9.186712ms)
+472	        tlogger.go:133: INFO balancergroup.go:274 [xds] [priority-lb 0xfe879e9aa10] Adding child policy of type "xds_wrr_locality_experimental" for child "priority-0-0"  (t=+9.213913ms)
+473	        tlogger.go:133: INFO balancergroup.go:102 [xds] [priority-lb 0xfe879e9aa10] Creating child policy of type "xds_wrr_locality_experimental" for child "priority-0-0"  (t=+9.250933ms)
+474	        tlogger.go:133: INFO weightedtarget.go:67 [xds] [weighted-target-lb 0xfe879ab88c0] Created  (t=+9.268847ms)
+475	        tlogger.go:133: INFO balancer.go:88 [xds] [wrrlocality-lb 0xfe879956cf0] Created  (t=+9.279026ms)
+476	        tlogger.go:133: INFO balancergroup.go:274 [xds] [weighted-target-lb 0xfe879ab88c0] Adding child policy of type "round_robin" for child "{region=\"region-1\", zone=\"zone-1\", sub_zone=\"subzone-1\"}"  (t=+9.307068ms)
+477	        tlogger.go:133: INFO balancergroup.go:102 [xds] [weighted-target-lb 0xfe879ab88c0] Creating child policy of type "round_robin" for child "{region=\"region-1\", zone=\"zone-1\", sub_zone=\"subzone-1\"}"  (t=+9.317779ms)
+478	        tlogger.go:133: INFO clientconn.go:962 [core] [Channel #1519 SubChannel #1528] Subchannel created  (t=+9.393831ms)
+479	        tlogger.go:133: INFO balancergroup.go:528 [xds] [weighted-target-lb 0xfe879ab88c0] Balancer state update from child {region="region-1", zone="zone-1", sub_zone="subzone-1"}, new state: {ConnectivityState:CONNECTING Picker:0xfe879ee4c40}  (t=+9.436572ms)
+480	        tlogger.go:133: INFO aggregator.go:253 [xds] [weighted-target-lb 0xfe879ab88c0] Child pickers with config: map[{region="region-1", zone="zone-1", sub_zone="subzone-1"}:weight:1,picker:0xfe879ee4c40,state:CONNECTING,stateToAggregate:CONNECTING]  (t=+9.461889ms)
+481	        tlogger.go:133: INFO balancergroup.go:528 [xds] [priority-lb 0xfe879e9aa10] Balancer state update from child priority-0-0, new state: {ConnectivityState:CONNECTING Picker:0xfe87a511a40}  (t=+9.47273ms)
+482	        tlogger.go:133: INFO balancergroup.go:528 [xds] [xds-cluster-manager-lb 0xfe879ab84c0] Balancer state update from child cluster:cluster-test-service, new state: {ConnectivityState:CONNECTING Picker:0xfe879e7f5c0}  (t=+9.50524ms)
+483	        tlogger.go:133: INFO balancerstateaggregator.go:147 [xds] [xds-cluster-manager-lb 0xfe879ab84c0] State update from sub-balancer "cluster:cluster-test-service": {ConnectivityState:CONNECTING Picker:0xfe879e7f5c0}  (t=+9.52108ms)
+484	        tlogger.go:133: INFO clientconn.go:1355 [core] [Channel #1519 SubChannel #1528] Subchannel Connectivity change to CONNECTING  (t=+9.537844ms)
+485	        tlogger.go:133: INFO clientconn.go:1523 [core] [Channel #1519 SubChannel #1528] Subchannel picks a new address "localhost:32917" to connect  (t=+9.556539ms)
+486	        tlogger.go:133: INFO balancerstateaggregator.go:191 [xds] [xds-cluster-manager-lb 0xfe879ab84c0] Child pickers: map[cluster:cluster-test-service:picker:0xfe879e7f5c0,state:CONNECTING,stateToAggregate:CONNECTING]  (t=+9.708873ms)
+487	        tlogger.go:133: INFO clientconn.go:628 [core] [Channel #1527] Channel Connectivity change to CONNECTING  (t=+9.790937ms)
+488	        tlogger.go:133: INFO balancer_wrapper.go:121 [core] [Channel #1527] Channel switches to new LB policy "pick_first"  (t=+9.830361ms)
+489	        tlogger.go:133: INFO clientconn.go:962 [core] [Channel #1527 SubChannel #1529] Subchannel created  (t=+9.867311ms)
+490	        tlogger.go:133: INFO clientconn.go:429 [core] [Channel #1527] Channel exiting idle mode  (t=+9.891145ms)
+491	        tlogger.go:133: INFO clientconn.go:1355 [core] [Channel #1527 SubChannel #1529] Subchannel Connectivity change to CONNECTING  (t=+9.93601ms)
+492	        tlogger.go:133: INFO clientconn.go:1523 [core] [Channel #1527 SubChannel #1529] Subchannel picks a new address "127.0.0.1:34043" to connect  (t=+9.953152ms)
+493	        tlogger.go:133: INFO clientconn.go:1355 [core] [Channel #1519 SubChannel #1528] Subchannel Connectivity change to READY  (t=+10.096694ms)
+494	        tlogger.go:133: INFO balancergroup.go:528 [xds] [weighted-target-lb 0xfe879ab88c0] Balancer state update from child {region="region-1", zone="zone-1", sub_zone="subzone-1"}, new state: {ConnectivityState:READY Picker:0xfe879a0f1c0}  (t=+10.152519ms)
+495	        tlogger.go:133: INFO aggregator.go:253 [xds] [weighted-target-lb 0xfe879ab88c0] Child pickers with config: map[{region="region-1", zone="zone-1", sub_zone="subzone-1"}:weight:1,picker:0xfe879a0f1c0,state:READY,stateToAggregate:READY]  (t=+10.178057ms)
+496	        tlogger.go:133: INFO balancergroup.go:528 [xds] [priority-lb 0xfe879e9aa10] Balancer state update from child priority-0-0, new state: {ConnectivityState:READY Picker:0xfe879975680}  (t=+10.198495ms)
+497	        tlogger.go:133: INFO balancergroup.go:528 [xds] [xds-cluster-manager-lb 0xfe879ab84c0] Balancer state update from child cluster:cluster-test-service, new state: {ConnectivityState:READY Picker:0xfe879636210}  (t=+10.222871ms)
+498	        tlogger.go:133: INFO balancerstateaggregator.go:147 [xds] [xds-cluster-manager-lb 0xfe879ab84c0] State update from sub-balancer "cluster:cluster-test-service": {ConnectivityState:READY Picker:0xfe879636210}  (t=+10.240154ms)
+499	        tlogger.go:133: INFO balancerstateaggregator.go:191 [xds] [xds-cluster-manager-lb 0xfe879ab84c0] Child pickers: map[cluster:cluster-test-service:picker:0xfe879636210,state:READY,stateToAggregate:READY]  (t=+10.257075ms)
+500	        tlogger.go:133: INFO clientconn.go:628 [core] [Channel #1519] Channel Connectivity change to READY  (t=+10.27563ms)
+501	        tlogger.go:133: INFO clientconn.go:1355 [core] [Channel #1527 SubChannel #1529] Subchannel Connectivity change to READY  (t=+10.293063ms)
+502	        tlogger.go:133: INFO clientconn.go:628 [core] [Channel #1527] Channel Connectivity change to READY  (t=+10.31812ms)
+503	        tlogger.go:133: INFO clientconn.go:628 [core] [Channel #1519] Channel Connectivity change to SHUTDOWN  (t=+11.967067ms)
+504	        tlogger.go:133: INFO resolver_wrapper.go:112 [core] [Channel #1519] Closing the name resolver  (t=+11.984229ms)
+505	        tlogger.go:133: INFO balancer_wrapper.go:159 [core] [Channel #1519] ccBalancerWrapper: closing  (t=+12.001281ms)
+506	        tlogger.go:133: INFO balancergroup.go:351 [xds] [priority-lb 0xfe879e9aa10] Removing child policy for child "priority-0-0"  (t=+12.080921ms)
+507	        tlogger.go:133: INFO clusterimpl.go:510 [xds] [xds-cluster-impl-lb 0xfe879a6c7e0] Shutdown  (t=+12.10162ms)
+508	        tlogger.go:133: INFO cdsbalancer.go:522 [xds] [cds-lb 0xfe879fecd20] Shutdown  (t=+12.11759ms)
+509	        tlogger.go:133: INFO clustermanager.go:184 [xds] [xds-cluster-manager-lb 0xfe879ab84c0] Shutdown  (t=+12.132969ms)
+510	        tlogger.go:129: WARNING ads_stream.go:410 [xds] [xds-client 0xfe879afc500] [xds-channel 0xfe879f26640] [ads-stream 0xfe879afd040] Sending ADS request for type "type.googleapis.com/envoy.config.listener.v3.Listener", resources: [], version: "1", nonce: "1" failed: EOF  (t=+12.156543ms)
+511	        tlogger.go:129: WARNING ads_stream.go:452 [xds] [xds-client 0xfe879afc500] [xds-channel 0xfe879f26640] [ads-stream 0xfe879afd040] ADS stream closed: rpc error: code = Canceled desc = context canceled  (t=+12.18176ms)
+512	        tlogger.go:133: INFO ads_stream.go:165 [xds] [xds-client 0xfe879afc500] [xds-channel 0xfe879f26640] [ads-stream 0xfe879afd040] Shutdown ADS stream  (t=+12.19771ms)
+513	        tlogger.go:133: INFO clientconn.go:628 [core] [Channel #1523] Channel Connectivity change to SHUTDOWN  (t=+12.216526ms)
+514	        tlogger.go:133: INFO resolver_wrapper.go:112 [core] [Channel #1523] Closing the name resolver  (t=+12.231293ms)
+515	        tlogger.go:133: INFO balancer_wrapper.go:159 [core] [Channel #1523] ccBalancerWrapper: closing  (t=+12.247854ms)
+516	        tlogger.go:133: INFO clientconn.go:1355 [core] [Channel #1523 SubChannel #1524] Subchannel Connectivity change to SHUTDOWN  (t=+12.289142ms)
+517	        tlogger.go:133: INFO clientconn.go:1749 [core] [Channel #1523 SubChannel #1524] Subchannel deleted  (t=+12.303819ms)
+518	        tlogger.go:133: INFO clientconn.go:1284 [core] [Channel #1523] Channel deleted  (t=+12.375214ms)
+519	        tlogger.go:133: INFO channel.go:143 [xds] [xds-client 0xfe879afc500] [xds-channel 0xfe879f26640] Shutdown  (t=+12.394209ms)
+520	        tlogger.go:133: INFO clientconn.go:628 [core] [Channel #1527] Channel Connectivity change to SHUTDOWN  (t=+12.411061ms)
+521	        tlogger.go:133: INFO resolver_wrapper.go:112 [core] [Channel #1527] Closing the name resolver  (t=+12.42673ms)
+522	        tlogger.go:133: INFO balancer_wrapper.go:159 [core] [Channel #1527] ccBalancerWrapper: closing  (t=+12.44236ms)
+523	        tlogger.go:133: INFO clientconn.go:1355 [core] [Channel #1527 SubChannel #1529] Subchannel Connectivity change to SHUTDOWN  (t=+12.476644ms)
+524	        tlogger.go:133: INFO clientconn.go:1749 [core] [Channel #1527 SubChannel #1529] Subchannel deleted  (t=+12.490641ms)
+525	        tlogger.go:133: INFO clientconn.go:1284 [core] [Channel #1527] Channel deleted  (t=+12.546455ms)
+526	        tlogger.go:133: INFO xdsclient.go:210 [xds] [xds-client 0xfe879afc500] Shutdown  (t=+12.58633ms)
+527	        tlogger.go:133: INFO xds_resolver.go:322 [xds] [xds-resolver 0xfe879f8c580] Shutdown  (t=+12.601449ms)
+528	        tlogger.go:133: INFO clientconn.go:1355 [core] [Channel #1519 SubChannel #1528] Subchannel Connectivity change to SHUTDOWN  (t=+12.635282ms)
+529	        tlogger.go:133: INFO clientconn.go:1749 [core] [Channel #1519 SubChannel #1528] Subchannel deleted  (t=+12.650421ms)
+530	        tlogger.go:133: INFO clientconn.go:1284 [core] [Channel #1519] Channel deleted  (t=+12.704101ms)
+531	        tlogger.go:133: INFO server.go:887 [core] [Server #1517 ListenSocket #1521] ListenSocket deleted  (t=+12.834353ms)
+532	        tlogger.go:133: INFO server.go:887 [core] [Server #1518 ListenSocket #1522] ListenSocket deleted  (t=+12.88981ms)
+533	        tlogger.go:133: INFO server.go:887 [core] [Server #1516 ListenSocket #1520] ListenSocket deleted  (t=+12.96576ms)
+534	        --- FAIL: Test/UnaryMetrics/normal_mode (0.01s)
+535	            stubserver.go:298: Started test service backend at "127.0.0.1:32917"
+536	            setup.go:45: Created new snapshot cache...
+537	            setup.go:45: Registered Aggregated Discovery Service (ADS)...
+538	            setup.go:45: xDS management server serving at: 127.0.0.1:41071...
+539	            server.go:229: Created new resource snapshot...
+540	            logging.go:30: setting snapshot for node df1eb7ea-8a68-42ca-b2ca-4860712ac7c1
+541	            server.go:235: Updated snapshot cache with resource snapshot...
+542	            logging.go:30: respond type.googleapis.com/envoy.config.listener.v3.Listener (requested [test-service]) version "" with version "1" and resources [test-service]
+543	            logging.go:30: open watch 1 for type.googleapis.com/envoy.config.listener.v3.Listener map[test-service:{}] from nodeID "df1eb7ea-8a68-42ca-b2ca-4860712ac7c1", version "1"
+544	            logging.go:30: respond type.googleapis.com/envoy.config.route.v3.RouteConfiguration (requested [route-test-service]) version "" with version "1" and resources [route-test-service]
+545	            logging.go:30: open watch 2 for type.googleapis.com/envoy.config.route.v3.RouteConfiguration map[route-test-service:{}] from nodeID "df1eb7ea-8a68-42ca-b2ca-4860712ac7c1", version "1"
+546	            logging.go:30: respond type.googleapis.com/envoy.config.cluster.v3.Cluster (requested [cluster-test-service]) version "" with version "1" and resources [cluster-test-service]
+547	            logging.go:30: open watch 3 for type.googleapis.com/envoy.config.cluster.v3.Cluster map[cluster-test-service:{}] from nodeID "df1eb7ea-8a68-42ca-b2ca-4860712ac7c1", version "1"
+548	            logging.go:30: respond type.googleapis.com/envoy.config.endpoint.v3.ClusterLoadAssignment (requested [endpoints-test-service]) version "" with version "1" and resources [endpoints-test-service]
+549	            logging.go:30: open watch 4 for type.googleapis.com/envoy.config.endpoint.v3.ClusterLoadAssignment map[endpoints-test-service:{}] from nodeID "df1eb7ea-8a68-42ca-b2ca-4860712ac7c1", version "1"
+550	            ext_proc_ext_test.go:4480: Got metric grpc.client_ext_proc.client_half_close_duration, want grpc.client_ext_proc.server_trailers_duration
+551	        tlogger.go:133: INFO server.go:745 [core] [Server #1534] Server created  (t=+13.189663ms)
+552	        tlogger.go:133: INFO server.go:951 [core] [Server #1534 ListenSocket #1535] ListenSocket created  (t=+13.256497ms)
+553	        tlogger.go:133: INFO server.go:745 [core] [Server #1536] Server created  (t=+13.396743ms)
+554	        tlogger.go:133: INFO server.go:951 [core] [Server #1536 ListenSocket #1537] ListenSocket created  (t=+13.565367ms)
+555	        tlogger.go:133: INFO server.go:745 [core] [Server #1538] Server created  (t=+13.636543ms)
+556	        tlogger.go:133: INFO clientconn.go:1876 [core] original dial target is: "xds:///test-service"  (t=+14.359ms)
+557	        tlogger.go:133: INFO clientconn.go:524 [core] [Channel #1539] Channel created for target "xds:///test-service"  (t=+14.377505ms)
+558	        tlogger.go:133: INFO clientconn.go:255 [core] [Channel #1539] parsed dial target is: resolver.Target{URL:url.URL{Scheme:"xds", Opaque:"", User:(*url.Userinfo)(nil), Host:"", Path:"/test-service", Fragment:"", RawQuery:"", RawPath:"", RawFragment:"", ForceQuery:false, OmitHost:false}}  (t=+14.398514ms)
+559	        tlogger.go:133: INFO clientconn.go:256 [core] [Channel #1539] Channel authority set to "test-service"  (t=+14.412741ms)
+560	        tlogger.go:133: INFO clientconn.go:628 [core] [Channel #1539] Channel Connectivity change to CONNECTING  (t=+14.436645ms)
+561	        tlogger.go:133: INFO server.go:951 [core] [Server #1538 ListenSocket #1540] ListenSocket created  (t=+14.483023ms)
+562	        tlogger.go:133: INFO pool.go:326 [xds] xDS node ID: 0ebbcfdb-83e1-4a24-82fe-11d010e7e26e  (t=+14.627083ms)
+563	        tlogger.go:133: INFO xds_resolver.go:162 [xds] [xds-resolver 0xfe8799554a0] Creating resolver for target: xds:///test-service  (t=+14.650026ms)
+564	        tlogger.go:133: INFO clientconn.go:1876 [core] original dial target is: "passthrough:///127.0.0.1:34301"  (t=+14.688308ms)
+565	        tlogger.go:133: INFO clientconn.go:524 [core] [Channel #1541] Channel created for target "passthrough:///127.0.0.1:34301"  (t=+14.70523ms)
+566	        tlogger.go:133: INFO clientconn.go:255 [core] [Channel #1541] parsed dial target is: resolver.Target{URL:url.URL{Scheme:"passthrough", Opaque:"", User:(*url.Userinfo)(nil), Host:"", Path:"/127.0.0.1:34301", Fragment:"", RawQuery:"", RawPath:"", RawFragment:"", ForceQuery:false, OmitHost:false}}  (t=+14.725659ms)
+567	        tlogger.go:133: INFO clientconn.go:256 [core] [Channel #1541] Channel authority set to "127.0.0.1:34301"  (t=+14.740737ms)
+568	        tlogger.go:133: INFO clientconn.go:429 [core] [Channel #1539] Channel exiting idle mode  (t=+14.834423ms)
+569	        tlogger.go:133: INFO clientconn.go:628 [core] [Channel #1541] Channel Connectivity change to CONNECTING  (t=+14.905526ms)
+570	        tlogger.go:133: INFO balancer_wrapper.go:121 [core] [Channel #1541] Channel switches to new LB policy "pick_first"  (t=+14.956482ms)
+571	        tlogger.go:133: INFO clientconn.go:962 [core] [Channel #1541 SubChannel #1542] Subchannel created  (t=+14.990937ms)
+572	        tlogger.go:133: INFO clientconn.go:429 [core] [Channel #1541] Channel exiting idle mode  (t=+15.026293ms)
+573	        tlogger.go:133: INFO clientconn.go:1355 [core] [Channel #1541 SubChannel #1542] Subchannel Connectivity change to CONNECTING  (t=+15.060507ms)
+574	        tlogger.go:133: INFO clientconn.go:1523 [core] [Channel #1541 SubChannel #1542] Subchannel picks a new address "127.0.0.1:34301" to connect  (t=+15.102697ms)
+575	        tlogger.go:133: INFO clientconn.go:1355 [core] [Channel #1541 SubChannel #1542] Subchannel Connectivity change to READY  (t=+15.561288ms)
+576	        tlogger.go:133: INFO clientconn.go:628 [core] [Channel #1541] Channel Connectivity change to READY  (t=+15.587948ms)
+577	        tlogger.go:133: INFO clientconn.go:1876 [core] original dial target is: "127.0.0.1:37171"  (t=+16.690559ms)
+578	        tlogger.go:133: INFO clientconn.go:524 [core] [Channel #1545] Channel created for target "127.0.0.1:37171"  (t=+16.727078ms)
+579	        tlogger.go:133: INFO clientconn.go:255 [core] [Channel #1545] parsed dial target is: resolver.Target{URL:url.URL{Scheme:"dns", Opaque:"", User:(*url.Userinfo)(nil), Host:"", Path:"/127.0.0.1:37171", Fragment:"", RawQuery:"", RawPath:"", RawFragment:"", ForceQuery:false, OmitHost:false}}  (t=+16.795476ms)
+580	        tlogger.go:133: INFO clientconn.go:256 [core] [Channel #1545] Channel authority set to "127.0.0.1:37171"  (t=+16.813961ms)
+581	        tlogger.go:133: INFO balancer_wrapper.go:121 [core] [Channel #1539] Channel switches to new LB policy "xds_cluster_manager_experimental"  (t=+16.891717ms)
+582	        tlogger.go:133: INFO clustermanager.go:56 [xds] [xds-cluster-manager-lb 0xfe879880060] Created  (t=+16.956659ms)
+583	        tlogger.go:133: INFO balancergroup.go:274 [xds] [xds-cluster-manager-lb 0xfe879880060] Adding child policy of type "cds_experimental" for child "cluster:cluster-test-service"  (t=+16.97306ms)
+584	        tlogger.go:133: INFO balancergroup.go:102 [xds] [xds-cluster-manager-lb 0xfe879880060] Creating child policy of type "cds_experimental" for child "cluster:cluster-test-service"  (t=+16.987948ms)
+585	        tlogger.go:133: INFO cdsbalancer.go:83 [xds] [cds-lb 0xfe879b84000] Created  (t=+17.008286ms)
+586	        tlogger.go:133: INFO cdsbalancer.go:173 [xds] [cds-lb 0xfe879b84000] Received balancer config update: {
+587	              "LoadBalancingConfig": null,
+588	              "cluster": "cluster-test-service",
+589	              "isDynamic": false
+590	            }  (t=+17.028985ms)
+591	        tlogger.go:133: INFO balancer.go:94 [xds] [outlier-detection-lb 0xfe879b065a0] Created  (t=+17.062738ms)
+592	        tlogger.go:133: INFO clusterimpl.go:89 [xds] [xds-cluster-impl-lb 0xfe879bceea0] Created  (t=+17.216066ms)
+593	        tlogger.go:133: INFO clusterimpl.go:101 [xds] [xds-cluster-impl-lb 0xfe879bceea0] xDS credentials in use: false  (t=+17.235763ms)
+594	        tlogger.go:133: INFO balancer.go:76 [xds] [priority-lb 0xfe87a494d90] Created  (t=+17.337785ms)
+595	        tlogger.go:133: INFO balancergroup.go:274 [xds] [priority-lb 0xfe87a494d90] Adding child policy of type "xds_wrr_locality_experimental" for child "priority-0-0"  (t=+17.369013ms)
+596	        tlogger.go:133: INFO balancergroup.go:102 [xds] [priority-lb 0xfe87a494d90] Creating child policy of type "xds_wrr_locality_experimental" for child "priority-0-0"  (t=+17.381116ms)
+597	        tlogger.go:133: INFO weightedtarget.go:67 [xds] [weighted-target-lb 0xfe8798818a0] Created  (t=+17.402115ms)
+598	        tlogger.go:133: INFO balancer.go:88 [xds] [wrrlocality-lb 0xfe879ee9710] Created  (t=+17.416162ms)
+599	        tlogger.go:133: INFO balancergroup.go:274 [xds] [weighted-target-lb 0xfe8798818a0] Adding child policy of type "round_robin" for child "{region=\"region-1\", zone=\"zone-1\", sub_zone=\"subzone-1\"}"  (t=+17.448683ms)
+600	        tlogger.go:133: INFO balancergroup.go:102 [xds] [weighted-target-lb 0xfe8798818a0] Creating child policy of type "round_robin" for child "{region=\"region-1\", zone=\"zone-1\", sub_zone=\"subzone-1\"}"  (t=+17.462499ms)
+601	        tlogger.go:133: INFO clientconn.go:962 [core] [Channel #1539 SubChannel #1546] Subchannel created  (t=+17.522572ms)
+602	        tlogger.go:133: INFO balancergroup.go:528 [xds] [weighted-target-lb 0xfe8798818a0] Balancer state update from child {region="region-1", zone="zone-1", sub_zone="subzone-1"}, new state: {ConnectivityState:CONNECTING Picker:0xfe879b18b00}  (t=+17.561305ms)
+603	        tlogger.go:133: INFO aggregator.go:253 [xds] [weighted-target-lb 0xfe8798818a0] Child pickers with config: map[{region="region-1", zone="zone-1", sub_zone="subzone-1"}:weight:1,picker:0xfe879b18b00,state:CONNECTING,stateToAggregate:CONNECTING]  (t=+17.58004ms)
+604	        tlogger.go:133: INFO balancergroup.go:528 [xds] [priority-lb 0xfe87a494d90] Balancer state update from child priority-0-0, new state: {ConnectivityState:CONNECTING Picker:0xfe8799cf8e0}  (t=+17.600218ms)
+605	        tlogger.go:133: INFO balancergroup.go:528 [xds] [xds-cluster-manager-lb 0xfe879880060] Balancer state update from child cluster:cluster-test-service, new state: {ConnectivityState:CONNECTING Picker:0xfe879a09a40}  (t=+17.626918ms)
+606	        tlogger.go:133: INFO balancerstateaggregator.go:147 [xds] [xds-cluster-manager-lb 0xfe879880060] State update from sub-balancer "cluster:cluster-test-service": {ConnectivityState:CONNECTING Picker:0xfe879a09a40}  (t=+17.63863ms)
+607	        tlogger.go:133: INFO balancerstateaggregator.go:191 [xds] [xds-cluster-manager-lb 0xfe879880060] Child pickers: map[cluster:cluster-test-service:picker:0xfe879a09a40,state:CONNECTING,stateToAggregate:CONNECTING]  (t=+17.653347ms)
+608	        tlogger.go:133: INFO clientconn.go:1355 [core] [Channel #1539 SubChannel #1546] Subchannel Connectivity change to CONNECTING  (t=+17.676903ms)
+609	        tlogger.go:133: INFO clientconn.go:1523 [core] [Channel #1539 SubChannel #1546] Subchannel picks a new address "localhost:34581" to connect  (t=+17.699777ms)
+610	        tlogger.go:133: INFO clientconn.go:628 [core] [Channel #1545] Channel Connectivity change to CONNECTING  (t=+17.851161ms)
+611	        tlogger.go:133: INFO balancer_wrapper.go:121 [core] [Channel #1545] Channel switches to new LB policy "pick_first"  (t=+17.899662ms)
+612	        tlogger.go:133: INFO clientconn.go:962 [core] [Channel #1545 SubChannel #1547] Subchannel created  (t=+17.943023ms)
+613	        tlogger.go:133: INFO clientconn.go:429 [core] [Channel #1545] Channel exiting idle mode  (t=+17.968602ms)
+614	        tlogger.go:133: INFO clientconn.go:1355 [core] [Channel #1545 SubChannel #1547] Subchannel Connectivity change to CONNECTING  (t=+18.00106ms)
+615	        tlogger.go:133: INFO clientconn.go:1523 [core] [Channel #1545 SubChannel #1547] Subchannel picks a new address "127.0.0.1:37171" to connect  (t=+18.019796ms)
+616	        tlogger.go:133: INFO clientconn.go:1355 [core] [Channel #1545 SubChannel #1547] Subchannel Connectivity change to READY  (t=+18.302188ms)
+617	        tlogger.go:133: INFO clientconn.go:628 [core] [Channel #1545] Channel Connectivity change to READY  (t=+18.328678ms)
+618	        tlogger.go:133: INFO clientconn.go:1355 [core] [Channel #1539 SubChannel #1546] Subchannel Connectivity change to READY  (t=+18.720915ms)
+619	        tlogger.go:133: INFO balancergroup.go:528 [xds] [weighted-target-lb 0xfe8798818a0] Balancer state update from child {region="region-1", zone="zone-1", sub_zone="subzone-1"}, new state: {ConnectivityState:READY Picker:0xfe879b18d40}  (t=+18.811715ms)
+620	        tlogger.go:133: INFO aggregator.go:253 [xds] [weighted-target-lb 0xfe8798818a0] Child pickers with config: map[{region="region-1", zone="zone-1", sub_zone="subzone-1"}:weight:1,picker:0xfe879b18d40,state:READY,stateToAggregate:READY]  (t=+18.831893ms)
+621	        tlogger.go:133: INFO balancergroup.go:528 [xds] [priority-lb 0xfe87a494d90] Balancer state update from child priority-0-0, new state: {ConnectivityState:READY Picker:0xfe8796a74d0}  (t=+18.876356ms)
+622	        tlogger.go:133: INFO balancergroup.go:528 [xds] [xds-cluster-manager-lb 0xfe879880060] Balancer state update from child cluster:cluster-test-service, new state: {ConnectivityState:READY Picker:0xfe879a09b78}  (t=+18.909108ms)
+623	        tlogger.go:133: INFO balancerstateaggregator.go:147 [xds] [xds-cluster-manager-lb 0xfe879880060] State update from sub-balancer "cluster:cluster-test-service": {ConnectivityState:READY Picker:0xfe879a09b78}  (t=+18.922263ms)
+624	        tlogger.go:133: INFO balancerstateaggregator.go:191 [xds] [xds-cluster-manager-lb 0xfe879880060] Child pickers: map[cluster:cluster-test-service:picker:0xfe879a09b78,state:READY,stateToAggregate:READY]  (t=+18.959633ms)
+625	        tlogger.go:133: INFO clientconn.go:628 [core] [Channel #1539] Channel Connectivity change to READY  (t=+19.022561ms)
+626	        tlogger.go:133: INFO clientconn.go:628 [core] [Channel #1539] Channel Connectivity change to SHUTDOWN  (t=+19.425476ms)
+627	        tlogger.go:133: INFO resolver_wrapper.go:112 [core] [Channel #1539] Closing the name resolver  (t=+19.442137ms)
+628	        tlogger.go:133: INFO balancer_wrapper.go:159 [core] [Channel #1539] ccBalancerWrapper: closing  (t=+19.456895ms)
+629	        tlogger.go:133: INFO balancergroup.go:351 [xds] [priority-lb 0xfe87a494d90] Removing child policy for child "priority-0-0"  (t=+19.503302ms)
+630	        tlogger.go:133: INFO clusterimpl.go:510 [xds] [xds-cluster-impl-lb 0xfe879bceea0] Shutdown  (t=+19.523921ms)
+631	        tlogger.go:133: INFO cdsbalancer.go:522 [xds] [cds-lb 0xfe879b84000] Shutdown  (t=+19.539831ms)
+632	        tlogger.go:133: INFO clustermanager.go:184 [xds] [xds-cluster-manager-lb 0xfe879880060] Shutdown  (t=+19.552104ms)
+633	        tlogger.go:129: WARNING ads_stream.go:410 [xds] [xds-client 0xfe879516460] [xds-channel 0xfe879e61680] [ads-stream 0xfe879516500] Sending ADS request for type "type.googleapis.com/envoy.config.listener.v3.Listener", resources: [], version: "1", nonce: "1" failed: EOF  (t=+19.573875ms)
+634	        tlogger.go:129: WARNING ads_stream.go:452 [xds] [xds-client 0xfe879516460] [xds-channel 0xfe879e61680] [ads-stream 0xfe879516500] ADS stream closed: rpc error: code = Canceled desc = context canceled  (t=+19.59267ms)
+635	        tlogger.go:133: INFO ads_stream.go:165 [xds] [xds-client 0xfe879516460] [xds-channel 0xfe879e61680] [ads-stream 0xfe879516500] Shutdown ADS stream  (t=+19.606356ms)
+636	        tlogger.go:133: INFO clientconn.go:628 [core] [Channel #1541] Channel Connectivity change to SHUTDOWN  (t=+19.622576ms)
+637	        tlogger.go:133: INFO resolver_wrapper.go:112 [core] [Channel #1541] Closing the name resolver  (t=+19.636031ms)
+638	        tlogger.go:133: INFO balancer_wrapper.go:159 [core] [Channel #1541] ccBalancerWrapper: closing  (t=+19.650859ms)
+639	        tlogger.go:133: INFO clientconn.go:1355 [core] [Channel #1541 SubChannel #1542] Subchannel Connectivity change to SHUTDOWN  (t=+19.687468ms)
+640	        tlogger.go:133: INFO clientconn.go:1749 [core] [Channel #1541 SubChannel #1542] Subchannel deleted  (t=+19.702276ms)
+641	        tlogger.go:133: INFO clientconn.go:1284 [core] [Channel #1541] Channel deleted  (t=+19.817763ms)
+642	        tlogger.go:133: INFO channel.go:143 [xds] [xds-client 0xfe879516460] [xds-channel 0xfe879e61680] Shutdown  (t=+19.838171ms)
+643	        tlogger.go:133: INFO clientconn.go:628 [core] [Channel #1545] Channel Connectivity change to SHUTDOWN  (t=+19.855333ms)
+644	        tlogger.go:133: INFO resolver_wrapper.go:112 [core] [Channel #1545] Closing the name resolver  (t=+19.868839ms)
+645	        tlogger.go:133: INFO balancer_wrapper.go:159 [core] [Channel #1545] ccBalancerWrapper: closing  (t=+19.884067ms)
+646	        tlogger.go:133: INFO clientconn.go:1355 [core] [Channel #1545 SubChannel #1547] Subchannel Connectivity change to SHUTDOWN  (t=+19.919624ms)
+647	        tlogger.go:133: INFO clientconn.go:1749 [core] [Channel #1545 SubChannel #1547] Subchannel deleted  (t=+19.932648ms)
+648	        tlogger.go:133: INFO clientconn.go:1284 [core] [Channel #1545] Channel deleted  (t=+20.004393ms)
+649	        tlogger.go:133: INFO xdsclient.go:210 [xds] [xds-client 0xfe879516460] Shutdown  (t=+20.030823ms)
+650	        tlogger.go:133: INFO xds_resolver.go:322 [xds] [xds-resolver 0xfe8799554a0] Shutdown  (t=+20.044689ms)
+651	        tlogger.go:133: INFO clientconn.go:1355 [core] [Channel #1539 SubChannel #1546] Subchannel Connectivity change to SHUTDOWN  (t=+20.074004ms)
+652	        tlogger.go:133: INFO clientconn.go:1749 [core] [Channel #1539 SubChannel #1546] Subchannel deleted  (t=+20.087219ms)
+653	        tlogger.go:133: INFO clientconn.go:1284 [core] [Channel #1539] Channel deleted  (t=+20.160306ms)
+654	        tlogger.go:133: INFO server.go:887 [core] [Server #1536 ListenSocket #1537] ListenSocket deleted  (t=+20.202335ms)
+655	        tlogger.go:133: INFO server.go:887 [core] [Server #1538 ListenSocket #1540] ListenSocket deleted  (t=+20.238443ms)
+656	        tlogger.go:133: INFO server.go:887 [core] [Server #1534 ListenSocket #1535] ListenSocket deleted  (t=+20.267517ms)
+657	FAIL
+658	coverage: 24.3% of statements in ./...
+659	FAIL	google.golang.org/grpc/internal/xds/httpfilter/extproc	3.165s
+660		google.golang.org/grpc/internal/xds/httpfilter/extproc/internal		coverage: 0.0% of statements
+661	ok  	google.golang.org/grpc/internal/xds/httpfilter/fault	0.378s	coverage: 19.4% of statements in ./...
+662	ok  	google.golang.org/grpc/internal/xds/httpfilter/gcpauthn	0.492s	coverage: 21.5% of statements in ./...
+663	ok  	google.golang.org/grpc/internal/xds/httpfilter/rbac	0.118s	coverage: 1.4% of statements in ./...
+664		google.golang.org/grpc/internal/xds/httpfilter/router		coverage: 0.0% of statements
+665	ok  	google.golang.org/grpc/internal/xds/matcher	0.081s	coverage: 0.4% of statements in ./...
+666	ok  	google.golang.org/grpc/internal/xds/matcher/header	0.136s	coverage: 0.7% of statements in ./...
+667	ok  	google.golang.org/grpc/internal/xds/rbac	0.162s	coverage: 2.0% of statements in ./...
+668	ok  	google.golang.org/grpc/internal/xds/resolver	0.985s	coverage: 21.9% of statements in ./...
+669	?   	google.golang.org/grpc/internal/xds/resolver/internal	[no test files]
+670	ok  	google.golang.org/grpc/internal/xds/server	0.207s	coverage: 13.8% of statements in ./...
+671	ok  	google.golang.org/grpc/internal/xds/test/e2e	0.106s	coverage: 1.1% of statements in ./...
+672	ok  	google.golang.org/grpc/internal/xds/testutils	0.102s	coverage: 0.9% of statements in ./...
+673		google.golang.org/grpc/internal/xds/testutils/fakeclient		coverage: 0.0% of statements
+674	ok  	google.golang.org/grpc/internal/xds/xdsclient	0.637s	coverage: 13.0% of statements in ./...
+675	?   	google.golang.org/grpc/internal/xds/xdsclient/internal	[no test files]
+676	ok  	google.golang.org/grpc/internal/xds/xdsclient/pool	0.241s	coverage: 19.0% of statements in ./...
+677	ok  	google.golang.org/grpc/internal/xds/xdsclient/tests	15.873s	coverage: 22.1% of statements in ./...
+678	ok  	google.golang.org/grpc/internal/xds/xdsclient/tests/fallback	17.039s	coverage: 20.7% of statements in ./...
+679	ok  	google.golang.org/grpc/internal/xds/xdsclient/xdslbregistry	0.653s	coverage: 2.4% of statements in ./...
+680		google.golang.org/grpc/internal/xds/xdsclient/xdslbregistry/converter		coverage: 0.0% of statements
+681	ok  	google.golang.org/grpc/internal/xds/xdsclient/xdsresource	0.350s	coverage: 5.2% of statements in ./...
+682	ok  	google.golang.org/grpc/internal/xds/xdsclient/xdsresource/tests	0.109s	coverage: 2.7% of statements in ./...
+683	?   	google.golang.org/grpc/internal/xds/xdsclient/xdsresource/version	[no test files]
+684	ok  	google.golang.org/grpc/internal/xds/xdsdepmgr	0.530s	coverage: 15.0% of statements in ./...
+685	ok  	google.golang.org/grpc/interop	4.590s	coverage: 12.2% of statements in ./...
+686		google.golang.org/grpc/interop/alts/client		coverage: 0.0% of statements
+687		google.golang.org/grpc/interop/alts/server		coverage: 0.0% of statements
+688		google.golang.org/grpc/interop/client		coverage: 0.0% of statements
+689		google.golang.org/grpc/interop/fake_grpclb		coverage: 0.0% of statements
+690		google.golang.org/grpc/interop/grpc_testing		coverage: 0.0% of statements
+691		google.golang.org/grpc/interop/grpc_testing/core		coverage: 0.0% of statements
+692		google.golang.org/grpc/interop/grpclb_fallback		coverage: 0.0% of statements
+693		google.golang.org/grpc/interop/http2		coverage: 0.0% of statements
+694		google.golang.org/grpc/interop/server		coverage: 0.0% of statements
+695		google.golang.org/grpc/interop/stress/client		coverage: 0.0% of statements
+696		google.golang.org/grpc/interop/stress/grpc_testing		coverage: 0.0% of statements
+697		google.golang.org/grpc/interop/stress/metrics_client		coverage: 0.0% of statements
+698		google.golang.org/grpc/interop/xds_federation		coverage: 0.0% of statements
+699	?   	google.golang.org/grpc/keepalive	[no test files]
+700	ok  	google.golang.org/grpc/mem	0.091s	coverage: 1.2% of statements in ./...
+701	ok  	google.golang.org/grpc/metadata	0.077s	coverage: 0.8% of statements in ./...
+702	ok  	google.golang.org/grpc/orca	0.263s	coverage: 11.9% of statements in ./...
+703		google.golang.org/grpc/orca/internal		coverage: 0.0% of statements
+704	ok  	google.golang.org/grpc/peer	0.068s	coverage: 0.2% of statements in ./...
+705		google.golang.org/grpc/profiling		coverage: 0.0% of statements
+706		google.golang.org/grpc/profiling/cmd		coverage: 0.0% of statements
+707		google.golang.org/grpc/profiling/proto		coverage: 0.0% of statements
+708		google.golang.org/grpc/profiling/service		coverage: 0.0% of statements
+709		google.golang.org/grpc/reflection		coverage: 0.0% of statements
+710		google.golang.org/grpc/reflection/grpc_reflection_v1		coverage: 0.0% of statements
+711		google.golang.org/grpc/reflection/grpc_reflection_v1alpha		coverage: 0.0% of statements
+712		google.golang.org/grpc/reflection/grpc_testing		coverage: 0.0% of statements
+713		google.golang.org/grpc/reflection/internal		coverage: 0.0% of statements
+714	ok  	google.golang.org/grpc/reflection/test	0.112s	coverage: 10.2% of statements in ./...
+715	ok  	google.golang.org/grpc/resolver	0.090s	coverage: 0.9% of statements in ./...
+716		google.golang.org/grpc/resolver/dns		coverage: 0.0% of statements
+717	ok  	google.golang.org/grpc/resolver/manual	0.075s	coverage: 3.0% of statements in ./...
+718	?   	google.golang.org/grpc/resolver/passthrough	[no test files]
+719		google.golang.org/grpc/resolver/ringhash		coverage: 0.0% of statements
+720	?   	google.golang.org/grpc/serviceconfig	[no test files]
+721	ok  	google.golang.org/grpc/stats	0.158s	coverage: 11.7% of statements in ./...
+722	ok  	google.golang.org/grpc/stats/opentelemetry	2.260s	coverage: 25.3% of statements in ./...
+723	ok  	google.golang.org/grpc/stats/opentelemetry/csm	0.288s	coverage: 13.1% of statements in ./...
+724	?   	google.golang.org/grpc/stats/opentelemetry/internal	[no test files]
+725		google.golang.org/grpc/stats/opentelemetry/internal/testutils		coverage: 0.0% of statements
+726	ok  	google.golang.org/grpc/stats/opentelemetry/internal/tracing	0.148s	coverage: 0.7% of statements in ./...
+727	ok  	google.golang.org/grpc/status	0.170s	coverage: 10.5% of statements in ./...
+728	?   	google.golang.org/grpc/tap	[no test files]
+729	ok  	google.golang.org/grpc/test	34.318s	coverage: 23.6% of statements in ./...
+730	ok  	google.golang.org/grpc/test/bufconn	0.333s	coverage: 0.8% of statements in ./...
+731		google.golang.org/grpc/test/codec_perf		coverage: 0.0% of statements
+732	ok  	google.golang.org/grpc/test/xds	9.012s	coverage: 32.1% of statements in ./...
+733	ok  	google.golang.org/grpc/xds	6.018s	coverage: 18.2% of statements in ./...
+734	ok  	google.golang.org/grpc/xds/bootstrap	0.080s	coverage: 1.1% of statements in ./...
+735	ok  	google.golang.org/grpc/xds/csds	0.324s	coverage: 13.7% of statements in ./...
+736	ok  	google.golang.org/grpc/xds/googledirectpath	0.173s	coverage: 4.8% of statements in ./...
+737	ok  	google.golang.org/grpc/xds/test	0.659s	coverage: 17.2% of statements in ./...
+738	FAIL
+739	##[error]Process completed with exit code 1.
+740	Post job cleanup.
+741	[command]/usr/bin/git version
+742	git version 2.56.1
+743	Temporarily overriding HOME='/home/runner/work/_temp/5baba498-6268-42cd-b214-b37aa7e3ad72' before making global git config changes
+744	Adding repository directory to the temporary git global config as a safe directory
+745	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/grpc-go/grpc-go
+746	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+747	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+748	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+749	http.https://github.com/.extraheader
+750	[command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+751	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+752	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+753	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+754	Cleaning up orphan processes
+755	##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-go@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

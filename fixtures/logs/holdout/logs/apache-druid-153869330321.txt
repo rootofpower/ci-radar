@@ -1,0 +1,83 @@
+0	No release type found in pull request title "Web Console: add unit tests for query-context helpers". Add a prefix to indicate what kind of release this pull request corresponds to. For reference, see https://www.conventionalcommits.org/
+0
+0	Available types:
+0	 - backport
+0	 - build
+0	 - ci
+0	 - dev
+0	 - docs
+0	 - feat
+0	 - fix
+0	 - minor
+0	 - perf
+0	 - refactor
+0	 - release
+0	 - revert
+0	 - style
+0	 - test
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261207.648
+5	Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+6	Build Date: 2026-12-07T12:11:09Z
+7	Worker ID: {8ec6294a-3817-4282-94cc-addead929c74}
+8	Region: centralus
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]VM Image
+12	- OS: Linux (x64)
+13	- Source: Docker
+14	- Name: ubuntu:24.04
+15	- Version: 20261208.78.1
+16	##[endgroup]
+17	##[group]GITHUB_TOKEN Permissions
+18	Metadata: read
+19	PullRequests: read
+20	##[endgroup]
+21	Secret source: None
+22	Cache mode: write
+23	Prepare workflow directory
+24	Prepare all required actions
+25	Getting action download info
+26	Download action repository 'amannn/action-semantic-pull-request@v6' (SHA:66e72920af32222769c386d81f89656ebcb6d6d5)
+27	Complete job name: Verify PR title conforms to Conventional Commits
+28	##[group]Run amannn/action-semantic-pull-request@v6
+29	with:
+30	  types: backport
+31	build
+32	ci
+33	dev
+34	docs
+35	feat
+36	fix
+37	minor
+38	perf
+39	refactor
+40	release
+41	revert
+42	style
+43	test
+44
+45	  githubBaseUrl: https://api.github.com
+46	env:
+47	  GITHUB_TOKEN: [REDACTED]
+48	##[endgroup]
+49	##[error]No release type found in pull request title "Web Console: add unit tests for query-context helpers". Add a prefix to indicate what kind of release this pull request corresponds to. For reference, see https://www.conventionalcommits.org/
+50
+51	Available types:
+52	 - backport
+53	 - build
+54	 - ci
+55	 - dev
+56	 - docs
+57	 - feat
+58	 - fix
+59	 - minor
+60	 - perf
+61	 - refactor
+62	 - release
+63	 - revert
+64	 - style
+65	 - test
+66	Cleaning up orphan processes

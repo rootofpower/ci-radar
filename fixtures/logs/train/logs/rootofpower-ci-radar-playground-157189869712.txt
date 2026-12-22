@@ -1,0 +1,265 @@
+0	Process completed with exit code 1.
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261111.635
+5	Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+6	Build Date: 2026-11-11T01:49:01Z
+7	Worker ID: {acb842d5-fbfa-46c6-a7d4-998a898ff568}
+8	Region: us-west-2
+9	Cloud: AWS
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	24.04.5
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-24.04
+18	Version: 20261129.29.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Contents: read
+24	Metadata: read
+25	##[endgroup]
+26	Secret source: Actions
+27	Cache mode: write
+28	Prepare workflow directory
+29	Prepare all required actions
+30	Getting action download info
+31	Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+32	Download action repository 'astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951' (SHA:36300bab3f61b84e19f32b6bd26b7897f3c7e951)
+33	Download action repository 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+34	Complete job name: Python tests (pytest)
+35	##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+36	with:
+37	  persist-credentials: false
+38	  repository: rootofpower/ci-radar-playground
+39	  token: [REDACTED]
+40	  ssh-strict: true
+41	  ssh-user: git
+42	  clean: true
+43	  sparse-checkout-cone-mode: true
+44	  fetch-depth: 1
+45	  fetch-tags: false
+46	  show-progress: true
+47	  lfs: false
+48	  submodules: false
+49	  set-safe-directory: true
+50	  allow-unsafe-pr-checkout: false
+51	##[endgroup]
+52	Syncing repository: rootofpower/ci-radar-playground
+53	##[group]Getting Git version info
+54	Working directory is '/home/runner/work/ci-radar-playground/ci-radar-playground'
+55	[command]/usr/bin/git version
+56	git version 2.56.1
+57	##[endgroup]
+58	Temporarily overriding HOME='/home/runner/work/_temp/b7b2bbc6-1487-4bcd-89d4-97031e62b787' before making global git config changes
+59	Adding repository directory to the temporary git global config as a safe directory
+60	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/ci-radar-playground/ci-radar-playground
+61	Deleting the contents of '/home/runner/work/ci-radar-playground/ci-radar-playground'
+62	##[group]Determining repository object format
+63	##[endgroup]
+64	##[group]Initializing the repository
+65	[command]/usr/bin/git init /home/runner/work/ci-radar-playground/ci-radar-playground
+66	hint: Using 'master' as the name for the initial branch. This default branch name
+67	hint: will change to "main" in Git 3.0. To configure the initial branch name
+68	hint: to use in all of your new repositories, which will suppress this warning,
+69	hint: call:
+70	hint:
+71	hint: 	git config --global init.defaultBranch <name>
+72	hint:
+73	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+74	hint: 'development'. The just-created branch can be renamed via this command:
+75	hint:
+76	hint: 	git branch -m <name>
+77	hint:
+78	hint: Disable this message with "git config set advice.defaultBranchName false"
+79	Initialized empty Git repository in /home/runner/work/ci-radar-playground/ci-radar-playground/.git/
+80	[command]/usr/bin/git remote add origin https://github.com/rootofpower/ci-radar-playground
+81	##[endgroup]
+82	##[group]Disabling automatic garbage collection
+83	[command]/usr/bin/git config --local gc.auto 0
+84	##[endgroup]
+85	##[group]Setting up auth
+86	Removing SSH command configuration
+87	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+88	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+89	Removing HTTP extra header
+90	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+91	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+92	Removing includeIf entries pointing to credentials config files
+93	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+94	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+95	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-9fa331ac-4822-4823-9e5d-556e36f14b8f.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+96	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/ci-radar-playground/ci-radar-playground/.git.path /home/runner/work/_temp/git-credentials-9fa331ac-4822-4823-9e5d-556e36f14b8f.config
+97	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/ci-radar-playground/ci-radar-playground/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-9fa331ac-4822-4823-9e5d-556e36f14b8f.config
+98	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-9fa331ac-4822-4823-9e5d-556e36f14b8f.config
+99	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-9fa331ac-4822-4823-9e5d-556e36f14b8f.config
+100	##[endgroup]
+101	##[group]Fetching the repository
+102	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +db5d6c454edd25f3a02b4ceea1b03a4c28241874:refs/remotes/origin/main
+103	From https://github.com/rootofpower/ci-radar-playground
+104	 * [new ref]         db5d6c454edd25f3a02b4ceea1b03a4c28241874 -> origin/main
+105	[command]/usr/bin/git branch --list --remote origin/main
+106	  origin/main
+107	[command]/usr/bin/git rev-parse refs/remotes/origin/main
+108	db5d6c454edd25f3a02b4ceea1b03a4c28241874
+109	##[endgroup]
+110	##[group]Determining the checkout info
+111	##[endgroup]
+112	[command]/usr/bin/git sparse-checkout disable
+113	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+114	##[group]Checking out the ref
+115	[command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+116	Switched to a new branch 'main'
+117	branch 'main' set up to track 'origin/main'.
+118	##[endgroup]
+119	[command]/usr/bin/git log -1 --format=%H
+120	db5d6c454edd25f3a02b4ceea1b03a4c28241874
+121	##[group]Removing auth
+122	Removing SSH command configuration
+123	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+124	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+125	Removing HTTP extra header
+126	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+127	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+128	Removing includeIf entries pointing to credentials config files
+129	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+130	includeif.gitdir:/home/runner/work/ci-radar-playground/ci-radar-playground/.git.path
+131	includeif.gitdir:/home/runner/work/ci-radar-playground/ci-radar-playground/.git/worktrees/*.path
+132	includeif.gitdir:/github/workspace/.git.path
+133	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+134	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/ci-radar-playground/ci-radar-playground/.git.path
+135	/home/runner/work/_temp/git-credentials-9fa331ac-4822-4823-9e5d-556e36f14b8f.config
+136	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/ci-radar-playground/ci-radar-playground/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-9fa331ac\-4822\-4823\-9e5d\-556e36f14b8f\.config
+137	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/ci-radar-playground/ci-radar-playground/.git/worktrees/*.path
+138	/home/runner/work/_temp/git-credentials-9fa331ac-4822-4823-9e5d-556e36f14b8f.config
+139	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/ci-radar-playground/ci-radar-playground/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-9fa331ac\-4822\-4823\-9e5d\-556e36f14b8f\.config
+140	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+141	/github/runner_temp/git-credentials-9fa331ac-4822-4823-9e5d-556e36f14b8f.config
+142	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-9fa331ac\-4822\-4823\-9e5d\-556e36f14b8f\.config
+143	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+144	/github/runner_temp/git-credentials-9fa331ac-4822-4823-9e5d-556e36f14b8f.config
+145	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-9fa331ac\-4822\-4823\-9e5d\-556e36f14b8f\.config
+146	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+147	Removing credentials config '/home/runner/work/_temp/git-credentials-9fa331ac-4822-4823-9e5d-556e36f14b8f.config'
+148	##[endgroup]
+149	##[group]Run astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951
+150	with:
+151	  version: 0.14.0
+152	  enable-cache: false
+153	  activate-environment: false
+154	  no-project: false
+155	  working-directory: /home/runner/work/ci-radar-playground/ci-radar-playground
+156	  require-checksums: false
+157	  github-token: [REDACTED]
+158	  cache-dependency-glob: **/*requirements*.txt
+159	**/*requirements*.in
+160	**/*constraints*.txt
+161	**/*constraints*.in
+162	**/pyproject.toml
+163	**/uv.lock
+164	**/*.py.lock
+165
+166	  restore-cache: true
+167	  save-cache: auto
+168	  prune-cache: false
+169	  cache-python: false
+170	  ignore-nothing-to-cache: false
+171	  ignore-empty-workdir: false
+172	  download-from-astral-mirror: true
+173	  add-problem-matchers: true
+174	  quiet: false
+175	  resolution-strategy: highest
+176	##[endgroup]
+177	Fetching manifest data from https://releases.astral.sh/github/versions/main/v1/uv.ndjson ...
+178	Downloading uv from "https://releases.astral.sh/github/uv/releases/download/0.14.0/uv-x86_64-unknown-linux-gnu.tar.gz" ...
+179	[command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/55fec601-2383-4ed0-8de4-ea309d6ba1c0 -f /home/runner/work/_temp/a66ff748-615c-4480-9be8-3a9428191b8d
+180	Added /home/runner/.local/bin to the path
+181	Added /opt/hostedtoolcache/uv/0.14.0/x86_64 to the path
+182	Set UV_PYTHON_INSTALL_DIR to /home/runner/work/_temp/uv-python-dir
+183	Added /home/runner/work/_temp/uv-python-dir to the path
+184	Successfully installed uv version 0.14.0
+185	##[group]Run uv run --locked pytest --junitxml=reports/junit.xml
+186	uv run --locked pytest --junitxml=reports/junit.xml
+187	shell: /usr/bin/bash -e {0}
+188	env:
+189	  UV_PYTHON_INSTALL_DIR: /home/runner/work/_temp/uv-python-dir
+190	##[endgroup]
+191	Downloading cpython-3.15.3-linux-x86_64-gnu (download) (32.6MiB)
+192	 Downloaded cpython-3.15.3-linux-x86_64-gnu (download)
+193	Using CPython 3.15.3
+194	Creating virtual environment at: .venv
+195	Downloading pygments (1.2MiB)
+196	 Downloaded pygments
+197	Installed 5 packages in 4ms
+198	============================= test session starts ==============================
+199	platform linux -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+200	rootdir: /home/runner/work/ci-radar-playground/ci-radar-playground/python
+201	configfile: pyproject.toml
+202	testpaths: tests
+203	collected 8 items
+204
+205	tests/test_flaky.py F..                                                  [ 37%]
+206	tests/test_pricing.py .....                                              [100%]
+207
+208	=================================== FAILURES ===================================
+209	__________________________ test_cache_warmup_is_fast ___________________________
+210
+211	    def test_cache_warmup_is_fast():
+212	        elapsed = 2.31 if should_flake("python.cache_warmup", 0.10) else 0.42
+213	>       assert elapsed < 2.0, f"cache warm-up took {elapsed:.2f}s, budget is 2.00s"
+214	E       AssertionError: cache warm-up took 2.31s, budget is 2.00s
+215	E       assert 2.31 < 2.0
+216
+217	tests/test_flaky.py:12: AssertionError
+218	- generated xml file: /home/runner/work/ci-radar-playground/ci-radar-playground/python/reports/junit.xml -
+219	=========================== short test summary info ============================
+220	FAILED tests/test_flaky.py::test_cache_warmup_is_fast - AssertionError: cache warm-up took 2.31s, budget is 2.00s
+221	assert 2.31 < 2.0
+222	========================= 1 failed, 7 passed in 0.08s ==========================
+223	##[error]Process completed with exit code 1.
+224	##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+225	with:
+226	  name: junit-python
+227	  path: python/reports/junit.xml
+228	  retention-days: 30
+229	  if-no-files-found: warn
+230	  compression-level: 6
+231	  overwrite: false
+232	  include-hidden-files: false
+233	  archive: true
+234	env:
+235	  UV_PYTHON_INSTALL_DIR: /home/runner/work/_temp/uv-python-dir
+236	##[endgroup]
+237	With the provided path, there will be 1 file uploaded
+238	Artifact name is valid!
+239	Root directory input is valid!
+240	Uploading artifact: junit-python.zip
+241	Beginning upload of artifact content to blob storage
+242	Uploaded bytes 659
+243	Finished uploading artifact content to blob storage!
+244	SHA256 digest of uploaded artifact is 521206cdbf6e3e16f470cdb1e831a68a2020a6ac838ab74c7b29ec3173cc2321
+245	Finalizing artifact upload
+246	Artifact junit-python successfully finalized. Artifact ID 17488742621
+247	Artifact junit-python has been successfully uploaded! Final size is 659 bytes. Artifact ID is 17488742621
+248	Artifact download URL: https://github.com/rootofpower/ci-radar-playground/actions/runs/50921128907/artifacts/17488742621
+249	Post job cleanup.
+250	[command]/usr/bin/git version
+251	git version 2.56.1
+252	Temporarily overriding HOME='/home/runner/work/_temp/10282de9-3b00-4749-9ed9-8e1e0cde6bac' before making global git config changes
+253	Adding repository directory to the temporary git global config as a safe directory
+254	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/ci-radar-playground/ci-radar-playground
+255	Removing SSH command configuration
+256	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+257	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+258	Removing HTTP extra header
+259	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+260	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+261	Removing includeIf entries pointing to credentials config files
+262	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+263	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+264	Cleaning up orphan processes
