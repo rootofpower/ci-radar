@@ -16,3 +16,5 @@ An accepted ADR is not edited to change its meaning; a new ADR supersedes it.
 | [0008](0008-payload-redaction-retention.md) | Webhook payloads are redacted before storage and kept 14 days | Accepted |
 | [0009](0009-webhook-rate-limit.md) | Webhook rate limiting belongs to the ingress | Accepted |
 | [0010](0010-httpx2-github-client.md) | httpx2 for the GitHub client | Accepted |
+| [0011](0011-log-excerpts.md) | Classify and store an excerpt, not the whole log | Accepted |
+| [0012](0012-rule-format-and-corpus.md) | Rule format, rule set version and corpus split | Accepted |
