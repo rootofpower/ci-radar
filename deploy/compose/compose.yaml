@@ -1,37 +1,61 @@
 # Local stack: `make up` / `make down`.
-# Milestone 0: app + PostgreSQL. Prometheus, Grafana and Alertmanager arrive in M4.
+# Milestone 1: app + worker + PostgreSQL. Prometheus, Grafana and Alertmanager arrive in M4.
 name: ci-radar
 
+x-ci-radar: &ci-radar
+  image: ci-radar:local
+  # Same hardening we expect in Kubernetes (see docs/learning/M00.md).
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+
+x-environment: &environment
+  # Local demo credentials only.
+  CI_RADAR_DATABASE_URL: postgresql://ci_radar:${POSTGRES_PASSWORD:-ci-radar-local}@postgres:5432/ci_radar
+
 services:
-  app:
+  # Runs once and exits. The app and the worker start only after it succeeds.
+  migrate:
+    <<: *ci-radar
     build:
       context: ../..
       args:
         VERSION: ${CI_RADAR_VERSION:-0.0.0+compose}
-    image: ci-radar:local
-    ports:
-      - "127.0.0.1:8000:8000"  # local only, not exposed on the LAN
-    environment:
-      # Used from Milestone 1 (ingestion). Local demo credentials only.
-      CI_RADAR_DATABASE_URL: postgresql://ci_radar:${POSTGRES_PASSWORD:-ci-radar-local}@postgres:5432/ci_radar
+    command: [migrate]
+    environment: *environment
     depends_on:
       postgres:
         condition: service_healthy
-    # Same hardening we expect in Kubernetes (see docs/learning/M00.md).
-    read_only: true
-    cap_drop: [ALL]
-    security_opt: ["no-new-privileges:true"]
+
+  app:
+    <<: *ci-radar
+    ports:
+      - "127.0.0.1:8000:8000"  # local only, not exposed on the LAN
+    environment:
+      <<: *environment
+      CI_RADAR_WEBHOOK_SECRET: ${CI_RADAR_WEBHOOK_SECRET:-ci-radar-local-secret}
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
     healthcheck:
       # Distroless has no curl or shell, so the check uses the app's own Python.
       test:
         - CMD
         - /app/bin/python
         - -c
-        - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=2)
+        - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/readyz', timeout=2)
       interval: 10s
       timeout: 3s
       retries: 3
       start_period: 5s
+
+  worker:
+    <<: *ci-radar
+    command: [worker]
+    environment: *environment
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
 
   postgres:
     image: postgres:19-trixie@sha256:f8f9045d6c44914ba11f543c384de341695e210d2af440c6b82a409de20a80c6
