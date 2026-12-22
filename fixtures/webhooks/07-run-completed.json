@@ -1,0 +1,50 @@
+{
+  "event": "workflow_run",
+  "delivery": "00000000-0000-0000-0000-000000000007",
+  "payload": {
+    "action": "completed",
+    "workflow_run": {
+      "id": 5001,
+      "name": "CI",
+      "head_branch": "main",
+      "head_sha": "3f1c9a7be0d24586a1b7c3d9e5f60718293a4b5c",
+      "path": ".github/workflows/ci.yml",
+      "run_number": 17,
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "workflow_id": 301,
+      "html_url": "https://github.com/example-org/shop/actions/runs/5001",
+      "created_at": "2026-12-01T10:00:00Z",
+      "updated_at": "2026-12-01T10:01:03Z",
+      "run_attempt": 1,
+      "run_started_at": "2026-12-01T10:00:00Z",
+      "head_commit": {
+        "id": "3f1c9a7be0d24586a1b7c3d9e5f60718293a4b5c",
+        "message": "Add cart totals",
+        "timestamp": "2026-12-01T09:59:30Z",
+        "author": {
+          "name": "Example Dev",
+          "email": "dev@example.com"
+        },
+        "committer": {
+          "name": "Example Dev",
+          "email": "dev@example.com"
+        }
+      }
+    },
+    "repository": {
+      "id": 1001,
+      "name": "shop",
+      "full_name": "example-org/shop",
+      "private": false,
+      "default_branch": "main",
+      "html_url": "https://github.com/example-org/shop"
+    },
+    "sender": {
+      "login": "example-dev",
+      "id": 42,
+      "type": "User"
+    }
+  }
+}

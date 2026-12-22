@@ -1,0 +1,43 @@
+{
+  "event": "workflow_job",
+  "delivery": "00000000-0000-0000-0000-00000000000a",
+  "payload": {
+    "action": "completed",
+    "workflow_job": {
+      "id": 9004,
+      "run_id": 5002,
+      "workflow_name": "Docs",
+      "head_branch": "main",
+      "run_attempt": 1,
+      "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "html_url": "https://github.com/example-org/shop/actions/runs/5002/job/9004",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T10:10:02Z",
+      "started_at": "2026-12-01T10:10:05Z",
+      "completed_at": "2026-12-01T10:11:00Z",
+      "name": "build docs",
+      "steps": [],
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "runner_id": 7,
+      "runner_name": "GitHub Actions 7",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    "repository": {
+      "id": 1001,
+      "name": "shop",
+      "full_name": "example-org/shop",
+      "private": false,
+      "default_branch": "main",
+      "html_url": "https://github.com/example-org/shop"
+    },
+    "sender": {
+      "login": "example-dev",
+      "id": 42,
+      "type": "User"
+    }
+  }
+}
