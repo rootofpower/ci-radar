@@ -22,5 +22,7 @@ Only the latest release and the `main` branch receive fixes.
   every commit.
 - The container image is distroless, runs as a numeric non-root user and works with a
   read-only root filesystem.
-- Webhook signatures are verified with a constant-time comparison (Milestone 1), and
-  secrets are redacted from logs before they are stored (Milestone 2).
+- Webhook signatures are verified with a constant-time comparison before anything else in
+  the request is used.
+- Emails and known secret formats are redacted from webhook payloads and API responses
+  before they are stored. The same will apply to logs (Milestone 2).
