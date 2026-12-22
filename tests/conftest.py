@@ -2,6 +2,7 @@
 
 import json
 import re
+import time
 from collections.abc import Iterator
 from pathlib import Path
 from typing import Any
@@ -10,14 +11,16 @@ import pytest
 from fastapi.testclient import TestClient
 from pydantic import SecretStr
 from sqlalchemy import Engine, text
+from sqlalchemy.exc import OperationalError
 from testcontainers.core.container import DockerContainer
-from testcontainers.core.wait_strategies import LogMessageWaitStrategy
 
 from ci_radar.api.app import create_app
+from ci_radar.classify.rules import RuleSet, load_rules
 from ci_radar.config import ServerSettings
-from ci_radar.db.engine import build_engine
+from ci_radar.db.engine import build_engine, open_engine
 from ci_radar.db.migrate import upgrade
 from ci_radar.db.models import Base
+from ci_radar.worker import Handler, build_handlers
 
 ROOT = Path(__file__).parent.parent
 SECRET = "test-webhook-secret"  # noqa: S105
@@ -29,15 +32,28 @@ def database_url() -> Iterator[SecretStr]:
     match = re.search(r"image: (postgres:\S+)", compose)
     assert match, "no postgres image in compose.yaml"
     container = (
-        DockerContainer(match[1])
-        .with_env("POSTGRES_PASSWORD", "test")
-        .with_exposed_ports(5432)
-        # The image starts a temporary server first, so the message appears twice.
-        .waiting_for(LogMessageWaitStrategy("ready to accept connections", times=2))
+        DockerContainer(match[1]).with_env("POSTGRES_PASSWORD", "test").with_exposed_ports(5432)
     )
     with container:
         host, port = container.get_container_host_ip(), container.get_exposed_port(5432)
-        yield SecretStr(f"postgresql://postgres:test@{host}:{port}/postgres")
+        url = SecretStr(f"postgresql://postgres:test@{host}:{port}/postgres")
+        _wait_until_ready(url)
+        yield url
+
+
+def _wait_until_ready(url: SecretStr) -> None:
+    """Wait for a real connection. "Ready" in the container's log comes too early: the
+    image first runs a temporary server that does not listen on the network."""
+    deadline = time.monotonic() + 60
+    with open_engine(url) as engine:
+        while True:
+            try:
+                with engine.connect():
+                    return
+            except OperationalError:
+                if time.monotonic() > deadline:
+                    raise
+                time.sleep(0.1)
 
 
 @pytest.fixture(scope="session")
@@ -69,3 +85,14 @@ def webhook_fixtures() -> list[dict[str, Any]]:
     paths = sorted((ROOT / "fixtures/webhooks").glob("*.json"))
     assert paths
     return [json.loads(path.read_text()) for path in paths]
+
+
+@pytest.fixture(scope="session")
+def ruleset() -> RuleSet:
+    return load_rules(ROOT / "rules")
+
+
+@pytest.fixture
+def handlers(ruleset: RuleSet) -> dict[str, Handler]:
+    """The worker's real handlers, without access to GitHub."""
+    return build_handlers(None, ruleset)

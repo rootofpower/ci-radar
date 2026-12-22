@@ -13,7 +13,7 @@ from sqlalchemy.orm import Session
 from ci_radar.api import webhook as webhook_module
 from ci_radar.db.models import Job, Repository, RunAttempt, Step, Task, WebhookDelivery, WorkflowRun
 from ci_radar.ingest.signature import sign
-from ci_radar.worker import run_one
+from ci_radar.worker import Handler, run_one
 from tests.conftest import SECRET
 
 pytestmark = pytest.mark.db
@@ -38,8 +38,8 @@ def count(engine: Engine, model: type) -> int:
         return session.scalar(select(func.count()).select_from(model)) or 0
 
 
-def drain(engine: Engine) -> None:
-    while run_one(engine):
+def drain(engine: Engine, handlers: dict[str, Handler]) -> None:
+    while run_one(engine, handlers):
         pass
 
 
@@ -54,12 +54,15 @@ def snapshot(engine: Engine) -> dict[str, list[tuple[Any, ...]]]:
 
 
 def test_replaying_the_fixtures_produces_the_expected_rows(
-    client: TestClient, engine: Engine, webhook_fixtures: list[dict[str, Any]]
+    client: TestClient,
+    engine: Engine,
+    handlers: dict[str, Handler],
+    webhook_fixtures: list[dict[str, Any]],
 ):
     for fixture in webhook_fixtures:
         response = post(client, fixture)
         assert (response.status_code, response.json()) == (202, {"status": "accepted"})
-    drain(engine)
+    drain(engine, handlers)
 
     with Session(engine) as session:
         repository = session.scalars(select(Repository)).one()
@@ -93,11 +96,15 @@ def test_replaying_the_fixtures_produces_the_expected_rows(
 
 @pytest.mark.parametrize("seed", range(5))
 def test_the_order_of_events_does_not_matter(
-    client: TestClient, engine: Engine, webhook_fixtures: list[dict[str, Any]], seed: int
+    client: TestClient,
+    engine: Engine,
+    handlers: dict[str, Handler],
+    webhook_fixtures: list[dict[str, Any]],
+    seed: int,
 ):
     for fixture in webhook_fixtures:
         post(client, fixture)
-    drain(engine)
+    drain(engine, handlers)
     expected = snapshot(engine)
 
     shuffled = random.Random(seed).sample(webhook_fixtures, len(webhook_fixtures))  # noqa: S311
@@ -106,7 +113,7 @@ def test_the_order_of_events_does_not_matter(
             connection.execute(model.__table__.delete())  # type: ignore[attr-defined]
     for fixture in shuffled:
         post(client, fixture)
-    drain(engine)
+    drain(engine, handlers)
 
     assert snapshot(engine) == expected
 

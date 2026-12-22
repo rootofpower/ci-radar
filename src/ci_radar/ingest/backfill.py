@@ -7,6 +7,7 @@ from datetime import datetime
 from sqlalchemy import Engine
 from sqlalchemy.orm import Session
 
+from ci_radar.classify.service import queue_classification
 from ci_radar.github.client import GitHubClient, GitHubError
 from ci_radar.github.payloads import RepositoryPayload, RunPayload
 from ci_radar.ingest.store import save_job, save_run
@@ -63,5 +64,6 @@ def _save_attempt(
         save_run(session, repository, attempt)
         for job in jobs:
             save_job(session, repository, job)
+            queue_classification(session, job.id)
     result.attempts += 1
     result.jobs += len(jobs)

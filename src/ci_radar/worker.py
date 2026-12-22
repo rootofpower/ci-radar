@@ -12,20 +12,30 @@ from sqlalchemy import Engine, delete, func, select
 from sqlalchemy.exc import OperationalError
 from sqlalchemy.orm import Session
 
-from ci_radar.db.models import Task, WebhookDelivery
+from ci_radar.classify.rules import RuleSet
+from ci_radar.classify.service import CLASSIFY_JOB, classify_job_handler
+from ci_radar.db.models import JobLog, Task, WebhookDelivery
+from ci_radar.github.client import GitHubClient, RateLimitedError
 from ci_radar.ingest.webhook import PROCESS_DELIVERY, process_delivery
 from ci_radar.redact import redact_text
 
 logger = logging.getLogger(__name__)
 
 Handler = Callable[[Session, dict[str, Any]], None]
-HANDLERS: Mapping[str, Handler] = {PROCESS_DELIVERY: process_delivery}
+
+
+def build_handlers(client: GitHubClient | None, ruleset: RuleSet) -> dict[str, Handler]:
+    return {
+        PROCESS_DELIVERY: process_delivery,
+        CLASSIFY_JOB: classify_job_handler(client, ruleset),
+    }
+
 
 MAX_ATTEMPTS = 5
 PURGE_INTERVAL_SECONDS = 3600
 
 
-def run_one(engine: Engine, handlers: Mapping[str, Handler] = HANDLERS) -> bool:
+def run_one(engine: Engine, handlers: Mapping[str, Handler]) -> bool:
     """Process one due task. Return False when there is nothing to do.
 
     The row stays locked while the task runs. `SKIP LOCKED` lets other workers take the
@@ -57,6 +67,12 @@ def run_one(engine: Engine, handlers: Mapping[str, Handler] = HANDLERS) -> bool:
 
 
 def _record_failure(task: Task, error: Exception) -> None:
+    if isinstance(error, RateLimitedError):
+        # Not the task's fault, so it does not use up an attempt.
+        task.attempts -= 1
+        task.run_after = func.now() + timedelta(seconds=error.retry_in)
+        logger.warning("task %d (%s) postponed: %s", task.id, task.kind, error)
+        return
     if isinstance(error, ValidationError):
         # Pydantic's message quotes the input, so keep only which fields were wrong.
         fields = ", ".join(".".join(map(str, item["loc"])) for item in error.errors())
@@ -75,10 +91,11 @@ def _record_failure(task: Task, error: Exception) -> None:
 
 
 def purge(engine: Engine, retention_days: int) -> int:
-    """Delete finished tasks and payloads older than the retention period."""
+    """Delete finished tasks, payloads and log excerpts older than the retention period."""
     cutoff = func.now() - timedelta(days=retention_days)
     with Session(engine) as session, session.begin():
         session.execute(delete(Task).where(Task.finished_at < cutoff))
+        session.execute(delete(JobLog).where(JobLog.fetched_at < cutoff))
         deleted = session.scalars(
             delete(WebhookDelivery)
             .where(WebhookDelivery.received_at < cutoff)
@@ -88,7 +105,12 @@ def purge(engine: Engine, retention_days: int) -> int:
 
 
 def run_forever(
-    engine: Engine, stop: threading.Event, *, retention_days: int, poll_seconds: float
+    engine: Engine,
+    handlers: Mapping[str, Handler],
+    stop: threading.Event,
+    *,
+    retention_days: int,
+    poll_seconds: float,
 ) -> None:
     """Process tasks until `stop` is set. The current task is always finished first."""
     next_purge = time.monotonic()
@@ -97,7 +119,7 @@ def run_forever(
             if time.monotonic() >= next_purge:
                 logger.info("purged %d old webhook payloads", purge(engine, retention_days))
                 next_purge = time.monotonic() + PURGE_INTERVAL_SECONDS
-            busy = run_one(engine)
+            busy = run_one(engine, handlers)
         except OperationalError:
             logger.warning("database unavailable, retrying")
             stop.wait(5)

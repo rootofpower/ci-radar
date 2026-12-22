@@ -52,7 +52,9 @@ services:
   worker:
     <<: *ci-radar
     command: [worker]
-    environment: *environment
+    environment:
+      <<: *environment
+      CI_RADAR_GITHUB_TOKEN: ${CI_RADAR_GITHUB_TOKEN:-}  # optional: needed to download logs
     depends_on:
       migrate:
         condition: service_completed_successfully
