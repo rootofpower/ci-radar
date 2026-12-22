@@ -1,0 +1,60 @@
+{
+  "event": "workflow_job",
+  "delivery": "00000000-0000-0000-0000-000000000004",
+  "payload": {
+    "action": "completed",
+    "workflow_job": {
+      "id": 9002,
+      "run_id": 5001,
+      "workflow_name": "CI",
+      "head_branch": "main",
+      "run_attempt": 1,
+      "head_sha": "3f1c9a7be0d24586a1b7c3d9e5f60718293a4b5c",
+      "html_url": "https://github.com/example-org/shop/actions/runs/5001/job/9002",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T10:00:02Z",
+      "started_at": "2026-12-01T10:00:04Z",
+      "completed_at": "2026-12-01T10:00:21Z",
+      "name": "lint",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-01T10:00:04Z",
+          "completed_at": "2026-12-01T10:00:06Z"
+        },
+        {
+          "number": 2,
+          "name": "Run linter",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-01T10:00:06Z",
+          "completed_at": "2026-12-01T10:00:20Z"
+        }
+      ],
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "runner_id": 7,
+      "runner_name": "GitHub Actions 7",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    "repository": {
+      "id": 1001,
+      "name": "shop",
+      "full_name": "example-org/shop",
+      "private": false,
+      "default_branch": "main",
+      "html_url": "https://github.com/example-org/shop"
+    },
+    "sender": {
+      "login": "example-dev",
+      "id": 42,
+      "type": "User"
+    }
+  }
+}

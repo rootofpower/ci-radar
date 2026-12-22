@@ -1,0 +1,71 @@
+"""Shared fixtures. Database tests use the same PostgreSQL image as compose."""
+
+import json
+import re
+from collections.abc import Iterator
+from pathlib import Path
+from typing import Any
+
+import pytest
+from fastapi.testclient import TestClient
+from pydantic import SecretStr
+from sqlalchemy import Engine, text
+from testcontainers.core.container import DockerContainer
+from testcontainers.core.wait_strategies import LogMessageWaitStrategy
+
+from ci_radar.api.app import create_app
+from ci_radar.config import ServerSettings
+from ci_radar.db.engine import build_engine
+from ci_radar.db.migrate import upgrade
+from ci_radar.db.models import Base
+
+ROOT = Path(__file__).parent.parent
+SECRET = "test-webhook-secret"  # noqa: S105
+
+
+@pytest.fixture(scope="session")
+def database_url() -> Iterator[SecretStr]:
+    compose = (ROOT / "deploy/compose/compose.yaml").read_text()
+    match = re.search(r"image: (postgres:\S+)", compose)
+    assert match, "no postgres image in compose.yaml"
+    container = (
+        DockerContainer(match[1])
+        .with_env("POSTGRES_PASSWORD", "test")
+        .with_exposed_ports(5432)
+        # The image starts a temporary server first, so the message appears twice.
+        .waiting_for(LogMessageWaitStrategy("ready to accept connections", times=2))
+    )
+    with container:
+        host, port = container.get_container_host_ip(), container.get_exposed_port(5432)
+        yield SecretStr(f"postgresql://postgres:test@{host}:{port}/postgres")
+
+
+@pytest.fixture(scope="session")
+def migrated_engine(database_url: SecretStr) -> Iterator[Engine]:
+    engine = build_engine(database_url)
+    upgrade(engine)
+    yield engine
+    engine.dispose()
+
+
+@pytest.fixture
+def engine(migrated_engine: Engine) -> Engine:
+    """An engine for an empty database."""
+    tables = ", ".join(table.name for table in Base.metadata.sorted_tables)
+    with migrated_engine.begin() as connection:
+        connection.execute(text(f"TRUNCATE {tables} RESTART IDENTITY"))
+    return migrated_engine
+
+
+@pytest.fixture
+def client(engine: Engine, database_url: SecretStr) -> Iterator[TestClient]:
+    settings = ServerSettings(database_url=database_url, webhook_secret=SecretStr(SECRET))
+    with TestClient(create_app(settings)) as test_client:
+        yield test_client
+
+
+@pytest.fixture(scope="session")
+def webhook_fixtures() -> list[dict[str, Any]]:
+    paths = sorted((ROOT / "fixtures/webhooks").glob("*.json"))
+    assert paths
+    return [json.loads(path.read_text()) for path in paths]

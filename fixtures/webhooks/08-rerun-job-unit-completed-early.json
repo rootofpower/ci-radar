@@ -1,0 +1,68 @@
+{
+  "event": "workflow_job",
+  "delivery": "00000000-0000-0000-0000-000000000008",
+  "payload": {
+    "action": "completed",
+    "workflow_job": {
+      "id": 9003,
+      "run_id": 5001,
+      "workflow_name": "CI",
+      "head_branch": "main",
+      "run_attempt": 2,
+      "head_sha": "3f1c9a7be0d24586a1b7c3d9e5f60718293a4b5c",
+      "html_url": "https://github.com/example-org/shop/actions/runs/5001/job/9003",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T10:05:02Z",
+      "started_at": "2026-12-01T10:05:05Z",
+      "completed_at": "2026-12-01T10:06:01Z",
+      "name": "unit tests",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-01T10:05:05Z",
+          "completed_at": "2026-12-01T10:05:07Z"
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v7.0.1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-01T10:05:07Z",
+          "completed_at": "2026-12-01T10:05:09Z"
+        },
+        {
+          "number": 3,
+          "name": "Run tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-01T10:05:09Z",
+          "completed_at": "2026-12-01T10:06:00Z"
+        }
+      ],
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "runner_id": 7,
+      "runner_name": "GitHub Actions 7",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    "repository": {
+      "id": 1001,
+      "name": "shop",
+      "full_name": "example-org/shop",
+      "private": false,
+      "default_branch": "main",
+      "html_url": "https://github.com/example-org/shop"
+    },
+    "sender": {
+      "login": "example-dev",
+      "id": 42,
+      "type": "User"
+    }
+  }
+}

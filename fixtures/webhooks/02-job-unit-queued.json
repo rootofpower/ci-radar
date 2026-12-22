@@ -1,0 +1,43 @@
+{
+  "event": "workflow_job",
+  "delivery": "00000000-0000-0000-0000-000000000002",
+  "payload": {
+    "action": "queued",
+    "workflow_job": {
+      "id": 9001,
+      "run_id": 5001,
+      "workflow_name": "CI",
+      "head_branch": "main",
+      "run_attempt": 1,
+      "head_sha": "3f1c9a7be0d24586a1b7c3d9e5f60718293a4b5c",
+      "html_url": "https://github.com/example-org/shop/actions/runs/5001/job/9001",
+      "status": "queued",
+      "conclusion": null,
+      "created_at": "2026-12-01T10:00:02Z",
+      "started_at": "2026-12-01T10:00:02Z",
+      "completed_at": null,
+      "name": "unit tests",
+      "steps": [],
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "runner_id": null,
+      "runner_name": null,
+      "runner_group_id": null,
+      "runner_group_name": null
+    },
+    "repository": {
+      "id": 1001,
+      "name": "shop",
+      "full_name": "example-org/shop",
+      "private": false,
+      "default_branch": "main",
+      "html_url": "https://github.com/example-org/shop"
+    },
+    "sender": {
+      "login": "example-dev",
+      "id": 42,
+      "type": "User"
+    }
+  }
+}

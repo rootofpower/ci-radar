@@ -23,7 +23,12 @@ classifiers = [
     "Typing :: Typed",
 ]
 dependencies = [
+    "alembic>=1.20.1",
     "fastapi>=0.168",
+    "httpx2>=2.18.1",
+    "psycopg[binary]>=3.3.10",
+    "pydantic-settings>=2.16.4",
+    "sqlalchemy>=2.1.10",
     "typer>=0.29",
     "uvicorn>=0.58",
 ]
@@ -37,11 +42,11 @@ Issues = "https://github.com/rootofpower/ci-radar/issues"
 
 [dependency-groups]
 dev = [
-    "httpx2>=2.18",      # required by fastapi/starlette TestClient
     "mypy>=2.5",
     "pytest>=9.2",
     "pytest-cov>=7.1",
     "ruff>=0.17",
+    "testcontainers>=4.15.0",
 ]
 
 # --- Versioning: the version comes from git tags (see ADR-0001) -------------
@@ -115,6 +120,7 @@ testpaths = ["tests"]
 addopts = ["-ra", "--strict-markers", "--strict-config", "--import-mode=importlib"]
 xfail_strict = true
 filterwarnings = ["error"]
+markers = ["db: needs PostgreSQL (started in Docker by testcontainers)"]
 
 [tool.coverage.run]
 source = ["ci_radar"]
@@ -124,4 +130,5 @@ branch = true
 show_missing = true
 skip_covered = true
 fail_under = 80
+omit = ["*/migrations/*"]  # run by Alembic; tests compare the result with the models
 exclude_also = ["if TYPE_CHECKING:", "raise NotImplementedError"]

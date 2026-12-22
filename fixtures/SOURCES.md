@@ -7,4 +7,4 @@ before they are committed.
 
 | Path | Kind | Source | Notes |
 |---|---|---|---|
-| _none yet_ | | | Milestone 1 adds synthetic webhook payloads. |
+| `webhooks/*.json` | synthetic | written for this project | Follow the shape of GitHub's `workflow_run` and `workflow_job` payloads, reduced to relevant fields. They include a failed run, a re-run, a late event and a job whose run event is missing. |
