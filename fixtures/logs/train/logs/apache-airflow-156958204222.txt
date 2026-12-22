@@ -1,0 +1,401 @@
+0	Process completed with exit code 1.
+4564	                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+4565	  File "/usr/python/lib/python3.11/inspect.py", line 1686, in getframeinfo
+4566	    start = lineno - 1 - context//2
+4567	            ~~~~~~~^~~
+4568	TypeError: unsupported operand type(s) for -: 'NoneType' and 'int'
+4569	------------------------------------------------------------------------------------------- Captured log call --------------------------------------------------------------------------------------------
+4570	INFO     uvicorn.access:httptools_impl.py:480 127.0.0.1:37890 - "POST /execution/jobs HTTP/1.1" 201
+4571	INFO     uvicorn.access:httptools_impl.py:480 127.0.0.1:37890 - "GET /execution/jobs/332/bundles HTTP/1.1" 200
+4572	INFO     uvicorn.access:httptools_impl.py:480 127.0.0.1:37890 - "GET /execution/jobs/332/bundles HTTP/1.1" 200
+4573	INFO     uvicorn.access:httptools_impl.py:480 127.0.0.1:37890 - "POST /execution/jobs/332/bundles/bundle-a/inventory HTTP/1.1" 200
+4574	INFO     uvicorn.access:httptools_impl.py:480 127.0.0.1:37890 - "POST /execution/jobs/332/requested-work/callbacks/claim HTTP/1.1" 200
+4575	INFO     uvicorn.access:httptools_impl.py:480 127.0.0.1:37890 - "POST /execution/jobs/332/requested-work/priority/claim HTTP/1.1" 200
+4576	INFO     uvicorn.access:httptools_impl.py:480 127.0.0.1:37890 - "GET /execution/jobs/332/bundles HTTP/1.1" 200
+4577	INFO     uvicorn.access:httptools_impl.py:480 127.0.0.1:37890 - "POST /execution/jobs/332/bundles/bundle-a/inventory HTTP/1.1" 200
+4578	INFO     uvicorn.access:httptools_impl.py:480 127.0.0.1:37890 - "POST /execution/jobs/332/requested-work/callbacks/claim HTTP/1.1" 200
+4579	INFO     uvicorn.access:httptools_impl.py:480 127.0.0.1:37890 - "POST /execution/jobs/332/requested-work/priority/claim HTTP/1.1" 200
+4580	INFO     uvicorn.access:httptools_impl.py:480 127.0.0.1:37906 - "POST /execution/jobs/332/complete HTTP/1.1" 204
+4581	---------------------------------------------------------------------------------------- Captured stdout teardown ----------------------------------------------------------------------------------------
+4582	2026-10-05T12:00:00Z [info     ] Shutting down                  [uvicorn.error] loc=server.py:282
+4583	2026-10-05T12:00:00Z [info     ] Waiting for application shutdown. [uvicorn.error] loc=on.py:67
+4584	2026-10-05T12:00:00Z [info     ] Application shutdown complete. [uvicorn.error] loc=on.py:76
+4585	2026-10-05T12:00:00Z [info     ] Finished server process [105]  [uvicorn.error] loc=server.py:113
+4586	----------------------------------------------------------------------------------------- Captured log teardown ------------------------------------------------------------------------------------------
+4587	INFO     uvicorn.error:server.py:282 Shutting down
+4588	INFO     uvicorn.error:on.py:67 Waiting for application shutdown.
+4589	INFO     uvicorn.error:on.py:76 Application shutdown complete.
+4590	INFO     uvicorn.error:server.py:113 Finished server process [105]
+4591	------------------------------------------------------------------------ generated xml file: /files/test_result-api-postgres.xml -------------------------------------------------------------------------
+4592	========================================================================================= slowest 100 durations ==========================================================================================
+4593	19.28s call     airflow-core/tests/unit/api_fastapi/execution_api/test_dag_processor_client.py::test_finite_processor_command_fails_if_a_claim_cannot_be_resolved
+4594	16.09s call     airflow-core/tests/unit/api_fastapi/execution_api/test_dag_processor_client.py::test_normal_processor_command_uses_authenticated_api[True-False]
+4595	15.80s call     airflow-core/tests/unit/api_fastapi/execution_api/test_dag_processor_client.py::test_replacement_processor_recovers_callback_interrupted_before_start
+4596	14.27s call     airflow-core/tests/unit/api_fastapi/core_api/routes/public/test_dag_parsing.py::TestDagParsingEndpoint::test_201_and_400_requests
+4597	12.54s call     airflow-core/tests/unit/api_fastapi/execution_api/test_dag_processor_client.py::test_normal_processor_command_uses_authenticated_api[False-True]
+4598	12.42s call     airflow-core/tests/unit/api_fastapi/execution_api/test_dag_processor_client.py::test_normal_processor_command_uses_authenticated_api[True-True]
+4599	12.38s call     airflow-core/tests/unit/api_fastapi/execution_api/test_dag_processor_client.py::test_normal_processor_command_uses_authenticated_api[False-False]
+4600	9.79s call     airflow-core/tests/unit/api_fastapi/execution_api/test_app.py::test_server_and_in_process_apps_isolate_auth[False]
+4601	9.19s call     airflow-core/tests/unit/api_fastapi/execution_api/test_app.py::test_server_and_in_process_apps_isolate_auth[True]
+4602	9.11s call     airflow-core/tests/unit/api_fastapi/core_api/routes/public/test_backfills.py::TestCreateBackfill::test_create_backfill[completed-completed]
+4603	8.78s call     airflow-core/tests/unit/api_fastapi/core_api/routes/public/test_backfills.py::TestCreateBackfill::test_create_backfill[failed-failed]
+4604	8.67s call     airflow-core/tests/unit/api_fastapi/core_api/routes/public/test_backfills.py::TestCreateBackfill::test_create_backfill_with_depends_on_past[completed-completed-False-200]
+4605	8.63s call     airflow-core/tests/unit/api_fastapi/core_api/routes/public/test_backfills.py::TestCreateBackfill::test_create_backfill[none-none]
+4606	8.62s call     airflow-core/tests/unit/api_fastapi/core_api/routes/public/test_backfills.py::TestCreateBackfill::test_create_backfill[None-none]
+4607	7.80s call     airflow-core/tests/unit/api_fastapi/execution_api/test_dag_processor_client.py::test_changed_session_signals_restart_but_allows_drain_and_completion
+4608	7.73s call     airflow-core/tests/unit/api_fastapi/core_api/routes/public/test_backfills.py::TestCreateBackfill::test_create_backfill_records_triggering_user_display_name
+4609	7.40s call     airflow-core/tests/unit/api_fastapi/execution_api/test_dag_processor_client.py::test_finite_processor_resolves_lost_claim_before_exit[callbacks]
+4610	7.15s call     airflow-core/tests/unit/api_fastapi/execution_api/test_app.py::test_in_process_execution_api_serves_requests_as_the_server_side
+4611	7.12s call     airflow-core/tests/unit/api_fastapi/execution_api/test_app.py::TestTraceContextPropagation::test_trace_context_extraction[onlyauth-authenticated]
+4612	7.04s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestXComOperations::test_get_mapped_omitted[nested/key]
+4613	6.98s call     airflow-core/tests/unit/api_fastapi/execution_api/test_security.py::TestAttemptLiveness::test_trusted_in_process_caller_without_ti_can_write
+4614	6.94s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestXComOperations::test_get_sequence_item_not_found[missing-key]
+4615	6.91s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestAssetStateStoreOperations::test_get[name]
+4616	6.86s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestVariableOperations::test_get
+4617	6.85s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestXComOperations::test_get_sequence_slice[from-one]
+4618	6.84s call     airflow-core/tests/unit/api_fastapi/execution_api/test_dag_processor_client.py::test_completion_recovery_after_token_expiry[replaced]
+4619	6.83s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestTaskInstanceOperations::test_start_finished
+4620	6.80s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestAssetOperations::test_get_not_found[by0]
+4621	6.79s call     airflow-core/tests/unit/api_fastapi/execution_api/test_app.py::TestTraceContextPropagation::test_trace_context_extraction[never-auth-failure]
+4622	6.77s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestXComOperations::test_get_sequence_item[first]
+4623	6.77s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestAssetStateStoreOperations::test_get_not_found[missing]
+4624	6.66s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestTaskStateStoreOperations::test_get_not_found[missing]
+4625	6.64s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestXComOperations::test_head[unmapped]
+4626	6.61s call     airflow-core/tests/unit/api_fastapi/execution_api/test_app.py::TestTraceContextPropagation::test_trace_context_extraction[always-authenticated]
+4627	6.60s call     airflow-core/tests/unit/api_fastapi/execution_api/test_app.py::test_in_process_execution_api_does_not_reenter_task_sdk
+4628	6.55s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestXComOperations::test_get[unmapped-omitted]
+4629	6.55s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestDagRunOperations::test_trigger_existing_run_with_reset
+4630	6.53s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestXComOperations::test_get[mapped-one]
+4631	6.48s call     airflow-core/tests/unit/api_fastapi/execution_api/test_app.py::test_in_process_execution_api_runs_without_jwt_secret
+4632	6.47s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestConnectionOperations::test_get_not_found
+4633	6.43s call     airflow-core/tests/unit/api_fastapi/execution_api/versions/head/test_xcoms.py::test_trigger_ti_id_claim_check[read-live-task-no-longer-deferred]
+4634	6.43s call     airflow-core/tests/unit/api_fastapi/core_api/routes/public/test_job.py::TestGetJobs::test_get_jobs[should_report_success_for_ha_schedulers-query_params2-200-3]
+4635	6.39s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestAssetStateStoreOperations::test_get_missing_asset[by1]
+4636	6.32s call     airflow-core/tests/unit/api_fastapi/execution_api/test_app.py::test_in_process_execution_api_transport_lifecycle
+4637	6.24s setup    airflow-core/tests/unit/api/common/test_airflow_health.py::test_reload_health_uses_reconciled_bundles_without_reading_source
+4638	6.16s call     airflow-core/tests/unit/api_fastapi/execution_api/test_app.py::test_custom_openapi_includes_extra_schemas
+4639	6.15s call     airflow-core/tests/unit/api_fastapi/execution_api/versions/head/test_xcoms.py::test_trigger_ti_id_claim_check[write-task-not-deferred]
+4640	6.10s call     airflow-core/tests/unit/api_fastapi/execution_api/versions/head/test_xcoms.py::test_trigger_ti_id_header_rejected[malformed-header]
+4641	5.03s call     airflow-core/tests/unit/api_fastapi/core_api/routes/public/test_job.py::TestGetJobs::test_get_jobs[should_report_success_for_one_working_scheduler_with_hostname-query_params1-200-1]
+4642	5.03s call     airflow-core/tests/unit/api_fastapi/core_api/routes/public/test_job.py::TestGetJobs::test_get_jobs[should_report_success_for_one_working_scheduler-query_params0-200-1]
+4643	5.02s call     airflow-core/tests/unit/api_fastapi/core_api/routes/public/test_job.py::TestGetJobs::test_get_jobs[should_raise_exception_for_multiple_scheduler_on_one_host-query_params4-200-3]
+4644	5.00s setup    airflow-core/tests/unit/api_fastapi/core_api/routes/public/test_dag_sources.py::TestGetDAGSource::test_source_is_redacted_when_caller_cannot_read_all_dags_in_file
+4645	4.89s setup    airflow-core/tests/unit/api_fastapi/core_api/routes/public/test_dag_sources.py::TestGetDAGSource::test_should_respond_200_json[headers0]
+4646	4.83s setup    airflow-core/tests/unit/api_fastapi/core_api/routes/public/test_dag_sources.py::TestGetDAGSource::test_should_respond_200_version[application/json]
+4647	4.72s call     airflow-core/tests/unit/api_fastapi/test_event_loop_blocking.py::TestNoSyncDbOnEventLoop::test_unlisted_routes_do_not_block_the_event_loop[multi_team]
+4648	4.57s call     airflow-core/tests/unit/api_fastapi/core_api/routes/public/test_execution.py::test_loop_repeated_selective_clears_archive_only_replaced_task_instances[True]
+4649	4.10s call     airflow-core/tests/unit/api_fastapi/core_api/routes/public/test_dag_parsing.py::TestDagParsingEndpoint::test_should_respond_403
+4650	3.92s call     airflow-core/tests/unit/api_fastapi/execution_api/test_dag_processor_client.py::test_lost_registration_and_completion_responses_over_http
+4651	3.90s setup    airflow-core/tests/unit/api_fastapi/core_api/routes/public/test_dag_sources.py::TestGetDAGSource::test_source_is_returned_when_caller_can_read_all_dags_in_file
+4652	3.89s setup    airflow-core/tests/unit/api_fastapi/core_api/routes/public/test_task_instances.py::TestGetTaskInstance::test_regional_current_and_archived_tries_keep_their_coordinates
+4653	3.89s call     airflow-core/tests/unit/api_fastapi/execution_api/test_dag_processor_client.py::test_rotation_stop_and_completion_over_http
+4654	3.85s call     airflow-core/tests/unit/api_fastapi/execution_api/test_app.py::test_in_process_task_xcom_write_uses_its_attempt_id
+4655	3.85s call     airflow-core/tests/unit/api_fastapi/core_api/routes/public/test_execution.py::test_loop_repeated_selective_clears_archive_only_replaced_task_instances[False]
+4656	3.84s call     airflow-core/tests/unit/api_fastapi/execution_api/test_dag_processor_client.py::test_finite_processor_resolves_lost_claim_before_exit[priority]
+4657	3.82s call     airflow-core/tests/unit/api_fastapi/execution_api/test_dag_processor_client.py::test_completion_recovery_after_token_expiry[unaccepted]
+4658	3.80s setup    airflow-core/tests/unit/api_fastapi/core_api/routes/public/test_dag_sources.py::TestGetDAGSource::test_should_respond_404_for_version_number_zero
+4659	3.77s call     airflow-core/tests/unit/api_fastapi/execution_api/test_security.py::TestAttemptLiveness::test_trusted_in_process_xcom_uses_current_owner_without_attempt_token[accepted]
+4660	3.77s call     airflow-core/tests/unit/api_fastapi/execution_api/test_dag_processor_client.py::test_completion_recovery_after_token_expiry[accepted]
+4661	3.77s setup    airflow-core/tests/unit/api_fastapi/core_api/routes/public/test_dag_sources.py::TestGetDAGSource::test_should_respond_200_json[headers1]
+4662	3.77s setup    airflow-core/tests/unit/api_fastapi/core_api/routes/public/test_dag_sources.py::TestGetDAGSource::test_should_respond_406_unsupport_mime_type
+4663	3.76s call     airflow-core/tests/unit/api_fastapi/execution_api/test_dag_processor_client.py::test_replaced_job_signals_restart
+4664	3.75s setup    airflow-core/tests/unit/api_fastapi/core_api/routes/public/test_dag_sources.py::TestGetDAGSource::test_should_respond_200_version[text/plain]
+4665	3.74s call     airflow-core/tests/unit/api_fastapi/execution_api/test_app.py::TestTraceContextPropagation::test_trace_context_extraction[onlyauth-unauthenticated]
+4666	3.72s call     airflow-core/tests/unit/api_fastapi/execution_api/test_security.py::TestAttemptLiveness::test_trusted_in_process_xcom_uses_current_owner_without_attempt_token[archived-token-rejected]
+4667	3.72s setup    airflow-core/tests/unit/api_fastapi/core_api/routes/public/test_dag_sources.py::TestGetDAGSource::test_should_respond_200_text
+4668	3.70s call     airflow-core/tests/unit/api_fastapi/execution_api/test_dag_processor_client.py::test_expired_credentials_fail_until_provisioning_resumes
+4669	3.70s setup    airflow-core/tests/unit/api_fastapi/core_api/routes/public/test_dag_sources.py::TestGetDAGSource::test_should_respond_200_json[headers2]
+4670	3.70s call     airflow-core/tests/unit/api_fastapi/execution_api/test_app.py::TestTraceContextPropagation::test_trace_context_dep_cleans_up_on_route_exception
+4671	3.67s call     airflow-core/tests/unit/api_fastapi/execution_api/test_app.py::TestTraceContextPropagation::test_trace_context_extraction[onlyauth-auth-failure]
+4672	3.66s call     airflow-core/tests/unit/api_fastapi/execution_api/test_app.py::test_direct_execution_api_app_handles_sqlalchemy_errors
+4673	3.65s call     airflow-core/tests/unit/api_fastapi/execution_api/versions/head/test_xcoms.py::test_trigger_in_a_loop_reads_and_writes_as_its_deferred_pass
+4674	3.56s call     airflow-core/tests/unit/api_fastapi/execution_api/test_app.py::TestTraceContextPropagation::test_trace_context_extraction[always-unauthenticated]
+4675	3.52s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestXComOperations::test_get_sequence_slice[all]
+4676	3.52s call     airflow-core/tests/unit/api_fastapi/execution_api/versions/head/test_xcoms.py::test_trigger_ti_id_claim_check[write-trigger-assigned-to-another-triggerer]
+4677	3.52s call     airflow-core/tests/unit/api_fastapi/execution_api/test_app.py::TestTraceContextPropagation::test_trace_context_extraction[always-auth-failure]
+4678	3.51s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestXComOperations::test_get_sequence_item[last]
+4679	3.50s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestXComOperations::test_head[mapped]
+4680	3.49s call     airflow-core/tests/unit/api_fastapi/execution_api/test_app.py::TestTraceContextPropagation::test_trace_context_extraction[never-authenticated]
+4681	3.49s call     airflow-core/tests/unit/api_fastapi/test_app.py::test_fastapi_native_telemetry_records_no_spans[mounted-execution-app]
+4682	3.49s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestXComOperations::test_get[unmapped-with-index]
+4683	3.48s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestXComOperations::test_head[missing-key]
+4684	3.48s call     airflow-core/tests/unit/api_fastapi/execution_api/versions/head/test_xcoms.py::test_trigger_ti_id_claim_check[head-live-task-no-longer-deferred]
+4685	3.47s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestVariableOperations::test_get_not_found
+4686	3.47s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestTaskInstanceOperations::test_start_running_elsewhere[running]
+4687	3.46s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestAssetOperations::test_get[uri]
+4688	3.46s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestXComOperations::test_get_sequence_item_not_found[out-of-range]
+4689	3.46s call     airflow-core/tests/unit/api_fastapi/execution_api/versions/head/test_xcoms.py::test_trigger_ti_id_claim_check[delete-task-not-deferred]
+4690	3.46s call     airflow-core/tests/unit/api_fastapi/execution_api/versions/head/test_xcoms.py::test_trigger_ti_id_header_rejected[api-without-triggerer-id]
+4691	3.45s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestXComOperations::test_get_mapped_omitted[return_value]
+4692	3.45s call     airflow-core/tests/unit/api_fastapi/execution_api/test_task_sdk_client_contract.py::TestXComOperations::test_get_missing_key
+4693	=============================================================================== Warning summary. Total: 1,851, Unique: 78 ================================================================================
+4694	other: total 288, unique 34
+4695	  runtest: total 288, unique 34
+4696	providers: total 84, unique 5
+4697	  runtest: total 84, unique 5
+4698	tests: total 1,479, unique 40
+4699	  collect: total 5, unique 5
+4700	  runtest: total 1,474, unique 35
+4701	Warnings saved into /files/warnings-api-postgres.txt file.
+4702	======================================================================================== short test summary info =========================================================================================
+4703	FAILED airflow-core/tests/unit/api_fastapi/execution_api/test_dag_processor_client.py::test_replacement_processor_recovers_callback_interrupted_before_start - AssertionError: assert 1 == 0
+4704	 +  where 1 = wait(timeout=30)
+4705	 +    where wait = <Popen: returncode: 1 args: ['airflow', 'dag-processor', '--bundle-name', 'b...>.wait
+4706	========================================================== 1 failed, 5473 passed, 20 skipped, 1061 deselected, 1 warning in 1567.79s (0:26:07) ===========================================================
+4707
+4708	Dumping logs on error
+4709
+4710	###########################################################################################
+4711	                   Dumping logs from all the airflow tasks
+4712	###########################################################################################
+4713	                   Logs dumped to /files/airflow_logs_2026-12-21_0_0.log.tar.gz
+4714	###########################################################################################
+4715
+4716	Test failed with 1.
+4717	Wait 10 seconds for logs to find their way to stderr.
+4718
+4719	Dumping container logs: ['breeze-airflow-test-api-postgres-1'] for compose project breeze-airflow-test-api (cp.
+4720
+4721	Dumping container log breeze-airflow-test-api-postgres-1 to /home/runner/work/airflow/airflow/files/container_logs_breeze-airflow-test-api-postgres-1_2026_21_12_20_46_38.log
+4722
+4723
+4724	There were errors when running some tasks. Quitting.
+4725
+4726
+4727	────────────────────────────────────────────────────────────────────────────────
+4728	HOW TO REPRODUCE LOCALLY
+4729
+4730	# 1. Fetch the same code as CI (pull request merge ref) — or: gh pr checkout 74046
+4731	git fetch https://github.com/apache/airflow.git refs/pull/74046/merge
+4732	git checkout 865da28d6d96e860094a25610ec87095d6b01f39
+4733
+4734	# 2. Build the CI image locally
+4735	breeze ci-image build --platform linux/amd64 --python 3.11
+4736
+4737	# 3. Run the same Breeze command locally
+4738	breeze testing core-tests --backend postgres --db-reset --downgrade-sqlalchemy --github-repository apache/airflow --mount-sources skip --parallel-test-types 'API Always CLI' --python 3.11 --run-db-tests-only --run-in-parallel --total-test-timeout 3369
+4739
+4740	────────────────────────────────────────────────────────────────────────────────
+4741
+4742	+ RESULT=1
+4743
+4744	The core test DB failed! Giving up
+4745
+4746	+ set +x
+4747	##[error]Process completed with exit code 1.
+4748	Prepare all required actions
+4749	Getting action download info
+4750	Download action repository 'actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a' (SHA:043fb46d1a93c77aae656e7c1c64a875d1fc6a0a)
+4751	##[group]Run ./.github/actions/post_tests_failure
+4752	env:
+4753	  BACKEND: postgres
+4754	  BACKEND_VERSION: 15
+4755	  DB_RESET: true
+4756	  DEBUG_RESOURCES: false
+4757	  DOWNGRADE_SQLALCHEMY: true
+4758	  DOWNGRADE_PENDULUM: false
+4759	  EXCLUDED_PROVIDERS: {}
+4760	  FORCE_LOWEST_DEPENDENCIES: false
+4761	  GITHUB_REPOSITORY: apache/airflow
+4762	  GITHUB_TOKEN: [REDACTED]
+4763	  GITHUB_USERNAME: xBis7
+4764	  INCLUDE_SUCCESS_OUTPUTS: false
+4765	  PLATFORM: linux/amd64
+4766	  JOB_ID: core-API...CLI-DB-MinSQLAlchemy-Postgres-postgres-15-3.11
+4767	  MOUNT_SOURCES: skip
+4768	  PARALLEL_TEST_TYPES: API Always CLI
+4769	  PYTHON_MAJOR_MINOR_VERSION: 3.11
+4770	  UPGRADE_BOTO: false
+4771	  UPGRADE_SQLALCHEMY: false
+4772	  AIRFLOW_MONITOR_DELAY_TIME_IN_SECONDS: 20
+4773	  VERBOSE: true
+4774	  DEFAULT_BRANCH: main
+4775	  JOB_TIMEOUT_MINUTES: 65
+4776	  DIAGNOSE_TEST_STALLS: false
+4777	  JOB_START_EPOCH: 1797884133
+4778	  pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+4779	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+4780	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+4781	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+4782	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+4783	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+4784	##[endgroup]
+4785	##[start-action display=Upload airflow logs;id=__self_5.__actions_upload-artifact]
+4786	##[group]Run actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+4787	with:
+4788	  name: airflow-logs-core-API...CLI-DB-MinSQLAlchemy-Postgres-postgres-15-3.11
+4789	  path: ./files/airflow_logs*
+4790	  retention-days: 7
+4791	  if-no-files-found: ignore
+4792	  compression-level: 6
+4793	  overwrite: false
+4794	  include-hidden-files: false
+4795	  archive: true
+4796	env:
+4797	  BACKEND: postgres
+4798	  BACKEND_VERSION: 15
+4799	  DB_RESET: true
+4800	  DEBUG_RESOURCES: false
+4801	  DOWNGRADE_SQLALCHEMY: true
+4802	  DOWNGRADE_PENDULUM: false
+4803	  EXCLUDED_PROVIDERS: {}
+4804	  FORCE_LOWEST_DEPENDENCIES: false
+4805	  GITHUB_REPOSITORY: apache/airflow
+4806	  GITHUB_TOKEN: [REDACTED]
+4807	  GITHUB_USERNAME: xBis7
+4808	  INCLUDE_SUCCESS_OUTPUTS: false
+4809	  PLATFORM: linux/amd64
+4810	  JOB_ID: core-API...CLI-DB-MinSQLAlchemy-Postgres-postgres-15-3.11
+4811	  MOUNT_SOURCES: skip
+4812	  PARALLEL_TEST_TYPES: API Always CLI
+4813	  PYTHON_MAJOR_MINOR_VERSION: 3.11
+4814	  UPGRADE_BOTO: false
+4815	  UPGRADE_SQLALCHEMY: false
+4816	  AIRFLOW_MONITOR_DELAY_TIME_IN_SECONDS: 20
+4817	  VERBOSE: true
+4818	  DEFAULT_BRANCH: main
+4819	  JOB_TIMEOUT_MINUTES: 65
+4820	  DIAGNOSE_TEST_STALLS: false
+4821	  JOB_START_EPOCH: 1797884133
+4822	  pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+4823	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+4824	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+4825	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+4826	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+4827	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+4828	##[endgroup]
+4829	With the provided path, there will be 1 file uploaded
+4830	Artifact name is valid!
+4831	Root directory input is valid!
+4832	Uploading artifact: airflow-logs-core-API...CLI-DB-MinSQLAlchemy-Postgres-postgres-15-3.11.zip
+4833	Beginning upload of artifact content to blob storage
+4834	Uploaded bytes 1135
+4835	Finished uploading artifact content to blob storage!
+4836	SHA256 digest of uploaded artifact is 7b8be2e7a462d5276c3e221bba01f94427dea5d299f64019037da1f81d16842d
+4837	Finalizing artifact upload
+4838	Artifact airflow-logs-core-API...CLI-DB-MinSQLAlchemy-Postgres-postgres-15-3.11 successfully finalized. Artifact ID 17477248595
+4839	Artifact airflow-logs-core-API...CLI-DB-MinSQLAlchemy-Postgres-postgres-15-3.11 has been successfully uploaded! Final size is 1135 bytes. Artifact ID is 17477248595
+4840	Artifact download URL: https://github.com/apache/airflow/actions/runs/50828738543/artifacts/17477248595
+4841	##[end-action id=__self_5.__actions_upload-artifact;outcome=success;conclusion=success;duration_ms=1474]
+4842	##[start-action display=Upload container logs;id=__self_5.__actions_upload-artifact_2]
+4843	##[group]Run actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+4844	with:
+4845	  name: container-logs-core-API...CLI-DB-MinSQLAlchemy-Postgres-postgres-15-3.11
+4846	  path: ./files/container_logs*
+4847	  retention-days: 7
+4848	  if-no-files-found: ignore
+4849	  compression-level: 6
+4850	  overwrite: false
+4851	  include-hidden-files: false
+4852	  archive: true
+4853	env:
+4854	  BACKEND: postgres
+4855	  BACKEND_VERSION: 15
+4856	  DB_RESET: true
+4857	  DEBUG_RESOURCES: false
+4858	  DOWNGRADE_SQLALCHEMY: true
+4859	  DOWNGRADE_PENDULUM: false
+4860	  EXCLUDED_PROVIDERS: {}
+4861	  FORCE_LOWEST_DEPENDENCIES: false
+4862	  GITHUB_REPOSITORY: apache/airflow
+4863	  GITHUB_TOKEN: [REDACTED]
+4864	  GITHUB_USERNAME: xBis7
+4865	  INCLUDE_SUCCESS_OUTPUTS: false
+4866	  PLATFORM: linux/amd64
+4867	  JOB_ID: core-API...CLI-DB-MinSQLAlchemy-Postgres-postgres-15-3.11
+4868	  MOUNT_SOURCES: skip
+4869	  PARALLEL_TEST_TYPES: API Always CLI
+4870	  PYTHON_MAJOR_MINOR_VERSION: 3.11
+4871	  UPGRADE_BOTO: false
+4872	  UPGRADE_SQLALCHEMY: false
+4873	  AIRFLOW_MONITOR_DELAY_TIME_IN_SECONDS: 20
+4874	  VERBOSE: true
+4875	  DEFAULT_BRANCH: main
+4876	  JOB_TIMEOUT_MINUTES: 65
+4877	  DIAGNOSE_TEST_STALLS: false
+4878	  JOB_START_EPOCH: 1797884133
+4879	  pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+4880	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+4881	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+4882	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+4883	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+4884	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+4885	##[endgroup]
+4886	With the provided path, there will be 1 file uploaded
+4887	Artifact name is valid!
+4888	Root directory input is valid!
+4889	Uploading artifact: container-logs-core-API...CLI-DB-MinSQLAlchemy-Postgres-postgres-15-3.11.zip
+4890	Beginning upload of artifact content to blob storage
+4891	Uploaded bytes 1691
+4892	Finished uploading artifact content to blob storage!
+4893	SHA256 digest of uploaded artifact is f9815046ed163183df06b894c3199dec7fef52f290612f50cff20197b8eac839
+4894	Finalizing artifact upload
+4895	Artifact container-logs-core-API...CLI-DB-MinSQLAlchemy-Postgres-postgres-15-3.11 successfully finalized. Artifact ID 17476809452
+4896	Artifact container-logs-core-API...CLI-DB-MinSQLAlchemy-Postgres-postgres-15-3.11 has been successfully uploaded! Final size is 1691 bytes. Artifact ID is 17476809452
+4897	Artifact download URL: https://github.com/apache/airflow/actions/runs/50828738543/artifacts/17476809452
+4898	##[end-action id=__self_5.__actions_upload-artifact_2;outcome=success;conclusion=success;duration_ms=1454]
+4899	##[start-action display=Upload other logs;id=__self_5.__actions_upload-artifact_3]
+4900	##[group]Run actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+4901	with:
+4902	  name: container-logs-core-API...CLI-DB-MinSQLAlchemy-Postgres-postgres-15-3.11
+4903	  path: ./files/other_logs*
+4904	  retention-days: 7
+4905	  if-no-files-found: ignore
+4906	  compression-level: 6
+4907	  overwrite: false
+4908	  include-hidden-files: false
+4909	  archive: true
+4910	env:
+4911	  BACKEND: postgres
+4912	  BACKEND_VERSION: 15
+4913	  DB_RESET: true
+4914	  DEBUG_RESOURCES: false
+4915	  DOWNGRADE_SQLALCHEMY: true
+4916	  DOWNGRADE_PENDULUM: false
+4917	  EXCLUDED_PROVIDERS: {}
+4918	  FORCE_LOWEST_DEPENDENCIES: false
+4919	  GITHUB_REPOSITORY: apache/airflow
+4920	  GITHUB_TOKEN: [REDACTED]
+4921	  GITHUB_USERNAME: xBis7
+4922	  INCLUDE_SUCCESS_OUTPUTS: false
+4923	  PLATFORM: linux/amd64
+4924	  JOB_ID: core-API...CLI-DB-MinSQLAlchemy-Postgres-postgres-15-3.11
+4925	  MOUNT_SOURCES: skip
+4926	  PARALLEL_TEST_TYPES: API Always CLI
+4927	  PYTHON_MAJOR_MINOR_VERSION: 3.11
+4928	  UPGRADE_BOTO: false
+4929	  UPGRADE_SQLALCHEMY: false
+4930	  AIRFLOW_MONITOR_DELAY_TIME_IN_SECONDS: 20
+4931	  VERBOSE: true
+4932	  DEFAULT_BRANCH: main
+4933	  JOB_TIMEOUT_MINUTES: 65
+4934	  DIAGNOSE_TEST_STALLS: false
+4935	  JOB_START_EPOCH: 1797884133
+4936	  pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+4937	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+4938	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+4939	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+4940	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+4941	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+4942	##[endgroup]
+4943	No files were found with the provided path: ./files/other_logs*. No artifacts will be uploaded.
+4944	##[end-action id=__self_5.__actions_upload-artifact_3;outcome=success;conclusion=success;duration_ms=171]
+4945	Post job cleanup.
+4946	##[start-action display=Setup python;id=__ed723959-18c8-4c0c-ae11-512c1b451c6e.__actions_setup-python]
+4947	##[end-action id=__ed723959-18c8-4c0c-ae11-512c1b451c6e.__actions_setup-python;outcome=skipped;conclusion=skipped;duration_ms=0]
+4948	Post job cleanup.
+4949	[command]/usr/bin/git version
+4950	git version 2.56.1
+4951	Temporarily overriding HOME='/home/runner/work/_temp/38528bb0-ea31-4b37-9824-459ef9765c5e' before making global git config changes
+4952	Adding repository directory to the temporary git global config as a safe directory
+4953	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/airflow/airflow
+4954	Removing SSH command configuration
+4955	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+4956	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+4957	Removing HTTP extra header
+4958	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+4959	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+4960	Removing includeIf entries pointing to credentials config files
+4961	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+4962	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+4963	Cleaning up orphan processes

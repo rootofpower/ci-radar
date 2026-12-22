@@ -1,0 +1,401 @@
+0	Process completed with exit code 1.
+77416	=== RUN   FuzzParse/seed#13
+77417	=== RUN   FuzzParse/error_empty_quoted
+77418	=== RUN   FuzzParse/error_expected_close_paren
+77419	=== RUN   FuzzParse/error_expected_term
+77420	=== RUN   FuzzParse/error_invalid_escape
+77421	=== RUN   FuzzParse/error_invalid_escape_rune
+77422	=== RUN   FuzzParse/error_length
+77423	=== RUN   FuzzParse/error_nesting_group
+77424	=== RUN   FuzzParse/error_nesting_not
+77425	=== RUN   FuzzParse/error_term_count
+77426	=== RUN   FuzzParse/error_trailing_escape
+77427	=== RUN   FuzzParse/error_unexpected_close
+77428	=== RUN   FuzzParse/error_unexpected_quote
+77429	=== RUN   FuzzParse/error_unexpected_token
+77430	=== RUN   FuzzParse/error_unterminated_quote
+77431	=== RUN   FuzzParse/keywords_mixed_case
+77432	=== RUN   FuzzParse/limit_bytes
+77433	=== RUN   FuzzParse/limit_nesting_and_terms
+77434	=== RUN   FuzzParse/limit_nesting_group
+77435	=== RUN   FuzzParse/limit_nesting_mixed
+77436	=== RUN   FuzzParse/limit_nesting_not
+77437	=== RUN   FuzzParse/limit_terms
+77438	=== RUN   FuzzParse/precedence_group_override
+77439	=== RUN   FuzzParse/precedence_not_and_or
+77440	=== RUN   FuzzParse/quoted_escapes
+77441	=== RUN   FuzzParse/utf8_error_length
+77442	=== RUN   FuzzParse/utf8_fullwidth_kw
+77443	=== RUN   FuzzParse/utf8_invalid_bytes
+77444	=== RUN   FuzzParse/utf8_limit_bytes
+77445	=== RUN   FuzzParse/utf8_terms
+77446	=== RUN   FuzzParse/utf8_unicode_space
+77447	=== RUN   FuzzParse/utf8_valid_escapes
+77448	--- PASS: FuzzParse (0.01s)
+77449	    --- PASS: FuzzParse/seed#0 (0.00s)
+77450	    --- PASS: FuzzParse/seed#1 (0.00s)
+77451	    --- PASS: FuzzParse/seed#2 (0.00s)
+77452	    --- PASS: FuzzParse/seed#3 (0.00s)
+77453	    --- PASS: FuzzParse/seed#4 (0.00s)
+77454	    --- PASS: FuzzParse/seed#5 (0.00s)
+77455	    --- PASS: FuzzParse/seed#6 (0.00s)
+77456	    --- PASS: FuzzParse/seed#7 (0.00s)
+77457	    --- PASS: FuzzParse/seed#8 (0.00s)
+77458	    --- PASS: FuzzParse/seed#9 (0.00s)
+77459	    --- PASS: FuzzParse/seed#10 (0.00s)
+77460	    --- PASS: FuzzParse/seed#11 (0.00s)
+77461	    --- PASS: FuzzParse/seed#12 (0.00s)
+77462	    --- PASS: FuzzParse/seed#13 (0.00s)
+77463	    --- PASS: FuzzParse/error_empty_quoted (0.00s)
+77464	    --- PASS: FuzzParse/error_expected_close_paren (0.00s)
+77465	    --- PASS: FuzzParse/error_expected_term (0.00s)
+77466	    --- PASS: FuzzParse/error_invalid_escape (0.00s)
+77467	    --- PASS: FuzzParse/error_invalid_escape_rune (0.00s)
+77468	    --- PASS: FuzzParse/error_length (0.00s)
+77469	    --- PASS: FuzzParse/error_nesting_group (0.00s)
+77470	    --- PASS: FuzzParse/error_nesting_not (0.00s)
+77471	    --- PASS: FuzzParse/error_term_count (0.00s)
+77472	    --- PASS: FuzzParse/error_trailing_escape (0.00s)
+77473	    --- PASS: FuzzParse/error_unexpected_close (0.00s)
+77474	    --- PASS: FuzzParse/error_unexpected_quote (0.00s)
+77475	    --- PASS: FuzzParse/error_unexpected_token (0.00s)
+77476	    --- PASS: FuzzParse/error_unterminated_quote (0.00s)
+77477	    --- PASS: FuzzParse/keywords_mixed_case (0.00s)
+77478	    --- PASS: FuzzParse/limit_bytes (0.00s)
+77479	    --- PASS: FuzzParse/limit_nesting_and_terms (0.00s)
+77480	    --- PASS: FuzzParse/limit_nesting_group (0.00s)
+77481	    --- PASS: FuzzParse/limit_nesting_mixed (0.00s)
+77482	    --- PASS: FuzzParse/limit_nesting_not (0.00s)
+77483	    --- PASS: FuzzParse/limit_terms (0.00s)
+77484	    --- PASS: FuzzParse/precedence_group_override (0.00s)
+77485	    --- PASS: FuzzParse/precedence_not_and_or (0.00s)
+77486	    --- PASS: FuzzParse/quoted_escapes (0.00s)
+77487	    --- PASS: FuzzParse/utf8_error_length (0.00s)
+77488	    --- PASS: FuzzParse/utf8_fullwidth_kw (0.00s)
+77489	    --- PASS: FuzzParse/utf8_invalid_bytes (0.00s)
+77490	    --- PASS: FuzzParse/utf8_limit_bytes (0.00s)
+77491	    --- PASS: FuzzParse/utf8_terms (0.00s)
+77492	    --- PASS: FuzzParse/utf8_unicode_space (0.00s)
+77493	    --- PASS: FuzzParse/utf8_valid_escapes (0.00s)
+77494	PASS
+77495	ok  	github.com/prometheus/prometheus/util/searchexpr	0.047s
+77496	=== RUN   TestTimerGroupNewTimer
+77497	--- PASS: TestTimerGroupNewTimer (0.00s)
+77498	=== RUN   TestQueryStatsWithTimersAndSamples
+77499	--- PASS: TestQueryStatsWithTimersAndSamples (0.00s)
+77500	=== RUN   TestQueryStatsWithSpanTimers
+77501	--- PASS: TestQueryStatsWithSpanTimers (0.01s)
+77502	=== RUN   TestMergeFromSubquery
+77503	=== RUN   TestMergeFromSubquery/alignedChildGridAddsToParentSteps
+77504	=== RUN   TestMergeFromSubquery/offsetChildGridAttributesByTimestamp
+77505	=== RUN   TestMergeFromSubquery/childBeforeAndAfterParentWindowClampsToEndpoints
+77506	=== RUN   TestMergeFromSubquery/outerRangeExcludesGapSamples
+77507	=== RUN   TestMergeFromSubquery/overlappingWindowsCountTotalsPerWindowAndReadsOnce
+77508	=== RUN   TestMergeFromSubquery/childAfterLastParentWindowIsDropped
+77509	=== RUN   TestMergeFromSubquery/outerRangeZeroDisablesGapFilter
+77510	=== RUN   TestMergeFromSubquery/outerOffsetShiftsTkIntoWindow
+77511	=== RUN   TestMergeFromSubquery/atModifierConsumesFixedWindow
+77512	=== RUN   TestMergeFromSubquery/atModifierWithOffsetConsumesShiftedWindow
+77513	--- PASS: TestMergeFromSubquery (0.00s)
+77514	    --- PASS: TestMergeFromSubquery/alignedChildGridAddsToParentSteps (0.00s)
+77515	    --- PASS: TestMergeFromSubquery/offsetChildGridAttributesByTimestamp (0.00s)
+77516	    --- PASS: TestMergeFromSubquery/childBeforeAndAfterParentWindowClampsToEndpoints (0.00s)
+77517	    --- PASS: TestMergeFromSubquery/outerRangeExcludesGapSamples (0.00s)
+77518	    --- PASS: TestMergeFromSubquery/overlappingWindowsCountTotalsPerWindowAndReadsOnce (0.00s)
+77519	    --- PASS: TestMergeFromSubquery/childAfterLastParentWindowIsDropped (0.00s)
+77520	    --- PASS: TestMergeFromSubquery/outerRangeZeroDisablesGapFilter (0.00s)
+77521	    --- PASS: TestMergeFromSubquery/outerOffsetShiftsTkIntoWindow (0.00s)
+77522	    --- PASS: TestMergeFromSubquery/atModifierConsumesFixedWindow (0.00s)
+77523	    --- PASS: TestMergeFromSubquery/atModifierWithOffsetConsumesShiftedWindow (0.00s)
+77524	=== RUN   TestTimerGroup
+77525	--- PASS: TestTimerGroup (0.00s)
+77526	PASS
+77527	ok  	github.com/prometheus/prometheus/util/stats	0.044s
+77528	=== RUN   TestJaroWinklerMatcher
+77529	=== RUN   TestJaroWinklerMatcher/prometheus_prometheus
+77530	=== RUN   TestJaroWinklerMatcher/_
+77531	=== RUN   TestJaroWinklerMatcher/_abc
+77532	=== RUN   TestJaroWinklerMatcher/abc_
+77533	=== RUN   TestJaroWinklerMatcher/abc_xyz
+77534	=== RUN   TestJaroWinklerMatcher/mimir_mimer
+77535	=== RUN   TestJaroWinklerMatcher/martha_marhta
+77536	=== RUN   TestJaroWinklerMatcher/dwayne_duane
+77537	=== RUN   TestJaroWinklerMatcher/dixon_dicksonx
+77538	=== RUN   TestJaroWinklerMatcher/a_a
+77539	=== RUN   TestJaroWinklerMatcher/a_b
+77540	=== RUN   TestJaroWinklerMatcher/prefix_abc_prefix_xyz
+77541	=== RUN   TestJaroWinklerMatcher/café_cafe
+77542	=== RUN   TestJaroWinklerMatcher/naïve_naive
+77543	=== RUN   TestJaroWinklerMatcher/résumé_resume
+77544	=== RUN   TestJaroWinklerMatcher/café_café
+77545	=== RUN   TestJaroWinklerMatcher/_café
+77546	=== RUN   TestJaroWinklerMatcher/café_
+77547	=== RUN   TestJaroWinklerMatcher/café_cafè
+77548	=== RUN   TestJaroWinklerMatcher/préfixe_abc_préfixe_xyz
+77549	=== RUN   TestJaroWinklerMatcher/naïve_long_naïve
+77550	=== RUN   TestJaroWinklerMatcher/äöü_éèê
+77551	=== RUN   TestJaroWinklerMatcher/màrthà_màrhtà
+77552	--- PASS: TestJaroWinklerMatcher (0.00s)
+77553	    --- PASS: TestJaroWinklerMatcher/prometheus_prometheus (0.00s)
+77554	    --- PASS: TestJaroWinklerMatcher/_ (0.00s)
+77555	    --- PASS: TestJaroWinklerMatcher/_abc (0.00s)
+77556	    --- PASS: TestJaroWinklerMatcher/abc_ (0.00s)
+77557	    --- PASS: TestJaroWinklerMatcher/abc_xyz (0.00s)
+77558	    --- PASS: TestJaroWinklerMatcher/mimir_mimer (0.00s)
+77559	    --- PASS: TestJaroWinklerMatcher/martha_marhta (0.00s)
+77560	    --- PASS: TestJaroWinklerMatcher/dwayne_duane (0.00s)
+77561	    --- PASS: TestJaroWinklerMatcher/dixon_dicksonx (0.00s)
+77562	    --- PASS: TestJaroWinklerMatcher/a_a (0.00s)
+77563	    --- PASS: TestJaroWinklerMatcher/a_b (0.00s)
+77564	    --- PASS: TestJaroWinklerMatcher/prefix_abc_prefix_xyz (0.00s)
+77565	    --- PASS: TestJaroWinklerMatcher/café_cafe (0.00s)
+77566	    --- PASS: TestJaroWinklerMatcher/naïve_naive (0.00s)
+77567	    --- PASS: TestJaroWinklerMatcher/résumé_resume (0.00s)
+77568	    --- PASS: TestJaroWinklerMatcher/café_café (0.00s)
+77569	    --- PASS: TestJaroWinklerMatcher/_café (0.00s)
+77570	    --- PASS: TestJaroWinklerMatcher/café_ (0.00s)
+77571	    --- PASS: TestJaroWinklerMatcher/café_cafè (0.00s)
+77572	    --- PASS: TestJaroWinklerMatcher/préfixe_abc_préfixe_xyz (0.00s)
+77573	    --- PASS: TestJaroWinklerMatcher/naïve_long_naïve (0.00s)
+77574	    --- PASS: TestJaroWinklerMatcher/äöü_éèê (0.00s)
+77575	    --- PASS: TestJaroWinklerMatcher/màrthà_màrhtà (0.00s)
+77576	=== RUN   TestJaroWinklerMatcherAcrossCandidateSizes
+77577	=== RUN   TestJaroWinklerMatcherAcrossCandidateSizes/large_similar
+77578	=== RUN   TestJaroWinklerMatcherAcrossCandidateSizes/small_similar
+77579	=== RUN   TestJaroWinklerMatcherAcrossCandidateSizes/large_dissimilar
+77580	=== RUN   TestJaroWinklerMatcherAcrossCandidateSizes/exact
+77581	--- PASS: TestJaroWinklerMatcherAcrossCandidateSizes (0.00s)
+77582	    --- PASS: TestJaroWinklerMatcherAcrossCandidateSizes/large_similar (0.00s)
+77583	    --- PASS: TestJaroWinklerMatcherAcrossCandidateSizes/small_similar (0.00s)
+77584	    --- PASS: TestJaroWinklerMatcherAcrossCandidateSizes/large_dissimilar (0.00s)
+77585	    --- PASS: TestJaroWinklerMatcherAcrossCandidateSizes/exact (0.00s)
+77586	=== RUN   TestJaroWinklerWorkspaceMatchSlices
+77587	=== RUN   TestJaroWinklerWorkspaceMatchSlices/grow_past_len_within_cap
+77588	=== RUN   TestJaroWinklerWorkspaceMatchSlices/shrink
+77589	=== RUN   TestJaroWinklerWorkspaceMatchSlices/grow_to_exactly_cap
+77590	=== RUN   TestJaroWinklerWorkspaceMatchSlices/grow_past_cap
+77591	--- PASS: TestJaroWinklerWorkspaceMatchSlices (0.00s)
+77592	    --- PASS: TestJaroWinklerWorkspaceMatchSlices/grow_past_len_within_cap (0.00s)
+77593	    --- PASS: TestJaroWinklerWorkspaceMatchSlices/shrink (0.00s)
+77594	    --- PASS: TestJaroWinklerWorkspaceMatchSlices/grow_to_exactly_cap (0.00s)
+77595	    --- PASS: TestJaroWinklerWorkspaceMatchSlices/grow_past_cap (0.00s)
+77596	=== RUN   TestJaroWinklerMatcherAllocations
+77597	=== RUN   TestJaroWinklerMatcherAllocations/long_ASCII
+77598	=== RUN   TestJaroWinklerMatcherAllocations/short_term_and_medium_ASCII_candidate
+77599	=== RUN   TestJaroWinklerMatcherAllocations/ASCII_term_and_Unicode_candidate
+77600	=== RUN   TestJaroWinklerMatcherAllocations/Unicode_term_and_candidate
+77601	--- PASS: TestJaroWinklerMatcherAllocations (0.00s)
+77602	    --- PASS: TestJaroWinklerMatcherAllocations/long_ASCII (0.00s)
+77603	    --- PASS: TestJaroWinklerMatcherAllocations/short_term_and_medium_ASCII_candidate (0.00s)
+77604	    --- PASS: TestJaroWinklerMatcherAllocations/ASCII_term_and_Unicode_candidate (0.00s)
+77605	    --- PASS: TestJaroWinklerMatcherAllocations/Unicode_term_and_candidate (0.00s)
+77606	=== RUN   TestJaroWinklerMatcherConcurrentUnicode
+77607	--- PASS: TestJaroWinklerMatcherConcurrentUnicode (0.00s)
+77608	=== RUN   TestJaroWinklerMatcherMatchesReference
+77609	--- PASS: TestJaroWinklerMatcherMatchesReference (0.15s)
+77610	=== RUN   TestUnquote
+77611	--- PASS: TestUnquote (0.00s)
+77612	=== RUN   TestLink
+77613	--- PASS: TestLink (0.00s)
+77614	=== RUN   TestSanitizeLabelName
+77615	=== RUN   TestSanitizeLabelName/valid_label_name
+77616	=== RUN   TestSanitizeLabelName/label_with_special_characters
+77617	=== RUN   TestSanitizeLabelName/label_starting_with_digit
+77618	=== RUN   TestSanitizeLabelName/label_with_dashes
+77619	=== RUN   TestSanitizeLabelName/label_with_spaces
+77620	=== RUN   TestSanitizeLabelName/label_with_mixed_case_and_numbers
+77621	=== RUN   TestSanitizeLabelName/label_with_unicode_characters
+77622	=== RUN   TestSanitizeLabelName/empty_string
+77623	=== RUN   TestSanitizeLabelName/only_underscores
+77624	=== RUN   TestSanitizeLabelName/label_with_colons
+77625	--- PASS: TestSanitizeLabelName (0.00s)
+77626	    --- PASS: TestSanitizeLabelName/valid_label_name (0.00s)
+77627	    --- PASS: TestSanitizeLabelName/label_with_special_characters (0.00s)
+77628	    --- PASS: TestSanitizeLabelName/label_starting_with_digit (0.00s)
+77629	    --- PASS: TestSanitizeLabelName/label_with_dashes (0.00s)
+77630	    --- PASS: TestSanitizeLabelName/label_with_spaces (0.00s)
+77631	    --- PASS: TestSanitizeLabelName/label_with_mixed_case_and_numbers (0.00s)
+77632	    --- PASS: TestSanitizeLabelName/label_with_unicode_characters (0.00s)
+77633	    --- PASS: TestSanitizeLabelName/empty_string (0.00s)
+77634	    --- PASS: TestSanitizeLabelName/only_underscores (0.00s)
+77635	    --- PASS: TestSanitizeLabelName/label_with_colons (0.00s)
+77636	=== RUN   TestSanitizeFullLabelName
+77637	=== RUN   TestSanitizeFullLabelName/valid_label_name
+77638	=== RUN   TestSanitizeFullLabelName/label_with_special_characters
+77639	=== RUN   TestSanitizeFullLabelName/label_starting_with_digit
+77640	=== RUN   TestSanitizeFullLabelName/empty_string
+77641	=== RUN   TestSanitizeFullLabelName/label_starting_with_multiple_digits
+77642	=== RUN   TestSanitizeFullLabelName/label_with_dashes
+77643	=== RUN   TestSanitizeFullLabelName/label_with_spaces
+77644	=== RUN   TestSanitizeFullLabelName/label_with_numbers_in_middle
+77645	=== RUN   TestSanitizeFullLabelName/single_underscore
+77646	=== RUN   TestSanitizeFullLabelName/label_starting_with_underscore
+77647	=== RUN   TestSanitizeFullLabelName/label_with_colons
+77648	=== RUN   TestSanitizeFullLabelName/label_with_unicode_characters
+77649	=== RUN   TestSanitizeFullLabelName/only_digits
+77650	=== RUN   TestSanitizeFullLabelName/label_with_mixed_invalid_characters_at_start
+77651	=== RUN   TestSanitizeFullLabelName/label_with_consecutive_digits_at_start
+77652	=== RUN   TestSanitizeFullLabelName/invalid_character_at_last_position
+77653	=== RUN   TestSanitizeFullLabelName/single_invalid_character
+77654	=== RUN   TestSanitizeFullLabelName/single_digit
+77655	=== RUN   TestSanitizeFullLabelName/invalid_first_character_followed_by_digits
+77656	=== RUN   TestSanitizeFullLabelName/digits_after_an_invalid_character_are_kept
+77657	=== RUN   TestSanitizeFullLabelName/two_byte_rune
+77658	=== RUN   TestSanitizeFullLabelName/three_byte_rune
+77659	=== RUN   TestSanitizeFullLabelName/four_byte_rune
+77660	=== RUN   TestSanitizeFullLabelName/multi_byte_rune_at_start
+77661	=== RUN   TestSanitizeFullLabelName/multi_byte_rune_at_end
+77662	=== RUN   TestSanitizeFullLabelName/only_multi_byte_runes
+77663	=== RUN   TestSanitizeFullLabelName/invalid_UTF-8_byte_in_middle
+77664	=== RUN   TestSanitizeFullLabelName/invalid_UTF-8_byte_at_start
+77665	=== RUN   TestSanitizeFullLabelName/invalid_UTF-8_byte_at_end
+77666	=== RUN   TestSanitizeFullLabelName/truncated_multi_byte_sequence_at_end
+77667	=== RUN   TestSanitizeFullLabelName/invalid_UTF-8_followed_by_valid_multi_byte_rune
+77668	--- PASS: TestSanitizeFullLabelName (0.00s)
+77669	    --- PASS: TestSanitizeFullLabelName/valid_label_name (0.00s)
+77670	    --- PASS: TestSanitizeFullLabelName/label_with_special_characters (0.00s)
+77671	    --- PASS: TestSanitizeFullLabelName/label_starting_with_digit (0.00s)
+77672	    --- PASS: TestSanitizeFullLabelName/empty_string (0.00s)
+77673	    --- PASS: TestSanitizeFullLabelName/label_starting_with_multiple_digits (0.00s)
+77674	    --- PASS: TestSanitizeFullLabelName/label_with_dashes (0.00s)
+77675	    --- PASS: TestSanitizeFullLabelName/label_with_spaces (0.00s)
+77676	    --- PASS: TestSanitizeFullLabelName/label_with_numbers_in_middle (0.00s)
+77677	    --- PASS: TestSanitizeFullLabelName/single_underscore (0.00s)
+77678	    --- PASS: TestSanitizeFullLabelName/label_starting_with_underscore (0.00s)
+77679	    --- PASS: TestSanitizeFullLabelName/label_with_colons (0.00s)
+77680	    --- PASS: TestSanitizeFullLabelName/label_with_unicode_characters (0.00s)
+77681	    --- PASS: TestSanitizeFullLabelName/only_digits (0.00s)
+77682	    --- PASS: TestSanitizeFullLabelName/label_with_mixed_invalid_characters_at_start (0.00s)
+77683	    --- PASS: TestSanitizeFullLabelName/label_with_consecutive_digits_at_start (0.00s)
+77684	    --- PASS: TestSanitizeFullLabelName/invalid_character_at_last_position (0.00s)
+77685	    --- PASS: TestSanitizeFullLabelName/single_invalid_character (0.00s)
+77686	    --- PASS: TestSanitizeFullLabelName/single_digit (0.00s)
+77687	    --- PASS: TestSanitizeFullLabelName/invalid_first_character_followed_by_digits (0.00s)
+77688	    --- PASS: TestSanitizeFullLabelName/digits_after_an_invalid_character_are_kept (0.00s)
+77689	    --- PASS: TestSanitizeFullLabelName/two_byte_rune (0.00s)
+77690	    --- PASS: TestSanitizeFullLabelName/three_byte_rune (0.00s)
+77691	    --- PASS: TestSanitizeFullLabelName/four_byte_rune (0.00s)
+77692	    --- PASS: TestSanitizeFullLabelName/multi_byte_rune_at_start (0.00s)
+77693	    --- PASS: TestSanitizeFullLabelName/multi_byte_rune_at_end (0.00s)
+77694	    --- PASS: TestSanitizeFullLabelName/only_multi_byte_runes (0.00s)
+77695	    --- PASS: TestSanitizeFullLabelName/invalid_UTF-8_byte_in_middle (0.00s)
+77696	    --- PASS: TestSanitizeFullLabelName/invalid_UTF-8_byte_at_start (0.00s)
+77697	    --- PASS: TestSanitizeFullLabelName/invalid_UTF-8_byte_at_end (0.00s)
+77698	    --- PASS: TestSanitizeFullLabelName/truncated_multi_byte_sequence_at_end (0.00s)
+77699	    --- PASS: TestSanitizeFullLabelName/invalid_UTF-8_followed_by_valid_multi_byte_rune (0.00s)
+77700	=== RUN   TestSubsequenceScore
+77701	=== RUN   TestSubsequenceScore/empty_pattern
+77702	=== RUN   TestSubsequenceScore/empty_text
+77703	=== RUN   TestSubsequenceScore/exact_match
+77704	=== RUN   TestSubsequenceScore/prefix_match
+77705	=== RUN   TestSubsequenceScore/substring_match
+77706	=== RUN   TestSubsequenceScore/fuzzy_match_picks_best_starting_position
+77707	=== RUN   TestSubsequenceScore/prefers_later_position_with_better_consecutive_run
+77708	=== RUN   TestSubsequenceScore/longer_prefix_match_stays_below_exact_match
+77709	=== RUN   TestSubsequenceScore/pattern_longer_than_text
+77710	=== RUN   TestSubsequenceScore/pattern_longer_in_runes_than_multi-byte_text
+77711	=== RUN   TestSubsequenceScore/non-ASCII_pattern_with_ASCII_text
+77712	=== RUN   TestSubsequenceScore/no_subsequence_match
+77713	=== RUN   TestSubsequenceScore/unicode_exact_match
+77714	=== RUN   TestSubsequenceScore/unicode_prefix_match
+77715	=== RUN   TestSubsequenceScore/unicode_no_match
+77716	=== RUN   TestSubsequenceScore/unicode_first_char_matches_but_pattern_cannot_complete
+77717	=== RUN   TestSubsequenceScore/unicode_fuzzy_match_with_gap_between_intervals
+77718	=== RUN   TestSubsequenceScore/mixed_ascii_and_unicode
+77719	=== RUN   TestSubsequenceScore/unicode_chars_sharing_leading_utf-8_byte_do_not_match
+77720	=== RUN   TestSubsequenceScore/single_char_exact_match
+77721	=== RUN   TestSubsequenceScore/consecutive_match_with_leading_gap
+77722	=== RUN   TestSubsequenceScore/repeated_chars_use_greedy_match
+77723	--- PASS: TestSubsequenceScore (0.00s)
+77724	    --- PASS: TestSubsequenceScore/empty_pattern (0.00s)
+77725	    --- PASS: TestSubsequenceScore/empty_text (0.00s)
+77726	    --- PASS: TestSubsequenceScore/exact_match (0.00s)
+77727	    --- PASS: TestSubsequenceScore/prefix_match (0.00s)
+77728	    --- PASS: TestSubsequenceScore/substring_match (0.00s)
+77729	    --- PASS: TestSubsequenceScore/fuzzy_match_picks_best_starting_position (0.00s)
+77730	    --- PASS: TestSubsequenceScore/prefers_later_position_with_better_consecutive_run (0.00s)
+77731	    --- PASS: TestSubsequenceScore/longer_prefix_match_stays_below_exact_match (0.00s)
+77732	    --- PASS: TestSubsequenceScore/pattern_longer_than_text (0.00s)
+77733	    --- PASS: TestSubsequenceScore/pattern_longer_in_runes_than_multi-byte_text (0.00s)
+77734	    --- PASS: TestSubsequenceScore/non-ASCII_pattern_with_ASCII_text (0.00s)
+77735	    --- PASS: TestSubsequenceScore/no_subsequence_match (0.00s)
+77736	    --- PASS: TestSubsequenceScore/unicode_exact_match (0.00s)
+77737	    --- PASS: TestSubsequenceScore/unicode_prefix_match (0.00s)
+77738	    --- PASS: TestSubsequenceScore/unicode_no_match (0.00s)
+77739	    --- PASS: TestSubsequenceScore/unicode_first_char_matches_but_pattern_cannot_complete (0.00s)
+77740	    --- PASS: TestSubsequenceScore/unicode_fuzzy_match_with_gap_between_intervals (0.00s)
+77741	    --- PASS: TestSubsequenceScore/mixed_ascii_and_unicode (0.00s)
+77742	    --- PASS: TestSubsequenceScore/unicode_chars_sharing_leading_utf-8_byte_do_not_match (0.00s)
+77743	    --- PASS: TestSubsequenceScore/single_char_exact_match (0.00s)
+77744	    --- PASS: TestSubsequenceScore/consecutive_match_with_leading_gap (0.00s)
+77745	    --- PASS: TestSubsequenceScore/repeated_chars_use_greedy_match (0.00s)
+77746	=== RUN   TestSubsequenceScoreProperties
+77747	--- PASS: TestSubsequenceScoreProperties (0.00s)
+77748	PASS
+77749	ok  	github.com/prometheus/prometheus/util/strutil	0.192s
+77750	?   	github.com/prometheus/prometheus/util/testrecord	[no test files]
+77751	=== RUN   TestAppendable
+77752	--- PASS: TestAppendable (0.00s)
+77753	=== RUN   TestAppendable_Then
+77754	--- PASS: TestAppendable_Then (0.00s)
+77755	=== RUN   TestSample_RequireEqual
+77756	--- PASS: TestSample_RequireEqual (0.00s)
+77757	=== RUN   TestConcurrentAppender_ReturnsErrAppender
+77758	--- PASS: TestConcurrentAppender_ReturnsErrAppender (0.00s)
+77759	=== RUN   TestConcurrentAppenderV2_ReturnsErrAppender
+77760	--- PASS: TestConcurrentAppenderV2_ReturnsErrAppender (0.00s)
+77761	=== RUN   TestReorderExpectedForStaleness
+77762	=== RUN   TestReorderExpectedForStaleness/no_staleness_markers
+77763	=== RUN   TestReorderExpectedForStaleness/with_staleness_markers
+77764	=== RUN   TestReorderExpectedForStaleness/with_staleness_markers_wrong_order
+77765	=== RUN   TestReorderExpectedForStaleness/with_staleness_markers_wrong_order_but_not_consecutive
+77766	--- PASS: TestReorderExpectedForStaleness (0.00s)
+77767	    --- PASS: TestReorderExpectedForStaleness/no_staleness_markers (0.00s)
+77768	    --- PASS: TestReorderExpectedForStaleness/with_staleness_markers (0.00s)
+77769	    --- PASS: TestReorderExpectedForStaleness/with_staleness_markers_wrong_order (0.00s)
+77770	    --- PASS: TestReorderExpectedForStaleness/with_staleness_markers_wrong_order_but_not_consecutive (0.00s)
+77771	=== RUN   TestSampleIsStale
+77772	--- PASS: TestSampleIsStale (0.00s)
+77773	PASS
+77774	ok  	github.com/prometheus/prometheus/util/teststorage	0.044s
+77775	?   	github.com/prometheus/prometheus/util/testutil	[no test files]
+77776	=== RUN   TestGenerateRecordsStartTimestamps
+77777	=== RUN   TestGenerateRecordsStartTimestamps/with_start_timestamp
+77778	=== RUN   TestGenerateRecordsStartTimestamps/without_start_timestamp
+77779	--- PASS: TestGenerateRecordsStartTimestamps (0.00s)
+77780	    --- PASS: TestGenerateRecordsStartTimestamps/with_start_timestamp (0.00s)
+77781	    --- PASS: TestGenerateRecordsStartTimestamps/without_start_timestamp (0.00s)
+77782	PASS
+77783	ok  	github.com/prometheus/prometheus/util/testwal	0.039s
+77784	?   	github.com/prometheus/prometheus/util/treecache	[no test files]
+77785	=== RUN   TestPool
+77786	=== RUN   TestPool/provides_correct_values
+77787	=== RUN   TestPool/is_not_racy
+77788	    pool_test.go:79: Done 1000000 iterations
+77789	=== RUN   TestPool/does_not_allocate
+77790	=== RUN   TestPool/zero_value_is_valid
+77791	--- PASS: TestPool (0.09s)
+77792	    --- PASS: TestPool/provides_correct_values (0.00s)
+77793	    --- PASS: TestPool/is_not_racy (0.09s)
+77794	    --- PASS: TestPool/does_not_allocate (0.00s)
+77795	    --- PASS: TestPool/zero_value_is_valid (0.00s)
+77796	PASS
+77797	ok  	github.com/prometheus/prometheus/util/zeropool	0.113s
+77798	FAIL
+77799	##[error]Process completed with exit code 1.
+77800	Post job cleanup.
+77801	[command]"C:\Program Files\Git\bin\git.exe" version
+77802	git version 2.56.1.windows.2
+77803	Temporarily overriding HOME='D:\a\_temp\fb39c5d0-0687-41a0-96ec-d88af6ee48d8' before making global git config changes
+77804	Adding repository directory to the temporary git global config as a safe directory
+77805	[command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\prometheus\prometheus
+77806	Removing SSH command configuration
+77807	[command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+77808	[command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+77809	Removing HTTP extra header
+77810	[command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+77811	[command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+77812	Removing includeIf entries pointing to credentials config files
+77813	[command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+77814	[command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+77815	Cleaning up orphan processes

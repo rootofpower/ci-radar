@@ -1,0 +1,405 @@
+0	Dependabot encountered an error performing the update
+0
+0	Error: The updater encountered one or more errors.
+0
+0	For more information see: https://github.com/helm/helm/network/updates/1799311022 (write access to the repository is required to view the log)
+4976	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1553 (cooldown days 3)
+4977	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1568 (cooldown days 3)
+4978	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1575 (cooldown days 3)
+4979	2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1577 (cooldown days 3)
+4980	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1578 (cooldown days 3)
+4981	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1597 (cooldown days 3)
+4982	2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1603 (cooldown days 3)
+4983	2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1618 (cooldown days 3)
+4984	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1632 (cooldown days 3)
+4985	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1638 (cooldown days 3)
+4986	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1640 (cooldown days 3)
+4987	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1660 (cooldown days 3)
+4988	2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1675 (cooldown days 3)
+4989	2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1681 (cooldown days 3)
+4990	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1695 (cooldown days 3)
+4991	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1714 (cooldown days 3)
+4992	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1717 (cooldown days 3)
+4993	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1723 (cooldown days 3)
+4994	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1738 (cooldown days 3)
+4995	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1746 (cooldown days 3)
+4996	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1758 (cooldown days 3)
+4997	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1764 (cooldown days 3)
+4998	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1764 (cooldown days 3)
+4999	2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1770 (cooldown days 3)
+5000	2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1774 (cooldown days 3)
+5001	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1781 (cooldown days 3)
+5002	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1788 (cooldown days 3)
+5003	2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1791 (cooldown days 3)
+5004	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1793 (cooldown days 3)
+5005	2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1800 (cooldown days 3)
+5006	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1833 (cooldown days 3)
+5007	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1837 (cooldown days 3)
+5008	2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1850 (cooldown days 3)
+5009	2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1857 (cooldown days 3)
+5010	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1869 (cooldown days 3)
+5011	2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1876 (cooldown days 3)
+5012	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1879 (cooldown days 3)
+5013	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1885 (cooldown days 3)
+5014	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1896 (cooldown days 3)
+5015	2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1897 (cooldown days 3)
+5016	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1899 (cooldown days 3)
+5017	2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1912 (cooldown days 3)
+5018	2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1925 (cooldown days 3)
+5019	2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1928 (cooldown days 3)
+5020	2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1949 (cooldown days 3)
+5021	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1956 (cooldown days 3)
+5022	2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1962 (cooldown days 3)
+5023	2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1963 (cooldown days 3)
+5024	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1969 (cooldown days 3)
+5025	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1975 (cooldown days 3)
+5026	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1977 (cooldown days 3)
+5027	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1983 (cooldown days 3)
+5028	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1998 (cooldown days 3)
+5029	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 2003 (cooldown days 3)
+5030	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 2009 (cooldown days 3)
+5031	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 2019 (cooldown days 3)
+5032	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 2036 (cooldown days 3)
+5033	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Days since release : 1429 (cooldown days 3)
+5034	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Requirements to unlock own
+5035	2026/12/17 21:33:33 INFO <job_1799311022> Requirements update strategy
+5036	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Creating dependency change for github/codeql-action/upload-sarif (4.39.7) in group github-actions
+5037	updater | 2026/12/17 21:33:33 INFO <job_1799311022> Updating github/codeql-action/upload-sarif from 4.39.6 to 4.39.7
+5038	  proxy | 2026/12/17 21:33:34 [670] GET https://github.com:443/github/codeql-action.git/info/refs?service=git-upload-pack
+5039	2026/12/17 21:33:34 [670] 200 https://github.com:443/github/codeql-action.git/info/refs?service=git-upload-pack (cached)
+5040	updater | 2026/12/17 21:33:34 INFO <job_1799311022> Started process PID: 1453 with command: {} git status --untracked-files\=all --ignored\=no --short . {}
+5041	updater | 2026/12/17 21:33:34 INFO <job_1799311022> Process PID: 1453 completed with status: pid 1453 exit 0
+5042	2026/12/17 21:33:34 INFO <job_1799311022> Total execution time: 0.02 seconds
+5043	  proxy | 2026/12/17 21:33:34 [672] GET https://github.com:443/actions/checkout.git/info/refs?service=git-upload-pack
+5044	2026/12/17 21:33:34 [672] 200 https://github.com:443/actions/checkout.git/info/refs?service=git-upload-pack (cached)
+5045	  proxy | 2026/12/17 21:33:34 [674] GET https://github.com:443/actions/setup-go.git/info/refs?service=git-upload-pack
+5046	2026/12/17 21:33:34 [674] 200 https://github.com:443/actions/setup-go.git/info/refs?service=git-upload-pack (cached)
+5047	  proxy | 2026/12/17 21:33:34 [676] GET https://github.com:443/actions/checkout.git/info/refs?service=git-upload-pack
+5048	2026/12/17 21:33:34 [676] 200 https://github.com:443/actions/checkout.git/info/refs?service=git-upload-pack (cached)
+5049	  proxy | 2026/12/17 21:33:34 [678] GET https://github.com:443/github/codeql-action.git/info/refs?service=git-upload-pack
+5050	  proxy | 2026/12/17 21:33:34 [678] 200 https://github.com:443/github/codeql-action.git/info/refs?service=git-upload-pack (cached)
+5051	  proxy | 2026/12/17 21:33:34 [680] GET https://github.com:443/github/codeql-action.git/info/refs?service=git-upload-pack
+5052	2026/12/17 21:33:34 [680] 200 https://github.com:443/github/codeql-action.git/info/refs?service=git-upload-pack (cached)
+5053	  proxy | 2026/12/17 21:33:34 [682] GET https://github.com:443/github/codeql-action.git/info/refs?service=git-upload-pack
+5054	2026/12/17 21:33:34 [682] 200 https://github.com:443/github/codeql-action.git/info/refs?service=git-upload-pack (cached)
+5055	  proxy | 2026/12/17 21:33:34 [684] GET https://github.com:443/actions/checkout.git/info/refs?service=git-upload-pack
+5056	2026/12/17 21:33:34 [684] 200 https://github.com:443/actions/checkout.git/info/refs?service=git-upload-pack (cached)
+5057	  proxy | 2026/12/17 21:33:34 [686] GET https://github.com:443/actions/setup-go.git/info/refs?service=git-upload-pack
+5058	2026/12/17 21:33:34 [686] 200 https://github.com:443/actions/setup-go.git/info/refs?service=git-upload-pack (cached)
+5059	  proxy | 2026/12/17 21:33:34 [688] GET https://github.com:443/golangci/golangci-lint-action.git/info/refs?service=git-upload-pack
+5060	2026/12/17 21:33:34 [688] 200 https://github.com:443/golangci/golangci-lint-action.git/info/refs?service=git-upload-pack (cached)
+5061	  proxy | 2026/12/17 21:33:34 [690] GET https://github.com:443/actions/checkout.git/info/refs?service=git-upload-pack
+5062	2026/12/17 21:33:34 [690] 200 https://github.com:443/actions/checkout.git/info/refs?service=git-upload-pack (cached)
+5063	  proxy | 2026/12/17 21:33:34 [692] GET https://github.com:443/actions/setup-go.git/info/refs?service=git-upload-pack
+5064	2026/12/17 21:33:34 [692] 200 https://github.com:443/actions/setup-go.git/info/refs?service=git-upload-pack (cached)
+5065	  proxy | 2026/12/17 21:33:34 [694] GET https://github.com:443/golang/govulncheck-action.git/info/refs?service=git-upload-pack
+5066	2026/12/17 21:33:34 [694] 200 https://github.com:443/golang/govulncheck-action.git/info/refs?service=git-upload-pack (cached)
+5067	  proxy | 2026/12/17 21:33:35 [696] GET https://github.com:443/actions/labeler.git/info/refs?service=git-upload-pack
+5068	2026/12/17 21:33:35 [696] 200 https://github.com:443/actions/labeler.git/info/refs?service=git-upload-pack (cached)
+5069	  proxy | 2026/12/17 21:33:35 [698] GET https://github.com:443/actions/checkout.git/info/refs?service=git-upload-pack
+5070	2026/12/17 21:33:35 [698] 200 https://github.com:443/actions/checkout.git/info/refs?service=git-upload-pack (cached)
+5071	  proxy | 2026/12/17 21:33:35 [700] GET https://github.com:443/actions/setup-go.git/info/refs?service=git-upload-pack
+5072	2026/12/17 21:33:35 [700] 200 https://github.com:443/actions/setup-go.git/info/refs?service=git-upload-pack (cached)
+5073	  proxy | 2026/12/17 21:33:35 [702] GET https://github.com:443/bacongobbler/azure-blob-storage-upload.git/info/refs?service=git-upload-pack
+5074	2026/12/17 21:33:35 [702] 200 https://github.com:443/bacongobbler/azure-blob-storage-upload.git/info/refs?service=git-upload-pack (cached)
+5075	  proxy | 2026/12/17 21:33:35 [704] GET https://github.com:443/actions/checkout.git/info/refs?service=git-upload-pack
+5076	2026/12/17 21:33:35 [704] 200 https://github.com:443/actions/checkout.git/info/refs?service=git-upload-pack (cached)
+5077	  proxy | 2026/12/17 21:33:35 [706] GET https://github.com:443/ossf/scorecard-action.git/info/refs?service=git-upload-pack
+5078	2026/12/17 21:33:35 [706] 200 https://github.com:443/ossf/scorecard-action.git/info/refs?service=git-upload-pack (cached)
+5079	  proxy | 2026/12/17 21:33:35 [708] GET https://github.com:443/actions/upload-artifact.git/info/refs?service=git-upload-pack
+5080	2026/12/17 21:33:35 [708] 200 https://github.com:443/actions/upload-artifact.git/info/refs?service=git-upload-pack (cached)
+5081	  proxy | 2026/12/17 21:33:35 [710] GET https://github.com:443/github/codeql-action.git/info/refs?service=git-upload-pack
+5082	2026/12/17 21:33:35 [710] 200 https://github.com:443/github/codeql-action.git/info/refs?service=git-upload-pack (cached)
+5083	  proxy | 2026/12/17 21:33:35 [712] GET https://github.com:443/actions/stale.git/info/refs?service=git-upload-pack
+5084	  proxy | 2026/12/17 21:33:35 [712] 200 https://github.com:443/actions/stale.git/info/refs?service=git-upload-pack (cached)
+5085	updater | 2026/12/17 21:33:35 INFO <job_1799311022> Checking if actions/stale 11.0.0 needs updating
+5086	  proxy | 2026/12/17 21:33:35 [714] GET https://github.com:443/actions/stale.git/info/refs?service=git-upload-pack
+5087	2026/12/17 21:33:35 [714] 200 https://github.com:443/actions/stale.git/info/refs?service=git-upload-pack (cached)
+5088	  proxy | 2026/12/17 21:33:35 [716] GET https://api.github.com:443/repos/actions/stale/releases?per_page=100
+5089	  proxy | 2026/12/17 21:33:35 [716] * authenticating github api request with token for api.github.com
+5090	  proxy | 2026/12/17 21:33:36 [716] 200 https://api.github.com:443/repos/actions/stale/releases?per_page=100
+5091	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Available release version/ref is 11.0.0
+5092	2026/12/17 21:33:36 INFO <job_1799311022> Initializing cooldown filter
+5093	  proxy | 2026/12/17 21:33:36 [718] GET https://github.com:443/actions/stale.git/info/refs?service=git-upload-pack
+5094	  proxy | 2026/12/17 21:33:36 [718] * authenticating git server request (host: github.com)
+5095	  proxy | 2026/12/17 21:33:36 [718] 200 https://github.com:443/actions/stale.git/info/refs?service=git-upload-pack
+5096	  proxy | 2026/12/17 21:33:36 [719] POST https://github.com:443/actions/stale.git/git-upload-pack
+5097	  proxy | 2026/12/17 21:33:36 [719] * authenticating git server request (host: github.com)
+5098	  proxy | 2026/12/17 21:33:36 [719] 200 https://github.com:443/actions/stale.git/git-upload-pack
+5099	  proxy | 2026/12/17 21:33:36 [720] POST https://github.com:443/actions/stale.git/git-upload-pack
+5100	  proxy | 2026/12/17 21:33:36 [720] * authenticating git server request (host: github.com)
+5101	  proxy | 2026/12/17 21:33:36 [720] 200 https://github.com:443/actions/stale.git/git-upload-pack
+5102	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 143 (cooldown days 3)
+5103	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 143 (cooldown days 3)
+5104	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 161 (cooldown days 3)
+5105	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 210 (cooldown days 3)
+5106	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 311 (cooldown days 3)
+5107	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 379 (cooldown days 3)
+5108	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 440 (cooldown days 3)
+5109	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 470 (cooldown days 3)
+5110	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 161 (cooldown days 3)
+5111	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 700 (cooldown days 3)
+5112	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1106 (cooldown days 3)
+5113	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 700 (cooldown days 3)
+5114	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1366 (cooldown days 3)
+5115	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1366 (cooldown days 3)
+5116	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1458 (cooldown days 3)
+5117	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1458 (cooldown days 3)
+5118	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1533 (cooldown days 3)
+5119	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1548 (cooldown days 3)
+5120	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1533 (cooldown days 3)
+5121	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1361 (cooldown days 3)
+5122	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1557 (cooldown days 3)
+5123	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1604 (cooldown days 3)
+5124	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1604 (cooldown days 3)
+5125	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1616 (cooldown days 3)
+5126	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1753 (cooldown days 3)
+5127	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1361 (cooldown days 3)
+5128	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1358 (cooldown days 3)
+5129	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1833 (cooldown days 3)
+5130	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1982 (cooldown days 3)
+5131	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1358 (cooldown days 3)
+5132	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2045 (cooldown days 3)
+5133	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2113 (cooldown days 3)
+5134	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2128 (cooldown days 3)
+5135	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2141 (cooldown days 3)
+5136	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2158 (cooldown days 3)
+5137	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2218 (cooldown days 3)
+5138	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2235 (cooldown days 3)
+5139	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2260 (cooldown days 3)
+5140	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2288 (cooldown days 3)
+5141	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2319 (cooldown days 3)
+5142	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2337 (cooldown days 3)
+5143	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2348 (cooldown days 3)
+5144	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2368 (cooldown days 3)
+5145	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2383 (cooldown days 3)
+5146	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2393 (cooldown days 3)
+5147	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2396 (cooldown days 3)
+5148	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2403 (cooldown days 3)
+5149	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2403 (cooldown days 3)
+5150	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2410 (cooldown days 3)
+5151	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2411 (cooldown days 3)
+5152	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2045 (cooldown days 3)
+5153	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2407 (cooldown days 3)
+5154	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2436 (cooldown days 3)
+5155	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2396 (cooldown days 3)
+5156	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2407 (cooldown days 3)
+5157	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2669 (cooldown days 3)
+5158	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2677 (cooldown days 3)
+5159	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2677 (cooldown days 3)
+5160	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2396 (cooldown days 3)
+5161	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2689 (cooldown days 3)
+5162	2026/12/17 21:33:36 INFO <job_1799311022> Latest version is 11.0.0
+5163	2026/12/17 21:33:36 INFO <job_1799311022> Adding dependencies as handled: (actions/stale).
+5164	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Available release version/ref is 11.0.0
+5165	2026/12/17 21:33:36 INFO <job_1799311022> Initializing cooldown filter
+5166	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 143 (cooldown days 3)
+5167	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 143 (cooldown days 3)
+5168	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 161 (cooldown days 3)
+5169	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 210 (cooldown days 3)
+5170	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 311 (cooldown days 3)
+5171	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 379 (cooldown days 3)
+5172	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 440 (cooldown days 3)
+5173	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 470 (cooldown days 3)
+5174	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 161 (cooldown days 3)
+5175	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 700 (cooldown days 3)
+5176	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1106 (cooldown days 3)
+5177	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 700 (cooldown days 3)
+5178	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1366 (cooldown days 3)
+5179	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1366 (cooldown days 3)
+5180	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1458 (cooldown days 3)
+5181	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1458 (cooldown days 3)
+5182	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1533 (cooldown days 3)
+5183	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1548 (cooldown days 3)
+5184	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1533 (cooldown days 3)
+5185	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1361 (cooldown days 3)
+5186	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1557 (cooldown days 3)
+5187	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1604 (cooldown days 3)
+5188	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1604 (cooldown days 3)
+5189	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1616 (cooldown days 3)
+5190	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1753 (cooldown days 3)
+5191	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1361 (cooldown days 3)
+5192	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1358 (cooldown days 3)
+5193	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1833 (cooldown days 3)
+5194	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1982 (cooldown days 3)
+5195	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 1358 (cooldown days 3)
+5196	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2045 (cooldown days 3)
+5197	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2113 (cooldown days 3)
+5198	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2128 (cooldown days 3)
+5199	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2141 (cooldown days 3)
+5200	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2158 (cooldown days 3)
+5201	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2218 (cooldown days 3)
+5202	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2235 (cooldown days 3)
+5203	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2260 (cooldown days 3)
+5204	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2288 (cooldown days 3)
+5205	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2319 (cooldown days 3)
+5206	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2337 (cooldown days 3)
+5207	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2348 (cooldown days 3)
+5208	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2368 (cooldown days 3)
+5209	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2383 (cooldown days 3)
+5210	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2393 (cooldown days 3)
+5211	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2396 (cooldown days 3)
+5212	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2403 (cooldown days 3)
+5213	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2403 (cooldown days 3)
+5214	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2410 (cooldown days 3)
+5215	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2411 (cooldown days 3)
+5216	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2045 (cooldown days 3)
+5217	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2407 (cooldown days 3)
+5218	2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2436 (cooldown days 3)
+5219	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2396 (cooldown days 3)
+5220	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2407 (cooldown days 3)
+5221	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2669 (cooldown days 3)
+5222	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2677 (cooldown days 3)
+5223	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2677 (cooldown days 3)
+5224	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2396 (cooldown days 3)
+5225	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Days since release : 2689 (cooldown days 3)
+5226	updater | 2026/12/17 21:33:36 INFO <job_1799311022> No update needed for actions/stale 11.0.0
+5227	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Started process PID: 1490 with command: {} git reset --hard 499b8651bc3d6e6ec183f35f9515cfecd8cbc00a {}
+5228	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Process PID: 1490 completed with status: pid 1490 exit 0
+5229	2026/12/17 21:33:36 INFO <job_1799311022> Total execution time: 0.05 seconds
+5230	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Started process PID: 1497 with command: {} git clean -fx . {}
+5231	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Process PID: 1497 completed with status: pid 1497 exit 0
+5232	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Total execution time: 0.01 seconds
+5233	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Started process PID: 1504 with command: {} git stash clear {}
+5234	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Process PID: 1504 completed with status: pid 1504 exit 0
+5235	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Total execution time: 0.0 seconds
+5236	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Applying GroupDependencySelector filtering for group 'github-actions'
+5237	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Version class Dependabot::GithubActions::Version could not determine update type for 4.39.6 -> 4.39.7
+5238	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Version class Dependabot::GithubActions::Version could not determine update type for 4.39.6 -> 4.39.7
+5239	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Version class Dependabot::GithubActions::Version could not determine update type for 4.39.6 -> 4.39.7
+5240	updater | 2026/12/17 21:33:36 INFO <job_1799311022> Version class Dependabot::GithubActions::Version could not determine update type for 4.39.6 -> 4.39.7
+5241	updater | 2026/12/17 21:33:36 INFO <job_1799311022> No dependencies were filtered out
+5242	2026/12/17 21:33:36 INFO <job_1799311022> Creating a pull request for 'github-actions'
+5243	  proxy | 2026/12/17 21:33:36 [722] GET https://api.github.com:443/repos/helm/helm/commits?per_page=100
+5244	2026/12/17 21:33:36 [722] * authenticating github api request with token for api.github.com
+5245	  proxy | 2026/12/17 21:33:37 [722] 200 https://api.github.com:443/repos/helm/helm/commits?per_page=100
+5246	  proxy | 2026/12/17 21:33:37 [724] GET https://api.github.com:443/repos/github/codeql-action/releases?per_page=100
+5247	2026/12/17 21:33:37 [724] 200 https://api.github.com:443/repos/github/codeql-action/releases?per_page=100 (cached)
+5248	  proxy | 2026/12/17 21:33:37 [726] GET https://api.github.com:443/repos/github/codeql-action/contents/
+5249	2026/12/17 21:33:37 [726] * authenticating github api request with token for api.github.com
+5250	  proxy | 2026/12/17 21:33:37 [726] 200 https://api.github.com:443/repos/github/codeql-action/contents/
+5251	  proxy | 2026/12/17 21:33:37 [728] GET https://api.github.com:443/repos/github/codeql-action/contents/CHANGELOG.md?ref=main
+5252	  proxy | 2026/12/17 21:33:37 [728] * authenticating github api request with token for api.github.com
+5253	  proxy | 2026/12/17 21:33:37 [728] 200 https://api.github.com:443/repos/github/codeql-action/contents/CHANGELOG.md?ref=main
+5254	  proxy | 2026/12/17 21:33:37 [730] GET https://api.github.com:443/repos/github/codeql-action/contents/?ref=536ab0cf61cdc964bbc218ac93b5274e7c297b2c
+5255	  proxy | 2026/12/17 21:33:37 [730] * authenticating github api request with token for api.github.com
+5256	  proxy | 2026/12/17 21:33:37 [730] 200 https://api.github.com:443/repos/github/codeql-action/contents/?ref=536ab0cf61cdc964bbc218ac93b5274e7c297b2c
+5257	  proxy | 2026/12/17 21:33:37 [732] GET https://api.github.com:443/repos/github/codeql-action/contents/CHANGELOG.md?ref=536ab0cf61cdc964bbc218ac93b5274e7c297b2c
+5258	2026/12/17 21:33:37 [732] * authenticating github api request with token for api.github.com
+5259	  proxy | 2026/12/17 21:33:37 [732] 200 https://api.github.com:443/repos/github/codeql-action/contents/CHANGELOG.md?ref=536ab0cf61cdc964bbc218ac93b5274e7c297b2c
+5260	  proxy | 2026/12/17 21:33:38 [734] GET https://api.github.com:443/repos/github/codeql-action/commits?sha=819595899d1cfe1cc8699600736abce75d59edb3
+5261	2026/12/17 21:33:38 [734] * authenticating github api request with token for api.github.com
+5262	  proxy | 2026/12/17 21:33:38 [734] 200 https://api.github.com:443/repos/github/codeql-action/commits?sha=819595899d1cfe1cc8699600736abce75d59edb3
+5263	  proxy | 2026/12/17 21:33:38 [736] GET https://api.github.com:443/repos/github/codeql-action/commits?sha=536ab0cf61cdc964bbc218ac93b5274e7c297b2c
+5264	2026/12/17 21:33:38 [736] * authenticating github api request with token for api.github.com
+5265	  proxy | 2026/12/17 21:33:38 [736] 200 https://api.github.com:443/repos/github/codeql-action/commits?sha=536ab0cf61cdc964bbc218ac93b5274e7c297b2c
+5266	  proxy | 2026/12/17 21:33:38 [738] GET https://api.github.com:443/repos/github/codeql-action/commits?sha=819595899d1cfe1cc8699600736abce75d59edb3
+5267	2026/12/17 21:33:38 [738] 200 https://api.github.com:443/repos/github/codeql-action/commits?sha=819595899d1cfe1cc8699600736abce75d59edb3 (cached)
+5268	  proxy | 2026/12/17 21:33:38 [740] GET https://api.github.com:443/repos/github/codeql-action/commits?sha=536ab0cf61cdc964bbc218ac93b5274e7c297b2c
+5269	2026/12/17 21:33:38 [740] 200 https://api.github.com:443/repos/github/codeql-action/commits?sha=536ab0cf61cdc964bbc218ac93b5274e7c297b2c (cached)
+5270	  proxy | 2026/12/17 21:33:38 [742] GET https://api.github.com:443/repos/github/codeql-action/commits?sha=819595899d1cfe1cc8699600736abce75d59edb3
+5271	2026/12/17 21:33:38 [742] 200 https://api.github.com:443/repos/github/codeql-action/commits?sha=819595899d1cfe1cc8699600736abce75d59edb3 (cached)
+5272	  proxy | 2026/12/17 21:33:38 [744] GET https://api.github.com:443/repos/github/codeql-action/commits?sha=536ab0cf61cdc964bbc218ac93b5274e7c297b2c
+5273	2026/12/17 21:33:38 [744] 200 https://api.github.com:443/repos/github/codeql-action/commits?sha=536ab0cf61cdc964bbc218ac93b5274e7c297b2c (cached)
+5274	  proxy | 2026/12/17 21:33:38 [746] GET https://api.github.com:443/repos/github/codeql-action/releases?per_page=100
+5275	2026/12/17 21:33:38 [746] 200 https://api.github.com:443/repos/github/codeql-action/releases?per_page=100 (cached)
+5276	  proxy | 2026/12/17 21:33:39 [748] GET https://api.github.com:443/repos/github/codeql-action/contents/
+5277	2026/12/17 21:33:39 [748] 200 https://api.github.com:443/repos/github/codeql-action/contents/ (cached)
+5278	  proxy | 2026/12/17 21:33:39 [750] GET https://api.github.com:443/repos/github/codeql-action/contents/CHANGELOG.md?ref=main
+5279	2026/12/17 21:33:39 [750] 200 https://api.github.com:443/repos/github/codeql-action/contents/CHANGELOG.md?ref=main (cached)
+5280	  proxy | 2026/12/17 21:33:39 [752] GET https://api.github.com:443/repos/github/codeql-action/contents/?ref=536ab0cf61cdc964bbc218ac93b5274e7c297b2c
+5281	  proxy | 2026/12/17 21:33:39 [752] 200 https://api.github.com:443/repos/github/codeql-action/contents/?ref=536ab0cf61cdc964bbc218ac93b5274e7c297b2c (cached)
+5282	  proxy | 2026/12/17 21:33:39 [754] GET https://api.github.com:443/repos/github/codeql-action/contents/CHANGELOG.md?ref=536ab0cf61cdc964bbc218ac93b5274e7c297b2c
+5283	2026/12/17 21:33:39 [754] 200 https://api.github.com:443/repos/github/codeql-action/contents/CHANGELOG.md?ref=536ab0cf61cdc964bbc218ac93b5274e7c297b2c (cached)
+5284	  proxy | 2026/12/17 21:33:39 [756] GET https://api.github.com:443/repos/github/codeql-action/commits?sha=819595899d1cfe1cc8699600736abce75d59edb3
+5285	2026/12/17 21:33:39 [756] 200 https://api.github.com:443/repos/github/codeql-action/commits?sha=819595899d1cfe1cc8699600736abce75d59edb3 (cached)
+5286	  proxy | 2026/12/17 21:33:39 [758] GET https://api.github.com:443/repos/github/codeql-action/commits?sha=536ab0cf61cdc964bbc218ac93b5274e7c297b2c
+5287	2026/12/17 21:33:39 [758] 200 https://api.github.com:443/repos/github/codeql-action/commits?sha=536ab0cf61cdc964bbc218ac93b5274e7c297b2c (cached)
+5288	  proxy | 2026/12/17 21:33:39 [760] GET https://api.github.com:443/repos/github/codeql-action/commits?sha=819595899d1cfe1cc8699600736abce75d59edb3
+5289	2026/12/17 21:33:39 [760] 200 https://api.github.com:443/repos/github/codeql-action/commits?sha=819595899d1cfe1cc8699600736abce75d59edb3 (cached)
+5290	  proxy | 2026/12/17 21:33:39 [762] GET https://api.github.com:443/repos/github/codeql-action/commits?sha=536ab0cf61cdc964bbc218ac93b5274e7c297b2c
+5291	2026/12/17 21:33:39 [762] 200 https://api.github.com:443/repos/github/codeql-action/commits?sha=536ab0cf61cdc964bbc218ac93b5274e7c297b2c (cached)
+5292	  proxy | 2026/12/17 21:33:39 [764] GET https://api.github.com:443/repos/github/codeql-action/commits?sha=819595899d1cfe1cc8699600736abce75d59edb3
+5293	  proxy | 2026/12/17 21:33:39 [764] 200 https://api.github.com:443/repos/github/codeql-action/commits?sha=819595899d1cfe1cc8699600736abce75d59edb3 (cached)
+5294	  proxy | 2026/12/17 21:33:39 [766] GET https://api.github.com:443/repos/github/codeql-action/commits?sha=536ab0cf61cdc964bbc218ac93b5274e7c297b2c
+5295	2026/12/17 21:33:39 [766] 200 https://api.github.com:443/repos/github/codeql-action/commits?sha=536ab0cf61cdc964bbc218ac93b5274e7c297b2c (cached)
+5296	  proxy | 2026/12/17 21:33:39 [768] GET https://api.github.com:443/repos/github/codeql-action/releases?per_page=100
+5297	2026/12/17 21:33:39 [768] 200 https://api.github.com:443/repos/github/codeql-action/releases?per_page=100 (cached)
+5298	  proxy | 2026/12/17 21:33:39 [770] GET https://api.github.com:443/repos/github/codeql-action/contents/
+5299	2026/12/17 21:33:39 [770] 200 https://api.github.com:443/repos/github/codeql-action/contents/ (cached)
+5300	  proxy | 2026/12/17 21:33:39 [772] GET https://api.github.com:443/repos/github/codeql-action/contents/CHANGELOG.md?ref=main
+5301	2026/12/17 21:33:39 [772] 200 https://api.github.com:443/repos/github/codeql-action/contents/CHANGELOG.md?ref=main (cached)
+5302	  proxy | 2026/12/17 21:33:39 [774] GET https://api.github.com:443/repos/github/codeql-action/contents/?ref=536ab0cf61cdc964bbc218ac93b5274e7c297b2c
+5303	  proxy | 2026/12/17 21:33:39 [774] 200 https://api.github.com:443/repos/github/codeql-action/contents/?ref=536ab0cf61cdc964bbc218ac93b5274e7c297b2c (cached)
+5304	  proxy | 2026/12/17 21:33:39 [776] GET https://api.github.com:443/repos/github/codeql-action/contents/CHANGELOG.md?ref=536ab0cf61cdc964bbc218ac93b5274e7c297b2c
+5305	2026/12/17 21:33:39 [776] 200 https://api.github.com:443/repos/github/codeql-action/contents/CHANGELOG.md?ref=536ab0cf61cdc964bbc218ac93b5274e7c297b2c (cached)
+5306	  proxy | 2026/12/17 21:33:39 [778] GET https://api.github.com:443/repos/github/codeql-action/commits?sha=819595899d1cfe1cc8699600736abce75d59edb3
+5307	2026/12/17 21:33:39 [778] 200 https://api.github.com:443/repos/github/codeql-action/commits?sha=819595899d1cfe1cc8699600736abce75d59edb3 (cached)
+5308	  proxy | 2026/12/17 21:33:39 [780] GET https://api.github.com:443/repos/github/codeql-action/commits?sha=536ab0cf61cdc964bbc218ac93b5274e7c297b2c
+5309	2026/12/17 21:33:39 [780] 200 https://api.github.com:443/repos/github/codeql-action/commits?sha=536ab0cf61cdc964bbc218ac93b5274e7c297b2c (cached)
+5310	  proxy | 2026/12/17 21:33:39 [782] GET https://api.github.com:443/repos/github/codeql-action/commits?sha=819595899d1cfe1cc8699600736abce75d59edb3
+5311	2026/12/17 21:33:39 [782] 200 https://api.github.com:443/repos/github/codeql-action/commits?sha=819595899d1cfe1cc8699600736abce75d59edb3 (cached)
+5312	  proxy | 2026/12/17 21:33:39 [784] GET https://api.github.com:443/repos/github/codeql-action/commits?sha=536ab0cf61cdc964bbc218ac93b5274e7c297b2c
+5313	2026/12/17 21:33:39 [784] 200 https://api.github.com:443/repos/github/codeql-action/commits?sha=536ab0cf61cdc964bbc218ac93b5274e7c297b2c (cached)
+5314	  proxy | 2026/12/17 21:33:39 [786] GET https://api.github.com:443/repos/github/codeql-action/commits?sha=819595899d1cfe1cc8699600736abce75d59edb3
+5315	2026/12/17 21:33:39 [786] 200 https://api.github.com:443/repos/github/codeql-action/commits?sha=819595899d1cfe1cc8699600736abce75d59edb3 (cached)
+5316	  proxy | 2026/12/17 21:33:39 [788] GET https://api.github.com:443/repos/github/codeql-action/commits?sha=536ab0cf61cdc964bbc218ac93b5274e7c297b2c
+5317	2026/12/17 21:33:39 [788] 200 https://api.github.com:443/repos/github/codeql-action/commits?sha=536ab0cf61cdc964bbc218ac93b5274e7c297b2c (cached)
+5318	  proxy | 2026/12/17 21:33:40 [790] GET https://api.github.com:443/repos/github/codeql-action/releases?per_page=100
+5319	2026/12/17 21:33:40 [790] 200 https://api.github.com:443/repos/github/codeql-action/releases?per_page=100 (cached)
+5320	  proxy | 2026/12/17 21:33:40 [792] GET https://api.github.com:443/repos/github/codeql-action/contents/
+5321	2026/12/17 21:33:40 [792] 200 https://api.github.com:443/repos/github/codeql-action/contents/ (cached)
+5322	  proxy | 2026/12/17 21:33:40 [794] GET https://api.github.com:443/repos/github/codeql-action/contents/CHANGELOG.md?ref=main
+5323	2026/12/17 21:33:40 [794] 200 https://api.github.com:443/repos/github/codeql-action/contents/CHANGELOG.md?ref=main (cached)
+5324	  proxy | 2026/12/17 21:33:40 [796] GET https://api.github.com:443/repos/github/codeql-action/contents/?ref=536ab0cf61cdc964bbc218ac93b5274e7c297b2c
+5325	  proxy | 2026/12/17 21:33:40 [796] 200 https://api.github.com:443/repos/github/codeql-action/contents/?ref=536ab0cf61cdc964bbc218ac93b5274e7c297b2c (cached)
+5326	  proxy | 2026/12/17 21:33:40 [798] GET https://api.github.com:443/repos/github/codeql-action/contents/CHANGELOG.md?ref=536ab0cf61cdc964bbc218ac93b5274e7c297b2c
+5327	2026/12/17 21:33:40 [798] 200 https://api.github.com:443/repos/github/codeql-action/contents/CHANGELOG.md?ref=536ab0cf61cdc964bbc218ac93b5274e7c297b2c (cached)
+5328	  proxy | 2026/12/17 21:33:40 [800] GET https://api.github.com:443/repos/github/codeql-action/commits?sha=819595899d1cfe1cc8699600736abce75d59edb3
+5329	2026/12/17 21:33:40 [800] 200 https://api.github.com:443/repos/github/codeql-action/commits?sha=819595899d1cfe1cc8699600736abce75d59edb3 (cached)
+5330	  proxy | 2026/12/17 21:33:40 [802] GET https://api.github.com:443/repos/github/codeql-action/commits?sha=536ab0cf61cdc964bbc218ac93b5274e7c297b2c
+5331	  proxy | 2026/12/17 21:33:40 [802] 200 https://api.github.com:443/repos/github/codeql-action/commits?sha=536ab0cf61cdc964bbc218ac93b5274e7c297b2c (cached)
+5332	  proxy | 2026/12/17 21:33:40 [804] GET https://api.github.com:443/repos/github/codeql-action/commits?sha=819595899d1cfe1cc8699600736abce75d59edb3
+5333	  proxy | 2026/12/17 21:33:40 [804] 200 https://api.github.com:443/repos/github/codeql-action/commits?sha=819595899d1cfe1cc8699600736abce75d59edb3 (cached)
+5334	  proxy | 2026/12/17 21:33:40 [806] GET https://api.github.com:443/repos/github/codeql-action/commits?sha=536ab0cf61cdc964bbc218ac93b5274e7c297b2c
+5335	  proxy | 2026/12/17 21:33:40 [806] 200 https://api.github.com:443/repos/github/codeql-action/commits?sha=536ab0cf61cdc964bbc218ac93b5274e7c297b2c (cached)
+5336	  proxy | 2026/12/17 21:33:40 [808] GET https://api.github.com:443/repos/github/codeql-action/commits?sha=819595899d1cfe1cc8699600736abce75d59edb3
+5337	  proxy | 2026/12/17 21:33:40 [808] 200 https://api.github.com:443/repos/github/codeql-action/commits?sha=819595899d1cfe1cc8699600736abce75d59edb3 (cached)
+5338	  proxy | 2026/12/17 21:33:40 [810] GET https://api.github.com:443/repos/github/codeql-action/commits?sha=536ab0cf61cdc964bbc218ac93b5274e7c297b2c
+5339	2026/12/17 21:33:40 [810] 200 https://api.github.com:443/repos/github/codeql-action/commits?sha=536ab0cf61cdc964bbc218ac93b5274e7c297b2c (cached)
+5340	  proxy | 2026/12/17 21:33:40 [812] POST /update_jobs/1799311022/create_pull_request
+5341	  proxy | 2026/12/17 21:33:41 [812] 204 /update_jobs/1799311022/create_pull_request
+5342	  proxy | 2026/12/17 21:33:41 [814] POST /update_jobs/1799311022/record_ecosystem_meta
+5343	  proxy | 2026/12/17 21:33:41 [814] 204 /update_jobs/1799311022/record_ecosystem_meta
+5344	  proxy | 2026/12/17 21:33:41 [816] POST /update_jobs/1799311022/record_cooldown_meta
+5345	  proxy | 2026/12/17 21:33:41 [816] 204 /update_jobs/1799311022/record_cooldown_meta
+5346	updater | 2026/12/17 21:33:41 INFO <job_1799311022> Found no dependencies to update after filtering allowed updates in /
+5347	  proxy | 2026/12/17 21:33:41 [818] PATCH /update_jobs/1799311022/mark_as_processed
+5348	  proxy | 2026/12/17 21:33:41 [818] 204 /update_jobs/1799311022/mark_as_processed
+5349	updater | 2026/12/17 21:33:41 INFO <job_1799311022> Finished job processing
+5350	updater | 2026/12/17 21:33:41 INFO Results:
+5351	+------------------------------------------------------------------------------------------------------------------------------------+
+5352	|                                                Changes to Dependabot Pull Requests                                                 |
+5353	+---------+--------------------------------------------------------------------------------------------------------------------------+
+5354	| created | github/codeql-action/init ( from 4.39.6 to 4.39.7 ), github/codeql-action/autobuild ( from 4.39.6 to 4.39.7 ), github... |
+5355	+---------+--------------------------------------------------------------------------------------------------------------------------+
+5356	Dependabot encountered '1' error(s) during execution, please check the logs for more details.
+5357	+---------------------------------------------------------+
+5358	|              Dependencies failed to update              |
+5359	+-------------------------+---------------+---------------+
+5360	| Dependency              | Error Type    | Error Details |
+5361	+-------------------------+---------------+---------------+
+5362	| actions/upload-artifact | unknown_error | null          |
+5363	+-------------------------+---------------+---------------+
+5364	Failure running container 2db994d49445e3ae40eac27823ef04972f48d6edf8319ae4097890590ef94621: Error: Command failed with exit code 1: /bin/sh -c $DEPENDABOT_HOME/dependabot-updater/bin/run update_files
+5365	Cleaned up container 2db994d49445e3ae40eac27823ef04972f48d6edf8319ae4097890590ef94621
+5366	  proxy | 2026/12/17 21:33:42 351/423 calls cached (82%)
+5367	  proxy | 2026/12/17 21:33:42 Posting metrics to remote API endpoint
+5368	##[error]Dependabot encountered an error performing the update
+5369
+5370	Error: The updater encountered one or more errors.
+5371
+5372	For more information see: https://github.com/helm/helm/network/updates/1799311022 (write access to the repository is required to view the log)
+5373	🤖 ~ finished: error reported to Dependabot ~
+5374	Post job cleanup.
+5375	Cleaning up orphan processes

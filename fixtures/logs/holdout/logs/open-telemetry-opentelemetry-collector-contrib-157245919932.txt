@@ -1,0 +1,401 @@
+0	Process completed with exit code 1.
+1440	go: downloading github.com/digitalocean/godo v1.206.0
+1441	go: downloading github.com/hetznercloud/hcloud-go/v2 v2.47.0
+1442	go: downloading k8s.io/api v0.37.0
+1443	go: downloading k8s.io/apimachinery v0.37.0
+1444	go: downloading github.com/moby/moby/api v1.56.0
+1445	go: downloading github.com/hashicorp/nomad/api v0.0.0-20260907080526-08ef8f3d26da
+1446	go: downloading github.com/moby/moby/client v0.6.0
+1447	go: downloading github.com/oracle/oci-go-sdk/v65 v65.124.1
+1448	go: downloading github.com/gophercloud/gophercloud/v2 v2.14.0
+1449	go: downloading github.com/scaleway/scaleway-sdk-go v1.0.0-beta.37
+1450	go: downloading github.com/stackitcloud/stackit-sdk-go/core v0.27.0
+1451	go: downloading github.com/vultr/govultr/v3 v3.33.0
+1452	go: downloading github.com/envoyproxy/go-control-plane/envoy v1.39.0
+1453	go: downloading google.golang.org/genproto/googleapis/api v0.0.0-20260904194346-d0f1323225a4
+1454	go: downloading cloud.google.com/go/compute/metadata v0.9.0
+1455	go: downloading github.com/aws/aws-sdk-go-v2/service/signin v1.9.0
+1456	go: downloading github.com/aws/aws-sdk-go-v2/service/sso v1.37.0
+1457	go: downloading github.com/aws/aws-sdk-go-v2/service/ssooidc v1.42.0
+1458	go: downloading github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.2
+1459	go: downloading github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.2
+1460	go: downloading github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.19
+1461	go: downloading github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.2
+1462	go: downloading github.com/prometheus/procfs v0.21.1
+1463	go: downloading github.com/AzureAD/microsoft-authentication-library-for-go v1.8.0
+1464	go: downloading golang.org/x/exp v0.0.0-20260709172345-9ea1abe57597
+1465	go: downloading cloud.google.com/go/auth v0.23.2
+1466	go: downloading google.golang.org/grpc v1.83.2
+1467	go: downloading go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.71.0
+1468	go: downloading github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.2
+1469	go: downloading github.com/mattn/go-isatty v0.0.23
+1470	go: downloading google.golang.org/genproto/googleapis/rpc v0.0.0-20260825221802-da73d73af1c5
+1471	go: downloading github.com/googleapis/gax-go/v2 v2.24.0
+1472	go: downloading github.com/googleapis/enterprise-certificate-proxy v0.3.20
+1473	go: downloading go.opentelemetry.io/otel/sdk v1.46.0
+1474	go: downloading go.opentelemetry.io/otel/sdk/metric v1.46.0
+1475	go: downloading github.com/go-openapi/swag v0.28.0
+1476	go: downloading github.com/go-openapi/swag/cmdutils v0.28.0
+1477	go: downloading github.com/go-openapi/swag/fileutils v0.28.0
+1478	go: downloading github.com/go-openapi/swag/conv v0.28.0
+1479	go: downloading github.com/go-openapi/swag/jsonutils v0.28.0
+1480	go: downloading github.com/go-openapi/swag/loading v0.28.0
+1481	go: downloading github.com/go-openapi/swag/mangling v0.28.0
+1482	go: downloading github.com/go-openapi/swag/netutils v0.28.0
+1483	go: downloading github.com/go-openapi/swag/stringutils v0.28.0
+1484	go: downloading github.com/go-openapi/swag/typeutils v0.28.0
+1485	go: downloading github.com/go-openapi/swag/yamlutils v0.28.0
+1486	go: downloading github.com/go-openapi/swag/pools v0.28.0
+1487	Tidying receiver/prometheusremotewritereceiver
+1488	Tidying receiver/pulsarreceiver
+1489	Tidying receiver/purefareceiver
+1490	Tidying receiver/purefbreceiver
+1491	Tidying receiver/rabbitmqreceiver
+1492	Tidying receiver/receivercreator
+1493	Tidying receiver/redfishreceiver
+1494	Tidying receiver/redisreceiver
+1495	Tidying receiver/riakreceiver
+1496	Tidying receiver/saphanareceiver
+1497	Tidying receiver/simpleprometheusreceiver
+1498	Tidying receiver/skywalkingreceiver
+1499	Tidying receiver/snmpreceiver
+1500	Tidying receiver/snowflakereceiver
+1501	go: downloading github.com/Azure/azure-sdk-for-go/sdk/storage/azblob v1.2.0
+1502	go: downloading github.com/apache/arrow-go/v18 v18.4.0
+1503	go: downloading github.com/aws/aws-sdk-go-v2 v1.43.0
+1504	go: downloading github.com/aws/aws-sdk-go-v2/config v1.32.31
+1505	go: downloading github.com/aws/aws-sdk-go-v2/credentials v1.19.30
+1506	go: downloading github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.18.31
+1507	go: downloading github.com/aws/aws-sdk-go-v2/feature/s3/transfermanager v0.3.5
+1508	go: downloading github.com/aws/aws-sdk-go-v2/service/s3 v1.106.0
+1509	go: downloading github.com/aws/aws-sdk-go-v2/service/sts v1.45.0
+1510	go: downloading github.com/aws/smithy-go v1.27.4
+1511	go: downloading golang.org/x/xerrors v0.0.0-20240903120638-7835f813f4da
+1512	go: downloading github.com/google/flatbuffers v25.2.10+incompatible
+1513	go: downloading github.com/aws/aws-sdk-go-v2/service/signin v1.5.0
+1514	go: downloading github.com/aws/aws-sdk-go-v2/service/sso v1.33.0
+1515	go: downloading github.com/aws/aws-sdk-go-v2/service/ssooidc v1.38.0
+1516	go: downloading github.com/aws/aws-sdk-go-v2/internal/configsources v1.4.31
+1517	go: downloading github.com/aws/aws-sdk-go-v2/internal/v4a v1.4.32
+1518	go: downloading github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.13
+1519	go: downloading github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.13.31
+1520	go: downloading github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/storage/armstorage v1.2.0
+1521	go: downloading golang.org/x/telemetry v0.0.0-20261009151841-97e8ea77aa2a
+1522	go: downloading github.com/zeebo/xxh3 v1.0.2
+1523	go: downloading github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.7.14
+1524	go: downloading github.com/aws/aws-sdk-go-v2/service/internal/checksum v1.9.24
+1525	go: downloading github.com/aws/aws-sdk-go-v2/service/internal/s3shared v1.19.32
+1526	go: downloading github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.7.31
+1527	go: downloading github.com/apache/thrift v0.22.0
+1528	go: downloading github.com/klauspost/cpuid/v2 v2.2.11
+1529	go: downloading github.com/klauspost/asmfmt v1.3.2
+1530	go: downloading github.com/minio/asm2plan9s v0.0.0-20200509001527-cdd76441f9d8
+1531	go: downloading github.com/minio/c2goasm v0.0.0-20190812172519-36a3d3bbc4f3
+1532	go: downloading github.com/rogpeppe/go-internal v1.12.0
+1533	go: downloading github.com/andybalholm/brotli v1.2.0
+1534	Tidying receiver/solacereceiver
+1535	Tidying receiver/splunkenterprisereceiver
+1536	Tidying receiver/splunkhecreceiver
+1537	Tidying receiver/sqlqueryreceiver
+1538	go: downloading golang.org/x/telemetry v0.0.0-20261116191925-e77a43154acb
+1539	Tidying receiver/sqlserverreceiver
+1540	Tidying receiver/sshcheckreceiver
+1541	Tidying receiver/statsdreceiver
+1542	Tidying receiver/stefreceiver
+1543	Tidying receiver/syslogreceiver
+1544	Tidying receiver/systemdreceiver
+1545	Tidying receiver/tcpcheckreceiver
+1546	Tidying receiver/tcplogreceiver
+1547	Tidying receiver/tlscheckreceiver
+1548	Tidying receiver/udplogreceiver
+1549	Tidying receiver/vcenterreceiver
+1550	go: downloading github.com/bitly/go-simplejson v0.5.1
+1551	Tidying receiver/vcrreceiver
+1552	Tidying receiver/webhookeventreceiver
+1553	Tidying receiver/windowseventlogreceiver
+1554	Tidying receiver/windowsperfcountersreceiver
+1555	Tidying receiver/windowsservicereceiver
+1556	Tidying receiver/yanggrpcreceiver
+1557	Tidying scraper/zookeeperscraper
+1558	Tidying receiver/zookeeperreceiver
+1559	Tidying testbed/mockdatasenders/mockdatadogagentexporter
+1560	go: downloading github.com/DataDog/datadog-agent/pkg/trace/exportable v0.0.0-20201016145401-4646cf596b02
+1561	go: downloading github.com/vmihailenco/msgpack/v4 v4.3.12
+1562	go: downloading google.golang.org/appengine v1.6.5
+1563	go: downloading github.com/vmihailenco/tagparser v0.1.1
+1564	Tidying testbed
+1565	go: downloading github.com/fluent/fluent-logger-golang v1.10.2
+1566	go: downloading google.golang.org/appengine v1.6.8
+1567	./internal/buildscripts/ocb-add-replaces.sh otelcontribcol
+1568	Wrote replace statements to cmd/otelcontribcol/builder-config-replaced.yaml
+1569	git ls-files -z '*go.sum' | xargs -0 cat | sort -u > cmd/otelcontribcol/go.sum
+1570	2026-12-22T00:48:52.308Z	INFO	internal/command.go:97	OpenTelemetry Collector Builder	{"version": "v0.167.1-0.20261218190251-85ffb9cdea48"}
+1571	2026-12-22T00:48:52.308Z	INFO	internal/command.go:102	Using config file	{"path": "cmd/otelcontribcol/builder-config-replaced.yaml"}
+1572	2026-12-22T00:48:52.314Z	INFO	builder/config.go:320	Using go	{"go-executable": "/opt/hostedtoolcache/go/1.26.12/x64/bin/go"}
+1573	2026-12-22T00:48:52.318Z	INFO	builder/main.go:148	Sources created	{"path": "./cmd/otelcontribcol"}
+1574	2026-12-22T00:48:53.437Z	INFO	builder/main.go:284	Getting go modules
+1575	2026-12-22T00:48:57.150Z	INFO	builder/main.go:159	Generating source codes only, the distribution will not be compiled.
+1576	./internal/buildscripts/ocb-add-replaces.sh oteltestbedcol
+1577	Wrote replace statements to cmd/oteltestbedcol/builder-config-replaced.yaml
+1578	git ls-files -z '*go.sum' | xargs -0 cat | sort -u > cmd/oteltestbedcol/go.sum
+1579	2026-12-22T00:48:59.543Z	INFO	internal/command.go:97	OpenTelemetry Collector Builder	{"version": "v0.167.1-0.20261218190251-85ffb9cdea48"}
+1580	2026-12-22T00:48:59.543Z	INFO	internal/command.go:102	Using config file	{"path": "cmd/oteltestbedcol/builder-config-replaced.yaml"}
+1581	2026-12-22T00:48:59.546Z	INFO	builder/config.go:320	Using go	{"go-executable": "/opt/hostedtoolcache/go/1.26.12/x64/bin/go"}
+1582	2026-12-22T00:48:59.547Z	INFO	builder/main.go:148	Sources created	{"path": "./cmd/oteltestbedcol"}
+1583	2026-12-22T00:49:00.263Z	INFO	builder/main.go:284	Getting go modules
+1584	2026-12-22T00:49:01.565Z	INFO	builder/main.go:159	Generating source codes only, the distribution will not be compiled.
+1585	git diff --exit-code || (git add . && git commit -m "go mod tidy, make genotelcontribcol and make genoteltestbedcol" && git push)
+1586	diff --git a/connector/datadogconnector/go.mod b/connector/datadogconnector/go.mod
+1587	index 339c389f..588d23c7 100644
+1588	--- a/connector/datadogconnector/go.mod
+1589	+++ b/connector/datadogconnector/go.mod
+1590	@@ -143,7 +143,7 @@ require (
+1591	 	github.com/DataDog/datadog-agent/pkg/util/winutil v0.84.0-devel.0.20261030015547-4fcf7d423463 // indirect
+1592	 	github.com/DataDog/datadog-agent/pkg/version v0.85.0 // indirect
+1593	 	github.com/DataDog/datadog-agent/pkg/zstd v0.0.0-20261030015547-4fcf7d423463 // indirect
+1594	-	github.com/DataDog/datadog-api-client-go/v2 v2.68.0 // indirect
+1595	+	github.com/DataDog/datadog-api-client-go/v2 v2.69.0 // indirect
+1596	 	github.com/DataDog/datadog-go/v5 v5.9.1 // indirect
+1597	 	github.com/DataDog/go-acl v1.0.1 // indirect
+1598	 	github.com/DataDog/go-sqllexer v0.2.6 // indirect
+1599	diff --git a/connector/datadogconnector/go.sum b/connector/datadogconnector/go.sum
+1600	index eab98976..954db464 100644
+1601	--- a/connector/datadogconnector/go.sum
+1602	+++ b/connector/datadogconnector/go.sum
+1603	@@ -224,8 +224,8 @@ github.com/DataDog/datadog-agent/pkg/version v0.85.0 h1:U4h48fJHaZkuZiXk7/58NYsH
+1604	 github.com/DataDog/datadog-agent/pkg/version v0.85.0/go.mod h1:bdY1K5gZA0j5xIkSxdS2/led4O77BmlKXO/7hTa1pN0=
+1605	 github.com/DataDog/datadog-agent/pkg/zstd v0.0.0-20261030015547-4fcf7d423463 h1:Yq+WuhkvrpoijATA5ve7tahRE0gTF4aSYxM1pa8BK+I=
+1606	 github.com/DataDog/datadog-agent/pkg/zstd v0.0.0-20261030015547-4fcf7d423463/go.mod h1:igZU5/dp46WCQn7QcrwkZRHuxTbVhJ1i1ReVt0EJO4c=
+1607	-github.com/DataDog/datadog-api-client-go/v2 v2.68.0 h1:YehO/rP7SyrHn4SMKk3JbV9ao+EGH+VWdJzfnqgMiq0=
+1608	-github.com/DataDog/datadog-api-client-go/v2 v2.68.0/go.mod h1:khSnYzLqZQ9Wpukd6OHbIbmNBV/Iwkw3tQiRxt0vvxA=
+1609	+github.com/DataDog/datadog-api-client-go/v2 v2.69.0 h1:SK3PzSae63Bc6npKGoB5mHmfwnwV1xZp8H8y8NJmwT0=
+1610	+github.com/DataDog/datadog-api-client-go/v2 v2.69.0/go.mod h1:khSnYzLqZQ9Wpukd6OHbIbmNBV/Iwkw3tQiRxt0vvxA=
+1611	 github.com/DataDog/datadog-go/v5 v5.9.1 h1:jOxw/TaxGWok8RIxbpqn2p3RzSnQr/m3Q6TgaHqqOU0=
+1612	 github.com/DataDog/datadog-go/v5 v5.9.1/go.mod h1:2SBt8zJu6r7sRQHZFMQ8oCukWTKj0ymwulmNgQzJ1JM=
+1613	 github.com/DataDog/go-acl v1.0.1 h1:uRbp98YmlVZYqNNyTBFNI3Y6bnziBLyCIR4nRu0bIpU=
+1614	diff --git a/extension/datadogextension/go.mod b/extension/datadogextension/go.mod
+1615	index d230079d..2f6b7040 100644
+1616	--- a/extension/datadogextension/go.mod
+1617	+++ b/extension/datadogextension/go.mod
+1618	@@ -101,7 +101,7 @@ require (
+1619	 	github.com/DataDog/datadog-agent/pkg/util/winutil v0.84.0-devel.0.20261030015547-4fcf7d423463 // indirect
+1620	 	github.com/DataDog/datadog-agent/pkg/version v0.85.0 // indirect
+1621	 	github.com/DataDog/datadog-agent/pkg/zstd v0.0.0-20261030015547-4fcf7d423463 // indirect
+1622	-	github.com/DataDog/datadog-api-client-go/v2 v2.68.0 // indirect
+1623	+	github.com/DataDog/datadog-api-client-go/v2 v2.69.0 // indirect
+1624	 	github.com/DataDog/go-acl v1.0.1 // indirect
+1625	 	github.com/DataDog/gohai v0.0.0-20230524154621-4316413895ee // indirect
+1626	 	github.com/DataDog/mmh3 v0.0.0-20210722141835-012dc69a9e49 // indirect
+1627	diff --git a/extension/datadogextension/go.sum b/extension/datadogextension/go.sum
+1628	index dbaeee5d..bd467ec3 100644
+1629	--- a/extension/datadogextension/go.sum
+1630	+++ b/extension/datadogextension/go.sum
+1631	@@ -156,8 +156,8 @@ github.com/DataDog/datadog-agent/pkg/version v0.85.0 h1:U4h48fJHaZkuZiXk7/58NYsH
+1632	 github.com/DataDog/datadog-agent/pkg/version v0.85.0/go.mod h1:bdY1K5gZA0j5xIkSxdS2/led4O77BmlKXO/7hTa1pN0=
+1633	 github.com/DataDog/datadog-agent/pkg/zstd v0.0.0-20261030015547-4fcf7d423463 h1:Yq+WuhkvrpoijATA5ve7tahRE0gTF4aSYxM1pa8BK+I=
+1634	 github.com/DataDog/datadog-agent/pkg/zstd v0.0.0-20261030015547-4fcf7d423463/go.mod h1:igZU5/dp46WCQn7QcrwkZRHuxTbVhJ1i1ReVt0EJO4c=
+1635	-github.com/DataDog/datadog-api-client-go/v2 v2.68.0 h1:YehO/rP7SyrHn4SMKk3JbV9ao+EGH+VWdJzfnqgMiq0=
+1636	-github.com/DataDog/datadog-api-client-go/v2 v2.68.0/go.mod h1:khSnYzLqZQ9Wpukd6OHbIbmNBV/Iwkw3tQiRxt0vvxA=
+1637	+github.com/DataDog/datadog-api-client-go/v2 v2.69.0 h1:SK3PzSae63Bc6npKGoB5mHmfwnwV1xZp8H8y8NJmwT0=
+1638	+github.com/DataDog/datadog-api-client-go/v2 v2.69.0/go.mod h1:khSnYzLqZQ9Wpukd6OHbIbmNBV/Iwkw3tQiRxt0vvxA=
+1639	 github.com/DataDog/go-acl v1.0.1 h1:uRbp98YmlVZYqNNyTBFNI3Y6bnziBLyCIR4nRu0bIpU=
+1640	 github.com/DataDog/go-acl v1.0.1/go.mod h1:YJx333qSb3GUqCLIbqKeGaZS2pUYh2IYGI7+FsX18CU=
+1641	 github.com/DataDog/gohai v0.0.0-20230524154621-4316413895ee h1:tXibLZk3G6HncIFJKaNItsdzcrk4YqILNDZlXPTNt4k=
+1642	diff --git a/internal/datadog/e2e/go.mod b/internal/datadog/e2e/go.mod
+1643	index a98d2d53..2d95a6f2 100644
+1644	--- a/internal/datadog/e2e/go.mod
+1645	+++ b/internal/datadog/e2e/go.mod
+1646	@@ -38,7 +38,7 @@ require (
+1647	 	github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/network/armnetwork/v8 v8.0.0 // indirect
+1648	 	github.com/AzureAD/microsoft-authentication-library-for-go v1.10.1 // indirect
+1649	 	github.com/Code-Hex/go-generics-cache v1.5.1 // indirect
+1650	-	github.com/DataDog/agent-payload/v5 v5.0.217 // indirect
+1651	+	github.com/DataDog/agent-payload/v5 v5.0.219 // indirect
+1652	 	github.com/DataDog/datadog-agent/comp/api/api/def v0.84.0-devel.0.20261030015547-4fcf7d423463 // indirect
+1653	 	github.com/DataDog/datadog-agent/comp/core/config v0.84.0-devel.0.20261030015547-4fcf7d423463 // indirect
+1654	 	github.com/DataDog/datadog-agent/comp/core/configstreamconsumer/def v0.85.0 // indirect
+1655	@@ -138,7 +138,7 @@ require (
+1656	 	github.com/DataDog/datadog-agent/pkg/util/winutil v0.84.0-devel.0.20261030015547-4fcf7d423463 // indirect
+1657	 	github.com/DataDog/datadog-agent/pkg/version v0.85.0 // indirect
+1658	 	github.com/DataDog/datadog-agent/pkg/zstd v0.0.0-20261030015547-4fcf7d423463 // indirect
+1659	-	github.com/DataDog/datadog-api-client-go/v2 v2.68.0 // indirect
+1660	+	github.com/DataDog/datadog-api-client-go/v2 v2.69.0 // indirect
+1661	 	github.com/DataDog/datadog-go/v5 v5.9.1 // indirect
+1662	 	github.com/DataDog/go-acl v1.0.1 // indirect
+1663	 	github.com/DataDog/go-sqllexer v0.2.6 // indirect
+1664	diff --git a/internal/datadog/e2e/go.sum b/internal/datadog/e2e/go.sum
+1665	index 76ab4f84..e0cb802c 100644
+1666	--- a/internal/datadog/e2e/go.sum
+1667	+++ b/internal/datadog/e2e/go.sum
+1668	@@ -33,8 +33,8 @@ github.com/AzureAD/microsoft-authentication-library-for-go v1.10.1 h1:0O6j18nQDo
+1669	 github.com/AzureAD/microsoft-authentication-library-for-go v1.10.1/go.mod h1:xdYAf5bjkOpsd3auA8riiJW4vneBubt9caavL7626jQ=
+1670	 github.com/Code-Hex/go-generics-cache v1.5.1 h1:6vhZGc5M7Y/YD8cIUcY8kcuQLB4cHR7U+0KMqAA0KcU=
+1671	 github.com/Code-Hex/go-generics-cache v1.5.1/go.mod h1:qxcC9kRVrct9rHeiYpFWSoW1vxyillCVzX13KZG8dl4=
+1672	-github.com/DataDog/agent-payload/v5 v5.0.217 h1:SgtrzlJQ/jjhoi5j9DZ4zCrcAdOfi0LGf0Ufk9shyIo=
+1673	-github.com/DataDog/agent-payload/v5 v5.0.217/go.mod h1:W6yXZM1qJnPKp4jnAG6B5W5lT8rJJFBCLk/WbeeqvTc=
+1674	+github.com/DataDog/agent-payload/v5 v5.0.219 h1:SYlhKs70BfVoYwlaOEvFO49EVwFcw2JmNOfN6L9/NPM=
+1675	+github.com/DataDog/agent-payload/v5 v5.0.219/go.mod h1:W6yXZM1qJnPKp4jnAG6B5W5lT8rJJFBCLk/WbeeqvTc=
+1676	 github.com/DataDog/datadog-agent/comp/api/api/def v0.84.0-devel.0.20261030015547-4fcf7d423463 h1:D2JGsE5P7bqtP0zodaHnvDED3EnB7Q7ioRJbVEJep2w=
+1677	 github.com/DataDog/datadog-agent/comp/api/api/def v0.84.0-devel.0.20261030015547-4fcf7d423463/go.mod h1:ddZlZ6msnTJcjRbma+PJlXO3jaQWuf+0qyyV6G/p5wM=
+1678	 github.com/DataDog/datadog-agent/comp/core/config v0.84.0-devel.0.20261030015547-4fcf7d423463 h1:e8Ep2JhNr14frENAbG5/ZlGst4FxM1OyBYCHTkKeht4=
+1679	@@ -253,8 +253,8 @@ github.com/DataDog/datadog-agent/pkg/version v0.85.0 h1:U4h48fJHaZkuZiXk7/58NYsH
+1680	 github.com/DataDog/datadog-agent/pkg/version v0.85.0/go.mod h1:bdY1K5gZA0j5xIkSxdS2/led4O77BmlKXO/7hTa1pN0=
+1681	 github.com/DataDog/datadog-agent/pkg/zstd v0.0.0-20261030015547-4fcf7d423463 h1:Yq+WuhkvrpoijATA5ve7tahRE0gTF4aSYxM1pa8BK+I=
+1682	 github.com/DataDog/datadog-agent/pkg/zstd v0.0.0-20261030015547-4fcf7d423463/go.mod h1:igZU5/dp46WCQn7QcrwkZRHuxTbVhJ1i1ReVt0EJO4c=
+1683	-github.com/DataDog/datadog-api-client-go/v2 v2.68.0 h1:YehO/rP7SyrHn4SMKk3JbV9ao+EGH+VWdJzfnqgMiq0=
+1684	-github.com/DataDog/datadog-api-client-go/v2 v2.68.0/go.mod h1:khSnYzLqZQ9Wpukd6OHbIbmNBV/Iwkw3tQiRxt0vvxA=
+1685	+github.com/DataDog/datadog-api-client-go/v2 v2.69.0 h1:SK3PzSae63Bc6npKGoB5mHmfwnwV1xZp8H8y8NJmwT0=
+1686	+github.com/DataDog/datadog-api-client-go/v2 v2.69.0/go.mod h1:khSnYzLqZQ9Wpukd6OHbIbmNBV/Iwkw3tQiRxt0vvxA=
+1687	 github.com/DataDog/datadog-go/v5 v5.9.1 h1:jOxw/TaxGWok8RIxbpqn2p3RzSnQr/m3Q6TgaHqqOU0=
+1688	 github.com/DataDog/datadog-go/v5 v5.9.1/go.mod h1:2SBt8zJu6r7sRQHZFMQ8oCukWTKj0ymwulmNgQzJ1JM=
+1689	 github.com/DataDog/go-acl v1.0.1 h1:uRbp98YmlVZYqNNyTBFNI3Y6bnziBLyCIR4nRu0bIpU=
+1690	diff --git a/pkg/datadog/go.mod b/pkg/datadog/go.mod
+1691	index 3afa36f0..fc8973fb 100644
+1692	--- a/pkg/datadog/go.mod
+1693	+++ b/pkg/datadog/go.mod
+1694	@@ -111,7 +111,7 @@ require (
+1695	 	github.com/DataDog/datadog-agent/pkg/util/winutil v0.84.0-devel.0.20261030015547-4fcf7d423463 // indirect
+1696	 	github.com/DataDog/datadog-agent/pkg/version v0.85.0 // indirect
+1697	 	github.com/DataDog/datadog-agent/pkg/zstd v0.0.0-20261030015547-4fcf7d423463 // indirect
+1698	-	github.com/DataDog/datadog-api-client-go/v2 v2.68.0 // indirect
+1699	+	github.com/DataDog/datadog-api-client-go/v2 v2.69.0 // indirect
+1700	 	github.com/DataDog/go-acl v1.0.1 // indirect
+1701	 	github.com/DataDog/go-sqllexer v0.2.6 // indirect
+1702	 	github.com/DataDog/go-tuf v1.1.1-0.5.2 // indirect
+1703	diff --git a/pkg/datadog/go.sum b/pkg/datadog/go.sum
+1704	index fdc2f167..4a14a633 100644
+1705	--- a/pkg/datadog/go.sum
+1706	+++ b/pkg/datadog/go.sum
+1707	@@ -168,8 +168,8 @@ github.com/DataDog/datadog-agent/pkg/version v0.85.0 h1:U4h48fJHaZkuZiXk7/58NYsH
+1708	 github.com/DataDog/datadog-agent/pkg/version v0.85.0/go.mod h1:bdY1K5gZA0j5xIkSxdS2/led4O77BmlKXO/7hTa1pN0=
+1709	 github.com/DataDog/datadog-agent/pkg/zstd v0.0.0-20261030015547-4fcf7d423463 h1:Yq+WuhkvrpoijATA5ve7tahRE0gTF4aSYxM1pa8BK+I=
+1710	 github.com/DataDog/datadog-agent/pkg/zstd v0.0.0-20261030015547-4fcf7d423463/go.mod h1:igZU5/dp46WCQn7QcrwkZRHuxTbVhJ1i1ReVt0EJO4c=
+1711	-github.com/DataDog/datadog-api-client-go/v2 v2.68.0 h1:YehO/rP7SyrHn4SMKk3JbV9ao+EGH+VWdJzfnqgMiq0=
+1712	-github.com/DataDog/datadog-api-client-go/v2 v2.68.0/go.mod h1:khSnYzLqZQ9Wpukd6OHbIbmNBV/Iwkw3tQiRxt0vvxA=
+1713	+github.com/DataDog/datadog-api-client-go/v2 v2.69.0 h1:SK3PzSae63Bc6npKGoB5mHmfwnwV1xZp8H8y8NJmwT0=
+1714	+github.com/DataDog/datadog-api-client-go/v2 v2.69.0/go.mod h1:khSnYzLqZQ9Wpukd6OHbIbmNBV/Iwkw3tQiRxt0vvxA=
+1715	 github.com/DataDog/datadog-go/v5 v5.9.1 h1:jOxw/TaxGWok8RIxbpqn2p3RzSnQr/m3Q6TgaHqqOU0=
+1716	 github.com/DataDog/datadog-go/v5 v5.9.1/go.mod h1:2SBt8zJu6r7sRQHZFMQ8oCukWTKj0ymwulmNgQzJ1JM=
+1717	 github.com/DataDog/go-acl v1.0.1 h1:uRbp98YmlVZYqNNyTBFNI3Y6bnziBLyCIR4nRu0bIpU=
+1718	diff --git a/testbed/go.mod b/testbed/go.mod
+1719	index 2d25c252..ba4d980d 100644
+1720	--- a/testbed/go.mod
+1721	+++ b/testbed/go.mod
+1722	@@ -92,12 +92,12 @@ require (
+1723	 	github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/network/armnetwork/v8 v8.0.0 // indirect
+1724	 	github.com/AzureAD/microsoft-authentication-library-for-go v1.10.1 // indirect
+1725	 	github.com/Code-Hex/go-generics-cache v1.5.1 // indirect
+1726	-	github.com/DataDog/agent-payload/v5 v5.0.217 // indirect
+1727	+	github.com/DataDog/agent-payload/v5 v5.0.219 // indirect
+1728	 	github.com/DataDog/datadog-agent/comp/core/tagger/origindetection v0.85.0 // indirect
+1729	-	github.com/DataDog/datadog-agent/pkg/obfuscate v0.86.1 // indirect
+1730	+	github.com/DataDog/datadog-agent/pkg/obfuscate v0.86.3 // indirect
+1731	 	github.com/DataDog/datadog-agent/pkg/opentelemetry-mapping-go/otlp/attributes v0.84.0-devel.0.20261030015547-4fcf7d423463 // indirect
+1732	 	github.com/DataDog/datadog-agent/pkg/opentelemetry-mapping-go/otlp/metrics v0.84.0-devel.0.20261201123825-949f1ac28c4c // indirect
+1733	-	github.com/DataDog/datadog-agent/pkg/proto v0.86.1 // indirect
+1734	+	github.com/DataDog/datadog-agent/pkg/proto v0.86.3 // indirect
+1735	 	github.com/DataDog/datadog-agent/pkg/remoteconfig/state v0.85.0 // indirect
+1736	 	github.com/DataDog/datadog-agent/pkg/template v0.85.0 // indirect
+1737	 	github.com/DataDog/datadog-agent/pkg/trace v0.84.0-devel.0.20261030015547-4fcf7d423463 // indirect
+1738	@@ -110,7 +110,7 @@ require (
+1739	 	github.com/DataDog/datadog-agent/pkg/util/quantile v0.85.0 // indirect
+1740	 	github.com/DataDog/datadog-agent/pkg/util/scrubber v0.85.0 // indirect
+1741	 	github.com/DataDog/datadog-agent/pkg/version v0.85.0 // indirect
+1742	-	github.com/DataDog/datadog-api-client-go/v2 v2.68.0 // indirect
+1743	+	github.com/DataDog/datadog-api-client-go/v2 v2.69.0 // indirect
+1744	 	github.com/DataDog/datadog-go/v5 v5.9.1 // indirect
+1745	 	github.com/DataDog/go-sqllexer v0.2.6 // indirect
+1746	 	github.com/DataDog/go-tuf v1.1.1-0.5.2 // indirect
+1747	diff --git a/testbed/go.sum b/testbed/go.sum
+1748	index c8b86c76..bd1d2cc7 100644
+1749	--- a/testbed/go.sum
+1750	+++ b/testbed/go.sum
+1751	@@ -33,18 +33,18 @@ github.com/AzureAD/microsoft-authentication-library-for-go v1.10.1 h1:0O6j18nQDo
+1752	 github.com/AzureAD/microsoft-authentication-library-for-go v1.10.1/go.mod h1:xdYAf5bjkOpsd3auA8riiJW4vneBubt9caavL7626jQ=
+1753	 github.com/Code-Hex/go-generics-cache v1.5.1 h1:6vhZGc5M7Y/YD8cIUcY8kcuQLB4cHR7U+0KMqAA0KcU=
+1754	 github.com/Code-Hex/go-generics-cache v1.5.1/go.mod h1:qxcC9kRVrct9rHeiYpFWSoW1vxyillCVzX13KZG8dl4=
+1755	-github.com/DataDog/agent-payload/v5 v5.0.217 h1:SgtrzlJQ/jjhoi5j9DZ4zCrcAdOfi0LGf0Ufk9shyIo=
+1756	-github.com/DataDog/agent-payload/v5 v5.0.217/go.mod h1:W6yXZM1qJnPKp4jnAG6B5W5lT8rJJFBCLk/WbeeqvTc=
+1757	+github.com/DataDog/agent-payload/v5 v5.0.219 h1:SYlhKs70BfVoYwlaOEvFO49EVwFcw2JmNOfN6L9/NPM=
+1758	+github.com/DataDog/agent-payload/v5 v5.0.219/go.mod h1:W6yXZM1qJnPKp4jnAG6B5W5lT8rJJFBCLk/WbeeqvTc=
+1759	 github.com/DataDog/datadog-agent/comp/core/tagger/origindetection v0.85.0 h1:kXsdMrkiP5uOGpIYhDZq7ab/DeyRDVN5Q0N68HMlSZg=
+1760	 github.com/DataDog/datadog-agent/comp/core/tagger/origindetection v0.85.0/go.mod h1:G5QPtqHGVFxIestd3xcJ/Cq9h9XlCqhIB+evP3T56gI=
+1761	-github.com/DataDog/datadog-agent/pkg/obfuscate v0.86.1 h1:jVhb+s2+BhRanoofvOWjLnXd0cZZmMznOT2PS74nONw=
+1762	-github.com/DataDog/datadog-agent/pkg/obfuscate v0.86.1/go.mod h1:MmnFodpNByug6ndLqykKS5pxXADMfp1fhsYbIwNAfc8=
+1763	+github.com/DataDog/datadog-agent/pkg/obfuscate v0.86.3 h1:PYiBQloBm8wrNPRNQ1LUs51hCDBg1of9zQr3HggkNCg=
+1764	+github.com/DataDog/datadog-agent/pkg/obfuscate v0.86.3/go.mod h1:MmnFodpNByug6ndLqykKS5pxXADMfp1fhsYbIwNAfc8=
+1765	 github.com/DataDog/datadog-agent/pkg/opentelemetry-mapping-go/otlp/attributes v0.84.0-devel.0.20261030015547-4fcf7d423463 h1:t32yN2kETIos7n/p5+lQLqVPOMyL+0xrh6nsd2yFeF8=
+1766	 github.com/DataDog/datadog-agent/pkg/opentelemetry-mapping-go/otlp/attributes v0.84.0-devel.0.20261030015547-4fcf7d423463/go.mod h1:q60Wt2DTjkuph6VpKU3lZ0ekSsHu/QsahJXQcAkdWms=
+1767	 github.com/DataDog/datadog-agent/pkg/opentelemetry-mapping-go/otlp/metrics v0.84.0-devel.0.20261201123825-949f1ac28c4c h1:yU2+el4CFNtUAeuj9MU7eMdZb/E2QHPrevQAsUjgBvQ=
+1768	 github.com/DataDog/datadog-agent/pkg/opentelemetry-mapping-go/otlp/metrics v0.84.0-devel.0.20261201123825-949f1ac28c4c/go.mod h1:Ys6WT2u0eaY5o8qUmJP6xYbBqpCStvcA3swGCz7cwAM=
+1769	-github.com/DataDog/datadog-agent/pkg/proto v0.86.1 h1:g/CVZWBWjJd3TQkLRYWZDvL3p/r4NZfg0a9a1VuWdhA=
+1770	-github.com/DataDog/datadog-agent/pkg/proto v0.86.1/go.mod h1:8Q0N1ZaF4bi/bnpjmNN6+jdQoFfwmmEOHlK+kZJVmbk=
+1771	+github.com/DataDog/datadog-agent/pkg/proto v0.86.3 h1:uvtCeDXzPRrHsjYADNOoFHIgjuVaYWLFEFmnmBfxEQQ=
+1772	+github.com/DataDog/datadog-agent/pkg/proto v0.86.3/go.mod h1:8Q0N1ZaF4bi/bnpjmNN6+jdQoFfwmmEOHlK+kZJVmbk=
+1773	 github.com/DataDog/datadog-agent/pkg/remoteconfig/state v0.85.0 h1:XJMjevvIxrF4f6ekCVhKcyNf4c2Pxd5yjwS5DlylU/Q=
+1774	 github.com/DataDog/datadog-agent/pkg/remoteconfig/state v0.85.0/go.mod h1:8iAsQ8GClQmlqpp2Dzv0oTPGJqrmTbQgYQLu40gACbI=
+1775	 github.com/DataDog/datadog-agent/pkg/template v0.85.0 h1:OPgsKtpA5alVIIHNI9oyvtZN93+dzE7rXOiEptbTvkM=
+1776	@@ -74,8 +74,8 @@ github.com/DataDog/datadog-agent/pkg/util/scrubber v0.85.0/go.mod h1:Fkko0L+w1Wu
+1777	 github.com/DataDog/datadog-agent/pkg/util/winutil v0.0.0-20201009092105-58e18918b2db/go.mod h1:EtS4X73GXAyrpVddkLQ4SewSQX+zv284e8iIkVBXgtk=
+1778	 github.com/DataDog/datadog-agent/pkg/version v0.85.0 h1:U4h48fJHaZkuZiXk7/58NYsH2fbuQL4JjRul9j/pCHI=
+1779	 github.com/DataDog/datadog-agent/pkg/version v0.85.0/go.mod h1:bdY1K5gZA0j5xIkSxdS2/led4O77BmlKXO/7hTa1pN0=
+1780	-github.com/DataDog/datadog-api-client-go/v2 v2.68.0 h1:YehO/rP7SyrHn4SMKk3JbV9ao+EGH+VWdJzfnqgMiq0=
+1781	-github.com/DataDog/datadog-api-client-go/v2 v2.68.0/go.mod h1:khSnYzLqZQ9Wpukd6OHbIbmNBV/Iwkw3tQiRxt0vvxA=
+1782	+github.com/DataDog/datadog-api-client-go/v2 v2.69.0 h1:SK3PzSae63Bc6npKGoB5mHmfwnwV1xZp8H8y8NJmwT0=
+1783	+github.com/DataDog/datadog-api-client-go/v2 v2.69.0/go.mod h1:khSnYzLqZQ9Wpukd6OHbIbmNBV/Iwkw3tQiRxt0vvxA=
+1784	 github.com/DataDog/datadog-go v3.2.0+incompatible/go.mod h1:LButxg5PwREeZtORoXG3tL4fMGNddJ+vMq1mwgfaqoQ=
+1785	 github.com/DataDog/datadog-go v3.5.0+incompatible/go.mod h1:LButxg5PwREeZtORoXG3tL4fMGNddJ+vMq1mwgfaqoQ=
+1786	 github.com/DataDog/datadog-go/v5 v5.9.1 h1:jOxw/TaxGWok8RIxbpqn2p3RzSnQr/m3Q6TgaHqqOU0=
+1787	[renovate/all-github.comdatadog-packages ca230e6f] go mod tidy, make genotelcontribcol and make genoteltestbedcol
+1788	 10 files changed, 27 insertions(+), 27 deletions(-)
+1789	To https://github.com/open-telemetry/opentelemetry-collector-contrib
+1790	 ! [rejected]          renovate/all-github.comdatadog-packages -> renovate/all-github.comdatadog-packages (fetch first)
+1791	error: failed to push some refs to 'https://github.com/open-telemetry/opentelemetry-collector-contrib'
+1792	hint: Updates were rejected because the remote contains work that you do not
+1793	hint: have locally. This is usually caused by another repository pushing to
+1794	hint: the same ref. If you want to integrate the remote changes, use
+1795	hint: 'git pull' before pushing again.
+1796	hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+1797	##[error]Process completed with exit code 1.
+1798	Post job cleanup.
+1799	##[start-action display=Restore Go build cache (per OS/arch);id=__4e09c658-695c-4d42-8003-cfb12da92b41.gocache]
+1800	##[end-action id=__4e09c658-695c-4d42-8003-cfb12da92b41.gocache;outcome=skipped;conclusion=skipped;duration_ms=0]
+1801	##[start-action display=Restore Go module cache (shared across OS/arch);id=__4e09c658-695c-4d42-8003-cfb12da92b41.gomodcache]
+1802	##[end-action id=__4e09c658-695c-4d42-8003-cfb12da92b41.gomodcache;outcome=skipped;conclusion=skipped;duration_ms=0]
+1803	##[start-action display=Setup Go;id=__4e09c658-695c-4d42-8003-cfb12da92b41.__actions_setup-go]
+1804	##[end-action id=__4e09c658-695c-4d42-8003-cfb12da92b41.__actions_setup-go;outcome=skipped;conclusion=skipped;duration_ms=0]
+1805	Post job cleanup.
+1806	[command]/usr/bin/git version
+1807	git version 2.56.1
+1808	Temporarily overriding HOME='/home/runner/work/_temp/4fee06bb-f97b-46ae-adb8-a7c6666bc156' before making global git config changes
+1809	Adding repository directory to the temporary git global config as a safe directory
+1810	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib
+1811	Removing SSH command configuration
+1812	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+1813	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+1814	Removing HTTP extra header
+1815	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+1816	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+1817	Removing includeIf entries pointing to credentials config files
+1818	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+1819	includeif.gitdir:/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib/.git.path
+1820	includeif.gitdir:/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib/.git/worktrees/*.path
+1821	includeif.gitdir:/github/workspace/.git.path
+1822	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+1823	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib/.git.path
+1824	/home/runner/work/_temp/git-credentials-21de9c6d-1b05-4465-905f-eddeee0c59e0.config
+1825	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-21de9c6d\-1b05\-4465\-905f\-eddeee0c59e0\.config
+1826	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib/.git/worktrees/*.path
+1827	/home/runner/work/_temp/git-credentials-21de9c6d-1b05-4465-905f-eddeee0c59e0.config
+1828	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/opentelemetry-collector-contrib/opentelemetry-collector-contrib/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-21de9c6d\-1b05\-4465\-905f\-eddeee0c59e0\.config
+1829	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+1830	/github/runner_temp/git-credentials-21de9c6d-1b05-4465-905f-eddeee0c59e0.config
+1831	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-21de9c6d\-1b05\-4465\-905f\-eddeee0c59e0\.config
+1832	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+1833	/github/runner_temp/git-credentials-21de9c6d-1b05-4465-905f-eddeee0c59e0.config
+1834	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-21de9c6d\-1b05\-4465\-905f\-eddeee0c59e0\.config
+1835	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+1836	Removing credentials config '/home/runner/work/_temp/git-credentials-21de9c6d-1b05-4465-905f-eddeee0c59e0.config'
+1837	Post job cleanup.
+1838	Token revoked
+1839	Cleaning up orphan processes

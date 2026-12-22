@@ -1,0 +1,419 @@
+0	Final attempt failed. Child_process exited with error code 1
+0	browser resolver works: expect(received).toBe(expected) // Object.is equality
+0
+0	Expected: 0
+0	Received: 1
+0	    at Object.toBe (e2e/__tests__/browserResolve.ts:18:20)
+0	Attempt 2 failed. Reason: Child_process exited with error code 1
+0	browser resolver works: expect(received).toBe(expected) // Object.is equality
+0
+0	Expected: 0
+0	Received: 1
+0	    at Object.toBe (e2e/__tests__/browserResolve.ts:18:20)
+0	Attempt 1 failed. Reason: Child_process exited with error code 1
+0	browser resolver works: expect(received).toBe(expected) // Object.is equality
+0
+0	Expected: 0
+0	Received: 1
+0	    at Object.toBe (e2e/__tests__/browserResolve.ts:18:20)
+0	Due to capacity constraints, jobs targeting macOS arm64 runners may experience longer queue times.
+304
+305	      at warn (packages/jest-util/build/index.js:432:15)
+306
+307	PASS packages/jest-environment-node/src/__tests__/globals_cleanup_2.test.ts
+308	PASS packages/jest-environment-node/src/__tests__/globals_cleanup_3.test.ts
+309	PASS packages/jest-environment-node/src/__tests__/globals_cleanup_1.test.ts
+310
+311	Test Suites: 4 passed, 4 total
+312	Tests:       18 passed, 18 total
+313	Snapshots:   0 total
+314	Time:        0.938 s, estimated 1 s
+315	Ran all test suites matching packages/jest-environment-node/src/__tests__.
+316	##[group]Run nick-fields/retry@ad984534de44a9489a53aefd81eb77f87c70dc60
+317	with:
+318	  timeout_minutes: 10
+319	  max_attempts: 3
+320	  retry_on: error
+321	  command: yarn test-ci-partial:parallel --max-workers 3 --shard=3/3
+322	  retry_wait_seconds: 10
+323	  polling_interval_seconds: 1
+324	  warning_on_retry: true
+325	  continue_on_error: false
+326	##[endgroup]
+327	##[group]Attempt 1
+328	● Validation Warning:
+329
+330	  Option "projects" is not supported in an individual project configuration.
+331	  Move it to the root configuration.
+332
+333	  Configuration Documentation:
+334	  https://jestjs.io/docs/configuration
+335
+336	● Validation Warning:
+337
+338	  Option "watchPlugins" is not supported in an individual project configuration.
+339	  Move it to the root configuration.
+340
+341	  Configuration Documentation:
+342	  https://jestjs.io/docs/configuration
+343
+344	.........react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+345	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+346	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+347	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+348	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+349	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+350	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+351	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+352	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+353	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+354	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+355	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+356	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+357	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+358	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+359	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+360	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+361	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+362	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+363	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+364	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+365	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+366	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+367	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+368	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+369	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+370	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+371	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+372	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+373	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+374	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+375	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+376	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+377	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+378	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+379	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+380	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+381	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+382	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+383	.......Mercurial (hg) is not installed - skipping some tests
+384	Sapling (sl) is not installed - skipping some tests
+385	.........................................................................................................[SKIP] Does not work on jest-circus
+386	.[SKIP] Does not work on jest-circus
+387	....................................
+388	##[error]expect(received).toBe(expected) // Object.is equality
+389
+390	Expected: 0
+391	Received: 1
+392	    at Object.toBe (e2e/__tests__/browserResolve.ts:18:20)
+393	.
+394	/Users/runner/work/jest/jest/e2e/__tests__/browserResolve.ts
+395
+396	  ● browser resolver works
+397
+398	    expect(received).toBe(expected) // Object.is equality
+399
+400	    Expected: 0
+401	    Received: 1
+402
+403	      16 |   const {exitCode} = runJest('browser-resolver');
+404	      17 |
+405	    > 18 |   expect(exitCode).toBe(0);
+406	         |                    ^
+407	      19 | });
+408	      20 |
+409
+410	      at Object.toBe (e2e/__tests__/browserResolve.ts:18:20)
+411
+412	.........................[jest-util] garbage collection deletion mode already initialized, ignoring new mode
+413	  Current: 'on'
+414	  Given: 'soft'
+415	[jest-util] garbage collection deletion mode already initialized, ignoring new mode
+416	  Current: 'on'
+417	  Given: 'off'
+418	.
+419
+420
+421	Summary of all failing tests
+422	 FAIL  e2e/__tests__/browserResolve.ts
+423	  ● browser resolver works
+424
+425	    expect(received).toBe(expected) // Object.is equality
+426
+427	    Expected: 0
+428	    Received: 1
+429
+430	      16 |   const {exitCode} = runJest('browser-resolver');
+431	      17 |
+432	    > 18 |   expect(exitCode).toBe(0);
+433	         |                    ^
+434	      19 | });
+435	      20 |
+436
+437	      at Object.toBe (e2e/__tests__/browserResolve.ts:18:20)
+438
+439
+440	Test Suites: 1 failed, 2 skipped, 182 passed, 183 of 185 total
+441	Tests:       1 failed, 186 skipped, 2299 passed, 2486 total
+442	Snapshots:   982 passed, 982 total
+443	Time:        140.873 s
+444	Ran all test suites in 7 projects.
+445	##[warning]Attempt 1 failed. Reason: Child_process exited with error code 1
+446	##[endgroup]
+447	##[group]Attempt 2
+448	● Validation Warning:
+449
+450	  Option "projects" is not supported in an individual project configuration.
+451	  Move it to the root configuration.
+452
+453	  Configuration Documentation:
+454	  https://jestjs.io/docs/configuration
+455
+456	● Validation Warning:
+457
+458	  Option "watchPlugins" is not supported in an individual project configuration.
+459	  Move it to the root configuration.
+460
+461	  Configuration Documentation:
+462	  https://jestjs.io/docs/configuration
+463
+464	..
+465	##[error]expect(received).toBe(expected) // Object.is equality
+466
+467	Expected: 0
+468	Received: 1
+469	    at Object.toBe (e2e/__tests__/browserResolve.ts:18:20)
+470	.
+471	/Users/runner/work/jest/jest/e2e/__tests__/browserResolve.ts
+472
+473	  ● browser resolver works
+474
+475	    expect(received).toBe(expected) // Object.is equality
+476
+477	    Expected: 0
+478	    Received: 1
+479
+480	      16 |   const {exitCode} = runJest('browser-resolver');
+481	      17 |
+482	    > 18 |   expect(exitCode).toBe(0);
+483	         |                    ^
+484	      19 | });
+485	      20 |
+486
+487	      at Object.toBe (e2e/__tests__/browserResolve.ts:18:20)
+488
+489	......Mercurial (hg) is not installed - skipping some tests
+490	Sapling (sl) is not installed - skipping some tests
+491	............................................................................................................react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+492	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+493	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+494	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+495	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+496	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+497	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+498	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+499	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+500	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+501	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+502	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+503	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+504	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+505	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+506	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+507	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+508	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+509	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+510	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+511	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+512	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+513	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+514	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+515	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+516	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+517	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+518	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+519	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+520	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+521	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+522	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+523	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+524	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+525	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+526	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+527	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+528	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+529	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+530	.............[jest-util] garbage collection deletion mode already initialized, ignoring new mode
+531	  Current: 'on'
+532	  Given: 'soft'
+533	[jest-util] garbage collection deletion mode already initialized, ignoring new mode
+534	  Current: 'on'
+535	  Given: 'off'
+536	..................................[SKIP] Does not work on jest-circus
+537	.....[SKIP] Does not work on jest-circus
+538	................
+539
+540
+541	Summary of all failing tests
+542	 FAIL  e2e/__tests__/browserResolve.ts
+543	  ● browser resolver works
+544
+545	    expect(received).toBe(expected) // Object.is equality
+546
+547	    Expected: 0
+548	    Received: 1
+549
+550	      16 |   const {exitCode} = runJest('browser-resolver');
+551	      17 |
+552	    > 18 |   expect(exitCode).toBe(0);
+553	         |                    ^
+554	      19 | });
+555	      20 |
+556
+557	      at Object.toBe (e2e/__tests__/browserResolve.ts:18:20)
+558
+559
+560	Test Suites: 1 failed, 2 skipped, 182 passed, 183 of 185 total
+561	Tests:       1 failed, 186 skipped, 2299 passed, 2486 total
+562	Snapshots:   982 passed, 982 total
+563	Time:        95.052 s, estimated 138 s
+564	Ran all test suites in 7 projects.
+565	##[warning]Attempt 2 failed. Reason: Child_process exited with error code 1
+566	##[endgroup]
+567	##[group]Attempt 3
+568	● Validation Warning:
+569
+570	  Option "projects" is not supported in an individual project configuration.
+571	  Move it to the root configuration.
+572
+573	  Configuration Documentation:
+574	  https://jestjs.io/docs/configuration
+575
+576	● Validation Warning:
+577
+578	  Option "watchPlugins" is not supported in an individual project configuration.
+579	  Move it to the root configuration.
+580
+581	  Configuration Documentation:
+582	  https://jestjs.io/docs/configuration
+583
+584	..
+585	##[error]expect(received).toBe(expected) // Object.is equality
+586
+587	Expected: 0
+588	Received: 1
+589	    at Object.toBe (e2e/__tests__/browserResolve.ts:18:20)
+590	.
+591	/Users/runner/work/jest/jest/e2e/__tests__/browserResolve.ts
+592
+593	  ● browser resolver works
+594
+595	    expect(received).toBe(expected) // Object.is equality
+596
+597	    Expected: 0
+598	    Received: 1
+599
+600	      16 |   const {exitCode} = runJest('browser-resolver');
+601	      17 |
+602	    > 18 |   expect(exitCode).toBe(0);
+603	         |                    ^
+604	      19 | });
+605	      20 |
+606
+607	      at Object.toBe (e2e/__tests__/browserResolve.ts:18:20)
+608
+609	....Mercurial (hg) is not installed - skipping some tests
+610	Sapling (sl) is not installed - skipping some tests
+611	...................................................................................................react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+612	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+613	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+614	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+615	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+616	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+617	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+618	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+619	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+620	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+621	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+622	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+623	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+624	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+625	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+626	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+627	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+628	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+629	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+630	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+631	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+632	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+633	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+634	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+635	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+636	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+637	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+638	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+639	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+640	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+641	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+642	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+643	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+644	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+645	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+646	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+647	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+648	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+649	react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+650	..[jest-util] garbage collection deletion mode already initialized, ignoring new mode
+651	  Current: 'on'
+652	  Given: 'soft'
+653	[jest-util] garbage collection deletion mode already initialized, ignoring new mode
+654	  Current: 'on'
+655	  Given: 'off'
+656	........................................................[SKIP] Does not work on jest-circus
+657	.........[SKIP] Does not work on jest-circus
+658	............
+659
+660
+661	Summary of all failing tests
+662	 FAIL  e2e/__tests__/browserResolve.ts
+663	  ● browser resolver works
+664
+665	    expect(received).toBe(expected) // Object.is equality
+666
+667	    Expected: 0
+668	    Received: 1
+669
+670	      16 |   const {exitCode} = runJest('browser-resolver');
+671	      17 |
+672	    > 18 |   expect(exitCode).toBe(0);
+673	         |                    ^
+674	      19 | });
+675	      20 |
+676
+677	      at Object.toBe (e2e/__tests__/browserResolve.ts:18:20)
+678
+679
+680	Test Suites: 1 failed, 2 skipped, 182 passed, 183 of 185 total
+681	Tests:       1 failed, 186 skipped, 2299 passed, 2486 total
+682	Snapshots:   982 passed, 982 total
+683	Time:        104.843 s
+684	Ran all test suites in 7 projects.
+685	##[endgroup]
+686	##[error]Final attempt failed. Child_process exited with error code 1
+687	Post job cleanup.
+688	[command]/opt/homebrew/bin/git version
+689	git version 2.56.1
+690	Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/bba0a178-f992-4c3e-a20e-85486c9c1ec0/.gitconfig'
+691	Temporarily overriding HOME='/Users/runner/work/_temp/bba0a178-f992-4c3e-a20e-85486c9c1ec0' before making global git config changes
+692	Adding repository directory to the temporary git global config as a safe directory
+693	[command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/jest/jest
+694	Removing SSH command configuration
+695	[command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+696	[command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+697	Removing HTTP extra header
+698	[command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+699	[command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+700	Removing includeIf entries pointing to credentials config files
+701	[command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+702	[command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+703	Cleaning up orphan processes

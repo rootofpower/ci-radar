@@ -1,0 +1,372 @@
+0	Process completed with exit code 1.
+0	'../../../linter/code-path-analysis/code-path' module is restricted from being used
+0	Restore cache failed: Dependencies file is not found in /home/runner/work/eslint/eslint. Supported file pattern: go.mod
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261207.648
+5	Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+6	Build Date: 2026-12-07T12:11:09Z
+7	Worker ID: {02cc37f0-b109-40d9-8d28-cdc5ccfe03cd}
+8	Region: westus
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	26.04.1
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-26.04
+18	Version: 20261214.36.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Contents: read
+24	Metadata: read
+25	##[endgroup]
+26	Secret source: Actions
+27	Cache mode: write
+28	Prepare workflow directory
+29	Prepare all required actions
+30	Getting action download info
+31	Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+32	Download action repository 'actions/setup-go@v7' (SHA:d8cbb8045d7f43706b9177cceb36c1f91a6644d5)
+33	Download action repository 'actions/setup-node@v7' (SHA:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce)
+34	Complete job name: Verify Files
+35	##[group]Run actions/checkout@v7
+36	with:
+37	  repository: eslint/eslint
+38	  token: [REDACTED]
+39	  ssh-strict: true
+40	  ssh-user: git
+41	  persist-credentials: true
+42	  clean: true
+43	  sparse-checkout-cone-mode: true
+44	  fetch-depth: 1
+45	  fetch-tags: false
+46	  show-progress: true
+47	  lfs: false
+48	  submodules: false
+49	  set-safe-directory: true
+50	  allow-unsafe-pr-checkout: false
+51	##[endgroup]
+52	Syncing repository: eslint/eslint
+53	##[group]Getting Git version info
+54	Working directory is '/home/runner/work/eslint/eslint'
+55	[command]/usr/bin/git version
+56	git version 2.56.1
+57	##[endgroup]
+58	Temporarily overriding HOME='/home/runner/work/_temp/46f7a78a-ea34-4a7a-94f7-2de18e6722d8' before making global git config changes
+59	Adding repository directory to the temporary git global config as a safe directory
+60	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/eslint/eslint
+61	Deleting the contents of '/home/runner/work/eslint/eslint'
+62	##[group]Determining repository object format
+63	##[endgroup]
+64	##[group]Initializing the repository
+65	[command]/usr/bin/git init /home/runner/work/eslint/eslint
+66	hint: Using 'master' as the name for the initial branch. This default branch name
+67	hint: will change to "main" in Git 3.0. To configure the initial branch name
+68	hint: to use in all of your new repositories, which will suppress this warning,
+69	hint: call:
+70	hint:
+71	hint: 	git config --global init.defaultBranch <name>
+72	hint:
+73	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+74	hint: 'development'. The just-created branch can be renamed via this command:
+75	hint:
+76	hint: 	git branch -m <name>
+77	hint:
+78	hint: Disable this message with "git config set advice.defaultBranchName false"
+79	Initialized empty Git repository in /home/runner/work/eslint/eslint/.git/
+80	[command]/usr/bin/git remote add origin https://github.com/eslint/eslint
+81	##[endgroup]
+82	##[group]Disabling automatic garbage collection
+83	[command]/usr/bin/git config --local gc.auto 0
+84	##[endgroup]
+85	##[group]Setting up auth
+86	Removing SSH command configuration
+87	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+88	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+89	Removing HTTP extra header
+90	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+91	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+92	Removing includeIf entries pointing to credentials config files
+93	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+94	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+95	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-6f57631d-d2ef-427a-b4a7-f0bd1ee8084f.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+96	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/eslint/eslint/.git.path /home/runner/work/_temp/git-credentials-6f57631d-d2ef-427a-b4a7-f0bd1ee8084f.config
+97	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/eslint/eslint/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-6f57631d-d2ef-427a-b4a7-f0bd1ee8084f.config
+98	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-6f57631d-d2ef-427a-b4a7-f0bd1ee8084f.config
+99	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-6f57631d-d2ef-427a-b4a7-f0bd1ee8084f.config
+100	##[endgroup]
+101	##[group]Fetching the repository
+102	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +1dbde56e82d6c4b5e42f783c8dd938750f439029:refs/remotes/origin/main
+103	From https://github.com/eslint/eslint
+104	 * [new ref]         1dbde56e82d6c4b5e42f783c8dd938750f439029 -> origin/main
+105	[command]/usr/bin/git branch --list --remote origin/main
+106	  origin/main
+107	[command]/usr/bin/git rev-parse refs/remotes/origin/main
+108	1dbde56e82d6c4b5e42f783c8dd938750f439029
+109	##[endgroup]
+110	##[group]Determining the checkout info
+111	##[endgroup]
+112	[command]/usr/bin/git sparse-checkout disable
+113	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+114	##[group]Checking out the ref
+115	[command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+116	Switched to a new branch 'main'
+117	branch 'main' set up to track 'origin/main'.
+118	##[endgroup]
+119	[command]/usr/bin/git log -1 --format=%H
+120	1dbde56e82d6c4b5e42f783c8dd938750f439029
+121	##[group]Run actions/setup-go@v7
+122	with:
+123	  go-version: stable
+124	  check-latest: false
+125	  token: [REDACTED]
+126	  cache: true
+127	##[endgroup]
+128	##[group]Installed version
+129	Setup go version spec stable
+130	stable version resolved as 1.27.5
+131	Found in cache @ /opt/hostedtoolcache/go/1.27.5/x64
+132	Added go to the path
+133	Successfully set up Go version stable
+134	##[endgroup]
+135	[command]/opt/hostedtoolcache/go/1.27.5/x64/bin/go env GOMODCACHE
+136	[command]/opt/hostedtoolcache/go/1.27.5/x64/bin/go env GOCACHE
+137	/home/runner/go/pkg/mod
+138	/home/runner/.cache/go-build
+139	##[warning]Restore cache failed: Dependencies file is not found in /home/runner/work/eslint/eslint. Supported file pattern: go.mod
+140	go version go1.27.5 linux/amd64
+141
+142	##[group]go env
+143	AR='ar'
+144	CC='gcc'
+145	CGO_CFLAGS='-O2 -g'
+146	CGO_CPPFLAGS=''
+147	CGO_CXXFLAGS='-O2 -g'
+148	CGO_ENABLED='1'
+149	CGO_FFLAGS='-O2 -g'
+150	CGO_LDFLAGS='-O2 -g'
+151	CXX='g++'
+152	GCCGO='gccgo'
+153	GO111MODULE=''
+154	GOAMD64='v1'
+155	GOARCH='amd64'
+156	GOAUTH='netrc'
+157	GOBIN='/home/runner/go/bin'
+158	GOCACHE='/home/runner/.cache/go-build'
+159	GOCACHEPROG=''
+160	GODEBUG=''
+161	GOENV='/home/runner/.config/go/env'
+162	GOEXE=''
+163	GOEXPERIMENT=''
+164	GOFIPS140='off'
+165	GOFLAGS=''
+166	GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build1391001736=/tmp/go-build -gno-record-gcc-switches'
+167	GOHOSTARCH='amd64'
+168	GOHOSTOS='linux'
+169	GOINSECURE=''
+170	GOMOD='/dev/null'
+171	GOMODCACHE='/home/runner/go/pkg/mod'
+172	GONOPROXY=''
+173	GONOSUMDB=''
+174	GOOS='linux'
+175	GOPACKAGESDRIVER=''
+176	GOPATH='/home/runner/go'
+177	GOPRIVATE=''
+178	GOPROXY='https://proxy.golang.org,direct'
+179	GOROOT='/opt/hostedtoolcache/go/1.27.5/x64'
+180	GOSUMDB='sum.golang.org'
+181	GOTELEMETRY='local'
+182	GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+183	GOTMPDIR=''
+184	GOTOOLCHAIN='local'
+185	GOTOOLDIR='/opt/hostedtoolcache/go/1.27.5/x64/pkg/tool/linux_amd64'
+186	GOVCS=''
+187	GOVERSION='go1.27.5'
+188	GOWORK=''
+189	PKG_CONFIG='pkg-config'
+190
+191	##[endgroup]
+192	##[group]Run actions/setup-node@v7
+193	with:
+194	  node-version: lts/*
+195	  check-latest: false
+196	  allow-alpha: false
+197	  token: [REDACTED]
+198	  package-manager-cache: true
+199	env:
+200	  GOTOOLCHAIN: local
+201	##[endgroup]
+202	Attempt to resolve LTS alias from manifest...
+203	Found in cache @ /opt/hostedtoolcache/node/26.15.0/x64
+204	##[group]Environment details
+205	node: v26.15.0
+206	npm: 11.21.3
+207	yarn: 1.22.22
+208	##[endgroup]
+209	##[group]Run go install github.com/rhysd/actionlint/cmd/actionlint@v1.7.10
+210	go install github.com/rhysd/actionlint/cmd/actionlint@v1.7.10
+211	actionlint -color -shellcheck= -pyflakes=
+212	shell: /usr/bin/bash -e {0}
+213	env:
+214	  GOTOOLCHAIN: local
+215	##[endgroup]
+216	go: downloading github.com/rhysd/actionlint v1.7.10
+217	go: downloading github.com/bmatcuk/doublestar/v4 v4.9.1
+218	go: downloading github.com/fatih/color v1.18.0
+219	go: downloading github.com/mattn/go-colorable v0.1.14
+220	go: downloading github.com/mattn/go-runewidth v0.0.17
+221	go: downloading github.com/mattn/go-shellwords v1.0.12
+222	go: downloading github.com/robfig/cron/v3 v3.0.1
+223	go: downloading go.yaml.in/yaml/v4 v4.0.0-rc.3
+224	go: downloading golang.org/x/sync v0.19.0
+225	go: downloading golang.org/x/sys v0.39.0
+226	go: downloading github.com/mattn/go-isatty v0.0.20
+227	go: downloading github.com/rivo/uniseg v0.4.7
+228	##[group]Run npm install
+229	npm install
+230	shell: /usr/bin/bash -e {0}
+231	env:
+232	  GOTOOLCHAIN: local
+233	##[endgroup]
+234	npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+235	npm warn deprecated whatwg-encoding@3.1.1: Use @exodus/bytes instead for a more spec-conformant and faster implementation
+236	npm warn deprecated lodash.get@4.4.2: This package is deprecated. Use the optional chaining (?.) operator instead.
+237	npm warn deprecated readdir-scoped-modules@1.1.0: This functionality has been moved to @npmcli/fs
+238	npm warn deprecated debuglog@1.0.1: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
+239	npm warn deprecated read-package-json@2.1.2: This package is no longer supported. Please use @npmcli/package-json instead.
+240	npm warn deprecated @sinonjs/text-encoding@0.7.3: Deprecated: no longer maintained and no longer used by Sinon packages. See
+241	npm warn deprecated   https://github.com/sinonjs/nise/issues/243 for replacement details.
+242	npm warn deprecated read-installed@4.0.3: This package is no longer supported.
+243	npm warn deprecated lodash.pick@4.4.0: This package is deprecated. Use destructuring assignment syntax instead.
+244	npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting [REDACTED]
+245	npm warn deprecated uuid@8.3.2: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
+246	npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting [REDACTED]
+247	npm warn deprecated glob@13.0.7: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting [REDACTED]
+248	npm warn deprecated sinon@11.1.2: 16.1.1
+249
+250	added 1171 packages, and audited 1174 packages in 31s
+251
+252	277 packages are looking for funding
+253	  run `npm fund` for details
+254
+255	41 vulnerabilities (9 low, 13 moderate, 16 high, 3 critical)
+256
+257	To address issues that do not require attention, run:
+258	  npm audit fix
+259
+260	To address all issues possible (including breaking changes), run:
+261	  npm audit fix --force
+262
+263	Some issues need review, and may require choosing
+264	a different dependency.
+265
+266	Run `npm audit` for details.
+267	##[group]Run npm install
+268	npm install
+269	shell: /usr/bin/bash -e {0}
+270	env:
+271	  GOTOOLCHAIN: local
+272	##[endgroup]
+273	npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+274	npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting [REDACTED]
+275	npm warn deprecated whatwg-encoding@3.1.1: Use @exodus/bytes instead for a more spec-conformant and faster implementation
+276	npm warn deprecated stable@0.1.8: Modern JS already guarantees Array#sort() is a stable sort, so this library is deprecated. See the compatibility table on MDN: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort#browser_compatibility
+277	npm warn deprecated prebuild-install@7.1.3: No longer maintained. Please contact the author of the relevant native addon; alternatives are available.
+278	npm warn deprecated uuid@3.4.0: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
+279	npm warn deprecated rimraf@3.0.2: Rimraf versions prior to v4 are no longer supported
+280	npm warn deprecated rimraf@2.7.1: Rimraf versions prior to v4 are no longer supported
+281
+282	added 897 packages, and audited 898 packages in 15s
+283
+284	222 packages are looking for funding
+285	  run `npm fund` for details
+286
+287	49 vulnerabilities (1 low, 26 moderate, 20 high, 2 critical)
+288
+289	To address issues that do not require attention, run:
+290	  npm audit fix
+291
+292	To address all issues (including breaking changes), run:
+293	  npm audit fix --force
+294
+295	Run `npm audit` for details.
+296	npm warn install-scripts 5 packages have install scripts not yet covered by allowScripts:
+297	npm warn install-scripts   sharp@0.32.6 (install: (node install/libvips && node install/dll-copy && prebuild-install) || (node install/can-compile && node-gyp rebuild && node install/dll-copy))
+298	npm warn install-scripts   gifsicle@5.3.0 (postinstall: node lib/install.js)
+299	npm warn install-scripts   jpegtran-bin@5.0.2 (postinstall: node lib/install.js)
+300	npm warn install-scripts   optipng-bin@7.0.1 (postinstall: node lib/install.js)
+301	npm warn install-scripts   @parcel/watcher@2.6.0 (install: node scripts/build-from-source.js)
+302	npm warn install-scripts
+303	npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+304	##[group]Run node Makefile lint
+305	node Makefile lint
+306	shell: /usr/bin/bash -e {0}
+307	env:
+308	  GOTOOLCHAIN: local
+309	##[endgroup]
+310	Validating JavaScript files
+311
+312	/home/runner/work/eslint/eslint/lib/languages/js/source-code/source-code.js
+313	##[error]  18:21  error  '../../../linter/code-path-analysis/code-path' module is restricted from being used  n/no-restricted-require
+314
+315	✖ 1 problem (1 error, 0 warnings)
+316
+317	/home/runner/work/eslint/eslint/node_modules/shelljs/src/common.js:477
+318	      if (config.fatal || options.handlesFatalDynamically) throw e;
+319	                                                           ^
+320
+321	Error: exec:
+322	    at Object.error (/home/runner/work/eslint/eslint/node_modules/shelljs/src/common.js:126:15)
+323	    at execSync (/home/runner/work/eslint/eslint/node_modules/shelljs/src/exec.js:130:12)
+324	    at _exec (/home/runner/work/eslint/eslint/node_modules/shelljs/src/exec.js:252:12)
+325	    at /home/runner/work/eslint/eslint/node_modules/shelljs/src/common.js:411:23
+326	    at target.lint (/home/runner/work/eslint/eslint/Makefile.js:548:15)
+327	    at global.target.<computed> [as lint] (/home/runner/work/eslint/eslint/node_modules/shelljs/make.js:36:40)
+328	    at /home/runner/work/eslint/eslint/node_modules/shelljs/make.js:48:27
+329	    at Array.forEach (<anonymous>)
+330	    at Timeout._onTimeout (/home/runner/work/eslint/eslint/node_modules/shelljs/make.js:46:10)
+331	    at listOnTimeout (node:internal/timers:685:17) {
+332	  code: 1
+333	}
+334
+335	Node.js v26.15.0
+336	##[error]Process completed with exit code 1.
+337	Post job cleanup.
+338	[command]/usr/bin/git version
+339	git version 2.56.1
+340	Temporarily overriding HOME='/home/runner/work/_temp/916af18c-4e06-46e0-8bc7-6b9fde0fd97f' before making global git config changes
+341	Adding repository directory to the temporary git global config as a safe directory
+342	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/eslint/eslint
+343	Removing SSH command configuration
+344	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+345	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+346	Removing HTTP extra header
+347	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+348	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+349	Removing includeIf entries pointing to credentials config files
+350	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+351	includeif.gitdir:/home/runner/work/eslint/eslint/.git.path
+352	includeif.gitdir:/home/runner/work/eslint/eslint/.git/worktrees/*.path
+353	includeif.gitdir:/github/workspace/.git.path
+354	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+355	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/eslint/eslint/.git.path
+356	/home/runner/work/_temp/git-credentials-6f57631d-d2ef-427a-b4a7-f0bd1ee8084f.config
+357	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/eslint/eslint/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-6f57631d\-d2ef\-427a\-b4a7\-f0bd1ee8084f\.config
+358	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/eslint/eslint/.git/worktrees/*.path
+359	/home/runner/work/_temp/git-credentials-6f57631d-d2ef-427a-b4a7-f0bd1ee8084f.config
+360	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/eslint/eslint/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-6f57631d\-d2ef\-427a\-b4a7\-f0bd1ee8084f\.config
+361	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+362	/github/runner_temp/git-credentials-6f57631d-d2ef-427a-b4a7-f0bd1ee8084f.config
+363	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-6f57631d\-d2ef\-427a\-b4a7\-f0bd1ee8084f\.config
+364	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+365	/github/runner_temp/git-credentials-6f57631d-d2ef-427a-b4a7-f0bd1ee8084f.config
+366	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-6f57631d\-d2ef\-427a\-b4a7\-f0bd1ee8084f\.config
+367	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+368	Removing credentials config '/home/runner/work/_temp/git-credentials-6f57631d-d2ef-427a-b4a7-f0bd1ee8084f.config'
+369	Cleaning up orphan processes

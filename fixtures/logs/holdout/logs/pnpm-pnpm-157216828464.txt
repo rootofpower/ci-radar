@@ -1,0 +1,401 @@
+0	Process completed with exit code 1.
+3391	. ci:rust-test:         PASS [   0.015s] ( 1827/20222) pnpm-cli cli_args::runtime::tests::unset_rejects_other_removal_subcommands
+3392	. ci:rust-test:         PASS [   0.016s] ( 1828/20222) pnpm-cli cli_args::runtime::tests::unset_request_fails_without_runtime_name
+3393	. ci:rust-test:         PASS [   0.016s] ( 1829/20222) pnpm-cli cli_args::runtime::tests::unset_request_prefers_save_dev_over_save_prod
+3394	. ci:rust-test:         PASS [   0.017s] ( 1830/20222) pnpm-cli cli_args::runtime::tests::unset_request_rejects_a_version
+3395	. ci:rust-test:         PASS [   0.015s] ( 1831/20222) pnpm-cli cli_args::runtime::tests::unset_request_rejects_unsupported_runtime_names
+3396	. ci:rust-test:         PASS [   0.016s] ( 1832/20222) pnpm-cli cli_args::runtime::tests::unset_request_uses_prod_when_save_prod_is_set
+3397	. ci:rust-test:         PASS [   0.014s] ( 1833/20222) pnpm-cli cli_args::runtime::tests::unset_request_without_a_flag_leaves_the_group_to_the_manifest
+3398	. ci:rust-test:         PASS [   0.020s] ( 1834/20222) pnpm-cli cli_args::runtime::unset::tests::global_runtime_selection_holds_the_bin_lock
+3399	. ci:rust-test:         PASS [   0.018s] ( 1835/20222) pnpm-cli cli_args::runtime_build_peers::tests::a_project_outside_a_workspace_gets_no_peer
+3400	. ci:rust-test:         PASS [   0.026s] ( 1836/20222) pnpm-cli cli_args::runtime_build_peers::tests::a_node_dependency_wins_over_the_engine_runtime_of_a_project
+3401	. ci:rust-test:         PASS [   0.033s] ( 1837/20222) pnpm-cli cli_args::runtime_build_peers::tests::a_project_on_the_system_node_counts_as_another_node_version
+3402	. ci:rust-test:         PASS [   0.036s] ( 1838/20222) pnpm-cli cli_args::runtime_build_peers::tests::a_package_without_a_binding_gyp_gets_no_peer
+3403	. ci:rust-test:         PASS [   0.028s] ( 1839/20222) pnpm-cli cli_args::runtime_build_peers::tests::a_project_without_a_node_version_uses_the_one_of_the_root
+3404	. ci:rust-test:         PASS [   0.027s] ( 1840/20222) pnpm-cli cli_args::runtime_build_peers::tests::an_approval_of_another_version_gets_no_peer
+3405	. ci:rust-test:         PASS [   0.028s] ( 1841/20222) pnpm-cli cli_args::runtime_build_peers::tests::an_existing_node_peer_extension_is_kept
+3406	. ci:rust-test:         PASS [   0.026s] ( 1842/20222) pnpm-cli cli_args::runtime_build_peers::tests::approving_a_build_in_a_workspace_with_one_node_version_writes_nothing
+3407	. ci:rust-test:         PASS [   0.035s] ( 1843/20222) pnpm-cli cli_args::runtime_build_peers::tests::an_approval_of_several_versions_covers_the_installed_one
+3408	. ci:rust-test:         PASS [   0.018s] ( 1844/20222) pnpm-cli cli_args::sanitize::tests::body_display_string_appends_truncated_notice
+3409	. ci:rust-test:         PASS [   0.016s] ( 1845/20222) pnpm-cli cli_args::sanitize::tests::body_display_string_sanitizes_controls
+3410	. ci:rust-test:         PASS [   0.032s] ( 1846/20222) pnpm-cli cli_args::runtime_build_peers::tests::project_scoped_optional_peers_is_left_alone_when_no_project_uses_the_system_node
+3411	. ci:rust-test:         PASS [   0.034s] ( 1847/20222) pnpm-cli cli_args::runtime_build_peers::tests::approving_a_build_in_a_workspace_with_two_node_versions_adds_an_optional_node_peer
+3412	. ci:rust-test:         PASS [   0.016s] ( 1848/20222) pnpm-cli cli_args::sbom::tests::base64_to_hex_invalid_returns_none
+3413	. ci:rust-test:         PASS [   0.018s] ( 1849/20222) pnpm-cli cli_args::sanitize::tests::read_sanitized_error_body_handles_response
+3414	. ci:rust-test:         PASS [   0.015s] ( 1850/20222) pnpm-cli cli_args::sbom::tests::base64_to_hex_sha512
+3415	. ci:rust-test:         PASS [   0.040s] ( 1851/20222) pnpm-cli cli_args::runtime_build_peers::tests::switching_a_project_to_another_node_version_adds_the_peer_to_every_approved_build
+3416	. ci:rust-test:         PASS [   0.014s] ( 1852/20222) pnpm-cli cli_args::sbom::tests::build_purl_scoped
+3417	. ci:rust-test:         PASS [   0.014s] ( 1853/20222) pnpm-cli cli_args::sbom::tests::build_purl_unscoped
+3418	. ci:rust-test:         PASS [   0.015s] ( 1854/20222) pnpm-cli cli_args::sbom::tests::build_purl_with_named_registry_adds_repository_url_qualifier
+3419	. ci:rust-test:         PASS [   0.014s] ( 1855/20222) pnpm-cli cli_args::sbom::tests::classify_license_free_form_names
+3420	. ci:rust-test:         PASS [   0.014s] ( 1856/20222) pnpm-cli cli_args::sbom::tests::classify_license_spdx_2_3_expressions
+3421	. ci:rust-test:         PASS [   0.013s] ( 1857/20222) pnpm-cli cli_args::sbom::tests::classify_license_spdx_ids
+3422	. ci:rust-test:         PASS [   0.013s] ( 1858/20222) pnpm-cli cli_args::sbom::tests::confined_importer_dir_accepts_dirs_inside_the_lockfile_root
+3423	. ci:rust-test:         PASS [   0.013s] ( 1859/20222) pnpm-cli cli_args::sbom::tests::confined_importer_dir_rejects_lexical_escapes
+3424	. ci:rust-test:         PASS [   0.013s] ( 1860/20222) pnpm-cli cli_args::sbom::tests::encode_purl_name_scoped
+3425	. ci:rust-test:         PASS [   0.013s] ( 1861/20222) pnpm-cli cli_args::sbom::tests::encode_purl_name_unscoped
+3426	. ci:rust-test:         PASS [   0.013s] ( 1862/20222) pnpm-cli cli_args::sbom::tests::extract_author_blank_object_name
+3427	. ci:rust-test:         PASS [   0.012s] ( 1863/20222) pnpm-cli cli_args::sbom::tests::extract_author_blank_string
+3428	. ci:rust-test:         PASS [   0.014s] ( 1864/20222) pnpm-cli cli_args::sbom::tests::extract_author_missing
+3429	. ci:rust-test:         PASS [   0.012s] ( 1865/20222) pnpm-cli cli_args::sbom::tests::extract_author_object
+3430	. ci:rust-test:         PASS [   0.013s] ( 1866/20222) pnpm-cli cli_args::sbom::tests::extract_author_person_string
+3431	. ci:rust-test:         PASS [   0.013s] ( 1867/20222) pnpm-cli cli_args::sbom::tests::extract_author_string
+3432	. ci:rust-test:         PASS [   0.013s] ( 1868/20222) pnpm-cli cli_args::sbom::tests::extract_bugs_url_drops_non_http_schemes_and_unparsable_values
+3433	. ci:rust-test:         PASS [   0.014s] ( 1869/20222) pnpm-cli cli_args::sbom::tests::extract_bugs_url_does_not_treat_query_userinfo_lookalikes_as_credentials
+3434	. ci:rust-test:         PASS [   0.012s] ( 1870/20222) pnpm-cli cli_args::sbom::tests::extract_bugs_url_keeps_http_urls_in_both_manifest_shapes
+3435	. ci:rust-test:         PASS [   0.013s] ( 1871/20222) pnpm-cli cli_args::sbom::tests::extract_bugs_url_strips_bare_username
+3436	. ci:rust-test:         PASS [   0.013s] ( 1872/20222) pnpm-cli cli_args::sbom::tests::extract_bugs_url_strips_password_bearing_userinfo
+3437	. ci:rust-test:         PASS [   0.013s] ( 1873/20222) pnpm-cli cli_args::sbom::tests::extract_repository_completes_a_url_missing_a_slash
+3438	. ci:rust-test:         PASS [   0.013s] ( 1874/20222) pnpm-cli cli_args::sbom::tests::extract_repository_does_not_treat_query_userinfo_lookalikes_as_credentials
+3439	. ci:rust-test:         PASS [   0.013s] ( 1875/20222) pnpm-cli cli_args::sbom::tests::extract_repository_drops_an_incomplete_percent_escape
+3440	. ci:rust-test:         PASS [   0.014s] ( 1876/20222) pnpm-cli cli_args::sbom::tests::extract_repository_drops_unparsable_absolute_urls
+3441	. ci:rust-test:         PASS [   0.014s] ( 1877/20222) pnpm-cli cli_args::sbom::tests::extract_repository_drops_values_that_name_no_repository
+3442	. ci:rust-test:         PASS [   0.013s] ( 1878/20222) pnpm-cli cli_args::sbom::tests::extract_repository_expands_shorthand_in_object
+3443	. ci:rust-test:         PASS [   0.013s] ( 1879/20222) pnpm-cli cli_args::sbom::tests::extract_repository_expands_the_gist_shorthand_and_keeps_a_gist_url
+3444	. ci:rust-test:         PASS [   0.013s] ( 1880/20222) pnpm-cli cli_args::sbom::tests::extract_repository_expands_the_shorthands_hosted_git_info_knows
+3445	. ci:rust-test:         PASS [   0.013s] ( 1881/20222) pnpm-cli cli_args::sbom::tests::extract_repository_keeps_an_ssh_login
+3446	. ci:rust-test:         PASS [   0.014s] ( 1882/20222) pnpm-cli cli_args::sbom::tests::extract_repository_keeps_at_sign_in_path
+3447	. ci:rust-test:         PASS [   0.013s] ( 1883/20222) pnpm-cli cli_args::sbom::tests::extract_repository_object
+3448	. ci:rust-test:         PASS [   0.014s] ( 1884/20222) pnpm-cli cli_args::sbom::tests::extract_repository_keeps_non_http_absolute_urls
+3449	. ci:rust-test:         PASS [   0.014s] ( 1885/20222) pnpm-cli cli_args::sbom::tests::extract_repository_percent_encodes_whitespace_in_urls
+3450	. ci:rust-test:         PASS [   0.013s] ( 1886/20222) pnpm-cli cli_args::sbom::tests::extract_repository_string
+3451	. ci:rust-test:         PASS [   0.014s] ( 1887/20222) pnpm-cli cli_args::sbom::tests::extract_repository_strips_a_username_only_authority
+3452	. ci:rust-test:         PASS [   0.015s] ( 1888/20222) pnpm-cli cli_args::sbom::tests::extract_repository_strips_credentials
+3453	. ci:rust-test:         PASS [   0.013s] ( 1889/20222) pnpm-cli cli_args::sbom::tests::normalize_link_path_escape_returns_none
+3454	. ci:rust-test:         PASS [   0.014s] ( 1890/20222) pnpm-cli cli_args::sbom::tests::integrity_string_publishes_only_verified_hashes
+3455	. ci:rust-test:         PASS [   0.013s] ( 1891/20222) pnpm-cli cli_args::sbom::tests::normalize_link_path_simple
+3456	. ci:rust-test:         PASS [   0.014s] ( 1892/20222) pnpm-cli cli_args::sbom::tests::normalize_link_path_relative
+3457	. ci:rust-test:         PASS [   0.013s] ( 1893/20222) pnpm-cli cli_args::sbom::tests::normalize_link_path_to_parent
+3458	. ci:rust-test:         PASS [   0.014s] ( 1894/20222) pnpm-cli cli_args::sbom::tests::normalize_link_path_to_root
+3459	. ci:rust-test:         PASS [   0.014s] ( 1895/20222) pnpm-cli cli_args::sbom::tests::peer_names_empty_when_no_peers
+3460	. ci:rust-test:         PASS [   0.014s] ( 1896/20222) pnpm-cli cli_args::sbom::tests::peer_names_excludes_regular_deps
+3461	. ci:rust-test:         PASS [   0.013s] ( 1897/20222) pnpm-cli cli_args::sbom::tests::platform_incompatible_optional_keeps_optional_package_for_current_platform
+3462	. ci:rust-test:         PASS [   0.014s] ( 1898/20222) pnpm-cli cli_args::sbom::tests::platform_incompatible_optional_ignores_non_optional_packages
+3463	. ci:rust-test:         PASS [   0.014s] ( 1899/20222) pnpm-cli cli_args::sbom::tests::platform_incompatible_optional_skips_optional_package_for_another_platform
+3464	. ci:rust-test:         PASS [   0.013s] ( 1900/20222) pnpm-cli cli_args::sbom::tests::sanitize_registry_url_strips_credentials_and_rejects_malformed_urls
+3465	. ci:rust-test:         PASS [   0.013s] ( 1901/20222) pnpm-cli cli_args::sbom::tests::sanitize_spdx_id_preserves_valid_chars
+3466	. ci:rust-test:         PASS [   0.014s] ( 1902/20222) pnpm-cli cli_args::sbom::tests::sanitize_spdx_id_replaces_special_chars
+3467	. ci:rust-test:         PASS [   0.013s] ( 1903/20222) pnpm-cli cli_args::sbom::tests::sanitized_registries_resolves_configured_prefix_and_rejects_missing_or_invalid_urls
+3468	. ci:rust-test:         PASS [   0.014s] ( 1904/20222) pnpm-cli cli_args::sbom::tests::split_scoped_name_unscoped
+3469	. ci:rust-test:         PASS [   0.014s] ( 1905/20222) pnpm-cli cli_args::sbom::tests::split_scoped_name_scoped
+3470	. ci:rust-test:         PASS [   0.013s] ( 1906/20222) pnpm-cli cli_args::sbom::tests::tarball_url_for_component_sanitizes_registries_and_omits_malformed_default_registry
+3471	. ci:rust-test:         PASS [   0.014s] ( 1907/20222) pnpm-cli cli_args::sbom::tests::url_without_credentials_ignores_userinfo_lookalikes_in_query
+3472	. ci:rust-test:         PASS [   0.014s] ( 1908/20222) pnpm-cli cli_args::sbom::tests::url_without_credentials_keeps_an_ssh_login
+3473	. ci:rust-test:         PASS [   0.013s] ( 1909/20222) pnpm-cli cli_args::sbom::tests::url_without_credentials_no_credentials
+3474	. ci:rust-test:         PASS [   0.013s] ( 1910/20222) pnpm-cli cli_args::sbom::tests::url_without_credentials_percent_encodes_whitespace
+3475	. ci:rust-test:         PASS [   0.013s] ( 1911/20222) pnpm-cli cli_args::sbom::tests::url_without_credentials_rejects_unparsable_values
+3476	. ci:rust-test:         PASS [   0.013s] ( 1912/20222) pnpm-cli cli_args::sbom::tests::url_without_credentials_removes_a_username_only_authority
+3477	. ci:rust-test:         PASS [   0.013s] ( 1913/20222) pnpm-cli cli_args::sbom::tests::url_without_credentials_removes_userinfo
+3478	. ci:rust-test:         PASS [   0.016s] ( 1914/20222) pnpm-cli cli_args::sbom::tests::workspace_relationships_do_not_depend_on_importer_order
+3479	. ci:rust-test:         PASS [   0.014s] ( 1915/20222) pnpm-cli cli_args::script_shortcut::tests::start_with_if_present_skips_when_script_and_server_js_are_missing
+3480	. ci:rust-test:         PASS [   0.014s] ( 1916/20222) pnpm-cli cli_args::script_shortcut::tests::test_fails_on_missing_script_without_if_present
+3481	. ci:rust-test:         PASS [   0.014s] ( 1917/20222) pnpm-cli cli_args::script_shortcut::tests::stop_fails_on_missing_script_without_if_present
+3482	. ci:rust-test:         PASS [   0.014s] ( 1918/20222) pnpm-cli cli_args::script_shortcut::tests::stop_with_if_present_skips_missing_script
+3483	. ci:rust-test:         PASS [   0.014s] ( 1919/20222) pnpm-cli cli_args::search::tests::search_url_preserves_path_prefix
+3484	. ci:rust-test:         PASS [   0.013s] ( 1920/20222) pnpm-cli cli_args::self_update::install_pnpm::tests::arm64_musl_runs_the_javascript_pnpm_below_v12
+3485	. ci:rust-test:         PASS [   0.014s] ( 1921/20222) pnpm-cli cli_args::self_update::install_pnpm::tests::assert_release_is_installable_allows_every_other_release
+3486	. ci:rust-test:         PASS [   0.013s] ( 1922/20222) pnpm-cli cli_args::self_update::install_pnpm::tests::assert_release_is_installable_refuses_the_broken_releases
+3487	. ci:rust-test:         PASS [   0.014s] ( 1923/20222) pnpm-cli cli_args::self_update::install_pnpm::tests::legacy_platform_dir_names
+3488	. ci:rust-test:         PASS [   0.014s] ( 1924/20222) pnpm-cli cli_args::self_update::install_pnpm::tests::build_engine_install_config_preserves_resolved_minimum_release_age_strict
+3489	. ci:rust-test:         PASS [   0.014s] ( 1925/20222) pnpm-cli cli_args::self_update::install_pnpm::tests::link_errors_when_the_native_binary_is_missing
+3490	. ci:rust-test:         PASS [   0.013s] ( 1926/20222) pnpm-cli cli_args::self_update::install_pnpm::tests::native_binary_linking_matches_pnpm_engine_layout
+3491	. ci:rust-test:         PASS [   0.013s] ( 1927/20222) pnpm-cli cli_args::self_update::install_pnpm::tests::next_platform_dir_names
+3492	. ci:rust-test:         PASS [   0.015s] ( 1928/20222) pnpm-cli cli_args::self_update::install_pnpm::tests::reuse_cached_engine_rejects_a_version_mismatch
+3493	. ci:rust-test:         PASS [   0.015s] ( 1929/20222) pnpm-cli cli_args::self_update::install_pnpm::tests::target_package_name_matches_pnpm_engine_layout
+3494	. ci:rust-test:         PASS [   0.013s] ( 1930/20222) pnpm-cli cli_args::self_update::install_pnpm::tests::x64_musl_runs_the_javascript_pnpm_before_pnpm_exe_shipped_a_musl_binary
+3495	. ci:rust-test:         PASS [   0.048s] ( 1931/20222) pnpm-cli cli_args::self_update::install_pnpm::tests::a_javascript_engine_that_cannot_start_is_not_finalized
+3496	. ci:rust-test:         PASS [   0.013s] ( 1932/20222) pnpm-cli cli_args::self_update::tests::a_project_pin_message_does_not_hide_the_global_switch
+3497	. ci:rust-test:         PASS [   0.015s] ( 1933/20222) pnpm-cli cli_args::self_update::tests::assert_javascript_pnpm_runs_rejects_an_engine_without_a_pnpm_bin
+3498	. ci:rust-test:         PASS [   0.019s] ( 1934/20222) pnpm-cli cli_args::self_update::tests::homebrew_formula_names_the_keg_that_holds_the_executable
+3499	. ci:rust-test:         PASS [   0.017s] ( 1935/20222) pnpm-cli cli_args::self_update::tests::implicit_latest_message_mentions_minimum_release_age_when_registry_latest_is_not_older
+3500	. ci:rust-test:         PASS [   0.015s] ( 1936/20222) pnpm-cli cli_args::self_update::tests::implicit_latest_message_names_both_versions_when_registry_latest_is_older_but_immature
+3501	. ci:rust-test:         PASS [   0.047s] ( 1937/20222) pnpm-cli cli_args::self_update::tests::assert_javascript_pnpm_runs_accepts_an_engine_that_executes
+3502	. ci:rust-test:         PASS [   0.045s] ( 1938/20222) pnpm-cli cli_args::self_update::tests::assert_javascript_pnpm_runs_reports_the_exit_code_of_an_engine_that_fails
+3503	. ci:rust-test:         PASS [   0.016s] ( 1939/20222) pnpm-cli cli_args::self_update::tests::implicit_latest_message_still_offers_downgrade_when_registry_latest_is_older
+3504	. ci:rust-test:         PASS [   0.014s] ( 1940/20222) pnpm-cli cli_args::self_update::tests::pin_specifier_records_the_resolved_pin_not_the_cli_dist_tag
+3505	. ci:rust-test:         PASS [   0.021s] ( 1941/20222) pnpm-cli cli_args::self_update::tests::is_installed_globally_requires_a_matching_global_install
+3506	. ci:rust-test:         PASS [   0.016s] ( 1942/20222) pnpm-cli cli_args::self_update::tests::self_update_does_not_create_a_missing_pnpm_home_dir
+3507	. ci:rust-test:         PASS [   0.040s] ( 1943/20222) pnpm-cli cli_args::self_update::tests::implicit_self_update_names_both_versions_when_the_immature_latest_is_older_than_the_pin
+3508	. ci:rust-test:         PASS [   0.036s] ( 1944/20222) pnpm-cli cli_args::self_update::tests::implicit_self_update_names_the_cutoff_when_the_pin_is_the_immature_latest
+3509	. ci:rust-test:         PASS [   0.019s] ( 1945/20222) pnpm-cli cli_args::self_update::tests::self_update_ignores_a_pnpm_home_dir_shim_whose_target_is_gone
+3510	. ci:rust-test:         PASS [   0.014s] ( 1946/20222) pnpm-cli cli_args::self_update::tests::self_update_installs_no_shim_where_none_exists
+3511	. ci:rust-test:         PASS [   0.022s] ( 1947/20222) pnpm-cli cli_args::self_update::tests::self_update_keeps_a_native_shim_named_pnpm
+3512	. ci:rust-test:         PASS [   0.023s] ( 1948/20222) pnpm-cli cli_args::self_update::tests::self_update_refreshes_a_pnpm_home_dir_shim_beside_an_unreadable_native_shim_sidecar
+3513	. ci:rust-test:         PASS [   2.051s] ( 1949/20222) pnpm-cli cli_args::pipeline::cache::tests::output_record_write_failures_are_reported
+3514	. ci:rust-test:         PASS [   0.026s] ( 1950/20222) pnpm-cli cli_args::self_update::tests::self_update_refreshes_the_shims_an_earlier_update_left_in_the_pnpm_home_dir
+3515	. ci:rust-test:         PASS [   0.019s] ( 1951/20222) pnpm-cli cli_args::self_update::tests::self_update_removes_an_executable_retired_from_the_pnpm_home_dir_by_an_earlier_update
+3516	. ci:rust-test:         PASS [   0.023s] ( 1952/20222) pnpm-cli cli_args::self_update::tests::self_update_replaces_a_standalone_executable_in_the_pnpm_home_dir
+3517	. ci:rust-test:         PASS [   0.023s] ( 1953/20222) pnpm-cli cli_args::self_update::tests::self_update_replaces_the_engine_installed_under_the_other_alias
+3518	. ci:rust-test:         PASS [   0.015s] ( 1954/20222) pnpm-cli cli_args::self_update::tests::self_update_restores_a_standalone_executable_when_linking_fails
+3519	. ci:rust-test:         PASS [   0.015s] ( 1955/20222) pnpm-cli cli_args::self_update::tests::self_update_retires_a_standalone_executable
+3520	. ci:rust-test:         PASS [   0.018s] ( 1956/20222) pnpm-cli cli_args::self_update::tests::self_update_republishes_global_shims_from_a_compatible_engine
+3521	. ci:rust-test:         PASS [   0.015s] ( 1957/20222) pnpm-cli cli_args::self_update::tests::version_constraint_preserves_pinning_style
+3522	. ci:rust-test:         PASS [   0.014s] ( 1958/20222) pnpm-cli cli_args::self_update::tests::version_lt_compares_semver
+3523	. ci:rust-test:         PASS [   0.019s] ( 1959/20222) pnpm-cli cli_args::self_update::tests::self_update_to_pnpm_without_native_shims_leaves_the_global_shims_alone
+3524	. ci:rust-test:         PASS [   0.024s] ( 1960/20222) pnpm-cli cli_args::self_update::tests::self_update_retires_a_standalone_executable_in_the_global_bin
+3525	. ci:rust-test:         PASS [   0.024s] ( 1961/20222) pnpm-cli cli_args::self_update::verify_engine::tests::a_fallback_signature_still_fails_over_a_tampered_integrity
+3526	. ci:rust-test:         PASS [   0.015s] ( 1962/20222) pnpm-cli cli_args::self_update::verify_engine::tests::a_native_engine_whose_snapshot_lists_no_platform_binaries_is_unverifiable
+3527	. ci:rust-test:         PASS [   0.015s] ( 1963/20222) pnpm-cli cli_args::self_update::verify_engine::tests::a_native_engine_verifies_the_host_platform_binary
+3528	. ci:rust-test:         PASS [   0.015s] ( 1964/20222) pnpm-cli cli_args::self_update::verify_engine::tests::a_native_engine_without_a_binary_for_the_host_is_refused
+3529	. ci:rust-test:         PASS [   0.015s] ( 1965/20222) pnpm-cli cli_args::self_update::verify_engine::tests::a_platform_binary_listed_by_the_javascript_pnpm_is_verified
+3530	. ci:rust-test:         PASS [   0.015s] ( 1966/20222) pnpm-cli cli_args::self_update::verify_engine::tests::an_engine_the_lockfile_does_not_pin_is_unverifiable
+3531	. ci:rust-test:         PASS [   0.016s] ( 1967/20222) pnpm-cli cli_args::self_update::verify_engine::tests::only_the_package_that_is_installed_is_verified
+3532	. ci:rust-test:         PASS [   0.016s] ( 1968/20222) pnpm-cli cli_args::self_update::verify_engine::tests::plain_version_reads_only_plain_references
+3533	. ci:rust-test:         PASS [   0.022s] ( 1969/20222) pnpm-cli cli_args::self_update::verify_engine::tests::does_not_retry_an_unavailable_fallback_registry
+3534	. ci:rust-test:         PASS [   0.023s] ( 1970/20222) pnpm-cli cli_args::self_update::verify_engine::tests::falls_back_to_the_canonical_registry_when_the_mirror_serves_no_signatures
+3535	. ci:rust-test:         PASS [   0.017s] ( 1971/20222) pnpm-cli cli_args::self_update::verify_engine::tests::reports_a_non_sha512_integrity_as_uncovered_without_consulting_any_registry
+3536	. ci:rust-test:         PASS [   0.023s] ( 1972/20222) pnpm-cli cli_args::self_update::verify_engine::tests::reports_absent_when_a_reachable_fallback_has_no_signed_release
+3537	. ci:rust-test:         PASS [   0.019s] ( 1973/20222) pnpm-cli cli_args::self_update::verify_engine::tests::reports_unreachable_when_neither_registry_can_provide_a_signature
+3538	. ci:rust-test:         PASS [   0.018s] ( 1974/20222) pnpm-cli cli_args::self_update::verify_engine::tests::signature_validates_accepts_a_trusted_unexpired_key
+3539	. ci:rust-test:         PASS [   0.026s] ( 1975/20222) pnpm-cli cli_args::self_update::verify_engine::tests::retries_a_packument_body_cut_off_before_its_content_length
+3540	. ci:rust-test:         PASS [   0.026s] ( 1976/20222) pnpm-cli cli_args::self_update::verify_engine::tests::retries_a_packument_body_that_does_not_parse
+3541	. ci:rust-test:         PASS [   0.019s] ( 1977/20222) pnpm-cli cli_args::self_update::verify_engine::tests::signature_validates_rejects_an_expired_key
+3542	. ci:rust-test:         PASS [   0.017s] ( 1978/20222) pnpm-cli cli_args::self_update::verify_engine::tests::the_javascript_pnpm_verifies_where_the_pinned_exe_has_no_host_binary
+3543	. ci:rust-test:         PASS [   0.020s] ( 1979/20222) pnpm-cli cli_args::self_update::verify_engine::tests::signature_validates_rejects_unknown_keyid_and_empty_signatures
+3544	. ci:rust-test:         PASS [   0.019s] ( 1980/20222) pnpm-cli cli_args::self_update::verify_engine::tests::tolerable_without_signature_requires_a_soft_category_and_a_non_canonical_registry
+3545	. ci:rust-test:         PASS [   0.025s] ( 1981/20222) pnpm-cli cli_args::self_update::verify_engine::tests::verifies_via_the_fallback_when_the_mirror_serves_an_unusable_signature
+3546	. ci:rust-test:         PASS [   0.015s] ( 1982/20222) pnpm-cli cli_args::set_script::tests::creates_scripts_object_when_absent
+3547	. ci:rust-test:         PASS [   0.015s] ( 1983/20222) pnpm-cli cli_args::set_script::tests::reject_unsafe_key_blocks_prototype_keys
+3548	. ci:rust-test:         PASS [   0.021s] ( 1984/20222) pnpm-cli cli_args::self_update::verify_engine::tests::verify_one_accepts_only_a_genuine_signature
+3549	. ci:rust-test:         PASS [   0.015s] ( 1985/20222) pnpm-cli cli_args::set_script::tests::replaces_a_non_object_scripts_field
+3550	. ci:rust-test:         PASS [   0.014s] ( 1986/20222) pnpm-cli cli_args::set_script::tests::uses_a_dotted_name_as_a_literal_key
+3551	. ci:rust-test:         PASS [   0.016s] ( 1987/20222) pnpm-cli cli_args::setup::gh_actions_env::tests::a_failing_target_does_not_skip_the_others
+3552	. ci:rust-test:         PASS [   0.016s] ( 1988/20222) pnpm-cli cli_args::setup::gh_actions_env::tests::each_available_target_is_written_independently
+3553	. ci:rust-test:         PASS [   0.015s] ( 1989/20222) pnpm-cli cli_args::setup::gh_actions_env::tests::env_files_named_by_the_environment_are_both_written
+3554	. ci:rust-test:         PASS [   0.018s] ( 1990/20222) pnpm-cli cli_args::setup::gh_actions_env::tests::files_receive_home_and_bin
+3555	. ci:rust-test:         PASS [   0.014s] ( 1991/20222) pnpm-cli cli_args::setup::gh_actions_env::tests::files_start_new_records_after_existing_content
+3556	. ci:rust-test:         PASS [   0.014s] ( 1992/20222) pnpm-cli cli_args::setup::gh_actions_env::tests::non_regular_targets_are_skipped
+3557	. ci:rust-test:         PASS [   0.016s] ( 1993/20222) pnpm-cli cli_args::setup::gh_actions_env::tests::missing_targets_are_not_created
+3558	. ci:rust-test:         PASS [   0.016s] ( 1994/20222) pnpm-cli cli_args::setup::gh_actions_env::tests::nothing_is_written_outside_gh_actions
+3559	. ci:rust-test:         PASS [   0.013s] ( 1995/20222) pnpm-cli cli_args::setup::gh_actions_env::tests::values_are_not_validated_outside_github_actions
+3560	. ci:rust-test:         PASS [   0.015s] ( 1996/20222) pnpm-cli cli_args::setup::gh_actions_env::tests::values_with_line_breaks_are_rejected_inside_github_actions
+3561	. ci:rust-test:         PASS [   0.016s] ( 1997/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::anywhere_guard_renders_the_outdated_setup_blocks
+3562	. ci:rust-test:         PASS [   0.016s] ( 1998/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::anywhere_guard_renders_the_v11_setup_blocks
+3563	. ci:rust-test:         PASS [   0.015s] ( 1999/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::bash_settings_appending_to_the_end_of_path
+3564	. ci:rust-test:         PASS [   0.017s] ( 2000/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::append_to_an_existing_config_file
+3565	. ci:rust-test:         PASS [   0.015s] ( 2001/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::bash_settings_with_proxy_var_sub_dir
+3566	. ci:rust-test:         PASS [   0.016s] ( 2002/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::bash_settings_without_proxy_variable
+3567	. ci:rust-test:         PASS [   0.018s] ( 2003/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::bash_settings_with_proxy_variable
+3568	. ci:rust-test:         PASS [   0.017s] ( 2004/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::fail_when_the_section_differs_and_overwrite_is_off
+3569	. ci:rust-test:         PASS [   0.017s] ( 2005/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::create_config_file_when_it_does_not_exist
+3570	. ci:rust-test:         PASS [   0.015s] ( 2006/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::find_section_absent_returns_none
+3571	. ci:rust-test:         PASS [   0.017s] ( 2007/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::find_section_extracts_the_inner_settings
+3572	. ci:rust-test:         PASS [   0.018s] ( 2008/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::fish_settings_with_proxy_var_sub_dir
+3573	. ci:rust-test:         PASS [   0.017s] ( 2009/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::fish_settings_without_proxy_variable
+3574	. ci:rust-test:         PASS [   0.018s] ( 2010/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::nu_settings_appending_to_the_end_of_path
+3575	. ci:rust-test:         PASS [   0.018s] ( 2011/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::nu_settings_with_proxy_var_sub_dir
+3576	. ci:rust-test:         PASS [   0.016s] ( 2012/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::proxy_value_is_single_quote_escaped_against_injection
+3577	. ci:rust-test:         PASS [   0.017s] ( 2013/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::pwsh_profile_is_under_dot_config_when_xdg_config_home_is_unset_or_empty
+3578	. ci:rust-test:         PASS [   0.016s] ( 2014/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::pwsh_profile_is_under_xdg_config_home_when_set
+3579	. ci:rust-test:         PASS [   0.016s] ( 2015/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::pwsh_profile_needs_a_home_dir_without_xdg_config_home
+3580	. ci:rust-test:         PASS [   0.017s] ( 2016/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::pwsh_settings_appending_to_the_end_of_path
+3581	. ci:rust-test:         PASS [   0.016s] ( 2017/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::pwsh_settings_with_proxy_var_sub_dir
+3582	. ci:rust-test:         PASS [   0.015s] ( 2018/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::rejects_pnpm_home_with_a_path_separator
+3583	. ci:rust-test:         PASS [   0.016s] ( 2019/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::replace_section_swaps_the_block
+3584	. ci:rust-test:         PASS [   0.018s] ( 2020/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::replace_the_outdated_section_without_overwrite
+3585	. ci:rust-test:         PASS [   0.016s] ( 2021/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::replace_when_the_section_differs_and_overwrite_is_on
+3586	. ci:rust-test:         PASS [   0.016s] ( 2022/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::setup_pwsh_shell_creates_the_profile_and_then_skips_it
+3587	. ci:rust-test:         PASS [   0.018s] ( 2023/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::skip_when_the_config_is_already_present
+3588	. ci:rust-test:         PASS [   0.016s] ( 2024/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::update_shell_config_appends_when_only_comment_present
+3589	. ci:rust-test:         PASS [   0.017s] ( 2025/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::update_shell_config_ignores_comments_mentioning_pnpm_home_and_path
+3590	. ci:rust-test:         PASS [   0.018s] ( 2026/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::update_shell_config_preserves_surrounding_aliases_and_nvm_lines
+3591	. ci:rust-test:         PASS [   0.020s] ( 2027/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::update_shell_config_prioritizes_generated_env_block_over_later_custom_path_block
+3592	. ci:rust-test:         PASS [   0.017s] ( 2028/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::update_shell_config_prioritizes_path_block_over_later_block_mentioning_pnpm
+3593	. ci:rust-test:         PASS [   0.017s] ( 2029/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::update_shell_config_selects_path_section_when_multiple_sections_exist
+3594	. ci:rust-test:         PASS [   0.014s] ( 2030/20222) pnpm-cli cli_args::setup::path_extender::windows::tests::a_user_path_reference_to_path_is_the_machine_path
+3595	. ci:rust-test:         PASS [   0.016s] ( 2031/20222) pnpm-cli cli_args::setup::path_extender::posix::tests::update_shell_config_skips_an_equivalent_crlf_section
+3596	. ci:rust-test:         PASS [   0.016s] ( 2032/20222) pnpm-cli cli_args::setup::path_extender::windows::tests::a_user_path_resolves_a_machine_variable_in_the_machine_scope
+3597	. ci:rust-test:         PASS [   0.016s] ( 2033/20222) pnpm-cli cli_args::setup::path_extender::windows::tests::first_number_extracts_the_code_page
+3598	. ci:rust-test:         PASS [   0.016s] ( 2034/20222) pnpm-cli cli_args::setup::path_extender::windows::tests::matches_the_name_case_insensitively
+3599	. ci:rust-test:         PASS [   0.014s] ( 2035/20222) pnpm-cli cli_args::setup::path_extender::windows::tests::mode_falls_back_to_mode_when_mode_com_not_found
+3600	. ci:rust-test:         PASS [   0.015s] ( 2036/20222) pnpm-cli cli_args::setup::path_extender::windows::tests::missing_value_returns_none
+3601	. ci:rust-test:         PASS [   0.020s] ( 2037/20222) pnpm-cli cli_args::setup::path_extender::windows::tests::mode_prefers_mode_com_when_available
+3602	. ci:rust-test:         PASS [   0.016s] ( 2038/20222) pnpm-cli cli_args::setup::path_extender::windows::tests::persisted_path_expands_each_scope_with_its_own_variables
+3603	. ci:rust-test:         PASS [   0.019s] ( 2039/20222) pnpm-cli cli_args::setup::path_extender::windows::tests::mode_propagates_non_not_found_errors_without_fallback
+3604	. ci:rust-test:         PASS [   0.016s] ( 2040/20222) pnpm-cli cli_args::setup::path_extender::windows::tests::reads_a_value_by_name
+3605	. ci:rust-test:         PASS [   0.016s] ( 2041/20222) pnpm-cli cli_args::setup::path_extender::windows::tests::persisted_path_expands_only_expandable_values
+3606	. ci:rust-test:         PASS [   0.017s] ( 2042/20222) pnpm-cli cli_args::setup::path_extender::windows::tests::rejects_pnpm_home_that_would_split_the_path
+3607	. ci:rust-test:         PASS [   0.017s] ( 2043/20222) pnpm-cli cli_args::setup::path_extender::windows::tests::refuses_to_replace_a_different_value_and_names_the_current_one
+3608	. ci:rust-test:         PASS [   0.018s] ( 2044/20222) pnpm-cli cli_args::setup::path_extender::windows::tests::render_report_lists_changed_variables
+3609	. ci:rust-test:         PASS [   0.017s] ( 2045/20222) pnpm-cli cli_args::setup::path_extender::windows::tests::skips_a_matching_value_when_the_registry_type_is_correct
+3610	. ci:rust-test:         PASS [   0.019s] ( 2046/20222) pnpm-cli cli_args::setup::path_extender::windows::tests::rewrites_a_matching_value_when_the_registry_type_is_wrong
+3611	. ci:rust-test:         PASS [   0.018s] ( 2047/20222) pnpm-cli cli_args::setup::path_extender::windows::tests::skips_an_unrelated_name_holding_a_multibyte_character
+3612	. ci:rust-test:         PASS [   0.018s] ( 2048/20222) pnpm-cli cli_args::setup::path_extender::windows::tests::split_registry_path_drops_quotes_and_keeps_quoted_separators
+3613	. ci:rust-test:         PASS [   0.016s] ( 2049/20222) pnpm-cli cli_args::setup::tests::created_powershell_profile_reports_the_dot_source_hint
+3614	. ci:rust-test:         PASS [   0.018s] ( 2050/20222) pnpm-cli cli_args::setup::tests::created_config_reports_the_source_hint
+3615	. ci:rust-test:         PASS [   0.033s] ( 2051/20222) pnpm-cli cli_args::setup::tests::alias_scripts_are_written_and_executable
+3616	. ci:rust-test:         PASS [   0.019s] ( 2052/20222) pnpm-cli cli_args::setup::tests::no_changes_when_settings_are_unchanged
+3617	. ci:rust-test:         PASS [   0.017s] ( 2053/20222) pnpm-cli cli_args::setup::tests::no_modify_path_prints_export_lines_for_an_unknown_shell
+3618	. ci:rust-test:         PASS [   0.020s] ( 2054/20222) pnpm-cli cli_args::setup::tests::manual_setup_lines_quote_pnpm_home_as_a_literal
+3619	. ci:rust-test:         PASS [   0.019s] ( 2055/20222) pnpm-cli cli_args::setup::tests::no_changes_without_config_file
+3620	. ci:rust-test:         PASS [   0.018s] ( 2056/20222) pnpm-cli cli_args::setup::tests::no_modify_path_prints_powershell_instructions_on_windows
+3621	. ci:rust-test:         PASS [   0.018s] ( 2057/20222) pnpm-cli cli_args::setup::tests::no_modify_path_prints_nushell_syntax_for_nu
+3622	. ci:rust-test:         PASS [   0.021s] ( 2058/20222) pnpm-cli cli_args::setup::tests::no_modify_path_prints_fish_syntax_for_fish
+3623	. ci:rust-test:         PASS [   0.019s] ( 2059/20222) pnpm-cli cli_args::setup::tests::no_modify_path_prints_powershell_syntax_for_pwsh
+3624	. ci:rust-test:         PASS [   0.019s] ( 2060/20222) pnpm-cli cli_args::setup::tests::no_modify_path_prints_the_block_setup_writes_for_bash
+3625	. ci:rust-test:         PASS [   0.019s] ( 2061/20222) pnpm-cli cli_args::setup::tests::registry_read_failure_prints_powershell_instructions
+3626	. ci:rust-test:         PASS [   0.018s] ( 2062/20222) pnpm-cli cli_args::setup::tests::registry_write_failure_prints_powershell_instructions
+3627	. ci:rust-test:         PASS [   0.019s] ( 2063/20222) pnpm-cli cli_args::setup::tests::powershell_instructions_quote_pnpm_home_as_a_literal
+3628	. ci:rust-test:         PASS [   0.019s] ( 2064/20222) pnpm-cli cli_args::setup::tests::other_env_path_errors_fail_the_setup
+3629	. ci:rust-test:         PASS [   0.018s] ( 2065/20222) pnpm-cli cli_args::setup::tests::remove_legacy_homedir_shims_tolerates_missing_files
+3630	. ci:rust-test:         PASS [   0.021s] ( 2066/20222) pnpm-cli cli_args::setup::tests::sh_without_env_prints_the_lines_to_add_by_hand
+3631	. ci:rust-test:         PASS [   0.020s] ( 2067/20222) pnpm-cli cli_args::setup::tests::unknown_shell_prints_the_lines_to_add_by_hand
+3632	. ci:rust-test:         PASS [   0.021s] ( 2068/20222) pnpm-cli cli_args::setup::tests::standalone_manifest_declares_package_files
+3633	. ci:rust-test:         PASS [   0.073s] ( 2069/20222) pnpm-cli cli_args::setup::tests::remove_legacy_homedir_shims_unlinks_all_v10_names
+3634	. ci:rust-test:         PASS [   0.063s] ( 2070/20222) pnpm-cli cli_args::setup::tests::windows_report_omits_the_source_hint
+3635	. ci:rust-test:         PASS [   0.015s] ( 2071/20222) pnpm-cli cli_args::shadowing_pnpm::tests::a_failed_env_update_leaves_the_path_alone
+3636	. ci:rust-test:         PASS [   0.072s] ( 2072/20222) pnpm-cli cli_args::setup::tests::windows_alias_wrapper_removes_a_stale_ps1
+3637	. ci:rust-test:         PASS [   0.019s] ( 2073/20222) pnpm-cli cli_args::shadowing_pnpm::tests::a_global_bin_without_pnpm_still_counts_as_on_the_path
+3638	. ci:rust-test:         PASS [   0.021s] ( 2074/20222) pnpm-cli cli_args::shadowing_pnpm::tests::a_homebrew_keg_names_its_formula_in_the_removal_command
+3639	. ci:rust-test:         PASS [   0.017s] ( 2075/20222) pnpm-cli cli_args::shadowing_pnpm::tests::a_pnpm_ahead_of_the_global_bin_shadows_it
+3640	. ci:rust-test:         PASS [   0.018s] ( 2076/20222) pnpm-cli cli_args::shadowing_pnpm::tests::a_pnpm_in_the_pnpm_home_directory_is_pnpm_itself
+3641	. ci:rust-test:         PASS [   0.018s] ( 2077/20222) pnpm-cli cli_args::shadowing_pnpm::tests::a_pnpm_next_to_a_custom_global_bin_shadows_it
+3642	. ci:rust-test:         PASS [   0.016s] ( 2078/20222) pnpm-cli cli_args::shadowing_pnpm::tests::a_pnpm_shadows_a_global_bin_that_is_not_on_the_path_yet
+3643	. ci:rust-test:         PASS [   0.135s] ( 2079/20222) pnpm-cli cli_args::setup::tests::windows_alias_scripts::cmd_wrappers_call_the_shim_beside_them
+3644	. ci:rust-test:         PASS [   0.023s] ( 2080/20222) pnpm-cli cli_args::shadowing_pnpm::tests::a_project_dependency_is_not_an_npm_global_install
+3645	. ci:rust-test:         PASS [   0.018s] ( 2081/20222) pnpm-cli cli_args::shadowing_pnpm::tests::nothing_shadows_when_no_pnpm_is_on_the_path
+3646	. ci:rust-test:         PASS [   0.019s] ( 2082/20222) pnpm-cli cli_args::shadowing_pnpm::tests::a_shim_script_is_classified_by_its_contents
+3647	. ci:rust-test:         PASS [   0.022s] ( 2083/20222) pnpm-cli cli_args::shadowing_pnpm::tests::nothing_shadows_when_the_global_bin_comes_first
+3648	. ci:rust-test:         PASS [   0.021s] ( 2084/20222) pnpm-cli cli_args::shadowing_pnpm::tests::the_origin_is_read_off_the_executables_real_path
+3649	. ci:rust-test:         PASS [   0.022s] ( 2085/20222) pnpm-cli cli_args::shadowing_pnpm::tests::nothing_shadows_without_a_path
+3650	. ci:rust-test:         PASS [   0.022s] ( 2086/20222) pnpm-cli cli_args::shadowing_pnpm::tests::setup_looks_up_pnpm_on_the_path_new_shells_get
+3651	. ci:rust-test:         PASS [   0.026s] ( 2087/20222) pnpm-cli cli_args::shadowing_pnpm::tests::the_pnpm_home_on_the_path_does_not_count_as_the_global_bin
+3652	. ci:rust-test:         PASS [   0.021s] ( 2088/20222) pnpm-cli cli_args::shadowing_pnpm::tests::the_warning_for_an_unknown_origin_only_reorders_the_path
+3653	. ci:rust-test:         PASS [   0.021s] ( 2089/20222) pnpm-cli cli_args::shadowing_pnpm::tests::the_warning_names_the_removal_command_and_the_path_order
+3654	. ci:rust-test:         PASS [   0.023s] ( 2090/20222) pnpm-cli cli_args::shim::tests::a_bin_name_with_an_extension_is_still_discovered
+3655	. ci:rust-test:         PASS [   0.021s] ( 2091/20222) pnpm-cli cli_args::shim::tests::a_binary_in_the_global_bin_slot_is_not_a_virtual_shim
+3656	. ci:rust-test:         PASS [   0.077s] ( 2092/20222) pnpm-cli cli_args::shim::tests::a_generated_shim_names_the_package_it_stands_for
+3657	. ci:rust-test:         PASS [   0.077s] ( 2093/20222) pnpm-cli cli_args::shim::tests::a_global_disable_is_not_undone_by_installing_a_package_manager
+3658	. ci:rust-test:         PASS [   0.078s] ( 2094/20222) pnpm-cli cli_args::shim::tests::a_shim_with_a_real_target_is_not_reported
+3659	. ci:rust-test:         PASS [   0.069s] ( 2095/20222) pnpm-cli cli_args::shim::tests::failed_publication_retains_intent_for_a_retry
+3660	. ci:rust-test:         PASS [   0.020s] ( 2096/20222) pnpm-cli cli_args::shim::tests::restoration_state_rejects_invalid_package_owners
+3661	. ci:rust-test:         PASS [   0.027s] ( 2097/20222) pnpm-cli cli_args::shim::tests::only_the_named_package_s_shims_are_reported
+3662	. ci:rust-test:         PASS [   0.027s] ( 2098/20222) pnpm-cli cli_args::shim::tests::installing_a_package_manager_globally_records_the_opt_in
+3663	. ci:rust-test:         PASS [   0.019s] ( 2099/20222) pnpm-cli cli_args::shim::tests::restoration_state_rejects_unsafe_bin_names
+3664	. ci:rust-test:         PASS [   0.021s] ( 2100/20222) pnpm-cli cli_args::shim::tests::restoration_state_round_trips_scoped_packages_and_bins
+3665	. ci:rust-test:         PASS [   0.020s] ( 2101/20222) pnpm-cli cli_args::stage::approve::tests::a_dependent_of_an_unpublished_package_is_blocked
+3666	. ci:rust-test:         PASS [   0.019s] ( 2102/20222) pnpm-cli cli_args::stage::approve::tests::a_described_staged_version_is_stripped_of_terminal_control_characters
+3667	. ci:rust-test:         PASS [   0.021s] ( 2103/20222) pnpm-cli cli_args::stage::approve::tests::a_described_staged_version_with_an_invalid_package_name_carries_no_name
+3668	. ci:rust-test:         PASS [   0.017s] ( 2104/20222) pnpm-cli cli_args::stage::approve::tests::a_described_staged_version_without_a_uuid_id_is_dropped
+3669	. ci:rust-test:         PASS [   0.017s] ( 2105/20222) pnpm-cli cli_args::stage::approve::tests::a_repeated_stage_id_is_approved_once_whatever_its_spelling
+3670	. ci:rust-test:         PASS [   0.018s] ( 2106/20222) pnpm-cli cli_args::stage::approve::tests::a_staged_version_is_named_by_its_package_and_falls_back_to_its_id
+3671	. ci:rust-test:         PASS [   0.016s] ( 2107/20222) pnpm-cli cli_args::stage::approve::tests::npm_alias_ranges_with_an_empty_set_match_every_version
+3672	. ci:rust-test:         PASS [   0.017s] ( 2108/20222) pnpm-cli cli_args::stage::approve::tests::npm_aliases_to_tags_keep_their_alias_name
+3673	. ci:rust-test:         PASS [   0.017s] ( 2109/20222) pnpm-cli cli_args::stage::approve::tests::packages_without_dependencies_keep_their_selection_order
+3674	. ci:rust-test:         PASS [   0.016s] ( 2110/20222) pnpm-cli cli_args::stage::approve::tests::published_npm_aliases_are_resolved_to_their_real_package_names
+3675	. ci:rust-test:         PASS [   0.017s] ( 2111/20222) pnpm-cli cli_args::stage::approve::tests::selected_dependencies_are_approved_before_their_dependents
+3676	. ci:rust-test:         PASS [   0.019s] ( 2112/20222) pnpm-cli cli_args::stage::approve::tests::stage_ids_are_validated_as_uuids
+3677	. ci:rust-test:         PASS [   0.021s] ( 2113/20222) pnpm-cli cli_args::stage::tests::create_tarball_filename_normalizes_scoped_names_and_appends_the_suffix
+3678	. ci:rust-test:         PASS [   0.021s] ( 2114/20222) pnpm-cli cli_args::stage::tests::create_tarball_filename_rejects_traversal_through_name_and_version
+3679	. ci:rust-test:         PASS [   0.022s] ( 2115/20222) pnpm-cli cli_args::stage::approve::tests::the_picker_shows_the_tag_and_who_staged_it
+3680	. ci:rust-test:         FAIL [   0.900s] ( 2116/20222) pnpm-cli cli_args::self_update::install_pnpm::tests::run_install_leaves_the_caller_workspace_alone_without_a_target
+3681	. ci:rust-test:   stdout ───
+3682	. ci:rust-test:
+3683	. ci:rust-test:     running 1 test
+3684	. ci:rust-test:     test cli_args::self_update::install_pnpm::tests::run_install_leaves_the_caller_workspace_alone_without_a_target ... FAILED
+3685	. ci:rust-test:
+3686	. ci:rust-test:     failures:
+3687	. ci:rust-test:
+3688	. ci:rust-test:     failures:
+3689	. ci:rust-test:         cli_args::self_update::install_pnpm::tests::run_install_leaves_the_caller_workspace_alone_without_a_target
+3690	. ci:rust-test:
+3691	. ci:rust-test:     test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 2630 filtered out; finished in 0.89s
+3692	. ci:rust-test:
+3693	. ci:rust-test:   stderr ───
+3694	. ci:rust-test:
+3695	. ci:rust-test:     thread 'cli_args::self_update::install_pnpm::tests::run_install_leaves_the_caller_workspace_alone_without_a_target' (5632) panicked at pnpr\crates\pnpr-fixtures\src\lib.rs:281:23:
+3696	. ci:rust-test:     remove unusable registry fixture storage at C:\runner\_work\pnpm\pnpm\target\pnpr-fixtures\storage.stale.8824.1: Access is denied. (os error 5)
+3697	. ci:rust-test:     note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+3698	. ci:rust-test:
+3699	. ci:rust-test:   Cancelling due to test failure: 7 tests still running
+3700	. ci:rust-test:         PASS [   0.022s] ( 2117/20222) pnpm-cli cli_args::stage::tests::is_uuid_accepts_hyphenated_uuids_only
+3701	. ci:rust-test:         PASS [   0.021s] ( 2118/20222) pnpm-cli cli_args::stage::tests::parse_package_filter_accepts_bare_names_and_star
+3702	. ci:rust-test:         PASS [   0.021s] ( 2119/20222) pnpm-cli cli_args::stage::tests::parse_package_filter_rejects_version_specifiers
+3703	. ci:rust-test:         PASS [   0.022s] ( 2120/20222) pnpm-cli cli_args::stage::tests::render_stage_item_orders_known_fields_and_appends_the_rest
+3704	. ci:rust-test:         PASS [   0.425s] ( 2121/20222) pnpm-cli cli_args::setup::tests::windows_alias_scripts::cmd_wrappers_pass_arguments_and_exit_code_through_a_batchless_shim
+3705	. ci:rust-test:         PASS [   1.096s] ( 2122/20222) pnpm-cli cli_args::self_update::install_pnpm::tests::run_install_persists_minimum_release_age_excludes_to_target_workspace
+3706	. ci:rust-test:         PASS [   1.138s] ( 2123/20222) pnpm-cli cli_args::self_update::install_pnpm::tests::run_install_ignores_an_ambient_workspace_manifest_above_the_install_dir
+3707	. ci:rust-test: ────────────
+3708	. ci:rust-test:      Summary [   9.670s] 2123/20222 tests run: 2122 passed, 1 failed, 73 skipped
+3709	. ci:rust-test:         FAIL [   0.900s] ( 2116/20222) pnpm-cli cli_args::self_update::install_pnpm::tests::run_install_leaves_the_caller_workspace_alone_without_a_target
+3710	. ci:rust-test: warning: 18099/20222 tests were not run due to test failure (run with --no-fail-fast to run all tests, or run with --max-fail)
+3711	. ci:rust-test: error: test run failed
+3712	. ci:rust-test: error: recipe `test-pacquet` failed on line 99 with exit code 100
+3713	. ci:rust-test: Failed
+3714	[ELIFECYCLE] Command failed with exit code 100.
+3715	Pipeline "rust-test": 12 tasks, 0 passed (0 from cache), 1 failed, 11 skipped.
+3716	Report: C:\Users\runneradmin\AppData\Local\pnpm-cache\pipeline\8dcaf31d0943edda5d9f3ef226dfdd02\runs\1797897153888-5602e79132054c424ed2abe42632f8c1
+3717	Error: ERR_PNPM_PIPELINE_FAIL
+3718
+3719	  × "pnpm pipeline" failed in 1 tasks
+3720
+3721	##[error]Process completed with exit code 1.
+3722	##[group]Run $dumps = Join-Path $env:RUNNER_TEMP crash-dumps
+3723	$dumps = Join-Path $env:RUNNER_TEMP crash-dumps
+3724	$found = Get-ChildItem $dumps -Filter *.dmp -ErrorAction SilentlyContinue
+3725	if (-not $found) { exit 0 }
+3726	foreach ($dump in $found) {
+3727	  $image = $dump.Name -replace '\.\d+\.dmp$', ''
+3728	  $stem = [IO.Path]::GetFileNameWithoutExtension($image)
+3729	  Get-ChildItem target\debug, target\debug\deps -File -ErrorAction SilentlyContinue |
+3730	    Where-Object { $_.Name -eq $image -or $_.Name -eq "$stem.pdb" } |
+3731	    Copy-Item -Destination $dumps -Force
+3732	}
+3733	Get-ChildItem $dumps | Format-Table Name, Length
+3734	"path=$dumps" >> $env:GITHUB_OUTPUT
+3735	shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+3736	env:
+3737	  CARGO_PROFILE_DEV_DEBUG: line-tables-only
+3738	  CARGO_PROFILE_TEST_DEBUG: line-tables-only
+3739	  RUST_TEST_SHARED_BUILD: 1
+3740	  AWS_LC_SYS_NO_JITTER_ENTROPY: 1
+3741	  SCCACHE_SCOPE: pr19291
+3742	  BLACKSMITH_RUNNER_MESSAGE_WAIT_MS: 176
+3743	  BLACKSMITH_RUNNER_ACQUIRE_JOB_MS: 667
+3744	  GITHUB_REPO_NAME: pnpm/pnpm
+3745	  CACHE_ON_FAILURE: false
+3746	  CARGO_INCREMENTAL: 0
+3747	  PNPM_HOME: C:\Users\runneradmin\setup-pnpm
+3748	  PNPM_CONFIG_GLOBAL_SHIMS: {"node":false}
+3749	  CARGO_TARGET_X86_64_PC_WINDOWS_MSVC_RUNNER: C:\runner\_work\_temp\error-mode-tools\reset-error-mode.exe
+3750	  pythonLocation: C:\hostedtoolcache\windows\Python\3.13.15\x64
+3751	  PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.13.15\x64/lib/pkgconfig
+3752	  Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.13.15\x64
+3753	  Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.13.15\x64
+3754	  Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.13.15\x64
+3755	##[endgroup]
+3756	Post job cleanup.
+3757	Post job cleanup.
+3758	##[start-action display=Cache on 19291/merge;id=__c49caa6a-99c0-4466-92f7-416a9336a528.__Swatinem_rust-cache]
+3759	##[end-action id=__c49caa6a-99c0-4466-92f7-416a9336a528.__Swatinem_rust-cache;outcome=skipped;conclusion=skipped;duration_ms=0]
+3760	Post job cleanup.
+3761	[command]"C:\Program Files\Git\bin\git.exe" version
+3762	git version 2.55.0.windows.4
+3763	Temporarily overriding HOME='C:\runner\_work\_temp\b989f621-8d60-4076-9ced-fd3ac3c4385f' before making global git config changes
+3764	Adding repository directory to the temporary git global config as a safe directory
+3765	[command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory C:\runner\_work\pnpm\pnpm
+3766	Removing SSH command configuration
+3767	[command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+3768	[command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+3769	Removing HTTP extra header
+3770	[command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+3771	[command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+3772	Removing includeIf entries pointing to credentials config files
+3773	[command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+3774	[command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+3775	A job completed hook has been configured by the self-hosted runner administrator
+3776	##[group]Run 'C:\job_completed.ps1'
+3777	shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+3778	env:
+3779	  BLACKSMITH_RUNNER_MESSAGE_WAIT_MS: 176
+3780	  BLACKSMITH_RUNNER_ACQUIRE_JOB_MS: 667
+3781	  BLACKSMITH_CHECK_RUN_ID: 157216828464
+3782	  BLACKSMITH_JOB_DISPLAY_NAME: Rust CI / Test / windows
+3783	  GITHUB_ACTIONS_CACHE_MODE: write
+3784	##[endgroup]
+3785	No active SSH sessions detected. Proceeding with shutdown immediately.
+3786	Cleaning up orphan processes
+3787	Terminate orphan process: pid (10092) (nginx)
+3788	Terminate orphan process: pid (2624) (nginx)
+3789	Terminate orphan process: pid (7452) (conhost)
+3790	Terminate orphan process: pid (3192) (vctip)

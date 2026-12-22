@@ -1,0 +1,409 @@
+0	The job has exceeded the maximum execution time of 30m0s
+0	No files were found with the provided path: cilium-junits/*.xml. No artifacts will be uploaded.
+0	The operation was canceled.
+2611	curl: (22) The requested URL returned error: 503
+2612	curl: (22) The requested URL returned error: 503
+2613
+2614	  [.] Action [client-egress-l7-extra-tls-headers/pod-to-world-with-extra-tls-intercept:https-to-k8s.io.-0: cilium-test-1/client-645b68dcf7-9s85l (10.244.1.171) -> k8s.io.-https (k8s.io.:443)]
+2615	.  [.] Action [client-egress-l7-extra-tls-headers/pod-to-world-with-extra-tls-intercept:https-to-one.one.one.one.-1: cilium-test-1/client2-66475877c6-pxcz8 (10.244.1.198) -> one.one.one.one.-https (one.one.one.one.:443)]
+2616	##[error]The operation was canceled.
+2761	##[endgroup]
+2762	##[end-action id=__self_4.features_tested.__run;outcome=success;conclusion=success;duration_ms=456]
+2763	##[start-action display=Report summary for features enabled on the agent;id=__self_4.features_tested.__run_2]
+2764	##[group]Run echo ""                                        >> "$GITHUB_STEP_SUMMARY"
+2765	echo ""                                        >> "$GITHUB_STEP_SUMMARY"
+2766	echo "## Summary of all features tested"                  >> "$GITHUB_STEP_SUMMARY"
+2767	echo ""                                        >> "$GITHUB_STEP_SUMMARY"
+2768	echo "<details>"                               >> "$GITHUB_STEP_SUMMARY"
+2769	echo "  <summary>Click here to see</summary>"  >> "$GITHUB_STEP_SUMMARY"
+2770	echo ""                                        >> "$GITHUB_STEP_SUMMARY"
+2771	cat feature-status.md                          >> "$GITHUB_STEP_SUMMARY"
+2772	echo "</details>"                              >> "$GITHUB_STEP_SUMMARY"
+2773	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2774	env:
+2775	  KIND_CONFIG: .github/kind-config.yaml
+2776	  job_name: Installation and Migration Test
+2777	  REGISTRY: quay.io
+2778	  REGISTRY_DEV: quay.io
+2779	  BACKUP_REGISTRY: docker.io
+2780	  ORGANIZATION: cilium
+2781	  ORGANIZATION_DEV: cilium
+2782	  CHARTS_ORGANIZATION_DEV: cilium-charts-dev
+2783	  EGRESS_GATEWAY_HELM_VALUES: --helm-set=egressGateway.enabled=true
+2784	  BGP_CONTROL_PLANE_HELM_VALUES: --helm-set=bgpControlPlane.enabled=true
+2785	  CILIUM_CLI_RELEASE_REPO: cilium/cilium-cli
+2786	  CILIUM_CLI_VERSION: v0.20.3
+2787	  CILIUM_CLI_IMAGE_REPO: quay.io/cilium/cilium-cli-ci
+2788	  CILIUM_CLI_SKIP_BUILD: true
+2789	  CILIUM_CLI_CODE_OWNERS_PATHS: CODEOWNERS,TESTOWNERS
+2790	  CILIUM_CLI_EXCLUDE_OWNERS: @cilium/github-sec
+2791	  PUSH_TO_DOCKER_HUB: true
+2792	  GCP_PERF_RESULTS_BUCKET: gs://cilium-scale-results
+2793	  CILIUM_RUNTIME_IMAGE_PREFIX: quay.io/cilium/
+2794	  KIND_FAKE_EXTERNAL_TARGET_IMAGE: docker.io/library/nginx:1.31.11-alpine-slim@sha256:16e1ee2677b0d3bd86f318c5d92e53e77fd84ee60a51313f712b805367059865
+2795	  KIND_VERSION: v0.33.0
+2796	  KIND_K8S_IMAGE: quay.io/cilium/kindest-node:v1.33.4@sha256:59b665b0dc14d1fed52a9e172e4877bf00da1720aa2252128f91007544b0039d
+2797	  KIND_K8S_VERSION: v1.33.4
+2798	  GOPROXY: https://proxy.golang.org|https://proxy.golang.org/|direct
+2799	##[endgroup]
+2800	##[end-action id=__self_4.features_tested.__run_2;outcome=success;conclusion=success;duration_ms=18]
+2801	##[end-action id=__self_4.features_tested;outcome=success;conclusion=success;duration_ms=480]
+2802	##[start-action display=Post-test information gathering;id=__self_4.__run]
+2803	##[group]Run echo "=== Retrieve cluster state ==="
+2804	echo "=== Retrieve cluster state ==="
+2805	kubectl get pods --all-namespaces -o wide
+2806	cilium status
+2807	cilium sysdump --output-filename "cilium-sysdump-tests-ces-migrate"
+2808	shell: /usr/bin/bash {0}
+2809	env:
+2810	  KIND_CONFIG: .github/kind-config.yaml
+2811	  job_name: Installation and Migration Test
+2812	  REGISTRY: quay.io
+2813	  REGISTRY_DEV: quay.io
+2814	  BACKUP_REGISTRY: docker.io
+2815	  ORGANIZATION: cilium
+2816	  ORGANIZATION_DEV: cilium
+2817	  CHARTS_ORGANIZATION_DEV: cilium-charts-dev
+2818	  EGRESS_GATEWAY_HELM_VALUES: --helm-set=egressGateway.enabled=true
+2819	  BGP_CONTROL_PLANE_HELM_VALUES: --helm-set=bgpControlPlane.enabled=true
+2820	  CILIUM_CLI_RELEASE_REPO: cilium/cilium-cli
+2821	  CILIUM_CLI_VERSION: v0.20.3
+2822	  CILIUM_CLI_IMAGE_REPO: quay.io/cilium/cilium-cli-ci
+2823	  CILIUM_CLI_SKIP_BUILD: true
+2824	  CILIUM_CLI_CODE_OWNERS_PATHS: CODEOWNERS,TESTOWNERS
+2825	  CILIUM_CLI_EXCLUDE_OWNERS: @cilium/github-sec
+2826	  PUSH_TO_DOCKER_HUB: true
+2827	  GCP_PERF_RESULTS_BUCKET: gs://cilium-scale-results
+2828	  CILIUM_RUNTIME_IMAGE_PREFIX: quay.io/cilium/
+2829	  KIND_FAKE_EXTERNAL_TARGET_IMAGE: docker.io/library/nginx:1.31.11-alpine-slim@sha256:16e1ee2677b0d3bd86f318c5d92e53e77fd84ee60a51313f712b805367059865
+2830	  KIND_VERSION: v0.33.0
+2831	  KIND_K8S_IMAGE: quay.io/cilium/kindest-node:v1.33.4@sha256:59b665b0dc14d1fed52a9e172e4877bf00da1720aa2252128f91007544b0039d
+2832	  KIND_K8S_VERSION: v1.33.4
+2833	  GOPROXY: https://proxy.golang.org|https://proxy.golang.org/|direct
+2834	##[endgroup]
+2835	=== Retrieve cluster state ===
+2836	NAMESPACE            NAME                                                  READY   STATUS    RESTARTS   AGE   IP             NODE                          NOMINATED NODE   READINESS GATES
+2837	cilium-test-1        client-645b68dcf7-9s85l                               1/1     Running   0          27m   10.244.1.171   chart-testing-worker          <none>           <none>
+2838	cilium-test-1        client2-66475877c6-pxcz8                              1/1     Running   0          27m   10.244.1.198   chart-testing-worker          <none>           <none>
+2839	cilium-test-1        client3-8644c5f569-fl5xs                              1/1     Running   0          27m   10.244.0.192   chart-testing-control-plane   <none>           <none>
+2840	cilium-test-1        echo-other-node-784886fbc4-qdjwz                      2/2     Running   0          27m   10.244.0.54    chart-testing-control-plane   <none>           <none>
+2841	cilium-test-1        echo-same-node-7c6478b6dd-bncwk                       2/2     Running   0          27m   10.244.1.154   chart-testing-worker          <none>           <none>
+2842	cilium-test-1        host-netns-g9k7b                                      1/1     Running   0          27m   172.18.0.3     chart-testing-control-plane   <none>           <none>
+2843	cilium-test-1        host-netns-trxbj                                      1/1     Running   0          27m   172.18.0.2     chart-testing-worker          <none>           <none>
+2844	cilium-test-1        l7-lb-687b55c77-j2xhb                                 2/2     Running   0          27m   10.244.0.136   chart-testing-control-plane   <none>           <none>
+2845	cilium-test-ccnp1    client-ccnp-df44777df-h6rfx                           1/1     Running   0          27m   10.244.0.94    chart-testing-control-plane   <none>           <none>
+2846	cilium-test-ccnp2    client-ccnp-df44777df-xz7tx                           1/1     Running   0          27m   10.244.1.199   chart-testing-worker          <none>           <none>
+2847	kube-system          cilium-5gntk                                          1/1     Running   0          27m   172.18.0.3     chart-testing-control-plane   <none>           <none>
+2848	kube-system          cilium-envoy-2ld59                                    1/1     Running   0          28m   172.18.0.2     chart-testing-worker          <none>           <none>
+2849	kube-system          cilium-envoy-tfrkj                                    1/1     Running   0          28m   172.18.0.3     chart-testing-control-plane   <none>           <none>
+2850	kube-system          cilium-operator-7ffc97d7d9-znvrn                      1/1     Running   0          27m   172.18.0.3     chart-testing-control-plane   <none>           <none>
+2851	kube-system          cilium-p44vj                                          1/1     Running   0          27m   172.18.0.2     chart-testing-worker          <none>           <none>
+2852	kube-system          coredns-674b8bbfcf-48kd4                              1/1     Running   0          28m   10.244.1.212   chart-testing-worker          <none>           <none>
+2853	kube-system          coredns-674b8bbfcf-wdxtd                              1/1     Running   0          28m   10.244.1.141   chart-testing-worker          <none>           <none>
+2854	kube-system          etcd-chart-testing-control-plane                      1/1     Running   0          28m   172.18.0.3     chart-testing-control-plane   <none>           <none>
+2855	kube-system          kube-apiserver-chart-testing-control-plane            1/1     Running   0          28m   172.18.0.3     chart-testing-control-plane   <none>           <none>
+2856	kube-system          kube-controller-manager-chart-testing-control-plane   1/1     Running   0          28m   172.18.0.3     chart-testing-control-plane   <none>           <none>
+2857	kube-system          kube-proxy-p6sv9                                      1/1     Running   0          28m   172.18.0.3     chart-testing-control-plane   <none>           <none>
+2858	kube-system          kube-proxy-wz5q9                                      1/1     Running   0          28m   172.18.0.2     chart-testing-worker          <none>           <none>
+2859	kube-system          kube-scheduler-chart-testing-control-plane            1/1     Running   0          28m   172.18.0.3     chart-testing-control-plane   <none>           <none>
+2860	local-path-storage   local-path-provisioner-7dc846544d-7z9cd               1/1     Running   0          28m   10.244.1.221   chart-testing-worker          <none>           <none>
+2861	    /¯¯\
+2862	 /¯¯\__/¯¯\    Cilium:             OK
+2863	 \__/¯¯\__/    Operator:           OK
+2864	 /¯¯\__/¯¯\    Envoy DaemonSet:    OK
+2865	 \__/¯¯\__/    Hubble Relay:       disabled
+2866	    \__/       ClusterMesh:        disabled
+2867
+2868	DaemonSet              cilium                   Desired: 2, Ready: 2/2, Available: 2/2
+2869	DaemonSet              cilium-envoy             Desired: 2, Ready: 2/2, Available: 2/2
+2870	Deployment             cilium-operator          Desired: 1, Ready: 1/1, Available: 1/1
+2871	Containers:            cilium                   Running: 2
+2872	                       cilium-envoy             Running: 2
+2873	                       cilium-operator          Running: 1
+2874	                       clustermesh-apiserver
+2875	                       hubble-relay
+2876	Cluster Pods:          11/11 managed by Cilium
+2877	Helm chart version:    1.18.18
+2878	Image versions         cilium             quay.io/cilium/cilium-ci:062c518a870ffc156a0c039f45048a2c70643152: 2
+2879	                       cilium-envoy       quay.io/cilium/cilium-envoy:v1.39.6-1797429936-be3ad306cce229ce1db92133f22896ce20ebaae8@sha256:1e8c95f83ea8b4837790e8277d0cacf585e8dfca29bcb0807967bc1a2c6e8411: 2
+2880	                       cilium-operator    quay.io/cilium/operator-generic-ci:062c518a870ffc156a0c039f45048a2c70643152: 1
+2881	🔍 Collecting sysdump with cilium-cli version: v0.20.3, args: [sysdump --output-filename cilium-sysdump-tests-ces-migrate]
+2882	🔮 Detected Cilium installation in namespace: "kube-system"
+2883	🔮 Detected Cilium operator in namespace: "kube-system"
+2884	ℹ️ Using default Cilium Helm release name: "cilium"
+2885	ℹ️ Using default Tetragon Helm release name: "tetragon"
+2886	ℹ️ Failed to detect Cilium SPIRE installation - using Cilium namespace as Cilium SPIRE namespace: "kube-system"
+2887	🔍 Collecting Kubernetes nodes
+2888	🔮 Detected Cilium features: map[bpf-lb-external-clusterip:Disabled cidr-match-nodes:Disabled cilium-spire:Disabled clustermesh-default-global-namespace:Disabled clustermesh-enable-endpoint-sync:Disabled cni-chaining:Disabled:none enable-bgp-control-plane:Disabled enable-egress-gateway:Disabled enable-encryption-strict-mode-egress:Disabled enable-envoy-config:Disabled enable-gateway-api:Disabled enable-ipsec:Disabled enable-local-redirect-policy:Disabled enable-policy-secrets-sync:Enabled enable-ztunnel:Disabled endpoint-routes:Disabled ingress-controller:Disabled ipam:Disabled:kubernetes ipv4:Enabled ipv6:Disabled loadbalancer-l7:Disabled multicast-enabled:Disabled policy-default-local-cluster:Disabled policy-secrets-only-from-secrets-namespace:Enabled subnet-topology:Disabled tunnel:Disabled:vxlan tunnel-port:Disabled:8472]
+2889	🔍 Collecting profiling data from Cilium pods
+2890	🔍 Collecting tracing data from Cilium pods
+2891	🔍 Collect Kubernetes nodes
+2892	🔍 Collecting Kubernetes events
+2893	🔍 Collect Kubernetes version
+2894	🔍 Collecting Kubernetes pods
+2895	🔍 Collecting Kubernetes namespaces
+2896	🔍 Collecting Kubernetes services
+2897	🔍 Collecting Kubernetes pods summary
+2898	🔍 Collecting Kubernetes endpoints
+2899	🔍 Collecting Kubernetes network policies
+2900	🔍 Collecting Kubernetes leases
+2901	🔍 Collecting Kubernetes endpointslices
+2902	🔍 Collecting Kubernetes nodes memory/cpu usage
+2903	🔍 Collecting Kubernetes metrics
+2904	🔍 Collecting Kubernetes pods memory/cpu usage
+2905	🔍 Collecting Kubernetes nodes disk usage
+2906	🔍 Collecting Cilium network policies
+2907	🔍 Collecting crashed test pod logs
+2908	🔍 Collecting Cilium Egress Gateway policies
+2909	🔍 Collecting Cilium cluster-wide network policies
+2910	🔍 Collecting Cilium local redirect policies
+2911	🔍 Collecting Cilium endpoints
+2912	🔍 Collecting Cilium endpoint slices
+2913	🔍 Collecting Cilium identities
+2914	🔍 Collecting Cilium nodes
+2915	🔍 Collecting Cilium Node Configs
+2916	🔍 Collecting Ingresses
+2917	🔍 Collecting IngressClasses
+2918	I1221 02:06:21.057991   68186 warnings.go:107] "Warning: v1 Endpoints is deprecated in v1.33+; use discovery.k8s.io/v1 EndpointSlice"
+2919	🔍 Collecting Cilium L2 Announcement Policies
+2920	🔍 Checking if cilium-etcd-secrets exists in kube-system namespace
+2921	🔍 Collecting the Cilium daemonset(s)
+2922	🔍 Collecting the Cilium Node Init daemonset
+2923	🔍 Collecting the Cilium Envoy daemonset
+2924	🔍 Collecting the Cilium Envoy configuration
+2925	🔍 Collecting the Hubble Relay configuration
+2926	🔍 Collecting the Cilium configuration
+2927	🔍 Collecting the Hubble daemonset
+2928	🔍 Collecting the Hubble UI deployment
+2929	🔍 Collecting the Hubble generate certs cronjob
+2930	🔍 Collecting the Hubble cert-manager certificates
+2931	🔍 Collecting the Hubble generate certs pod logs
+2932	🔍 Collecting the Cilium operator deployment
+2933	🔍 Collecting the Hubble Relay deployment
+2934	⚠️ Daemonset "cilium-node-init" not found in namespace "kube-system" - this is expected if Node Init DaemonSet is not enabled
+2935	🔍 Collecting the Cilium operator metrics
+2936	⚠️ cronjob "hubble-generate-certs" not found in namespace "kube-system" - this is expected if auto TLS is not enabled or if not using hubble.auto.tls.method=cronjob
+2937	⚠️ Deployment with label "k8s-app=hubble-ui" not found in namespace "kube-system" - this is expected if Hubble UI is not enabled
+2938	🔍 Collecting the Cilium operator debug information
+2939	🔍 Collecting the clustermesh debug information, metrics and gops stats
+2940	⚠️ Deployment with label "k8s-app=hubble-relay" not found in namespace "kube-system" - this is expected if Hubble is not enabled
+2941	Secret "cilium-etcd-secrets" not found in namespace "kube-system" - this is expected when using the CRD KVStore
+2942	I1221 02:06:22.238808   68186 request.go:754] "Waited before sending request" delay="1.157666506s" reason="client-side throttling, not priority and fairness" verb="GET" URL="https://127.0.0.1:39173/api/v1/namespaces/kube-system/pods?labelSelector=k8s-app%3Dhubble-generate-certs"
+2943	🔍 Collecting the Cluster Mesh certgen cronjob
+2944	🔍 Collecting the Cluster Mesh cert-manager certificates
+2945	🔍 Collecting the 'clustermesh-apiserver' deployment
+2946	🔍 Collecting the Cluster Mesh certgen logs
+2947	🔍 Collecting the CNI configuration files from Cilium pods
+2948	🔍 Collecting gops stats from Cilium pods
+2949	🔍 Collecting the CNI configmap
+2950	🔍 Collecting gops stats from Cilium-operator pods
+2951	🔍 Collecting gops stats from Hubble pods
+2952	⚠️ Deployment "clustermesh-apiserver" not found in namespace "kube-system" - this is expected if 'clustermesh-apiserver' isn't enabled
+2953	⚠️ cronjob "clustermesh-apiserver-generate-certs" not found in namespace "kube-system" - this is expected if Cluster Mesh is not enabled, or certificates are not generated via certgen
+2954	🔍 Collecting gops stats from Hubble Relay pods
+2955	🔍 Collecting bugtool output from Cilium pods
+2956	🔍 Collecting profiling data from Cilium Operator pods
+2957	🔍 Collecting logs from Cilium pods
+2958	🔍 Collecting logs from crashing Cilium pods
+2959	🔍 Collecting logs from Cilium Envoy pods
+2960	🔍 Collecting logs from Cilium Node Init pods
+2961	🔍 Collecting logs from Cilium operator pods
+2962	🔍 Collecting logs from 'clustermesh-apiserver' pods
+2963	🔍 Collecting logs from Hubble pods
+2964	🔍 Collecting logs from Hubble Relay pods
+2965	🔍 Collecting logs from Hubble UI pods
+2966	🔍 Collecting platform-specific data
+2967	🔍 Collecting kvstore data
+2968	🔍 Collecting Cilium Pod IP Pools
+2969	🔍 Collecting Cilium LoadBalancer IP Pools
+2970	🔍 Collecting Hubble flows from Cilium pods
+2971	🔍 Collecting Cilium CIDR Groups
+2972	🔍 Collecting logs from Tetragon pods
+2973	🔍 Collecting logs from Tetragon operator pods
+2974	🔍 Collecting bugtool output from Tetragon pods
+2975	🔍 Collecting Tetragon PodInfo custom resources
+2976	🔍 Collecting Tetragon configmap
+2977	🔍 Collecting Tetragon namespaced tracing policies
+2978	🔍 Collecting Tetragon tracing policies
+2979	🔍 Collecting Helm metadata from the Cilium release
+2980	🔍 Collecting Helm metadata from the Tetragon release
+2981	🔍 Collecting Helm values from the Cilium release
+2982	🔍 Collecting Helm values from the Tetragon release
+2983	⚠️ The following tasks failed, the sysdump may be incomplete:
+2984	⚠️ [12] Collecting Kubernetes nodes memory/cpu usage: failed to collect Kubernetes nodes memory/cpu usage: the server could not find the requested resource
+2985	⚠️ [14] Collecting Kubernetes pods memory/cpu usage: failed to collect Kubernetes pods memory/cpu usage: the server could not find the requested resource
+2986	⚠️ [18] Collecting Cilium Egress Gateway policies: failed to collect Cilium Egress Gateway policies: the server could not find the requested resource (get ciliumegressgatewaypolicies.cilium.io)
+2987	⚠️ [19] Collecting Cilium local redirect policies: failed to collect Cilium local redirect policies: the server could not find the requested resource (get ciliumlocalredirectpolicies.cilium.io)
+2988	⚠️ [35] Collecting the Hubble Relay configuration: failed to collect the Hubble Relay configuration: configmaps "hubble-relay-config" not found
+2989	⚠️ [40] Collecting the Hubble cert-manager certificates: failed to collect certificates (v1): the server could not find the requested resource
+2990	⚠️ cilium-operator-7ffc97d7d9-znvrn-cilium-operator-troubleshoot-clustermesh-<ts>.txt: failed to collect troubleshoot-clustermesh information from kube-system/cilium-operator-7ffc97d7d9-znvrn (cilium-operator): command failed (pod=kube-system/cilium-operator-7ffc97d7d9-znvrn, container=cilium-operator): command terminated with exit code 1: time=2026-12-21T02:06:21.251058833Z level=debug msg="Skipped reading configuration file" error="Config File \"cilium-operators\" Not Found in \"[/]\""
+2991	⚠️ Could not connect to the Cilium's API and retrieve the local cluster name
+2992
+2993	⚠️ [48] Collecting the Cluster Mesh cert-manager certificates: failed to collect certificates (v1): the server could not find the requested resource
+2994	⚠️ [76] Collecting Tetragon PodInfo custom resources: failed to collect podinfo (v1alpha1): the server could not find the requested resource
+2995	⚠️ [77] Collecting Tetragon tracing policies: failed to collect tracingpolicies (v1alpha1): the server could not find the requested resource
+2996	⚠️ [78] Collecting Tetragon namespaced tracing policies: failed to collect tracingpoliciesnamespaced (v1alpha1): the server could not find the requested resource
+2997	⚠️ [80] Collecting Helm metadata from the Tetragon release: failed to get the helm metadata from the release: unable to retrieve helm meta from release tetragon: release: not found
+2998	⚠️ [82] Collecting Helm values from the Tetragon release: failed to get the helm values from the release: unable to retrieve helm value from release tetragon: release: not found
+2999	⚠️ Please note that depending on your Cilium version and installation options, this may be expected
+3000	🗳 Compiling sysdump
+3001	✅ The sysdump has been saved to cilium-sysdump-tests-ces-migrate.zip
+3002	##[end-action id=__self_4.__run;outcome=success;conclusion=success;duration_ms=65117]
+3003	##[start-action display=Upload artifacts;id=__self_4.upload_sysdumps]
+3004	##[end-action id=__self_4.upload_sysdumps;outcome=skipped;conclusion=skipped;duration_ms=0]
+3005	##[start-action display=Upload JUnits [junit%5D;id=__self_4.upload_junits]
+3006	##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+3007	with:
+3008	  name: cilium-junits-tests-ces-migrate
+3009	  path: cilium-junits/*.xml
+3010	  if-no-files-found: warn
+3011	  compression-level: 6
+3012	  overwrite: false
+3013	  include-hidden-files: false
+3014	  archive: true
+3015	env:
+3016	  KIND_CONFIG: .github/kind-config.yaml
+3017	  job_name: Installation and Migration Test
+3018	  REGISTRY: quay.io
+3019	  REGISTRY_DEV: quay.io
+3020	  BACKUP_REGISTRY: docker.io
+3021	  ORGANIZATION: cilium
+3022	  ORGANIZATION_DEV: cilium
+3023	  CHARTS_ORGANIZATION_DEV: cilium-charts-dev
+3024	  EGRESS_GATEWAY_HELM_VALUES: --helm-set=egressGateway.enabled=true
+3025	  BGP_CONTROL_PLANE_HELM_VALUES: --helm-set=bgpControlPlane.enabled=true
+3026	  CILIUM_CLI_RELEASE_REPO: cilium/cilium-cli
+3027	  CILIUM_CLI_VERSION: v0.20.3
+3028	  CILIUM_CLI_IMAGE_REPO: quay.io/cilium/cilium-cli-ci
+3029	  CILIUM_CLI_SKIP_BUILD: true
+3030	  CILIUM_CLI_CODE_OWNERS_PATHS: CODEOWNERS,TESTOWNERS
+3031	  CILIUM_CLI_EXCLUDE_OWNERS: @cilium/github-sec
+3032	  PUSH_TO_DOCKER_HUB: true
+3033	  GCP_PERF_RESULTS_BUCKET: gs://cilium-scale-results
+3034	  CILIUM_RUNTIME_IMAGE_PREFIX: quay.io/cilium/
+3035	  KIND_FAKE_EXTERNAL_TARGET_IMAGE: docker.io/library/nginx:1.31.11-alpine-slim@sha256:16e1ee2677b0d3bd86f318c5d92e53e77fd84ee60a51313f712b805367059865
+3036	  KIND_VERSION: v0.33.0
+3037	  KIND_K8S_IMAGE: quay.io/cilium/kindest-node:v1.33.4@sha256:59b665b0dc14d1fed52a9e172e4877bf00da1720aa2252128f91007544b0039d
+3038	  KIND_K8S_VERSION: v1.33.4
+3039	  GOPROXY: https://proxy.golang.org|https://proxy.golang.org/|direct
+3040	##[endgroup]
+3041	##[warning]No files were found with the provided path: cilium-junits/*.xml. No artifacts will be uploaded.
+3042	##[end-action id=__self_4.upload_junits;outcome=success;conclusion=success;duration_ms=196]
+3043	##[start-action display=Upload features tested;id=__self_4.upload_features]
+3044	##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+3045	with:
+3046	  name: features-tested-tests-ces-migrate
+3047	  path: ./features-tested-*.json
+3048	  if-no-files-found: warn
+3049	  compression-level: 6
+3050	  overwrite: false
+3051	  include-hidden-files: false
+3052	  archive: true
+3053	env:
+3054	  KIND_CONFIG: .github/kind-config.yaml
+3055	  job_name: Installation and Migration Test
+3056	  REGISTRY: quay.io
+3057	  REGISTRY_DEV: quay.io
+3058	  BACKUP_REGISTRY: docker.io
+3059	  ORGANIZATION: cilium
+3060	  ORGANIZATION_DEV: cilium
+3061	  CHARTS_ORGANIZATION_DEV: cilium-charts-dev
+3062	  EGRESS_GATEWAY_HELM_VALUES: --helm-set=egressGateway.enabled=true
+3063	  BGP_CONTROL_PLANE_HELM_VALUES: --helm-set=bgpControlPlane.enabled=true
+3064	  CILIUM_CLI_RELEASE_REPO: cilium/cilium-cli
+3065	  CILIUM_CLI_VERSION: v0.20.3
+3066	  CILIUM_CLI_IMAGE_REPO: quay.io/cilium/cilium-cli-ci
+3067	  CILIUM_CLI_SKIP_BUILD: true
+3068	  CILIUM_CLI_CODE_OWNERS_PATHS: CODEOWNERS,TESTOWNERS
+3069	  CILIUM_CLI_EXCLUDE_OWNERS: @cilium/github-sec
+3070	  PUSH_TO_DOCKER_HUB: true
+3071	  GCP_PERF_RESULTS_BUCKET: gs://cilium-scale-results
+3072	  CILIUM_RUNTIME_IMAGE_PREFIX: quay.io/cilium/
+3073	  KIND_FAKE_EXTERNAL_TARGET_IMAGE: docker.io/library/nginx:1.31.11-alpine-slim@sha256:16e1ee2677b0d3bd86f318c5d92e53e77fd84ee60a51313f712b805367059865
+3074	  KIND_VERSION: v0.33.0
+3075	  KIND_K8S_IMAGE: quay.io/cilium/kindest-node:v1.33.4@sha256:59b665b0dc14d1fed52a9e172e4877bf00da1720aa2252128f91007544b0039d
+3076	  KIND_K8S_VERSION: v1.33.4
+3077	  GOPROXY: https://proxy.golang.org|https://proxy.golang.org/|direct
+3078	##[endgroup]
+3079	With the provided path, there will be 1 file uploaded
+3080	Artifact name is valid!
+3081	Root directory input is valid!
+3082	Uploading artifact: features-tested-tests-ces-migrate.zip
+3083	Beginning upload of artifact content to blob storage
+3084	Uploaded bytes 1802
+3085	Finished uploading artifact content to blob storage!
+3086	SHA256 digest of uploaded artifact is 5be79babe4a4f8d4ff91b9bed5706f35be998e1ed774ce63dc8744b35d84006a
+3087	Finalizing artifact upload
+3088	Artifact features-tested-tests-ces-migrate successfully finalized. Artifact ID 17400324519
+3089	Artifact features-tested-tests-ces-migrate has been successfully uploaded! Final size is 1802 bytes. Artifact ID is 17400324519
+3090	Artifact download URL: https://github.com/cilium/cilium/actions/runs/50708444932/artifacts/17400324519
+3091	##[end-action id=__self_4.upload_features;outcome=success;conclusion=success;duration_ms=837]
+3092	##[start-action display=Publish Test Results As GitHub Summary;id=__self_4.publish_results]
+3093	##[group]Run aanm/junit2md@332ebf0fddd34e91b03a832cfafaa826306558f9
+3094	with:
+3095	  junit-directory: cilium-junits
+3096	env:
+3097	  KIND_CONFIG: .github/kind-config.yaml
+3098	  job_name: Installation and Migration Test
+3099	  REGISTRY: quay.io
+3100	  REGISTRY_DEV: quay.io
+3101	  BACKUP_REGISTRY: docker.io
+3102	  ORGANIZATION: cilium
+3103	  ORGANIZATION_DEV: cilium
+3104	  CHARTS_ORGANIZATION_DEV: cilium-charts-dev
+3105	  EGRESS_GATEWAY_HELM_VALUES: --helm-set=egressGateway.enabled=true
+3106	  BGP_CONTROL_PLANE_HELM_VALUES: --helm-set=bgpControlPlane.enabled=true
+3107	  CILIUM_CLI_RELEASE_REPO: cilium/cilium-cli
+3108	  CILIUM_CLI_VERSION: v0.20.3
+3109	  CILIUM_CLI_IMAGE_REPO: quay.io/cilium/cilium-cli-ci
+3110	  CILIUM_CLI_SKIP_BUILD: true
+3111	  CILIUM_CLI_CODE_OWNERS_PATHS: CODEOWNERS,TESTOWNERS
+3112	  CILIUM_CLI_EXCLUDE_OWNERS: @cilium/github-sec
+3113	  PUSH_TO_DOCKER_HUB: true
+3114	  GCP_PERF_RESULTS_BUCKET: gs://cilium-scale-results
+3115	  CILIUM_RUNTIME_IMAGE_PREFIX: quay.io/cilium/
+3116	  KIND_FAKE_EXTERNAL_TARGET_IMAGE: docker.io/library/nginx:1.31.11-alpine-slim@sha256:16e1ee2677b0d3bd86f318c5d92e53e77fd84ee60a51313f712b805367059865
+3117	  KIND_VERSION: v0.33.0
+3118	  KIND_K8S_IMAGE: quay.io/cilium/kindest-node:v1.33.4@sha256:59b665b0dc14d1fed52a9e172e4877bf00da1720aa2252128f91007544b0039d
+3119	  KIND_K8S_VERSION: v1.33.4
+3120	  GOPROXY: https://proxy.golang.org|https://proxy.golang.org/|direct
+3121	##[endgroup]
+3122	##[command]/usr/bin/docker run --name b9d38e8d9c0f3cbf4e46e1a40d4c8f10ff599a_7ff226 --label b9d38e --workdir /github/workspace --rm -e "KIND_CONFIG" -e "job_name" -e "REGISTRY" -e "REGISTRY_DEV" -e "BACKUP_REGISTRY" -e "ORGANIZATION" -e "ORGANIZATION_DEV" -e "CHARTS_ORGANIZATION_DEV" -e "EGRESS_GATEWAY_HELM_VALUES" -e "BGP_CONTROL_PLANE_HELM_VALUES" -e "CILIUM_CLI_RELEASE_REPO" -e "CILIUM_CLI_VERSION" -e "CILIUM_CLI_IMAGE_REPO" -e "CILIUM_CLI_SKIP_BUILD" -e "CILIUM_CLI_CODE_OWNERS_PATHS" -e "CILIUM_CLI_EXCLUDE_OWNERS" -e "PUSH_TO_DOCKER_HUB" -e "GCP_PERF_RESULTS_BUCKET" -e "CILIUM_RUNTIME_IMAGE_PREFIX" -e "KIND_FAKE_EXTERNAL_TARGET_IMAGE" -e "KIND_VERSION" -e "KIND_K8S_IMAGE" -e "KIND_K8S_VERSION" -e "GOPROXY" -e "INPUT_JUNIT-DIRECTORY" -e "HOME" -e "GITHUB_JOB" -e "GITHUB_REF" -e "GITHUB_SHA" -e "GITHUB_REPOSITORY" -e "GITHUB_REPOSITORY_OWNER" -e "GITHUB_REPOSITORY_OWNER_ID" -e "GITHUB_RUN_ID" -e "GITHUB_RUN_NUMBER" -e "GITHUB_RETENTION_DAYS" -e "GITHUB_RUN_ATTEMPT" -e "GITHUB_ACTOR_I
+3123	##[end-action id=__self_4.publish_results;outcome=success;conclusion=success;duration_ms=577]
+3124	##[start-action display=Warn on tolerated post-step failure;id=__self_4.__run_2]
+3125	##[end-action id=__self_4.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+3126	Post job cleanup.
+3127	Post job cleanup.
+3128	Post job cleanup.
+3129	Post job cleanup.
+3130	Error response from daemon: No such container: kind-registry
+3131	Deleting cluster "chart-testing" ...
+3132	Deleted nodes: ["chart-testing-control-plane" "chart-testing-worker"]
+3133	Post job cleanup.
+3134	[command]/usr/bin/git version
+3135	git version 2.56.1
+3136	Temporarily overriding HOME='/home/runner/work/_temp/c8abed4e-2f7a-49bb-84f3-12744d5b67c6' before making global git config changes
+3137	Adding repository directory to the temporary git global config as a safe directory
+3138	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/cilium/cilium
+3139	Removing SSH command configuration
+3140	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+3141	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+3142	Removing HTTP extra header
+3143	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+3144	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+3145	Removing includeIf entries pointing to credentials config files
+3146	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+3147	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+3148	Post job cleanup.
+3149	[Workflow Telemetry] Finishing ...
+3150	(node:74235) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+3151	(Use `node --trace-deprecation ...` to show where the warning was created)
+3152	[Workflow Telemetry] Finishing step tracer ...
+3153	[Workflow Telemetry] Finished step tracer
+3154	[Workflow Telemetry] Reporting step tracer result ...
+3155	[Workflow Telemetry] Reported step tracer result
+3156	[Workflow Telemetry] Reporting all content ...
+3157	[Workflow Telemetry] Reporting all content completed
+3158	[Workflow Telemetry] Finish completed
+3159	Cleaning up orphan processes
+3160	Terminate orphan process: pid (14638) (cilium)

@@ -1,0 +1,401 @@
+0	Process completed with exit code 1.
+5412	1956 silly audit report       title: 'path-to-regexp vulnerable to Regular Expression Denial of Service via multiple route parameters',
+5413	1956 silly audit report       severity: 'high',
+5414	1956 silly audit report       vulnerable_versions: '<0.1.13',
+5415	1956 silly audit report       cwe: [Array],
+5416	1956 silly audit report       cvss: [Object]
+5417	1956 silly audit report     }
+5418	1956 silly audit report   ]
+5419	1956 silly audit report }
+5420	1957 silly packumentCache corgi:https://registry.npmjs.org/compression cache-miss
+5421	1958 silly packumentCache corgi:https://registry.npmjs.org/handlebars cache-miss
+5422	1959 silly packumentCache corgi:https://registry.npmjs.org/lodash cache-miss
+5423	1960 silly packumentCache corgi:https://registry.npmjs.org/semver cache-miss
+5424	1961 silly packumentCache corgi:https://registry.npmjs.org/qs cache-miss
+5425	1962 silly packumentCache corgi:https://registry.npmjs.org/uuid cache-miss
+5426	1963 silly packumentCache corgi:https://registry.npmjs.org/js-yaml cache-miss
+5427	1964 silly packumentCache corgi:https://registry.npmjs.org/minimatch cache-miss
+5428	1965 silly packumentCache corgi:https://registry.npmjs.org/ajv cache-miss
+5429	1966 silly packumentCache corgi:https://registry.npmjs.org/validator cache-miss
+5430	1967 silly packumentCache corgi:https://registry.npmjs.org/body-parser cache-miss
+5431	1968 silly packumentCache corgi:https://registry.npmjs.org/path-to-regexp cache-miss
+5432	1969 http fetch GET 200 https://registry.npmjs.org/ieee754/-/ieee754-1.2.1.tgz 258ms (cache miss)
+5433	1970 http fetch GET 200 https://registry.npmjs.org/base64-js/-/base64-js-1.5.1.tgz 259ms (cache miss)
+5434	1971 http fetch GET 200 https://registry.npmjs.org/media-typer/-/media-typer-0.3.0.tgz 262ms (cache miss)
+5435	1972 http fetch GET 200 https://registry.npmjs.org/agent-base/-/agent-base-6.0.2.tgz 263ms (cache miss)
+5436	1973 http fetch GET 200 https://registry.npmjs.org/https-proxy-agent/-/https-proxy-agent-5.0.1.tgz 268ms (cache miss)
+5437	1974 http fetch GET 200 https://registry.npmjs.org/process/-/process-0.11.10.tgz 271ms (cache miss)
+5438	1975 http fetch GET 200 https://registry.npmjs.org/unix-crypt-td-js/-/unix-crypt-td-js-1.1.4.tgz 282ms (cache miss)
+5439	1976 http fetch GET 200 https://registry.npmjs.org/xtend/-/xtend-4.0.2.tgz 280ms (cache miss)
+5440	1977 http fetch GET 200 https://registry.npmjs.org/webidl-conversions/-/webidl-conversions-3.0.1.tgz 289ms (cache miss)
+5441	1978 http fetch GET 200 https://registry.npmjs.org/text-decoder/-/text-decoder-1.2.7.tgz 292ms (cache miss)
+5442	1979 http fetch GET 200 https://registry.npmjs.org/bare-stream/-/bare-stream-2.13.4.tgz 291ms (cache miss)
+5443	1980 http fetch GET 200 https://registry.npmjs.org/bare-events/-/bare-events-2.10.3.tgz 291ms (cache miss)
+5444	1981 http fetch GET 200 https://registry.npmjs.org/apache-md5/-/apache-md5-1.1.8.tgz 300ms (cache miss)
+5445	1982 http fetch GET 200 https://registry.npmjs.org/events-universal/-/events-universal-1.0.1.tgz 299ms (cache miss)
+5446	1983 http fetch GET 200 https://registry.npmjs.org/node-fetch/-/node-fetch-2.6.7.tgz 323ms (cache miss)
+5447	1984 http fetch GET 200 https://registry.npmjs.org/teex/-/teex-1.0.1.tgz 320ms (cache miss)
+5448	1985 http fetch GET 200 https://registry.npmjs.org/streamx/-/streamx-2.28.1.tgz 320ms (cache miss)
+5449	1986 http fetch GET 200 https://registry.npmjs.org/b4a/-/b4a-1.9.1.tgz 319ms (cache miss)
+5450	1987 http fetch GET 200 https://registry.npmjs.org/jsbn/-/jsbn-0.1.1.tgz 319ms (cache miss)
+5451	1988 http fetch GET 200 https://registry.npmjs.org/asn1/-/asn1-0.2.6.tgz 319ms (cache miss)
+5452	1989 http fetch GET 200 https://registry.npmjs.org/buffer/-/buffer-6.0.3.tgz 335ms (cache miss)
+5453	1990 http fetch GET 200 https://registry.npmjs.org/getpass/-/getpass-0.1.7.tgz 328ms (cache miss)
+5454	1991 http fetch GET 200 https://registry.npmjs.org/bcrypt-pbkdf/-/bcrypt-pbkdf-1.0.2.tgz 328ms (cache miss)
+5455	1992 http fetch GET 200 https://registry.npmjs.org/whatwg-url/-/whatwg-url-5.0.0.tgz 341ms (cache miss)
+5456	1993 http fetch GET 200 https://registry.npmjs.org/ecc-jsbn/-/ecc-jsbn-0.1.2.tgz 336ms (cache miss)
+5457	1994 http fetch GET 200 https://registry.npmjs.org/util-deprecate/-/util-deprecate-1.0.2.tgz 335ms (cache miss)
+5458	1995 http fetch GET 200 https://registry.npmjs.org/process-nextick-args/-/process-nextick-args-2.0.1.tgz 335ms (cache miss)
+5459	1996 http fetch GET 200 https://registry.npmjs.org/fast-fifo/-/fast-fifo-1.3.2.tgz 346ms (cache miss)
+5460	1997 http fetch GET 200 https://registry.npmjs.org/dashdash/-/dashdash-1.14.1.tgz 345ms (cache miss)
+5461	1998 http fetch GET 200 https://registry.npmjs.org/side-channel-map/-/side-channel-map-1.0.1.tgz 344ms (cache miss)
+5462	1999 http fetch GET 200 https://registry.npmjs.org/side-channel-weakmap/-/side-channel-weakmap-1.0.2.tgz 345ms (cache miss)
+5463	2000 http fetch GET 200 https://registry.npmjs.org/string_decoder/-/string_decoder-1.1.1.tgz 344ms (cache miss)
+5464	2001 http fetch GET 200 https://registry.npmjs.org/isarray/-/isarray-1.0.0.tgz 344ms (cache miss)
+5465	2002 http fetch GET 200 https://registry.npmjs.org/side-channel/-/side-channel-1.1.1.tgz 343ms (cache miss)
+5466	2003 http fetch GET 200 https://registry.npmjs.org/call-bound/-/call-bound-1.0.4.tgz 362ms (cache miss)
+5467	2004 http fetch GET 200 https://registry.npmjs.org/core-util-is/-/core-util-is-1.0.3.tgz 369ms (cache miss)
+5468	2005 http fetch GET 200 https://registry.npmjs.org/pump/-/pump-2.0.1.tgz 369ms (cache miss)
+5469	2006 http fetch GET 200 https://registry.npmjs.org/forwarded/-/forwarded-0.2.0.tgz 369ms (cache miss)
+5470	2007 http fetch GET 200 https://registry.npmjs.org/safe-stable-stringify/-/safe-stable-stringify-2.5.0.tgz 503ms (cache miss)
+5471	2008 http fetch GET 200 https://registry.npmjs.org/quick-format-unescaped/-/quick-format-unescaped-4.0.4.tgz 503ms (cache miss)
+5472	2009 http fetch GET 200 https://registry.npmjs.org/ipaddr.js/-/ipaddr.js-1.9.1.tgz 508ms (cache miss)
+5473	2010 http fetch GET 200 https://registry.npmjs.org/split2/-/split2-4.2.0.tgz 513ms (cache miss)
+5474	2011 http fetch GET 200 https://registry.npmjs.org/real-require/-/real-require-0.2.0.tgz 514ms (cache miss)
+5475	2012 http fetch GET 200 https://registry.npmjs.org/object-inspect/-/object-inspect-1.14.0.tgz 522ms (cache miss)
+5476	2013 http fetch GET 200 https://registry.npmjs.org/wrappy/-/wrappy-1.0.2.tgz 543ms (cache miss)
+5477	2014 http fetch GET 200 https://registry.npmjs.org/pino-std-serializers/-/pino-std-serializers-7.1.0.tgz 543ms (cache miss)
+5478	2015 http fetch GET 200 https://registry.npmjs.org/end-of-stream/-/end-of-stream-1.4.5.tgz 542ms (cache miss)
+5479	2016 http fetch GET 200 https://registry.npmjs.org/side-channel-list/-/side-channel-list-1.0.1.tgz 551ms (cache miss)
+5480	2017 http fetch GET 200 https://registry.npmjs.org/stream-shift/-/stream-shift-1.0.3.tgz 556ms (cache miss)
+5481	2018 http fetch GET 200 https://registry.npmjs.org/buffer-from/-/buffer-from-1.1.2.tgz 556ms (cache miss)
+5482	2019 http fetch GET 200 https://registry.npmjs.org/balanced-match/-/balanced-match-1.0.2.tgz 556ms (cache miss)
+5483	2020 http fetch GET 200 https://registry.npmjs.org/abort-controller/-/abort-controller-3.0.0.tgz 573ms (cache miss)
+5484	2021 http fetch GET 200 https://registry.npmjs.org/once/-/once-1.4.0.tgz 578ms (cache miss)
+5485	2022 http fetch GET 200 https://registry.npmjs.org/atomic-sleep/-/atomic-sleep-1.0.0.tgz 595ms (cache miss)
+5486	2023 http fetch GET 200 https://registry.npmjs.org/duplexify/-/duplexify-3.7.1.tgz 594ms (cache miss)
+5487	2024 http fetch GET 200 https://registry.npmjs.org/ee-first/-/ee-first-1.1.1.tgz 593ms (cache miss)
+5488	2025 http fetch GET 200 https://registry.npmjs.org/buffer-equal-constant-time/-/buffer-equal-constant-time-1.0.1.tgz 591ms (cache miss)
+5489	2026 http fetch GET 200 https://registry.npmjs.org/pify/-/pify-3.0.0.tgz 592ms (cache miss)
+5490	2027 http fetch GET 200 https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.12.tgz 593ms (cache miss)
+5491	2028 http fetch GET 200 https://registry.npmjs.org/jwa/-/jwa-1.4.2.tgz 592ms (cache miss)
+5492	2029 http fetch GET 200 https://registry.npmjs.org/tweetnacl/-/tweetnacl-0.14.5.tgz 604ms (cache miss)
+5493	2030 http fetch GET 200 https://registry.npmjs.org/is-promise/-/is-promise-2.2.2.tgz 615ms (cache miss)
+5494	2031 http fetch GET 200 https://registry.npmjs.org/brace-expansion/-/brace-expansion-2.1.8.tgz 616ms (cache miss)
+5495	2032 http fetch GET 200 https://registry.npmjs.org/verror/-/verror-1.10.0.tgz 615ms (cache miss)
+5496	2033 http fetch GET 200 https://registry.npmjs.org/lodash.once/-/lodash.once-4.1.1.tgz 614ms (cache miss)
+5497	2034 http fetch GET 200 https://registry.npmjs.org/lodash.isstring/-/lodash.isstring-4.0.1.tgz 614ms (cache miss)
+5498	2035 http fetch GET 200 https://registry.npmjs.org/steno/-/steno-0.4.4.tgz 630ms (cache miss)
+5499	2036 http fetch GET 200 https://registry.npmjs.org/ecdsa-sig-formatter/-/ecdsa-sig-formatter-1.0.11.tgz 629ms (cache miss)
+5500	2037 http fetch GET 200 https://registry.npmjs.org/lodash.isnumber/-/lodash.isnumber-3.0.3.tgz 628ms (cache miss)
+5501	2038 http fetch GET 200 https://registry.npmjs.org/tr46/-/tr46-0.0.3.tgz 647ms (cache miss)
+5502	2039 http fetch GET 200 https://registry.npmjs.org/signal-exit/-/signal-exit-3.0.7.tgz 645ms (cache miss)
+5503	2040 http fetch GET 200 https://registry.npmjs.org/json-schema/-/json-schema-0.4.0.tgz 643ms (cache miss)
+5504	2041 http fetch GET 200 https://registry.npmjs.org/extsprintf/-/extsprintf-1.3.0.tgz 643ms (cache miss)
+5505	2042 http fetch GET 200 https://registry.npmjs.org/lodash.isinteger/-/lodash.isinteger-4.0.4.tgz 642ms (cache miss)
+5506	2043 http fetch GET 200 https://registry.npmjs.org/lodash.isboolean/-/lodash.isboolean-3.0.3.tgz 643ms (cache miss)
+5507	2044 http fetch GET 200 https://registry.npmjs.org/safer-buffer/-/safer-buffer-2.1.2.tgz 642ms (cache miss)
+5508	2045 http fetch GET 200 https://registry.npmjs.org/jws/-/jws-3.2.3.tgz 642ms (cache miss)
+5509	2046 http fetch GET 200 https://registry.npmjs.org/jsonparse/-/jsonparse-1.3.1.tgz 656ms (cache miss)
+5510	2047 http fetch GET 200 https://registry.npmjs.org/lodash.includes/-/lodash.includes-4.3.0.tgz 657ms (cache miss)
+5511	2048 http fetch GET 200 https://registry.npmjs.org/lodash.isplainobject/-/lodash.isplainobject-4.0.6.tgz 687ms (cache miss)
+5512	2049 http fetch GET 200 https://registry.npmjs.org/assert-plus/-/assert-plus-1.0.0.tgz 685ms (cache miss)
+5513	2050 http fetch GET 200 https://registry.npmjs.org/jsprim/-/jsprim-2.0.2.tgz 685ms (cache miss)
+5514	2051 http fetch GET 200 https://registry.npmjs.org/toidentifier/-/toidentifier-1.0.1.tgz 685ms (cache miss)
+5515	2052 http fetch GET 200 https://registry.npmjs.org/peek-stream/-/peek-stream-1.1.3.tgz 683ms (cache miss)
+5516	2053 http fetch GET 200 https://registry.npmjs.org/through2/-/through2-2.0.5.tgz 684ms (cache miss)
+5517	2054 http fetch GET 200 https://registry.npmjs.org/is-deflate/-/is-deflate-1.0.0.tgz 683ms (cache miss)
+5518	2055 http fetch GET 200 https://registry.npmjs.org/event-target-shim/-/event-target-shim-5.0.1.tgz 708ms (cache miss)
+5519	2056 http fetch GET 200 https://registry.npmjs.org/inherits/-/inherits-2.0.4.tgz 704ms (cache miss)
+5520	2057 http fetch GET 200 https://registry.npmjs.org/wordwrap/-/wordwrap-1.0.0.tgz 704ms (cache miss)
+5521	2058 http fetch GET 200 https://registry.npmjs.org/minimist/-/minimist-1.2.8.tgz 704ms (cache miss)
+5522	2059 http fetch GET 200 https://registry.npmjs.org/math-intrinsics/-/math-intrinsics-1.1.0.tgz 702ms (cache miss)
+5523	2060 http fetch GET 200 https://registry.npmjs.org/has-symbols/-/has-symbols-1.1.0.tgz 702ms (cache miss)
+5524	2061 http fetch GET 200 https://registry.npmjs.org/get-proto/-/get-proto-1.0.1.tgz 702ms (cache miss)
+5525	2062 http fetch GET 200 https://registry.npmjs.org/es-define-property/-/es-define-property-1.0.1.tgz 702ms (cache miss)
+5526	2063 http fetch GET 200 https://registry.npmjs.org/has-tostringtag/-/has-tostringtag-1.0.2.tgz 701ms (cache miss)
+5527	2064 http fetch GET 200 https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz 701ms (cache miss)
+5528	2065 http fetch GET 200 https://registry.npmjs.org/hasown/-/hasown-2.0.4.tgz 702ms (cache miss)
+5529	2066 http fetch GET 200 https://registry.npmjs.org/raw-body/-/raw-body-2.5.2.tgz 700ms (cache miss)
+5530	2067 http fetch GET 200 https://registry.npmjs.org/unpipe/-/unpipe-1.0.0.tgz 701ms (cache miss)
+5531	2068 http fetch GET 200 https://registry.npmjs.org/type-is/-/type-is-1.6.18.tgz 700ms (cache miss)
+5532	2069 http fetch GET 200 https://registry.npmjs.org/serve-static/-/serve-static-1.16.2.tgz 700ms (cache miss)
+5533	2070 http fetch GET 200 https://registry.npmjs.org/on-finished/-/on-finished-2.4.1.tgz 699ms (cache miss)
+5534	2071 http fetch GET 200 https://registry.npmjs.org/fresh/-/fresh-0.5.2.tgz 698ms (cache miss)
+5535	2072 http fetch GET 200 https://registry.npmjs.org/escape-html/-/escape-html-1.0.3.tgz 698ms (cache miss)
+5536	2073 http fetch GET 200 https://registry.npmjs.org/finalhandler/-/finalhandler-1.3.1.tgz 698ms (cache miss)
+5537	2074 http fetch GET 200 https://registry.npmjs.org/path-to-regexp/-/path-to-regexp-0.1.12.tgz 707ms (cache miss)
+5538	2075 http fetch GET 200 https://registry.npmjs.org/content-disposition/-/content-disposition-0.5.4.tgz 704ms (cache miss)
+5539	2076 http fetch GET 200 https://registry.npmjs.org/object-assign/-/object-assign-4.1.1.tgz 704ms (cache miss)
+5540	2077 http fetch GET 200 https://registry.npmjs.org/content-type/-/content-type-1.0.5.tgz 705ms (cache miss)
+5541	2078 http fetch GET 200 https://registry.npmjs.org/ms/-/ms-2.1.3.tgz 704ms (cache miss)
+5542	2079 http fetch GET 200 https://registry.npmjs.org/delayed-stream/-/delayed-stream-1.0.0.tgz 703ms (cache miss)
+5543	2080 http fetch GET 200 https://registry.npmjs.org/compressible/-/compressible-2.0.18.tgz 703ms (cache miss)
+5544	2081 http fetch GET 200 https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz 703ms (cache miss)
+5545	2082 http fetch GET 200 https://registry.npmjs.org/jsonwebtoken/-/jsonwebtoken-9.0.2.tgz 701ms (cache miss)
+5546	2083 http fetch GET 200 https://registry.npmjs.org/tar-stream/-/tar-stream-3.3.0.tgz 702ms (cache miss)
+5547	2084 http fetch GET 200 https://registry.npmjs.org/@verdaccio/logger-prettify/-/logger-prettify-8.0.0-next-8.3.tgz 700ms (cache miss)
+5548	2085 http fetch GET 200 https://registry.npmjs.org/http-errors/-/http-errors-2.0.0.tgz 698ms (cache miss)
+5549	2086 http fetch GET 200 https://registry.npmjs.org/lowdb/-/lowdb-1.0.0.tgz 699ms (cache miss)
+5550	2087 http fetch GET 200 https://registry.npmjs.org/@verdaccio/file-locking/-/file-locking-10.3.1.tgz 699ms (cache miss)
+5551	2088 http fetch GET 200 https://registry.npmjs.org/tunnel-agent/-/tunnel-agent-0.6.0.tgz 698ms (cache miss)
+5552	2089 http fetch GET 200 https://registry.npmjs.org/@verdaccio/commons-api/-/commons-api-10.2.0.tgz 700ms (cache miss)
+5553	2090 http fetch GET 200 https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.2.1.tgz 697ms (cache miss)
+5554	2091 http fetch GET 200 https://registry.npmjs.org/json-stringify-safe/-/json-stringify-safe-5.0.1.tgz 692ms (cache miss)
+5555	2092 http fetch GET 200 https://registry.npmjs.org/is-typedarray/-/is-typedarray-1.0.0.tgz 692ms (cache miss)
+5556	2093 http fetch GET 200 https://registry.npmjs.org/pumpify/-/pumpify-1.5.1.tgz 720ms (cache miss)
+5557	2094 http fetch GET 200 https://registry.npmjs.org/is-gzip/-/is-gzip-1.0.0.tgz 720ms (cache miss)
+5558	2095 http fetch GET 200 https://registry.npmjs.org/es-set-tostringtag/-/es-set-tostringtag-2.1.0.tgz 717ms (cache miss)
+5559	2096 http fetch GET 200 https://registry.npmjs.org/send/-/send-0.19.0.tgz 715ms (cache miss)
+5560	2097 http fetch GET 200 https://registry.npmjs.org/verdaccio-audit/-/verdaccio-audit-13.0.0-next-8.19.tgz 693ms (cache miss)
+5561	2098 http fetch GET 200 https://registry.npmjs.org/pkginfo/-/pkginfo-0.4.1.tgz 693ms (cache miss)
+5562	2099 http fetch GET 200 https://registry.npmjs.org/on-headers/-/on-headers-1.1.0.tgz 715ms (cache miss)
+5563	2100 http fetch GET 200 https://registry.npmjs.org/isstream/-/isstream-0.1.2.tgz 703ms (cache miss)
+5564	2101 http fetch GET 200 https://registry.npmjs.org/dunder-proto/-/dunder-proto-1.0.1.tgz 729ms (cache miss)
+5565	2102 http fetch GET 200 https://registry.npmjs.org/gopd/-/gopd-1.2.0.tgz 728ms (cache miss)
+5566	2103 http fetch GET 200 https://registry.npmjs.org/es-object-atoms/-/es-object-atoms-1.1.2.tgz 729ms (cache miss)
+5567	2104 http fetch GET 200 https://registry.npmjs.org/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz 728ms (cache miss)
+5568	2105 http fetch GET 200 https://registry.npmjs.org/destroy/-/destroy-1.2.0.tgz 727ms (cache miss)
+5569	2106 http fetch GET 200 https://registry.npmjs.org/utils-merge/-/utils-merge-1.0.1.tgz 727ms (cache miss)
+5570	2107 http fetch GET 200 https://registry.npmjs.org/statuses/-/statuses-2.0.1.tgz 727ms (cache miss)
+5571	2108 http fetch GET 200 https://registry.npmjs.org/range-parser/-/range-parser-1.2.1.tgz 726ms (cache miss)
+5572	2109 http fetch GET 200 https://registry.npmjs.org/setprototypeof/-/setprototypeof-1.2.0.tgz 726ms (cache miss)
+5573	2110 http fetch GET 200 https://registry.npmjs.org/proxy-addr/-/proxy-addr-2.0.8.tgz 725ms (cache miss)
+5574	2111 http fetch GET 200 https://registry.npmjs.org/methods/-/methods-1.1.2.tgz 725ms (cache miss)
+5575	2112 http fetch GET 200 https://registry.npmjs.org/etag/-/etag-1.8.1.tgz 724ms (cache miss)
+5576	2113 http fetch GET 200 https://registry.npmjs.org/parseurl/-/parseurl-1.3.3.tgz 726ms (cache miss)
+5577	2114 http fetch GET 200 https://registry.npmjs.org/merge-descriptors/-/merge-descriptors-1.0.3.tgz 725ms (cache miss)
+5578	2115 http fetch GET 200 https://registry.npmjs.org/debug/-/debug-4.4.1.tgz 702ms (cache miss)
+5579	2116 http fetch GET 200 https://registry.npmjs.org/cookie-signature/-/cookie-signature-1.0.6.tgz 729ms (cache miss)
+5580	2117 http fetch GET 200 https://registry.npmjs.org/array-flatten/-/array-flatten-1.1.1.tgz 728ms (cache miss)
+5581	2118 http fetch GET 200 https://registry.npmjs.org/accepts/-/accepts-1.3.9.tgz 728ms (cache miss)
+5582	2119 http fetch GET 200 https://registry.npmjs.org/bytes/-/bytes-3.1.2.tgz 726ms (cache miss)
+5583	2120 http fetch GET 200 https://registry.npmjs.org/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz 725ms (cache miss)
+5584	2121 http fetch GET 200 https://registry.npmjs.org/gunzip-maybe/-/gunzip-maybe-1.4.2.tgz 725ms (cache miss)
+5585	2122 http fetch GET 200 https://registry.npmjs.org/colorette/-/colorette-2.0.20.tgz 723ms (cache miss)
+5586	2123 http fetch GET 200 https://registry.npmjs.org/pino-abstract-transport/-/pino-abstract-transport-1.2.0.tgz 724ms (cache miss)
+5587	2124 http fetch GET 200 https://registry.npmjs.org/vary/-/vary-1.1.2.tgz 729ms (cache miss)
+5588	2125 http fetch GET 200 https://registry.npmjs.org/process-warning/-/process-warning-1.0.0.tgz 722ms (cache miss)
+5589	2126 http fetch GET 200 https://registry.npmjs.org/performance-now/-/performance-now-2.1.0.tgz 719ms (cache miss)
+5590	2127 http fetch GET 200 https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz 718ms (cache miss)
+5591	2128 http fetch GET 200 https://registry.npmjs.org/combined-stream/-/combined-stream-1.0.8.tgz 714ms (cache miss)
+5592	2129 http fetch GET 200 https://registry.npmjs.org/extend/-/extend-3.0.2.tgz 713ms (cache miss)
+5593	2130 http fetch GET 200 https://registry.npmjs.org/aws-sign2/-/aws-sign2-0.7.0.tgz 713ms (cache miss)
+5594	2131 http fetch GET 200 https://registry.npmjs.org/@verdaccio/logger-commons/-/logger-commons-8.0.0-next-8.19.tgz 726ms (cache miss)
+5595	2132 http fetch GET 200 https://registry.npmjs.org/mkdirp/-/mkdirp-1.0.4.tgz 714ms (cache miss)
+5596	2133 http fetch GET 200 https://registry.npmjs.org/encodeurl/-/encodeurl-2.0.3.tgz 738ms (cache miss)
+5597	2134 http fetch GET 200 https://registry.npmjs.org/depd/-/depd-2.0.0.tgz 738ms (cache miss)
+5598	2135 http fetch GET 200 https://registry.npmjs.org/express-rate-limit/-/express-rate-limit-5.5.1.tgz 733ms (cache miss)
+5599	2136 http fetch GET 200 https://registry.npmjs.org/forever-agent/-/forever-agent-0.6.1.tgz 721ms (cache miss)
+5600	2137 http fetch GET 200 https://registry.npmjs.org/aws4/-/aws4-1.13.2.tgz 720ms (cache miss)
+5601	2138 http fetch GET 200 https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.3.0.tgz 746ms (cache miss)
+5602	2139 http fetch GET 200 https://registry.npmjs.org/@verdaccio/utils/-/utils-8.1.0-next-8.19.tgz 719ms (cache miss)
+5603	2140 http fetch GET 200 https://registry.npmjs.org/@verdaccio/streams/-/streams-10.2.1.tgz 718ms (cache miss)
+5604	2141 http fetch GET 200 https://registry.npmjs.org/cookie/-/cookie-0.7.1.tgz 745ms (cache miss)
+5605	2142 http fetch GET 200 https://registry.npmjs.org/json-schema-traverse/-/json-schema-traverse-1.0.0.tgz 741ms (cache miss)
+5606	2143 warn deprecated @verdaccio/commons-api@10.2.0: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
+5607	2144 http fetch GET 200 https://registry.npmjs.org/cors/-/cors-2.8.5.tgz 726ms (cache miss)
+5608	2145 http fetch GET 200 https://registry.npmjs.org/compression/-/compression-1.8.1.tgz 726ms (cache miss)
+5609	2146 http fetch GET 200 https://registry.npmjs.org/@verdaccio/logger/-/logger-8.0.0-next-8.19.tgz 724ms (cache miss)
+5610	2147 http fetch GET 200 https://registry.npmjs.org/@verdaccio/signature/-/signature-8.0.0-next-8.11.tgz 725ms (cache miss)
+5611	2148 http fetch GET 200 https://registry.npmjs.org/caseless/-/caseless-0.12.0.tgz 733ms (cache miss)
+5612	2149 http fetch GET 200 https://registry.npmjs.org/argparse/-/argparse-2.0.1.tgz 764ms (cache miss)
+5613	2150 http fetch GET 200 https://registry.npmjs.org/lru-cache/-/lru-cache-7.18.3.tgz 733ms (cache miss)
+5614	2151 http fetch GET 200 https://registry.npmjs.org/@verdaccio/url/-/url-13.0.0-next-8.19.tgz 731ms (cache miss)
+5615	2152 http fetch GET 200 https://registry.npmjs.org/@verdaccio/loaders/-/loaders-8.0.0-next-8.9.tgz 729ms (cache miss)
+5616	2153 http fetch GET 200 https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.1.2.tgz 728ms (cache miss)
+5617	2154 http fetch GET 200 https://registry.npmjs.org/mime/-/mime-3.0.0.tgz 740ms (cache miss)
+5618	2155 http fetch GET 200 https://registry.npmjs.org/core-util-is/-/core-util-is-1.0.2.tgz 733ms (cache miss)
+5619	2156 http fetch GET 200 https://registry.npmjs.org/encodeurl/-/encodeurl-1.0.4.tgz 733ms (cache miss)
+5620	2157 http fetch GET 200 https://registry.npmjs.org/ms/-/ms-2.0.0.tgz 732ms (cache miss)
+5621	2158 http fetch GET 200 https://registry.npmjs.org/string_decoder/-/string_decoder-1.4.0.tgz 736ms (cache miss)
+5622	2159 http fetch GET 200 https://registry.npmjs.org/negotiator/-/negotiator-0.6.5.tgz 765ms (cache miss)
+5623	2160 http fetch GET 200 https://registry.npmjs.org/process-warning/-/process-warning-5.1.1.tgz 741ms (cache miss)
+5624	2161 http fetch GET 200 https://registry.npmjs.org/http-signature/-/http-signature-1.4.0.tgz 755ms (cache miss)
+5625	2162 http fetch GET 200 https://registry.npmjs.org/form-data/-/form-data-4.0.7.tgz 755ms (cache miss)
+5626	2163 http fetch GET 200 https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz 782ms (cache miss)
+5627	2164 http fetch GET 200 https://registry.npmjs.org/envinfo/-/envinfo-7.14.0.tgz 753ms (cache miss)
+5628	2165 http fetch GET 200 https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.1.2.tgz 749ms (cache miss)
+5629	2166 http fetch GET 200 https://registry.npmjs.org/@verdaccio/file-locking/-/file-locking-13.0.0-next-8.4.tgz 746ms (cache miss)
+5630	2167 http fetch GET 200 https://registry.npmjs.org/mime-db/-/mime-db-1.54.0.tgz 776ms (cache miss)
+5631	2168 http fetch GET 200 https://registry.npmjs.org/@verdaccio/search-indexer/-/search-indexer-8.0.0-next-8.5.tgz 756ms (cache miss)
+5632	2169 http fetch GET 200 https://registry.npmjs.org/ms/-/ms-2.0.0.tgz 752ms (cache miss)
+5633	2170 http fetch GET 200 https://registry.npmjs.org/ms/-/ms-2.0.0.tgz 752ms (cache miss)
+5634	2171 http fetch GET 200 https://registry.npmjs.org/ms/-/ms-2.0.0.tgz 749ms (cache miss)
+5635	2172 http fetch GET 200 https://registry.npmjs.org/ms/-/ms-2.0.0.tgz 749ms (cache miss)
+5636	2173 http fetch GET 200 https://registry.npmjs.org/pino-abstract-transport/-/pino-abstract-transport-2.0.0.tgz 751ms (cache miss)
+5637	2174 http fetch GET 200 https://registry.npmjs.org/ms/-/ms-2.1.2.tgz 749ms (cache miss)
+5638	2175 http fetch GET 200 https://registry.npmjs.org/through/-/through-2.3.8.tgz 749ms (cache miss)
+5639	2176 http fetch GET 200 https://registry.npmjs.org/mime/-/mime-1.6.0.tgz 760ms (cache miss)
+5640	2177 http fetch GET 200 https://registry.npmjs.org/debug/-/debug-4.3.4.tgz 756ms (cache miss)
+5641	2178 http fetch GET 200 https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz 764ms (cache miss)
+5642	2179 http fetch GET 200 https://registry.npmjs.org/mime/-/mime-2.6.0.tgz 763ms (cache miss)
+5643	2180 http fetch GET 200 https://registry.npmjs.org/compression 699ms (cache miss)
+5644	2181 silly packumentCache corgi:https://registry.npmjs.org/compression set size:undefined disposed:false
+5645	2182 http fetch GET 200 https://registry.npmjs.org/lodash 707ms (cache miss)
+5646	2183 silly packumentCache corgi:https://registry.npmjs.org/lodash set size:undefined disposed:false
+5647	2184 http fetch GET 200 https://registry.npmjs.org/body-parser 707ms (cache miss)
+5648	2185 silly packumentCache corgi:https://registry.npmjs.org/body-parser set size:undefined disposed:false
+5649	2186 http fetch GET 200 https://registry.npmjs.org/uuid 710ms (cache miss)
+5650	2187 silly packumentCache corgi:https://registry.npmjs.org/uuid set size:undefined disposed:false
+5651	2188 http fetch GET 200 https://registry.npmjs.org/lockfile/-/lockfile-1.0.4.tgz 812ms (cache miss)
+5652	2189 http fetch GET 200 https://registry.npmjs.org/js-yaml 714ms (cache miss)
+5653	2190 silly packumentCache corgi:https://registry.npmjs.org/js-yaml set size:undefined disposed:false
+5654	2191 http fetch GET 200 https://registry.npmjs.org/semver 717ms (cache miss)
+5655	2192 silly packumentCache corgi:https://registry.npmjs.org/semver set size:undefined disposed:false
+5656	2193 http fetch GET 200 https://registry.npmjs.org/path-to-regexp 718ms (cache miss)
+5657	2194 silly packumentCache corgi:https://registry.npmjs.org/path-to-regexp set size:undefined disposed:false
+5658	2195 http fetch GET 200 https://registry.npmjs.org/handlebars 729ms (cache miss)
+5659	2196 silly packumentCache corgi:https://registry.npmjs.org/handlebars set size:undefined disposed:false
+5660	2197 http fetch GET 200 https://registry.npmjs.org/on-exit-leak-free/-/on-exit-leak-free-2.1.2.tgz 840ms (cache miss)
+5661	2198 http fetch GET 200 https://registry.npmjs.org/validator 741ms (cache miss)
+5662	2199 silly packumentCache corgi:https://registry.npmjs.org/validator set size:undefined disposed:false
+5663	2200 http fetch GET 200 https://registry.npmjs.org/body-parser/-/body-parser-1.20.3.tgz 854ms (cache miss)
+5664	2201 http fetch GET 200 https://registry.npmjs.org/minimatch 751ms (cache miss)
+5665	2202 silly packumentCache corgi:https://registry.npmjs.org/minimatch set size:undefined disposed:false
+5666	2203 http fetch GET 200 https://registry.npmjs.org/qs 761ms (cache miss)
+5667	2204 silly packumentCache corgi:https://registry.npmjs.org/qs set size:undefined disposed:false
+5668	2205 http fetch GET 200 https://registry.npmjs.org/debug/-/debug-2.6.9.tgz 851ms (cache miss)
+5669	2206 http fetch GET 200 https://registry.npmjs.org/debug/-/debug-2.6.9.tgz 853ms (cache miss)
+5670	2207 http fetch GET 200 https://registry.npmjs.org/debug/-/debug-2.6.9.tgz 856ms (cache miss)
+5671	2208 http fetch GET 200 https://registry.npmjs.org/debug/-/debug-2.6.9.tgz 858ms (cache miss)
+5672	2209 http fetch GET 200 https://registry.npmjs.org/asynckit/-/asynckit-0.4.0.tgz 896ms (cache miss)
+5673	2210 http fetch GET 200 https://registry.npmjs.org/debug/-/debug-2.6.9.tgz 860ms (cache miss)
+5674	2211 http fetch GET 200 https://registry.npmjs.org/@verdaccio/tarball/-/tarball-13.0.0-next-8.19.tgz 871ms (cache miss)
+5675	2212 http fetch GET 200 https://registry.npmjs.org/@cypress/request/-/request-3.0.9.tgz 890ms (cache miss)
+5676	2213 http fetch GET 200 https://registry.npmjs.org/typanion/-/typanion-3.14.0.tgz 914ms (cache miss)
+5677	2214 http fetch GET 200 https://registry.npmjs.org/fast-redact/-/fast-redact-3.5.0.tgz 938ms (cache miss)
+5678	2215 http fetch GET 200 https://registry.npmjs.org/readable-stream/-/readable-stream-2.3.8.tgz 937ms (cache miss)
+5679	2216 http fetch GET 200 https://registry.npmjs.org/verdaccio-htpasswd/-/verdaccio-htpasswd-13.0.0-next-8.19.tgz 902ms (cache miss)
+5680	2217 http fetch GET 200 https://registry.npmjs.org/events/-/events-3.3.0.tgz 962ms (cache miss)
+5681	2218 http fetch GET 200 https://registry.npmjs.org/ajv 829ms (cache miss)
+5682	2219 silly packumentCache corgi:https://registry.npmjs.org/ajv set size:undefined disposed:false
+5683	2220 http fetch GET 200 https://registry.npmjs.org/qs/-/qs-6.14.0.tgz 931ms (cache miss)
+5684	2221 http fetch GET 200 https://registry.npmjs.org/sonic-boom/-/sonic-boom-3.8.1.tgz 941ms (cache miss)
+5685	2222 http fetch GET 200 https://registry.npmjs.org/express/-/express-4.21.2.tgz 931ms (cache miss)
+5686	2223 http fetch GET 200 https://registry.npmjs.org/@verdaccio/auth/-/auth-8.0.0-next-8.19.tgz 926ms (cache miss)
+5687	2224 http fetch GET 200 https://registry.npmjs.org/qs/-/qs-6.13.0.tgz 928ms (cache miss)
+5688	2225 http fetch GET 200 https://registry.npmjs.org/qs/-/qs-6.13.0.tgz 926ms (cache miss)
+5689	2226 http fetch GET 200 https://registry.npmjs.org/@verdaccio/local-storage-legacy/-/local-storage-legacy-11.0.2.tgz 941ms (cache miss)
+5690	2227 silly packumentCache corgi:https://registry.npmjs.org/verdaccio cache-miss
+5691	2228 http fetch GET 200 https://registry.npmjs.org/bcryptjs/-/bcryptjs-2.4.3.tgz 1005ms (cache miss)
+5692	2229 http fetch GET 200 https://registry.npmjs.org/sonic-boom/-/sonic-boom-4.2.1.tgz 945ms (cache miss)
+5693	2230 http fetch GET 200 https://registry.npmjs.org/browserify-zlib/-/browserify-zlib-0.1.4.tgz 1001ms (cache miss)
+5694	2231 http cache https://registry.npmjs.org/verdaccio 26ms (cache hit)
+5695	2232 silly packumentCache corgi:https://registry.npmjs.org/verdaccio set size:1580444 disposed:false
+5696	2233 http fetch GET 200 https://registry.npmjs.org/bare-path/-/bare-path-3.1.3.tgz 1053ms (cache miss)
+5697	2234 http fetch GET 200 https://registry.npmjs.org/source-map/-/source-map-0.6.1.tgz 1134ms (cache miss)
+5698	2235 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2fauth cache-miss
+5699	2236 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2fconfig cache-miss
+5700	2237 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2floaders cache-miss
+5701	2238 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2flocal-storage-legacy cache-miss
+5702	2239 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2fmiddleware cache-miss
+5703	2240 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2furl cache-miss
+5704	2241 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2futils cache-miss
+5705	2242 silly packumentCache corgi:https://registry.npmjs.org/lowdb cache-miss
+5706	2243 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2flogger-prettify cache-miss
+5707	2244 http fetch GET 200 https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.4.24.tgz 1153ms (cache miss)
+5708	2245 http fetch GET 200 https://registry.npmjs.org/JSONStream/-/JSONStream-1.3.5.tgz 1203ms (cache miss)
+5709	2246 http fetch GET 200 https://registry.npmjs.org/neo-async/-/neo-async-2.6.2.tgz 1248ms (cache miss)
+5710	2247 http fetch GET 200 https://registry.npmjs.org/uglify-js/-/uglify-js-3.19.3.tgz 1253ms (cache miss)
+5711	2248 http fetch GET 200 https://registry.npmjs.org/http-status-codes/-/http-status-codes-2.3.0.tgz 1235ms (cache miss)
+5712	2249 http fetch GET 200 https://registry.npmjs.org/sshpk/-/sshpk-1.18.0.tgz 1257ms (cache miss)
+5713	2250 http fetch GET 200 https://registry.npmjs.org/js-yaml/-/js-yaml-4.1.0.tgz 1237ms (cache miss)
+5714	2251 http fetch GET 200 https://registry.npmjs.org/pako/-/pako-0.2.9.tgz 1259ms (cache miss)
+5715	2252 http fetch GET 200 https://registry.npmjs.org/semver/-/semver-7.7.2.tgz 1230ms (cache miss)
+5716	2253 http fetch GET 200 https://registry.npmjs.org/bare-fs/-/bare-fs-4.10.0.tgz 1278ms (cache miss)
+5717	2254 http fetch GET 200 https://registry.npmjs.org/bare-buffer/-/bare-buffer-3.7.4.tgz 1280ms (cache miss)
+5718	2255 http fetch GET 200 https://registry.npmjs.org/http-status-codes/-/http-status-codes-2.2.0.tgz 1226ms (cache miss)
+5719	2256 http fetch GET 200 https://registry.npmjs.org/lowdb 136ms (cache miss)
+5720	2257 silly packumentCache corgi:https://registry.npmjs.org/lowdb set size:undefined disposed:false
+5721	2258 http fetch GET 200 https://registry.npmjs.org/fast-uri/-/fast-uri-3.1.9.tgz 1262ms (cache miss)
+5722	2259 http fetch GET 200 https://registry.npmjs.org/@verdaccio%2flocal-storage-legacy 147ms (cache miss)
+5723	2260 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2flocal-storage-legacy set size:undefined disposed:false
+5724	2261 http fetch GET 200 https://registry.npmjs.org/@verdaccio/config/-/config-8.0.0-next-8.19.tgz 1252ms (cache miss)
+5725	2262 http fetch GET 200 https://registry.npmjs.org/thread-stream/-/thread-stream-3.2.0.tgz 1299ms (cache miss)
+5726	2263 http fetch GET 200 https://registry.npmjs.org/@verdaccio%2flogger-prettify 151ms (cache miss)
+5727	2264 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2flogger-prettify set size:undefined disposed:false
+5728	2265 http fetch GET 200 https://registry.npmjs.org/@verdaccio%2fconfig 160ms (cache miss)
+5729	2266 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2fconfig set size:undefined disposed:false
+5730	2267 http fetch GET 200 https://registry.npmjs.org/@verdaccio%2futils 164ms (cache miss)
+5731	2268 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2futils set size:undefined disposed:false
+5732	2269 http fetch GET 200 https://registry.npmjs.org/@verdaccio%2furl 174ms (cache miss)
+5733	2270 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2furl set size:undefined disposed:false
+5734	2271 http fetch GET 200 https://registry.npmjs.org/tough-cookie/-/tough-cookie-5.1.2.tgz 1297ms (cache miss)
+5735	2272 http fetch GET 200 https://registry.npmjs.org/@verdaccio%2fmiddleware 183ms (cache miss)
+5736	2273 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2fmiddleware set size:undefined disposed:false
+5737	2274 http fetch GET 200 https://registry.npmjs.org/@verdaccio%2fauth 188ms (cache miss)
+5738	2275 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2fauth set size:undefined disposed:false
+5739	2276 http fetch GET 200 https://registry.npmjs.org/@verdaccio/core/-/core-8.0.0-next-8.19.tgz 1298ms (cache miss)
+5740	2277 http fetch GET 200 https://registry.npmjs.org/minimatch/-/minimatch-7.4.6.tgz 1329ms (cache miss)
+5741	2278 http fetch GET 200 https://registry.npmjs.org/readable-stream/-/readable-stream-4.8.0.tgz 1311ms (cache miss)
+5742	2279 http fetch GET 200 https://registry.npmjs.org/async/-/async-3.2.6.tgz 1343ms (cache miss)
+5743	2280 http fetch GET 200 https://registry.npmjs.org/@verdaccio/ui-theme/-/ui-theme-8.0.0-next-8.19.tgz 1345ms (cache miss)
+5744	2281 http fetch GET 200 https://registry.npmjs.org/@verdaccio%2floaders 242ms (cache miss)
+5745	2282 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2floaders set size:undefined disposed:false
+5746	2283 http fetch GET 200 https://registry.npmjs.org/uuid/-/uuid-8.3.2.tgz 1368ms (cache miss)
+5747	2284 http fetch GET 200 https://registry.npmjs.org/async/-/async-3.2.4.tgz 1348ms (cache miss)
+5748	2285 warn deprecated uuid@8.3.2: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
+5749	2286 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2fcore cache-miss
+5750	2287 silly packumentCache corgi:https://registry.npmjs.org/jsonwebtoken cache-miss
+5751	2288 http fetch GET 200 https://registry.npmjs.org/minimatch/-/minimatch-10.0.1.tgz 1369ms (cache miss)
+5752	2289 http fetch GET 200 https://registry.npmjs.org/bare-url/-/bare-url-2.7.0.tgz 1433ms (cache miss)
+5753	2290 http fetch GET 200 https://registry.npmjs.org/tldts/-/tldts-6.1.86.tgz 1539ms (cache miss)
+5754	2291 http fetch GET 200 https://registry.npmjs.org/jsonwebtoken 149ms (cache miss)
+5755	2292 silly packumentCache corgi:https://registry.npmjs.org/jsonwebtoken set size:undefined disposed:false
+5756	2293 http fetch GET 200 https://registry.npmjs.org/clipanion/-/clipanion-4.0.0-rc.4.tgz 1515ms (cache miss)
+5757	2294 http fetch GET 200 https://registry.npmjs.org/tldts-core/-/tldts-core-6.1.86.tgz 1567ms (cache miss)
+5758	2295 http fetch GET 200 https://registry.npmjs.org/@verdaccio%2fcore 167ms (cache miss)
+5759	2296 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2fcore set size:undefined disposed:false
+5760	2297 silly packumentCache corgi:https://registry.npmjs.org/@cypress%2frequest cache-miss
+5761	2298 silly packumentCache corgi:https://registry.npmjs.org/express cache-miss
+5762	2299 http fetch GET 200 https://registry.npmjs.org/@verdaccio/middleware/-/middleware-8.0.0-next-8.19.tgz 1544ms (cache miss)
+5763	2300 http fetch GET 200 https://registry.npmjs.org/verdaccio/-/verdaccio-6.1.6.tgz 1584ms (cache miss)
+5764	2301 http fetch GET 200 https://registry.npmjs.org/pino/-/pino-9.7.0.tgz 1620ms (cache miss)
+5765	2302 http fetch GET 200 https://registry.npmjs.org/@cypress%2frequest 79ms (cache miss)
+5766	2303 silly packumentCache corgi:https://registry.npmjs.org/@cypress%2frequest set size:undefined disposed:false
+5767	2304 http fetch GET 200 https://registry.npmjs.org/validator/-/validator-13.12.0.tgz 1635ms (cache miss)
+5768	2305 http fetch GET 200 https://registry.npmjs.org/express 81ms (cache miss)
+5769	2306 silly packumentCache corgi:https://registry.npmjs.org/express set size:undefined disposed:false
+5770	2307 http fetch GET 200 https://registry.npmjs.org/handlebars/-/handlebars-4.7.8.tgz 1637ms (cache miss)
+5771	2308 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2flogger-commons cache-miss
+5772	2309 http fetch GET 200 https://registry.npmjs.org/@verdaccio%2flogger-commons 36ms (cache miss)
+5773	2310 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2flogger-commons set size:undefined disposed:false
+5774	2311 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2fsignature cache-miss
+5775	2312 silly packumentCache corgi:https://registry.npmjs.org/verdaccio-audit cache-miss
+5776	2313 http fetch GET 200 https://registry.npmjs.org/verdaccio-audit 85ms (cache miss)
+5777	2314 silly packumentCache corgi:https://registry.npmjs.org/verdaccio-audit set size:undefined disposed:false
+5778	2315 http fetch GET 200 https://registry.npmjs.org/@verdaccio%2fsignature 97ms (cache miss)
+5779	2316 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2fsignature set size:undefined disposed:false
+5780	2317 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2ftarball cache-miss
+5781	2318 http fetch GET 200 https://registry.npmjs.org/dayjs/-/dayjs-1.11.13.tgz 1935ms (cache miss)
+5782	2319 http fetch GET 200 https://registry.npmjs.org/lodash/-/lodash-4.17.21.tgz 1923ms (cache miss)
+5783	2320 http fetch GET 200 https://registry.npmjs.org/ajv/-/ajv-8.17.1.tgz 2042ms (cache miss)
+5784	2321 http fetch GET 200 https://registry.npmjs.org/@verdaccio%2ftarball 212ms (cache miss)
+5785	2322 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2ftarball set size:undefined disposed:false
+5786	2323 silly packumentCache corgi:https://registry.npmjs.org/verdaccio-htpasswd cache-miss
+5787	2324 http fetch GET 200 https://registry.npmjs.org/verdaccio-htpasswd 103ms (cache miss)
+5788	2325 silly packumentCache corgi:https://registry.npmjs.org/verdaccio-htpasswd set size:undefined disposed:false
+5789	2326 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2flogger cache-miss
+5790	2327 http fetch GET 200 https://registry.npmjs.org/@verdaccio%2flogger 50ms (cache miss)
+5791	2328 silly packumentCache corgi:https://registry.npmjs.org/@verdaccio%2flogger set size:undefined disposed:false
+5792
+5793	##[endgroup]
+5794
+5795	##[error]Process completed with exit code 1.
+5796	Post job cleanup.
+5797	[command]/usr/bin/git version
+5798	git version 2.56.1
+5799	Temporarily overriding HOME='/home/runner/work/_temp/7756feed-099c-40e0-8420-be8ebb100805' before making global git config changes
+5800	Adding repository directory to the temporary git global config as a safe directory
+5801	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/babel/babel
+5802	Removing SSH command configuration
+5803	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+5804	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+5805	Removing HTTP extra header
+5806	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+5807	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+5808	Removing includeIf entries pointing to credentials config files
+5809	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+5810	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+5811	Cleaning up orphan processes

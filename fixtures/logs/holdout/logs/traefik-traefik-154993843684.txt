@@ -1,0 +1,401 @@
+0	Process completed with exit code 2.
+1651	    base_suite_test.go:441:
+1652	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1653	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/defaultbackend_suite_test.go:55
+1654	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1655	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/defaultbackend_suite_test.go:51
+1656	        	Error:      	Received unexpected error:
+1657	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1658	        	Test:       	TestDefaultBackendSuite
+1659	        	Messages:   	cluster initialization failed
+1660	--- FAIL: TestDefaultBackendSuite (0.00s)
+1661	=== RUN   TestExactPathAuthSuite
+1662	    base_suite_test.go:441:
+1663	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1664	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/exactpathauth_suite_test.go:76
+1665	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1666	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/exactpathauth_suite_test.go:72
+1667	        	Error:      	Received unexpected error:
+1668	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1669	        	Test:       	TestExactPathAuthSuite
+1670	        	Messages:   	cluster initialization failed
+1671	--- FAIL: TestExactPathAuthSuite (0.00s)
+1672	=== RUN   TestExternalNameSuite
+1673	    base_suite_test.go:441:
+1674	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1675	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/externalname_suite_test.go:24
+1676	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1677	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/externalname_suite_test.go:20
+1678	        	Error:      	Received unexpected error:
+1679	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1680	        	Test:       	TestExternalNameSuite
+1681	        	Messages:   	cluster initialization failed
+1682	--- FAIL: TestExternalNameSuite (0.00s)
+1683	=== RUN   TestForwardAuthSuite
+1684	    base_suite_test.go:441:
+1685	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1686	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/forwardauth_suite_test.go:46
+1687	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1688	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/forwardauth_suite_test.go:42
+1689	        	Error:      	Received unexpected error:
+1690	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1691	        	Test:       	TestForwardAuthSuite
+1692	        	Messages:   	cluster initialization failed
+1693	--- FAIL: TestForwardAuthSuite (0.00s)
+1694	=== RUN   TestIngressClassSuite
+1695	=== RUN   TestIngressClassSuite/TestForeignClass
+1696	2026/12/18 08:15:32 🐳 Creating container for image rancher/k3s:v1.31.4-k3s1
+1697	2026/12/18 08:15:32 ✅ Container created: dfefec9564eb
+1698	2026/12/18 08:15:32 🐳 Starting container: dfefec9564eb
+1699	2026/12/18 08:15:32 ✅ Container started: dfefec9564eb
+1700	2026/12/18 08:15:32 ⏳ Waiting for container id dfefec9564eb image: rancher/k3s:v1.31.4-k3s1. Waiting for: all of: [log pattern ".*Node controller sync successful.*"]
+1701	2026/12/18 08:15:41 🔔 Container is ready: dfefec9564eb
+1702	2026/12/18 08:15:57 🐳 Stopping container: dfefec9564eb
+1703	2026/12/18 08:16:01 ✅ Container stopped: dfefec9564eb
+1704	2026/12/18 08:16:01 🐳 Terminating container: dfefec9564eb
+1705	2026/12/18 08:16:02 🚫 Container terminated: dfefec9564eb
+1706	=== RUN   TestIngressClassSuite/TestRBACRestricted
+1707	2026/12/18 08:16:02 🐳 Creating container for image rancher/k3s:v1.31.4-k3s1
+1708	2026/12/18 08:16:02 ✅ Container created: 30e4c82dd204
+1709	2026/12/18 08:16:02 🐳 Starting container: 30e4c82dd204
+1710	2026/12/18 08:16:02 ✅ Container started: 30e4c82dd204
+1711	2026/12/18 08:16:02 ⏳ Waiting for container id 30e4c82dd204 image: rancher/k3s:v1.31.4-k3s1. Waiting for: all of: [log pattern ".*Node controller sync successful.*"]
+1712	2026/12/18 08:16:10 🔔 Container is ready: 30e4c82dd204
+1713	2026/12/18 08:16:21 🐳 Stopping container: 30e4c82dd204
+1714	2026/12/18 08:16:25 ✅ Container stopped: 30e4c82dd204
+1715	2026/12/18 08:16:25 🐳 Terminating container: 30e4c82dd204
+1716	2026/12/18 08:16:26 🚫 Container terminated: 30e4c82dd204
+1717	--- PASS: TestIngressClassSuite (54.32s)
+1718	    --- PASS: TestIngressClassSuite/TestForeignClass (30.29s)
+1719	    --- PASS: TestIngressClassSuite/TestRBACRestricted (24.03s)
+1720	=== RUN   TestLocationDeniedDefaultServerSuite
+1721	    base_suite_test.go:441:
+1722	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1723	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1724	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/locationdenied_defaultserver_suite_test.go:32
+1725	        	Error:      	Received unexpected error:
+1726	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1727	        	Test:       	TestLocationDeniedDefaultServerSuite
+1728	        	Messages:   	cluster initialization failed
+1729	--- FAIL: TestLocationDeniedDefaultServerSuite (0.00s)
+1730	=== RUN   TestLocationDeniedSuite
+1731	    base_suite_test.go:441:
+1732	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1733	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/locationdenied_suite_test.go:100
+1734	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1735	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/locationdenied_suite_test.go:96
+1736	        	Error:      	Received unexpected error:
+1737	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1738	        	Test:       	TestLocationDeniedSuite
+1739	        	Messages:   	cluster initialization failed
+1740	--- FAIL: TestLocationDeniedSuite (0.00s)
+1741	=== RUN   TestNegativeLookaheadSuite
+1742	    base_suite_test.go:441:
+1743	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1744	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/negativelookahead_suite_test.go:37
+1745	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1746	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/negativelookahead_suite_test.go:33
+1747	        	Error:      	Received unexpected error:
+1748	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1749	        	Test:       	TestNegativeLookaheadSuite
+1750	        	Messages:   	cluster initialization failed
+1751	--- FAIL: TestNegativeLookaheadSuite (0.00s)
+1752	=== RUN   TestRedirectSuite
+1753	    base_suite_test.go:441:
+1754	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1755	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/permanentredirect_suite_test.go:44
+1756	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1757	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/permanentredirect_suite_test.go:40
+1758	        	Error:      	Received unexpected error:
+1759	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1760	        	Test:       	TestRedirectSuite
+1761	        	Messages:   	cluster initialization failed
+1762	--- FAIL: TestRedirectSuite (0.00s)
+1763	=== RUN   TestProxyBodySizeSuite
+1764	    base_suite_test.go:441:
+1765	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1766	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/proxybodysize_suite_test.go:48
+1767	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1768	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/proxybodysize_suite_test.go:44
+1769	        	Error:      	Received unexpected error:
+1770	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1771	        	Test:       	TestProxyBodySizeSuite
+1772	        	Messages:   	cluster initialization failed
+1773	--- FAIL: TestProxyBodySizeSuite (0.00s)
+1774	=== RUN   TestProxyHTTPVersionSuite
+1775	    base_suite_test.go:441:
+1776	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1777	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/proxyhttpversion_suite_test.go:36
+1778	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1779	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/proxyhttpversion_suite_test.go:32
+1780	        	Error:      	Received unexpected error:
+1781	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1782	        	Test:       	TestProxyHTTPVersionSuite
+1783	        	Messages:   	cluster initialization failed
+1784	--- FAIL: TestProxyHTTPVersionSuite (0.00s)
+1785	=== RUN   TestProxySSLSuite
+1786	    base_suite_test.go:441:
+1787	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1788	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/proxyssl_suite_test.go:77
+1789	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1790	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/proxyssl_suite_test.go:73
+1791	        	Error:      	Received unexpected error:
+1792	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1793	        	Test:       	TestProxySSLSuite
+1794	        	Messages:   	cluster initialization failed
+1795	--- FAIL: TestProxySSLSuite (0.00s)
+1796	=== RUN   TestProxyTimeoutSuite
+1797	    base_suite_test.go:441:
+1798	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1799	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/proxytimeout_suite_test.go:48
+1800	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1801	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/proxytimeout_suite_test.go:44
+1802	        	Error:      	Received unexpected error:
+1803	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1804	        	Test:       	TestProxyTimeoutSuite
+1805	        	Messages:   	cluster initialization failed
+1806	--- FAIL: TestProxyTimeoutSuite (0.00s)
+1807	=== RUN   TestRateLimitSuite
+1808	    base_suite_test.go:441:
+1809	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1810	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/ratelimit_suite_test.go:54
+1811	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1812	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/ratelimit_suite_test.go:50
+1813	        	Error:      	Received unexpected error:
+1814	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1815	        	Test:       	TestRateLimitSuite
+1816	        	Messages:   	cluster initialization failed
+1817	--- FAIL: TestRateLimitSuite (0.00s)
+1818	=== RUN   TestRetrySuite
+1819	    base_suite_test.go:441:
+1820	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1821	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/retry_suite_test.go:62
+1822	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1823	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/retry_suite_test.go:58
+1824	        	Error:      	Received unexpected error:
+1825	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1826	        	Test:       	TestRetrySuite
+1827	        	Messages:   	cluster initialization failed
+1828	--- FAIL: TestRetrySuite (0.00s)
+1829	=== RUN   TestRewriteTargetSuite
+1830	    base_suite_test.go:441:
+1831	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1832	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/rewritetarget_suite_test.go:54
+1833	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1834	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/rewritetarget_suite_test.go:50
+1835	        	Error:      	Received unexpected error:
+1836	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1837	        	Test:       	TestRewriteTargetSuite
+1838	        	Messages:   	cluster initialization failed
+1839	--- FAIL: TestRewriteTargetSuite (0.00s)
+1840	=== RUN   TestSamePathRegexSuite
+1841	    base_suite_test.go:441:
+1842	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1843	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/samepathregex_suite_test.go:102
+1844	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1845	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/samepathregex_suite_test.go:98
+1846	        	Error:      	Received unexpected error:
+1847	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1848	        	Test:       	TestSamePathRegexSuite
+1849	        	Messages:   	cluster initialization failed
+1850	--- FAIL: TestSamePathRegexSuite (0.00s)
+1851	=== RUN   TestServerAliasSuite
+1852	    base_suite_test.go:441:
+1853	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1854	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/serveralias_suite_test.go:42
+1855	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1856	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/serveralias_suite_test.go:38
+1857	        	Error:      	Received unexpected error:
+1858	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1859	        	Test:       	TestServerAliasSuite
+1860	        	Messages:   	cluster initialization failed
+1861	--- FAIL: TestServerAliasSuite (0.00s)
+1862	=== RUN   TestServerAliasAuthSuite
+1863	    base_suite_test.go:441:
+1864	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1865	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/serveraliasauth_suite_test.go:61
+1866	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1867	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/serveraliasauth_suite_test.go:57
+1868	        	Error:      	Received unexpected error:
+1869	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1870	        	Test:       	TestServerAliasAuthSuite
+1871	        	Messages:   	cluster initialization failed
+1872	--- FAIL: TestServerAliasAuthSuite (0.00s)
+1873	=== RUN   TestSessionAffinitySuite
+1874	    base_suite_test.go:441:
+1875	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1876	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/sessionaffinity_suite_test.go:39
+1877	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1878	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/sessionaffinity_suite_test.go:35
+1879	        	Error:      	Received unexpected error:
+1880	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1881	        	Test:       	TestSessionAffinitySuite
+1882	        	Messages:   	cluster initialization failed
+1883	--- FAIL: TestSessionAffinitySuite (0.00s)
+1884	=== RUN   TestSnippetSuite
+1885	    base_suite_test.go:441:
+1886	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1887	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/snippet_suite_test.go:66
+1888	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1889	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/snippet_suite_test.go:62
+1890	        	Error:      	Received unexpected error:
+1891	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1892	        	Test:       	TestSnippetSuite
+1893	        	Messages:   	cluster initialization failed
+1894	--- FAIL: TestSnippetSuite (0.00s)
+1895	=== RUN   TestSSLPassthroughSuite
+1896	    base_suite_test.go:441:
+1897	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1898	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/sslpassthrough_suite_test.go:110
+1899	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1900	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/sslpassthrough_suite_test.go:106
+1901	        	Error:      	Received unexpected error:
+1902	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1903	        	Test:       	TestSSLPassthroughSuite
+1904	        	Messages:   	cluster initialization failed
+1905	--- FAIL: TestSSLPassthroughSuite (0.00s)
+1906	=== RUN   TestSSLRedirectSuite
+1907	    base_suite_test.go:441:
+1908	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1909	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/sslredirect_suite_test.go:38
+1910	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1911	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/sslredirect_suite_test.go:34
+1912	        	Error:      	Received unexpected error:
+1913	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1914	        	Test:       	TestSSLRedirectSuite
+1915	        	Messages:   	cluster initialization failed
+1916	--- FAIL: TestSSLRedirectSuite (0.00s)
+1917	=== RUN   TestTLSSuite
+1918	    base_suite_test.go:441:
+1919	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1920	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1921	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/tls_suite_test.go:20
+1922	        	Error:      	Received unexpected error:
+1923	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1924	        	Test:       	TestTLSSuite
+1925	        	Messages:   	cluster initialization failed
+1926	--- FAIL: TestTLSSuite (0.00s)
+1927	=== RUN   TestUnsupportedAnnotationsSuite
+1928	    base_suite_test.go:441:
+1929	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1930	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/unsupported_annotations_suite_test.go:44
+1931	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1932	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/unsupported_annotations_suite_test.go:26
+1933	        	Error:      	Received unexpected error:
+1934	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1935	        	Test:       	TestUnsupportedAnnotationsSuite
+1936	        	Messages:   	cluster initialization failed
+1937	--- FAIL: TestUnsupportedAnnotationsSuite (0.00s)
+1938	=== RUN   TestUpstreamHashBySuite
+1939	    base_suite_test.go:441:
+1940	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1941	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/upstreamhashby_suite_test.go:34
+1942	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1943	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/upstreamhashby_suite_test.go:30
+1944	        	Error:      	Received unexpected error:
+1945	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1946	        	Test:       	TestUpstreamHashBySuite
+1947	        	Messages:   	cluster initialization failed
+1948	--- FAIL: TestUpstreamHashBySuite (0.00s)
+1949	=== RUN   TestUpstreamVhostAuthSuite
+1950	    base_suite_test.go:441:
+1951	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1952	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/upstreamvhost_auth_suite_test.go:37
+1953	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1954	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/upstreamvhost_auth_suite_test.go:33
+1955	        	Error:      	Received unexpected error:
+1956	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1957	        	Test:       	TestUpstreamVhostAuthSuite
+1958	        	Messages:   	cluster initialization failed
+1959	--- FAIL: TestUpstreamVhostAuthSuite (0.00s)
+1960	=== RUN   TestUpstreamVhostSuite
+1961	    base_suite_test.go:441:
+1962	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1963	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/upstreamvhost_suite_test.go:36
+1964	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1965	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/upstreamvhost_suite_test.go:32
+1966	        	Error:      	Received unexpected error:
+1967	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1968	        	Test:       	TestUpstreamVhostSuite
+1969	        	Messages:   	cluster initialization failed
+1970	--- FAIL: TestUpstreamVhostSuite (0.00s)
+1971	=== RUN   TestWhitelistSuite
+1972	    base_suite_test.go:441:
+1973	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1974	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/whitelist_suite_test.go:42
+1975	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1976	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/whitelist_suite_test.go:38
+1977	        	Error:      	Received unexpected error:
+1978	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1979	        	Test:       	TestWhitelistSuite
+1980	        	Messages:   	cluster initialization failed
+1981	--- FAIL: TestWhitelistSuite (0.00s)
+1982	=== RUN   TestWWWRedirectSuite
+1983	    base_suite_test.go:441:
+1984	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1985	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/wwwredirect_suite_test.go:37
+1986	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1987	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/wwwredirect_suite_test.go:33
+1988	        	Error:      	Received unexpected error:
+1989	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+1990	        	Test:       	TestWWWRedirectSuite
+1991	        	Messages:   	cluster initialization failed
+1992	--- FAIL: TestWWWRedirectSuite (0.00s)
+1993	=== RUN   TestWWWRedirectAuthSuite
+1994	    base_suite_test.go:441:
+1995	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+1996	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/wwwredirectauth_suite_test.go:46
+1997	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+1998	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/wwwredirectauth_suite_test.go:42
+1999	        	Error:      	Received unexpected error:
+2000	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+2001	        	Test:       	TestWWWRedirectAuthSuite
+2002	        	Messages:   	cluster initialization failed
+2003	--- FAIL: TestWWWRedirectAuthSuite (0.00s)
+2004	=== RUN   TestXForwardedPrefixSuite
+2005	    base_suite_test.go:441:
+2006	        	Error Trace:	/home/runner/work/traefik/traefik/integration/ingressnginx/base_suite_test.go:441
+2007	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/xforwardedprefix_suite_test.go:38
+2008	        	            				/home/runner/go/pkg/mod/github.com/stretchr/testify@v1.12.1/suite/suite.go:227
+2009	        	            				/home/runner/work/traefik/traefik/integration/ingressnginx/xforwardedprefix_suite_test.go:34
+2010	        	Error:      	Received unexpected error:
+2011	        	            	traefik controller not ready: deployment traefik/traefik not ready after 5 minutes
+2012	        	Test:       	TestXForwardedPrefixSuite
+2013	        	Messages:   	cluster initialization failed
+2014	--- FAIL: TestXForwardedPrefixSuite (0.00s)
+2015	FAIL
+2016	FAIL	github.com/traefik/traefik/v3/integration/ingressnginx	371.521s
+2017	FAIL
+2018	make: *** [Makefile:127: test-ingress-nginx-e2e] Error 1
+2019	##[error]Process completed with exit code 2.
+2020	##[group]Run {
+2021	{
+2022	  echo '| Suite | Result | Duration |'
+2023	  echo '|---|---|---|'
+2024	  grep -E '^--- (PASS|FAIL|SKIP): Test' e2e.log \
+2025	    | sed -E 's/^--- ([A-Z]+): (Test[^ ]+) \(([0-9.]+)s\)$/\3 \2 \1/' \
+2026	    | sort -rn \
+2027	    | awk '{ printf "| %s | %s | %ss |\n", $2, $3, $1 }'
+2028	  grep -E '^(ok|FAIL)\s' e2e.log || true
+2029	} >> "$GITHUB_STEP_SUMMARY"
+2030	shell: /usr/bin/bash -e {0}
+2031	env:
+2032	  CGO_ENABLED: 0
+2033	  GOTOOLCHAIN: local
+2034	##[endgroup]
+2035	Post job cleanup.
+2036	[command]/usr/bin/git version
+2037	git version 2.56.1
+2038	Temporarily overriding HOME='/home/runner/work/_temp/f2a5d3fd-5573-4363-bc4f-9dbb287861d8' before making global git config changes
+2039	Adding repository directory to the temporary git global config as a safe directory
+2040	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/traefik/traefik
+2041	Removing SSH command configuration
+2042	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2043	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2044	Removing HTTP extra header
+2045	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2046	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2047	Removing includeIf entries pointing to credentials config files
+2048	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2049	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2050	Cleaning up orphan processes

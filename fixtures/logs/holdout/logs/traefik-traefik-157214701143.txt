@@ -1,0 +1,333 @@
+0	issues found
+0	test helper function should start from b.Helper() (thelper)
+0	test helper function should start from b.Helper() (thelper)
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261207.648
+5	Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+6	Build Date: 2026-12-07T12:11:09Z
+7	Worker ID: {d23185b7-3311-4bd3-9889-86aa51bfa03d}
+8	Region: southcentralus
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	26.04.1
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-26.04
+18	Version: 20261214.36.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Contents: read
+24	Metadata: read
+25	##[endgroup]
+26	Secret source: None
+27	Cache mode: write
+28	Prepare workflow directory
+29	Prepare all required actions
+30	Getting action download info
+31	Download action repository 'actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8' (SHA:8e8c483db84b4bee98b60c0593521ed34d9990e8)
+32	Download action repository 'actions/setup-go@4a3601121dd01d1626a1e23e37211e3254c1c06c' (SHA:4a3601121dd01d1626a1e23e37211e3254c1c06c)
+33	Download action repository 'actions/cache@8b402f58fbc84540c8b491a91e594a4576fec3d7' (SHA:8b402f58fbc84540c8b491a91e594a4576fec3d7)
+34	Download action repository 'golangci/golangci-lint-action@1e7e51e771db61008b38414a730f564565cf7c20' (SHA:1e7e51e771db61008b38414a730f564565cf7c20)
+35	Complete job name: lint
+36	##[group]Run actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8
+37	with:
+38	  persist-credentials: false
+39	  repository: traefik/traefik
+40	  token: [REDACTED]
+41	  ssh-strict: true
+42	  ssh-user: git
+43	  clean: true
+44	  sparse-checkout-cone-mode: true
+45	  fetch-depth: 1
+46	  fetch-tags: false
+47	  show-progress: true
+48	  lfs: false
+49	  submodules: false
+50	  set-safe-directory: true
+51	env:
+52	  GOLANGCI_LINT_VERSION: v2.14.0
+53	  MISSPELL_VERSION: v0.7.0
+54	##[endgroup]
+55	Syncing repository: traefik/traefik
+56	##[group]Getting Git version info
+57	Working directory is '/home/runner/work/traefik/traefik'
+58	[command]/usr/bin/git version
+59	git version 2.56.1
+60	##[endgroup]
+61	Temporarily overriding HOME='/home/runner/work/_temp/ecc3dc81-96a8-4da0-bea2-52bce25827c8' before making global git config changes
+62	Adding repository directory to the temporary git global config as a safe directory
+63	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/traefik/traefik
+64	Deleting the contents of '/home/runner/work/traefik/traefik'
+65	##[group]Initializing the repository
+66	[command]/usr/bin/git init /home/runner/work/traefik/traefik
+67	hint: Using 'master' as the name for the initial branch. This default branch name
+68	hint: will change to "main" in Git 3.0. To configure the initial branch name
+69	hint: to use in all of your new repositories, which will suppress this warning,
+70	hint: call:
+71	hint:
+72	hint: 	git config --global init.defaultBranch <name>
+73	hint:
+74	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+75	hint: 'development'. The just-created branch can be renamed via this command:
+76	hint:
+77	hint: 	git branch -m <name>
+78	hint:
+79	hint: Disable this message with "git config set advice.defaultBranchName false"
+80	Initialized empty Git repository in /home/runner/work/traefik/traefik/.git/
+81	[command]/usr/bin/git remote add origin https://github.com/traefik/traefik
+82	##[endgroup]
+83	##[group]Disabling automatic garbage collection
+84	[command]/usr/bin/git config --local gc.auto 0
+85	##[endgroup]
+86	##[group]Setting up auth
+87	Removing SSH command configuration
+88	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+89	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+90	Removing HTTP extra header
+91	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+92	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+93	Removing includeIf entries pointing to credentials config files
+94	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+95	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+96	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-7d9a7a4a-42a7-4983-a1a8-1e1319c235e1.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+97	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/traefik/traefik/.git.path /home/runner/work/_temp/git-credentials-7d9a7a4a-42a7-4983-a1a8-1e1319c235e1.config
+98	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/traefik/traefik/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-7d9a7a4a-42a7-4983-a1a8-1e1319c235e1.config
+99	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-7d9a7a4a-42a7-4983-a1a8-1e1319c235e1.config
+100	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-7d9a7a4a-42a7-4983-a1a8-1e1319c235e1.config
+101	##[endgroup]
+102	##[group]Fetching the repository
+103	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +7623d228c2b5fa8fd696ce67dcb706ccb9c38f21:refs/remotes/pull/14617/merge
+104	From https://github.com/traefik/traefik
+105	 * [new ref]         7623d228c2b5fa8fd696ce67dcb706ccb9c38f21 -> pull/14617/merge
+106	##[endgroup]
+107	##[group]Determining the checkout info
+108	##[endgroup]
+109	[command]/usr/bin/git sparse-checkout disable
+110	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+111	##[group]Checking out the ref
+112	[command]/usr/bin/git checkout --progress --force refs/remotes/pull/14617/merge
+113	Note: switching to 'refs/remotes/pull/14617/merge'.
+114
+115	You are in 'detached HEAD' state. You can look around, make experimental
+116	changes and commit them, and you can discard any commits you make in this
+117	state without impacting any branches by switching back to a branch.
+118
+119	If you want to create a new branch to retain commits you create, you may
+120	do so (now or later) by using -c with the switch command. Example:
+121
+122	  git switch -c <new-branch-name>
+123
+124	Or undo this operation with:
+125
+126	  git switch -
+127
+128	Turn off this advice by setting config variable advice.detachedHead to false
+129
+130	HEAD is now at 7623d22 Merge ec704845cf5e5e3eaba96479cce15cb171cef592 into 65afa7ef5788e1bbbb4f2185d05ab6d473f06ee5
+131	##[endgroup]
+132	[command]/usr/bin/git log -1 --format=%H
+133	7623d228c2b5fa8fd696ce67dcb706ccb9c38f21
+134	##[group]Removing auth
+135	Removing SSH command configuration
+136	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+137	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+138	Removing HTTP extra header
+139	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+140	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+141	Removing includeIf entries pointing to credentials config files
+142	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+143	includeif.gitdir:/home/runner/work/traefik/traefik/.git.path
+144	includeif.gitdir:/home/runner/work/traefik/traefik/.git/worktrees/*.path
+145	includeif.gitdir:/github/workspace/.git.path
+146	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+147	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/traefik/traefik/.git.path
+148	/home/runner/work/_temp/git-credentials-7d9a7a4a-42a7-4983-a1a8-1e1319c235e1.config
+149	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/traefik/traefik/.git.path /home/runner/work/_temp/git-credentials-7d9a7a4a-42a7-4983-a1a8-1e1319c235e1.config
+150	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/traefik/traefik/.git/worktrees/*.path
+151	/home/runner/work/_temp/git-credentials-7d9a7a4a-42a7-4983-a1a8-1e1319c235e1.config
+152	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/traefik/traefik/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-7d9a7a4a-42a7-4983-a1a8-1e1319c235e1.config
+153	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+154	/github/runner_temp/git-credentials-7d9a7a4a-42a7-4983-a1a8-1e1319c235e1.config
+155	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-7d9a7a4a-42a7-4983-a1a8-1e1319c235e1.config
+156	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+157	/github/runner_temp/git-credentials-7d9a7a4a-42a7-4983-a1a8-1e1319c235e1.config
+158	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-7d9a7a4a-42a7-4983-a1a8-1e1319c235e1.config
+159	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+160	Removing credentials config '/home/runner/work/_temp/git-credentials-7d9a7a4a-42a7-4983-a1a8-1e1319c235e1.config'
+161	##[endgroup]
+162	##[group]Run actions/setup-go@4a3601121dd01d1626a1e23e37211e3254c1c06c
+163	with:
+164	  go-version-file: .go-version
+165	  check-latest: true
+166	  cache: false
+167	  token: [REDACTED]
+168	env:
+169	  GOLANGCI_LINT_VERSION: v2.14.0
+170	  MISSPELL_VERSION: v0.7.0
+171	##[endgroup]
+172	Setup go version spec 1.27
+173	Attempting to resolve the latest version from the manifest...
+174	matching 1.27...
+175	Resolved as '1.27.5'
+176	Found in cache @ /opt/hostedtoolcache/go/1.27.5/x64
+177	Added go to the path
+178	Successfully set up Go version 1.27
+179	go version go1.27.5 linux/amd64
+180
+181	##[group]go env
+182	AR='ar'
+183	CC='gcc'
+184	CGO_CFLAGS='-O2 -g'
+185	CGO_CPPFLAGS=''
+186	CGO_CXXFLAGS='-O2 -g'
+187	CGO_ENABLED='1'
+188	CGO_FFLAGS='-O2 -g'
+189	CGO_LDFLAGS='-O2 -g'
+190	CXX='g++'
+191	GCCGO='gccgo'
+192	GO111MODULE=''
+193	GOAMD64='v1'
+194	GOARCH='amd64'
+195	GOAUTH='netrc'
+196	GOBIN='/home/runner/go/bin'
+197	GOCACHE='/home/runner/.cache/go-build'
+198	GOCACHEPROG=''
+199	GODEBUG=''
+200	GOENV='/home/runner/.config/go/env'
+201	GOEXE=''
+202	GOEXPERIMENT=''
+203	GOFIPS140='off'
+204	GOFLAGS=''
+205	GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build3449520101=/tmp/go-build -gno-record-gcc-switches'
+206	GOHOSTARCH='amd64'
+207	GOHOSTOS='linux'
+208	GOINSECURE=''
+209	GOMOD='/home/runner/work/traefik/traefik/go.mod'
+210	GOMODCACHE='/home/runner/go/pkg/mod'
+211	GONOPROXY=''
+212	GONOSUMDB=''
+213	GOOS='linux'
+214	GOPACKAGESDRIVER=''
+215	GOPATH='/home/runner/go'
+216	GOPRIVATE=''
+217	GOPROXY='https://proxy.golang.org,direct'
+218	GOROOT='/opt/hostedtoolcache/go/1.27.5/x64'
+219	GOSUMDB='sum.golang.org'
+220	GOTELEMETRY='local'
+221	GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+222	GOTMPDIR=''
+223	GOTOOLCHAIN='local'
+224	GOTOOLDIR='/opt/hostedtoolcache/go/1.27.5/x64/pkg/tool/linux_amd64'
+225	GOVCS=''
+226	GOVERSION='go1.27.5'
+227	GOWORK=''
+228	PKG_CONFIG='pkg-config'
+229
+230	##[endgroup]
+231	##[group]Run actions/cache/restore@8b402f58fbc84540c8b491a91e594a4576fec3d7
+232	with:
+233	  path: ~/go/pkg/mod
+234	  key: Linux-go-mod-76010e69f02348cfd0aad04fe9b86cc4156bf939367c1e4581894b9ddffef01e
+235	  restore-keys: Linux-go-mod-
+236
+237	  enableCrossOsArchive: false
+238	  fail-on-cache-miss: false
+239	  lookup-only: false
+240	env:
+241	  GOLANGCI_LINT_VERSION: v2.14.0
+242	  MISSPELL_VERSION: v0.7.0
+243	  GOTOOLCHAIN: local
+244	##[endgroup]
+245	Cache not found for input keys: Linux-go-mod-76010e69f02348cfd0aad04fe9b86cc4156bf939367c1e4581894b9ddffef01e, Linux-go-mod-
+246	##[group]Run actions/cache/restore@8b402f58fbc84540c8b491a91e594a4576fec3d7
+247	with:
+248	  path: ~/.cache/go-build
+249	  key: Linux-go-build-79c77171bb597e1cbc2e1403e0d53b48a0b5d8b30556e01ef9b4aee9cf1ebd51
+250	  restore-keys: Linux-go-build-
+251
+252	  enableCrossOsArchive: false
+253	  fail-on-cache-miss: false
+254	  lookup-only: false
+255	env:
+256	  GOLANGCI_LINT_VERSION: v2.14.0
+257	  MISSPELL_VERSION: v0.7.0
+258	  GOTOOLCHAIN: local
+259	##[endgroup]
+260	Cache not found for input keys: Linux-go-build-79c77171bb597e1cbc2e1403e0d53b48a0b5d8b30556e01ef9b4aee9cf1ebd51, Linux-go-build-
+261	##[group]Run golangci/golangci-lint-action@1e7e51e771db61008b38414a730f564565cf7c20
+262	with:
+263	  version: v2.14.0
+264	  install-mode: binary
+265	  install-only: false
+266	  github-token: [REDACTED]
+267	  verify: true
+268	  only-new-issues: false
+269	  skip-cache: false
+270	  skip-save-cache: false
+271	  cache-invalidation-interval: 7
+272	  problem-matchers: false
+273	env:
+274	  GOLANGCI_LINT_VERSION: v2.14.0
+275	  MISSPELL_VERSION: v0.7.0
+276	  GOTOOLCHAIN: local
+277	##[endgroup]
+278	##[group]Restore cache
+279	Checking for go.mod: go.mod
+280	(node:2316) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+281	(Use `node --trace-deprecation ...` to show where the warning was created)
+282	Cache not found for input keys: golangci-lint.cache-Linux-2972-e0211c142d17ee39439ff230c6ad1a969904b361, golangci-lint.cache-Linux-2972-
+283	##[endgroup]
+284	##[group]Install
+285	Finding needed golangci-lint version...
+286	Installation mode: binary
+287	Installing golangci-lint binary v2.14.0...
+288	Downloading binary https://github.com/golangci/golangci-lint/releases/download/v2.14.0/golangci-lint-2.14.0-linux-amd64.tar.gz ...
+289	[command]/usr/bin/tar xz --overwrite --warning=no-unknown-keyword --overwrite -C /home/runner -f /home/runner/work/_temp/cfb371a6-7c64-462b-b8f6-2ab1a9a50e39
+290	Installed golangci-lint into /home/runner/golangci-lint-2.14.0-linux-amd64/golangci-lint in 472ms
+291	##[endgroup]
+292	##[group]run golangci-lint
+293	Running [/home/runner/golangci-lint-2.14.0-linux-amd64/golangci-lint config path] in [/home/runner/work/traefik/traefik] ...
+294	Running [/home/runner/golangci-lint-2.14.0-linux-amd64/golangci-lint config verify] in [/home/runner/work/traefik/traefik] ...
+295	Running [/home/runner/golangci-lint-2.14.0-linux-amd64/golangci-lint run] in [/home/runner/work/traefik/traefik] ...
+296	##[error]pkg/middlewares/auth/forward_test.go:1379:32: test helper function should start from b.Helper() (thelper)
+297				result := testing.Benchmark(func(b *testing.B) {
+298				                            ^
+299	##[error]pkg/middlewares/auth/forward_test.go:1400:32: test helper function should start from b.Helper() (thelper)
+300				result := testing.Benchmark(func(b *testing.B) {
+301				                            ^
+302	2 issues:
+303	* thelper: 2
+304
+305	##[error]issues found
+306	Ran golangci-lint in 803820ms
+307	##[endgroup]
+308	Post job cleanup.
+309	(node:20442) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+310	(Use `node --trace-deprecation ...` to show where the warning was created)
+311	[command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/traefik/traefik --files-from manifest.txt --use-compress-program zstdmt
+312	(node:20442) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+313	Sent 3946909 of 3946909 (100.0%), 7.6 MBs/sec
+314	Saved cache for golangci-lint from paths '/home/runner/.cache/golangci-lint' in 1301ms
+315	Post job cleanup.
+316	[command]/usr/bin/git version
+317	git version 2.56.1
+318	Temporarily overriding HOME='/home/runner/work/_temp/9a6b6725-e247-4c2f-ab75-5e8ff2393abb' before making global git config changes
+319	Adding repository directory to the temporary git global config as a safe directory
+320	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/traefik/traefik
+321	Removing SSH command configuration
+322	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+323	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+324	Removing HTTP extra header
+325	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+326	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+327	Removing includeIf entries pointing to credentials config files
+328	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+329	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+330	Cleaning up orphan processes

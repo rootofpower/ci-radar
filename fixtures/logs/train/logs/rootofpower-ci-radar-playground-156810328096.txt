@@ -1,0 +1,44 @@
+0	Process completed with exit code 1.
+0	Missing secret: [REDACTED] secret PLAYGROUND_DEPLOY_TOKEN is not set for this repository.
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261111.635
+5	Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+6	Build Date: 2026-11-11T01:49:01Z
+7	Worker ID: {10f856ed-8026-4765-a12f-15af43998e41}
+8	Region: us-west-2
+9	Cloud: AWS
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	24.04.5
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-24.04
+18	Version: 20261129.29.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Metadata: read
+24	##[endgroup]
+25	Secret source: Actions
+26	Cache mode: write
+27	Prepare workflow directory
+28	Prepare all required actions
+29	Complete job name: Deploy preflight
+30	##[group]Run if [ -z "${DEPLOY_TOKEN}" ]; then
+31	if [ -z "${DEPLOY_TOKEN}" ]; then
+32	  echo "::error title=Missing secret:[REDACTED] secret PLAYGROUND_DEPLOY_TOKEN is not set for this repository."
+33	  exit 1
+34	fi
+35	echo "All required secrets are present."
+36	shell: /usr/bin/bash -e {0}
+37	env:
+38	  DEPLOY_TOKEN:
+39	##[endgroup]
+40	##[error]Required secret PLAYGROUND_DEPLOY_TOKEN is not set for this repository.
+41	##[error]Process completed with exit code 1.
+42	Cleaning up orphan processes

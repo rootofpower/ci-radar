@@ -1,0 +1,400 @@
+4595	2026/11/25 16:06:17 Done extracting /home/runner/work/etcd/etcd/tests/robustness/traffic/limiter.go (901ms)
+4596	2026/11/25 16:06:17 Done extracting /home/runner/work/etcd/etcd/tests/robustness/traffic/traffic.go (870ms)
+4597	2026/11/25 16:06:17 Extracting /home/runner/work/etcd/etcd/tools/testgrid-analysis/cmd/root.go
+4598	2026/11/25 16:06:17 Done extracting /home/runner/work/etcd/etcd/tests/robustness/failpoint/gofail.go (598ms)
+4599	2026/11/25 16:06:17 Done extracting /home/runner/work/etcd/etcd/tests/robustness/traffic/etcd.go (949ms)
+4600	2026/11/25 16:06:17 Extracting /home/runner/work/etcd/etcd/tools/rw-heatmaps/pkg/chart/heatmaps.go
+4601	2026/11/25 16:06:17 Done extracting /home/runner/work/etcd/etcd/tests/robustness/failpoint/trigger.go (508ms)
+4602	2026/11/25 16:06:17 Done extracting /home/runner/work/etcd/etcd/tests/robustness/failpoint/cluster.go (690ms)
+4603	2026/11/25 16:06:17 Extracting /home/runner/work/etcd/etcd/tools/rw-heatmaps/main.go
+4604	2026/11/25 16:06:17 Done extracting /home/runner/work/etcd/etcd/tests/robustness/scenarios/scenarios.go (487ms)
+4605	2026/11/25 16:06:17 Done extracting /home/runner/work/etcd/etcd/tools/testgrid-analysis/cmd/flaky.go (65ms)
+4606	2026/11/25 16:06:17 Done extracting /home/runner/work/etcd/etcd/tools/rw-heatmaps/main.go (12ms)
+4607	2026/11/25 16:06:17 Done extracting /home/runner/work/etcd/etcd/tools/rw-heatmaps/pkg/chart/heatmaps.go (35ms)
+4608	2026/11/25 16:06:17 Done extracting /home/runner/work/etcd/etcd/tests/integration/clientv3/doc.go (749ms)
+4609	2026/11/25 16:06:17 Done extracting /home/runner/work/etcd/etcd/tools/testgrid-analysis/cmd/data.go (102ms)
+4610	2026/11/25 16:06:17 Done extracting /home/runner/work/etcd/etcd/tools/testgrid-analysis/cmd/root.go (64ms)
+4611	2026/11/25 16:06:17 Done extracting /home/runner/work/etcd/etcd/tests/integration/clientv3/util.go (760ms)
+4612	2026/11/25 16:06:18 Done extracting /home/runner/work/etcd/etcd/tools/testgrid-analysis/cmd/github.go (137ms)
+4613	2026/11/25 16:06:18 Done extracting packages.
+4614	2026/11/25 16:06:18 Success: extraction succeeded for all 1 discovered project(s).
+4615	##[endgroup]
+4616	Picked up JAVA_TOOL_OPTIONS:  -Dhttp.keepAlive=false -Dmaven.wagon.http.pool=false
+4617	Unsetting build tracing environment variables. Subsequent steps of this job will not be traced.
+4618	##[group]Run github/codeql-action/analyze@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea
+4619	with:
+4620	  output: ../results
+4621	  upload: always
+4622	  skip-queries: false
+4623	  checkout_path: /home/runner/work/etcd/etcd
+4624	  upload-database: true
+4625	  wait-for-processing: true
+4626	  token: [REDACTED]
+4627	  matrix: {
+4628	  "language": "go"
+4629	}
+4630	  expect-error: false
+4631	env:
+4632	  CODEQL_ACTION_JOB_RUN_UUID: bee9fada-a045-4802-b4db-8c191166fcea
+4633	  CODEQL_ACTION_FEATURE_MULTI_LANGUAGE: false
+4634	  CODEQL_ACTION_FEATURE_SANDWICH: false
+4635	  CODEQL_ACTION_FEATURE_SARIF_COMBINE: true
+4636	  CODEQL_ACTION_FEATURE_WILL_UPLOAD: true
+4637	  CODEQL_ACTION_VERSION: 4.39.4
+4638	  CODEQL_ACTION_INIT_HAS_RUN: true
+4639	  CODEQL_ACTION_ANALYSIS_KEY: .github/workflows/codeql-analysis.yml:analyze
+4640	  CODEQL_WORKFLOW_STARTED_AT: 2026-11-25T16:04:57.879Z
+4641	  CODEQL_ACTION_HAS_SET_UP_CODEQL: true
+4642	  CODEQL_ACTION_GO_BINARY: /home/runner/work/_temp/codeql-action-go-tracing/bin/go
+4643	  CODEQL_RAM: 14569
+4644	  CODEQL_THREADS: 4
+4645	  CODEQL_SCRATCH_DIR: /home/runner/work/_temp/codeql_databases/working
+4646	  CODEQL_VERBOSITY: warnings
+4647	  CODEQL_DIST: /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql
+4648	  CODEQL_PLATFORM: linux64
+4649	  CODEQL_PLATFORM_DLL_EXTENSION: .so
+4650	  CODEQL_JAVA_HOME: /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/tools/linux64/java
+4651	  CODEQL_EXTRACTOR_GO_ROOT: /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/go
+4652	  CODEQL_EXTRACTOR_GO_WIP_DATABASE: /home/runner/work/_temp/codeql_databases/go
+4653	  CODEQL_EXTRACTOR_GO_DIAGNOSTIC_DIR: /home/runner/work/_temp/codeql_databases/go/diagnostic/extractors/go
+4654	  CODEQL_EXTRACTOR_GO_LOG_DIR: /home/runner/work/_temp/codeql_databases/go/log
+4655	  CODEQL_EXTRACTOR_GO_SCRATCH_DIR: /home/runner/work/_temp/codeql_databases/go/working
+4656	  CODEQL_EXTRACTOR_GO_TRAP_DIR: /home/runner/work/_temp/codeql_databases/go/trap/go
+4657	  CODEQL_EXTRACTOR_GO_SOURCE_ARCHIVE_DIR: /home/runner/work/_temp/codeql_databases/go/src
+4658	  SEMMLE_HANDLE_STATIC_BINARIES: true
+4659	  CODEQL_EXTRACTOR_GO_THREADS: 4
+4660	  CODEQL_EXTRACTOR_GO_RAM: 14569
+4661	  CODEQL_TRACER_LOG: /home/runner/work/_temp/codeql_databases/log/build-tracer.log
+4662	  CODEQL_TRACER_DIAGNOSTICS_DIR: /home/runner/work/_temp/codeql_databases/diagnostic/tracer
+4663	  CODEQL_TRACER_LANGUAGES: go
+4664	  SEMMLE_PRELOAD_libtrace: /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/tools/linux64/${LIB}_${PLATFORM}_trace.so
+4665	  SEMMLE_PRELOAD_libtrace32: /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/tools/linux64/lib32trace.so
+4666	  SEMMLE_PRELOAD_libtrace64: /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/tools/linux64/lib64trace.so
+4667	  CODEQL_RUNNER: /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/tools/linux64/runner
+4668	  LD_PRELOAD: /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/tools/linux64/${LIB}_${PLATFORM}_trace.so
+4669	  CODEQL_ACTION_DID_AUTOBUILD_GOLANG: true
+4670	  CODEQL_ACTION_AUTOBUILD_DID_COMPLETE_SUCCESSFULLY: true
+4671	##[endgroup]
+4672	Existing job run UUID is bee9fada-a045-4802-b4db-8c191166fcea.
+4673	While resolving threads, found a cgroup CPUs file with 4 CPUs in /sys/fs/cgroup/cpuset.cpus.effective.
+4674	##[group]Generating diff range extension pack
+4675	Successfully created diff range extension pack at /home/runner/work/_temp/pr-diff-range.
+4676	##[endgroup]
+4677	##[group]Finalizing go
+4678	[command]/home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/codeql database finalize --finalize-dataset --threads=4 --ram=14569 /home/runner/work/_temp/codeql_databases/go
+4679	Running pre-finalize script /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/go/tools/pre-finalize.sh in /home/runner/work/etcd/etcd.
+4680	Running command in /home/runner/work/etcd/etcd: [/home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/go/tools/pre-finalize.sh]
+4681	[2026-11-25 16:06:21] [build-stderr] Scanning for files in /home/runner/work/etcd/etcd...
+4682	Pre-finalize script /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/go/tools/pre-finalize.sh completed in 696 ms.
+4683	Running TRAP import for CodeQL database at /home/runner/work/_temp/codeql_databases/go...
+4684	Importing TRAP files
+4685	Merging relations
+4686	Finished writing database (relations: 11.91 MiB; string pool: 7.03 MiB).
+4687	TRAP import complete (11.2s).
+4688	Finished zipping source archive (1.22 MiB).
+4689	##[endgroup]
+4690	##[group]Running queries for go
+4691	[command]/home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/codeql database run-queries --ram=14569 --threads=4 --expect-discarded-cache --additional-packs=/home/runner/work/_temp/pr-diff-range --extension-packs=codeql-action/pr-diff-range /home/runner/work/_temp/codeql_databases/go --min-disk-free=1024 -v
+4692	Writing logs to /home/runner/work/_temp/codeql_databases/go/log/database-run-queries-20261125.160633.815.log.
+4693	Writing logs to /home/runner/work/_temp/codeql_databases/go/log/execute-queries-20261125.160634.475.log.
+4694	Recording pack reference codeql/go-queries at /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15.
+4695	Resolving data extensions.
+4696	Finished resolving data extensions.
+4697	Merging data extensions.
+4698	Finished merging data extensions.
+4699	[1/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-295/DisabledCertificateCheck.qlx.
+4700	[2/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-681/IncorrectIntegerConversionQuery.qlx.
+4701	[3/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-614/CookieWithoutSecure.qlx.
+4702	[4/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-643/XPathInjection.qlx.
+4703	[5/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-770/UncontrolledAllocationSize.qlx.
+4704	[6/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-312/CleartextLogging.qlx.
+4705	[7/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-347/MissingJwtSignatureCheck.qlx.
+4706	[8/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-209/StackTraceExposure.qlx.
+4707	[9/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-918/RequestForgery.qlx.
+4708	[10/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-326/InsufficientKeySize.qlx.
+4709	[11/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-352/ConstantOauth2State.qlx.
+4710	[12/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-1004/CookieWithoutHttpOnly.qlx.
+4711	[13/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-078/CommandInjection.qlx.
+4712	[14/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-190/AllocationSizeOverflow.qlx.
+4713	[15/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-322/InsecureHostKeyCallback.qlx.
+4714	[16/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-601/BadRedirectCheck.qlx.
+4715	[17/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-089/StringBreak.qlx.
+4716	[18/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-601/OpenUrlRedirect.qlx.
+4717	[19/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-640/EmailInjection.qlx.
+4718	[20/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-089/SqlInjection.qlx.
+4719	[21/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-338/InsecureRandomness.qlx.
+4720	[22/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-079/HtmlTemplateEscapingBypassXss.qlx.
+4721	[23/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-020/SuspiciousCharacterInRegexp.qlx.
+4722	[24/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-020/IncompleteHostnameRegexp.qlx.
+4723	[25/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-079/ReflectedXss.qlx.
+4724	[26/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-020/IncompleteUrlSchemeCheck.qlx.
+4725	[27/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-020/MissingRegexpAnchor.qlx.
+4726	[28/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-022/UnsafeUnzipSymlink.qlx.
+4727	[29/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-022/TaintedPath.qlx.
+4728	[30/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-327/BrokenCryptoAlgorithm.qlx.
+4729	[31/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Diagnostics/SuccessfullyExtractedFiles.qlx.
+4730	[32/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Diagnostics/ExtractionErrors.qlx.
+4731	[33/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-327/InsecureTLS.qlx.
+4732	[34/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-022/ZipSlip.qlx.
+4733	[35/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Summary/LinesOfCode.qlx.
+4734	[36/36] Loaded /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-327/WeakSensitiveDataHashing.qlx.
+4735	Starting evaluation of codeql/go-queries/Diagnostics/ExtractionErrors.ql.
+4736	Starting evaluation of codeql/go-queries/Diagnostics/SuccessfullyExtractedFiles.ql.
+4737	Starting evaluation of codeql/go-queries/Security/CWE-020/IncompleteUrlSchemeCheck.ql.
+4738	Starting evaluation of codeql/go-queries/Security/CWE-020/IncompleteHostnameRegexp.ql.
+4739	Starting evaluation of codeql/go-queries/Security/CWE-020/MissingRegexpAnchor.ql.
+4740	Starting evaluation of codeql/go-queries/Security/CWE-020/SuspiciousCharacterInRegexp.ql.
+4741	Starting evaluation of codeql/go-queries/Security/CWE-022/TaintedPath.ql.
+4742	[1/36 eval 278ms] Evaluation done; writing results to codeql/go-queries/Diagnostics/ExtractionErrors.bqrs.
+4743	Starting evaluation of codeql/go-queries/Security/CWE-022/UnsafeUnzipSymlink.ql.
+4744	[2/36 eval 752ms] Evaluation done; writing results to codeql/go-queries/Diagnostics/SuccessfullyExtractedFiles.bqrs.
+4745	Starting evaluation of codeql/go-queries/Security/CWE-022/ZipSlip.ql.
+4746	Starting evaluation of codeql/go-queries/Security/CWE-078/CommandInjection.ql.
+4747	Starting evaluation of codeql/go-queries/Security/CWE-079/HtmlTemplateEscapingBypassXss.ql.
+4748	Starting evaluation of codeql/go-queries/Security/CWE-079/ReflectedXss.ql.
+4749	Starting evaluation of codeql/go-queries/Security/CWE-089/SqlInjection.ql.
+4750	Starting evaluation of codeql/go-queries/Security/CWE-089/StringBreak.ql.
+4751	Starting evaluation of codeql/go-queries/Security/CWE-1004/CookieWithoutHttpOnly.ql.
+4752	Starting evaluation of codeql/go-queries/Security/CWE-190/AllocationSizeOverflow.ql.
+4753	Starting evaluation of codeql/go-queries/Security/CWE-209/StackTraceExposure.ql.
+4754	Starting evaluation of codeql/go-queries/Security/CWE-295/DisabledCertificateCheck.ql.
+4755	Starting evaluation of codeql/go-queries/Security/CWE-312/CleartextLogging.ql.
+4756	Starting evaluation of codeql/go-queries/Security/CWE-322/InsecureHostKeyCallback.ql.
+4757	Starting evaluation of codeql/go-queries/Security/CWE-326/InsufficientKeySize.ql.
+4758	[3/36 eval 30ms] Evaluation done; writing results to codeql/go-queries/Security/CWE-322/InsecureHostKeyCallback.bqrs.
+4759	Starting evaluation of codeql/go-queries/Security/CWE-327/BrokenCryptoAlgorithm.ql.
+4760	Starting evaluation of codeql/go-queries/Security/CWE-327/InsecureTLS.ql.
+4761	Starting evaluation of codeql/go-queries/Security/CWE-327/WeakSensitiveDataHashing.ql.
+4762	Starting evaluation of codeql/go-queries/Security/CWE-338/InsecureRandomness.ql.
+4763	Starting evaluation of codeql/go-queries/Security/CWE-347/MissingJwtSignatureCheck.ql.
+4764	Starting evaluation of codeql/go-queries/Security/CWE-352/ConstantOauth2State.ql.
+4765	Starting evaluation of codeql/go-queries/Security/CWE-601/BadRedirectCheck.ql.
+4766	Starting evaluation of codeql/go-queries/Security/CWE-601/OpenUrlRedirect.ql.
+4767	Starting evaluation of codeql/go-queries/Security/CWE-614/CookieWithoutSecure.ql.
+4768	Starting evaluation of codeql/go-queries/Security/CWE-640/EmailInjection.ql.
+4769	Starting evaluation of codeql/go-queries/Security/CWE-643/XPathInjection.ql.
+4770	Starting evaluation of codeql/go-queries/Security/CWE-681/IncorrectIntegerConversionQuery.ql.
+4771	Starting evaluation of codeql/go-queries/Security/CWE-770/UncontrolledAllocationSize.ql.
+4772	Starting evaluation of codeql/go-queries/Security/CWE-918/RequestForgery.ql.
+4773	Starting evaluation of codeql/go-queries/Summary/LinesOfCode.ql.
+4774	[4/36 eval 3ms] Evaluation done; writing results to codeql/go-queries/Summary/LinesOfCode.bqrs.
+4775	[5/36 eval 10.1s] Evaluation done; writing results to codeql/go-queries/Security/CWE-020/IncompleteUrlSchemeCheck.bqrs.
+4776	[6/36 eval 10.4s] Evaluation done; writing results to codeql/go-queries/Security/CWE-020/IncompleteHostnameRegexp.bqrs.
+4777	[7/36 eval 10.4s] Evaluation done; writing results to codeql/go-queries/Security/CWE-020/MissingRegexpAnchor.bqrs.
+4778	[8/36 eval 9.9s] Evaluation done; writing results to codeql/go-queries/Security/CWE-022/UnsafeUnzipSymlink.bqrs.
+4779	[9/36 eval 10.6s] Evaluation done; writing results to codeql/go-queries/Security/CWE-022/TaintedPath.bqrs.
+4780	[10/36 eval 10.6s] Evaluation done; writing results to codeql/go-queries/Security/CWE-020/SuspiciousCharacterInRegexp.bqrs.
+4781	[11/36 eval 6.4s] Evaluation done; writing results to codeql/go-queries/Security/CWE-614/CookieWithoutSecure.bqrs.
+4782	[12/36 eval 9.8s] Evaluation done; writing results to codeql/go-queries/Security/CWE-022/ZipSlip.bqrs.
+4783	[13/36 eval 9.8s] Evaluation done; writing results to codeql/go-queries/Security/CWE-079/HtmlTemplateEscapingBypassXss.bqrs.
+4784	[14/36 eval 9.8s] Evaluation done; writing results to codeql/go-queries/Security/CWE-089/SqlInjection.bqrs.
+4785	[15/36 eval 7s] Evaluation done; writing results to codeql/go-queries/Security/CWE-1004/CookieWithoutHttpOnly.bqrs.
+4786	[16/36 eval 9.3s] Evaluation done; writing results to codeql/go-queries/Security/CWE-089/StringBreak.bqrs.
+4787	[17/36 eval 7.4s] Evaluation done; writing results to codeql/go-queries/Security/CWE-209/StackTraceExposure.bqrs.
+4788	[18/36 eval 10.6s] Evaluation done; writing results to codeql/go-queries/Security/CWE-079/ReflectedXss.bqrs.
+4789	[19/36 eval 11.4s] Evaluation done; writing results to codeql/go-queries/Security/CWE-078/CommandInjection.bqrs.
+4790	[20/36 eval 8.5s] Evaluation done; writing results to codeql/go-queries/Security/CWE-190/AllocationSizeOverflow.bqrs.
+4791	[21/36 eval 8.4s] Evaluation done; writing results to codeql/go-queries/Security/CWE-326/InsufficientKeySize.bqrs.
+4792	[22/36 eval 9.1s] Evaluation done; writing results to codeql/go-queries/Security/CWE-295/DisabledCertificateCheck.bqrs.
+4793	[23/36 eval 9.1s] Evaluation done; writing results to codeql/go-queries/Security/CWE-312/CleartextLogging.bqrs.
+4794	[24/36 eval 9.3s] Evaluation done; writing results to codeql/go-queries/Security/CWE-327/BrokenCryptoAlgorithm.bqrs.
+4795	[25/36 eval 10.1s] Evaluation done; writing results to codeql/go-queries/Security/CWE-338/InsecureRandomness.bqrs.
+4796	[26/36 eval 10.1s] Evaluation done; writing results to codeql/go-queries/Security/CWE-352/ConstantOauth2State.bqrs.
+4797	[27/36 eval 10s] Evaluation done; writing results to codeql/go-queries/Security/CWE-601/BadRedirectCheck.bqrs.
+4798	[28/36 eval 10.1s] Evaluation done; writing results to codeql/go-queries/Security/CWE-347/MissingJwtSignatureCheck.bqrs.
+4799	[29/36 eval 10.1s] Evaluation done; writing results to codeql/go-queries/Security/CWE-601/OpenUrlRedirect.bqrs.
+4800	[30/36 eval 10s] Evaluation done; writing results to codeql/go-queries/Security/CWE-640/EmailInjection.bqrs.
+4801	[31/36 eval 10s] Evaluation done; writing results to codeql/go-queries/Security/CWE-643/XPathInjection.bqrs.
+4802	[32/36 eval 10.2s] Evaluation done; writing results to codeql/go-queries/Security/CWE-770/UncontrolledAllocationSize.bqrs.
+4803	[33/36 eval 10.5s] Evaluation done; writing results to codeql/go-queries/Security/CWE-327/WeakSensitiveDataHashing.bqrs.
+4804	[34/36 eval 10.3s] Evaluation done; writing results to codeql/go-queries/Security/CWE-918/RequestForgery.bqrs.
+4805	[35/36 eval 10.5s] Evaluation done; writing results to codeql/go-queries/Security/CWE-681/IncorrectIntegerConversionQuery.bqrs.
+4806	[36/36 eval 11.2s] Evaluation done; writing results to codeql/go-queries/Security/CWE-327/InsecureTLS.bqrs.
+4807	Shutting down query evaluator.
+4808	Interpreting code scanning results for go
+4809	Writing logs to /home/runner/work/_temp/codeql_databases/go/log/database-interpret-results-20261125.160654.095.log.
+4810	Recording pack reference codeql/go-queries at /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15.
+4811	Resolving extensions
+4812	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-295/DisabledCertificateCheck.ql...
+4813	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-295/DisabledCertificateCheck.bqrs.
+4814	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-643/XPathInjection.ql...
+4815	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-643/XPathInjection.bqrs.
+4816	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-681/IncorrectIntegerConversionQuery.ql...
+4817	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-681/IncorrectIntegerConversionQuery.bqrs.
+4818	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-614/CookieWithoutSecure.ql...
+4819	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-614/CookieWithoutSecure.bqrs.
+4820	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-347/MissingJwtSignatureCheck.ql...
+4821	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-347/MissingJwtSignatureCheck.bqrs.
+4822	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-770/UncontrolledAllocationSize.ql...
+4823	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-770/UncontrolledAllocationSize.bqrs.
+4824	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-918/RequestForgery.ql...
+4825	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-918/RequestForgery.bqrs.
+4826	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-312/CleartextLogging.ql...
+4827	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-312/CleartextLogging.bqrs.
+4828	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-209/StackTraceExposure.ql...
+4829	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-209/StackTraceExposure.bqrs.
+4830	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-326/InsufficientKeySize.ql...
+4831	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-326/InsufficientKeySize.bqrs.
+4832	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-352/ConstantOauth2State.ql...
+4833	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-352/ConstantOauth2State.bqrs.
+4834	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-1004/CookieWithoutHttpOnly.ql...
+4835	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-1004/CookieWithoutHttpOnly.bqrs.
+4836	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-078/CommandInjection.ql...
+4837	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-078/CommandInjection.bqrs.
+4838	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-190/AllocationSizeOverflow.ql...
+4839	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-190/AllocationSizeOverflow.bqrs.
+4840	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-601/OpenUrlRedirect.ql...
+4841	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-601/OpenUrlRedirect.bqrs.
+4842	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-601/BadRedirectCheck.ql...
+4843	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-601/BadRedirectCheck.bqrs.
+4844	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-322/InsecureHostKeyCallback.ql...
+4845	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-322/InsecureHostKeyCallback.bqrs.
+4846	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-089/StringBreak.ql...
+4847	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-089/StringBreak.bqrs.
+4848	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-089/SqlInjection.ql...
+4849	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-089/SqlInjection.bqrs.
+4850	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-640/EmailInjection.ql...
+4851	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-640/EmailInjection.bqrs.
+4852	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-338/InsecureRandomness.ql...
+4853	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-338/InsecureRandomness.bqrs.
+4854	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-079/HtmlTemplateEscapingBypassXss.ql...
+4855	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-079/HtmlTemplateEscapingBypassXss.bqrs.
+4856	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-079/ReflectedXss.ql...
+4857	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-079/ReflectedXss.bqrs.
+4858	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-020/SuspiciousCharacterInRegexp.ql...
+4859	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-020/SuspiciousCharacterInRegexp.bqrs.
+4860	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-020/IncompleteHostnameRegexp.ql...
+4861	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-020/IncompleteHostnameRegexp.bqrs.
+4862	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-020/MissingRegexpAnchor.ql...
+4863	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-020/MissingRegexpAnchor.bqrs.
+4864	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-020/IncompleteUrlSchemeCheck.ql...
+4865	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-020/IncompleteUrlSchemeCheck.bqrs.
+4866	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-022/UnsafeUnzipSymlink.ql...
+4867	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-022/UnsafeUnzipSymlink.bqrs.
+4868	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-022/TaintedPath.ql...
+4869	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-022/TaintedPath.bqrs.
+4870	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-022/ZipSlip.ql...
+4871	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-022/ZipSlip.bqrs.
+4872	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-327/BrokenCryptoAlgorithm.ql...
+4873	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-327/BrokenCryptoAlgorithm.bqrs.
+4874	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-327/InsecureTLS.ql...
+4875	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-327/InsecureTLS.bqrs.
+4876	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Security/CWE-327/WeakSensitiveDataHashing.ql...
+4877	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-327/WeakSensitiveDataHashing.bqrs.
+4878	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Diagnostics/SuccessfullyExtractedFiles.ql...
+4879	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Diagnostics/SuccessfullyExtractedFiles.bqrs.
+4880	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Diagnostics/ExtractionErrors.ql...
+4881	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Diagnostics/ExtractionErrors.bqrs.
+4882	Interpreting /home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/qlpacks/codeql/go-queries/1.6.15/Summary/LinesOfCode.ql...
+4883	 ... found results file at /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Summary/LinesOfCode.bqrs.
+4884	Interpreted problem query "Disabled TLS certificate check" (go/disabled-certificate-check) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-295/DisabledCertificateCheck.bqrs.
+4885	Interpreted pathproblem query "XPath injection" (go/xml/xpath-injection) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-643/XPathInjection.bqrs.
+4886	Interpreted pathproblem query "Incorrect conversion between integer types" (go/incorrect-integer-conversion) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-681/IncorrectIntegerConversionQuery.bqrs.
+4887	Interpreted problem query "Cookie 'Secure' attribute is not set to true" (go/cookie-secure-not-set) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-614/CookieWithoutSecure.bqrs.
+4888	Interpreted pathproblem query "Missing JWT signature check" (go/missing-jwt-signature-check) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-347/MissingJwtSignatureCheck.bqrs.
+4889	Interpreted pathproblem query "Slice memory allocation with excessive size value" (go/uncontrolled-allocation-size) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-770/UncontrolledAllocationSize.bqrs.
+4890	Interpreted pathproblem query "Uncontrolled data used in network request" (go/request-forgery) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-918/RequestForgery.bqrs.
+4891	Interpreted pathproblem query "Clear-text logging of sensitive information" (go/clear-text-logging) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-312/CleartextLogging.bqrs.
+4892	Interpreted pathproblem query "Information exposure through a stack trace" (go/stack-trace-exposure) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-209/StackTraceExposure.bqrs.
+4893	Interpreted pathproblem query "Use of a weak cryptographic key" (go/weak-crypto-key) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-326/InsufficientKeySize.bqrs.
+4894	Interpreted pathproblem query "Use of constant `state` value in OAuth 2.0 URL" (go/constant-oauth2-state) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-352/ConstantOauth2State.bqrs.
+4895	Interpreted pathproblem query "Cookie 'HttpOnly' attribute is not set to true" (go/cookie-httponly-not-set) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-1004/CookieWithoutHttpOnly.bqrs.
+4896	Interpreted pathproblem query "Command built from user-controlled sources" (go/command-injection) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-078/CommandInjection.bqrs.
+4897	Interpreted pathproblem query "Size computation for allocation may overflow" (go/allocation-size-overflow) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-190/AllocationSizeOverflow.bqrs.
+4898	Interpreted pathproblem query "Open URL redirect" (go/unvalidated-url-redirection) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-601/OpenUrlRedirect.bqrs.
+4899	Interpreted pathproblem query "Bad redirect check" (go/bad-redirect-check) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-601/BadRedirectCheck.bqrs.
+4900	Interpreted pathproblem query "Use of insecure HostKeyCallback implementation" (go/insecure-hostkeycallback) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-322/InsecureHostKeyCallback.bqrs.
+4901	Interpreted pathproblem query "Potentially unsafe quoting" (go/unsafe-quoting) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-089/StringBreak.bqrs.
+4902	Interpreted pathproblem query "Database query built from user-controlled sources" (go/sql-injection) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-089/SqlInjection.bqrs.
+4903	Interpreted pathproblem query "Email content injection" (go/email-injection) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-640/EmailInjection.bqrs.
+4904	Interpreted pathproblem query "Use of insufficient randomness as the key of a cryptographic algorithm" (go/insecure-randomness) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-338/InsecureRandomness.bqrs.
+4905	Interpreted pathproblem query "Cross-site scripting via HTML template escaping bypass" (go/html-template-escaping-bypass-xss) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-079/HtmlTemplateEscapingBypassXss.bqrs.
+4906	Interpreted pathproblem query "Reflected cross-site scripting" (go/reflected-xss) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-079/ReflectedXss.bqrs.
+4907	Interpreted pathproblem query "Suspicious characters in a regular expression" (go/suspicious-character-in-regex) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-020/SuspiciousCharacterInRegexp.bqrs.
+4908	Interpreted pathproblem query "Incomplete regular expression for hostnames" (go/incomplete-hostname-regexp) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-020/IncompleteHostnameRegexp.bqrs.
+4909	Interpreted problem query "Missing regular expression anchor" (go/regex/missing-regexp-anchor) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-020/MissingRegexpAnchor.bqrs.
+4910	Interpreted problem query "Incomplete URL scheme check" (go/incomplete-url-scheme-check) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-020/IncompleteUrlSchemeCheck.bqrs.
+4911	Interpreted pathproblem query "Arbitrary file write extracting an archive containing symbolic links" (go/unsafe-unzip-symlink) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-022/UnsafeUnzipSymlink.bqrs.
+4912	Interpreted pathproblem query "Uncontrolled data used in path expression" (go/path-injection) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-022/TaintedPath.bqrs.
+4913	Interpreted pathproblem query "Arbitrary file access during archive extraction ("Zip Slip")" (go/zipslip) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-022/ZipSlip.bqrs.
+4914	Interpreted problem query "Use of a broken or weak cryptographic algorithm" (go/weak-cryptographic-algorithm) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-327/BrokenCryptoAlgorithm.bqrs.
+4915	Interpreted pathproblem query "Insecure TLS configuration" (go/insecure-tls) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-327/InsecureTLS.bqrs.
+4916	Interpreted pathproblem query "Use of a broken or weak cryptographic hashing algorithm on sensitive data" (go/weak-sensitive-data-hashing) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Security/CWE-327/WeakSensitiveDataHashing.bqrs.
+4917	Interpreted diagnostic query "Extracted files" (go/diagnostics/successfully-extracted-files) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Diagnostics/SuccessfullyExtractedFiles.bqrs.
+4918	Interpreted diagnostic query "Extraction errors" (go/diagnostics/extraction-errors) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Diagnostics/ExtractionErrors.bqrs.
+4919	Interpreted metric query "Total lines of Go code in the database" (go/summary/lines-of-code) at path /home/runner/work/_temp/codeql_databases/go/results/codeql/go-queries/Summary/LinesOfCode.bqrs.
+4920	Reading source archive /home/runner/work/_temp/codeql_databases/go/src.zip
+4921	Interpreting diagnostic messages...
+4922	Found 4 raw diagnostic messages.
+4923	Processed diagnostic messages (removed 0 due to limits, created 0 summary diagnostics for status page).
+4924	Interpreted diagnostic messages (33ms).
+4925	Exporting results to SARIF...
+4926	Exported results to SARIF (163ms).
+4927	##[endgroup]
+4928	To speed up pull request analysis, file coverage information is only enabled when analyzing the default branch and protected branches.
+4929	Post-processing sarif files: ["/home/runner/work/etcd/results/go.sarif"]
+4930	Adding fingerprints to SARIF file. See https://docs.github.com/en/code-security/reference/code-scanning/sarif-support-for-code-scanning#data-for-preventing-duplicated-alerts for more information.
+4931	##[group]Uploading code scanning results
+4932	Uploading results
+4933	Post job cleanup.
+4934	Post job cleanup.
+4935	Existing job run UUID is bee9fada-a045-4802-b4db-8c191166fcea.
+4936	[command]/home/runner/work/_temp/baf6f499-f11a-4dc7-bb38-8a39086776c6/codeql/codeql database export-diagnostics /home/runner/work/_temp/codeql_databases --db-cluster --format=sarif-latest --output=../codeql-failed-run.sarif --sarif-include-diagnostics -vvv
+4937	Writing logs to /home/runner/work/_temp/codeql_databases/log/database-export-diagnostics-20261125.160720.791.log.
+4938	Interpreting diagnostic messages...
+4939	Looking for diagnostics in /home/runner/work/_temp/codeql_databases/go/diagnostic...
+4940	Looking for diagnostics in /home/runner/work/_temp/codeql_databases/go/diagnostic/extractors...
+4941	Looking for diagnostics in /home/runner/work/_temp/codeql_databases/go/diagnostic/extractors/go...
+4942	Found diagnostics file /home/runner/work/_temp/codeql_databases/go/diagnostic/extractors/go/go-extractor.3019845949.json.
+4943	Found diagnostics file /home/runner/work/_temp/codeql_databases/go/diagnostic/extractors/go/go-extractor.3218756034.json.
+4944	Looking for diagnostics in /home/runner/work/_temp/codeql_databases/go/diagnostic/extractors/html...
+4945	Looking for diagnostics in /home/runner/work/_temp/codeql_databases/go/diagnostic/codeql-action...
+4946	Found diagnostics file /home/runner/work/_temp/codeql_databases/go/diagnostic/codeql-action/codeql-action-2026-11-25T160502.697Z-0.json.
+4947	Found diagnostics file /home/runner/work/_temp/codeql_databases/go/diagnostic/codeql-action/codeql-action-2026-11-25T160505.707Z-1.json.
+4948	Looking for diagnostics in /home/runner/work/_temp/codeql_databases/go/diagnostic/tracer...
+4949	Looking for diagnostics in /home/runner/work/_temp/codeql_databases/diagnostic...
+4950	Found diagnostics file /home/runner/work/_temp/codeql_databases/diagnostic/cli-diagnostics-add-20261125T160508.999Z.json.
+4951	Looking for diagnostics in /home/runner/work/_temp/codeql_databases/diagnostic/tracer...
+4952	Found 5 raw diagnostic messages.
+4953	Processed diagnostic messages (removed 0 due to limits, created 0 summary diagnostics for status page).
+4954	Interpreted diagnostic messages (61ms).
+4955	Uploading failed SARIF file ../codeql-failed-run.sarif
+4956	Post-processing sarif files: ["../codeql-failed-run.sarif"]
+4957	Adding fingerprints to SARIF file. See https://docs.github.com/en/code-security/reference/code-scanning/sarif-support-for-code-scanning#data-for-preventing-duplicated-alerts for more information.
+4958	##[group]Uploading code scanning results
+4959	CodeQL job status was failure.
+4960	Sending status report for init-post step.
+4961	Status report sent for init-post step.
+4962	Post job cleanup.
+4963	[command]/usr/bin/git version
+4964	git version 2.56.1
+4965	Temporarily overriding HOME='/home/runner/work/_temp/e880e631-aa45-4ff3-aba4-d0f1915c1b01' before making global git config changes
+4966	Adding repository directory to the temporary git global config as a safe directory
+4967	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/etcd/etcd
+4968	Removing SSH command configuration
+4969	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+4970	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+4971	Removing HTTP extra header
+4972	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+4973	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+4974	Removing includeIf entries pointing to credentials config files
+4975	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+4976	includeif.gitdir:/home/runner/work/etcd/etcd/.git.path
+4977	includeif.gitdir:/home/runner/work/etcd/etcd/.git/worktrees/*.path
+4978	includeif.gitdir:/github/workspace/.git.path
+4979	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+4980	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/etcd/etcd/.git.path
+4981	/home/runner/work/_temp/git-credentials-cd2dd33c-0adb-4407-b452-0f0970f683a8.config
+4982	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/etcd/etcd/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-cd2dd33c\-0adb\-4407\-b452\-0f0970f683a8\.config
+4983	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/etcd/etcd/.git/worktrees/*.path
+4984	/home/runner/work/_temp/git-credentials-cd2dd33c-0adb-4407-b452-0f0970f683a8.config
+4985	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/etcd/etcd/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-cd2dd33c\-0adb\-4407\-b452\-0f0970f683a8\.config
+4986	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+4987	/github/runner_temp/git-credentials-cd2dd33c-0adb-4407-b452-0f0970f683a8.config
+4988	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-cd2dd33c\-0adb\-4407\-b452\-0f0970f683a8\.config
+4989	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+4990	/github/runner_temp/git-credentials-cd2dd33c-0adb-4407-b452-0f0970f683a8.config
+4991	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-cd2dd33c\-0adb\-4407\-b452\-0f0970f683a8\.config
+4992	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+4993	Removing credentials config '/home/runner/work/_temp/git-credentials-cd2dd33c-0adb-4407-b452-0f0970f683a8.config'
+4994	Cleaning up orphan processes

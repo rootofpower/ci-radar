@@ -1,0 +1,41 @@
+0	Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: mnajdova/github-action-required-labels@ca0df9249827e43aa4b4a0d25d9fe3e9b19b0705. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261207.648
+5	Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+6	Build Date: 2026-12-07T12:11:09Z
+7	Worker ID: {fab27511-a4b1-4b42-bf2e-beadfa09b013}
+8	Region: westus3
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	26.04.1
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-26.04
+18	Version: 20261214.36.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Contents: read
+24	Metadata: read
+25	##[endgroup]
+26	Secret source: None
+27	Cache mode: write
+28	Prepare workflow directory
+29	Prepare all required actions
+30	Getting action download info
+31	Download action repository 'mnajdova/github-action-required-labels@ca0df9249827e43aa4b4a0d25d9fe3e9b19b0705' (SHA:ca0df9249827e43aa4b4a0d25d9fe3e9b19b0705)
+32	Complete job name: test-label-applied
+33	##[group]Run mnajdova/github-action-required-labels@ca0df9249827e43aa4b4a0d25d9fe3e9b19b0705
+34	with:
+35	  mode: minimum
+36	  count: 1
+37	##[endgroup]
+38	✖  fatal     Label error. Requires at least 1 labels
+39	Cleaning up orphan processes
+40	##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: mnajdova/github-action-required-labels@ca0df9249827e43aa4b4a0d25d9fe3e9b19b0705. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

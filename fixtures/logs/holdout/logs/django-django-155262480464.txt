@@ -1,0 +1,401 @@
+0	Process completed with exit code 1.
+29273	Importing application resolve_url
+29274	Importing application responses
+29275	Importing application reverse_lookup
+29276	Importing application save_delete_hooks
+29277	Importing application schema
+29278	Importing application select_for_update
+29279	Importing application select_related
+29280	Importing application select_related_onetoone
+29281	Importing application select_related_regress
+29282	Importing application serializers
+29283	Importing application servers
+29284	Importing application sessions_tests
+29285	Importing application settings_tests
+29286	Importing application shell
+29287	Importing application shortcuts
+29288	Importing application signals
+29289	Importing application signed_cookies_tests
+29290	Importing application signing
+29291	Importing application sitemaps_tests
+29292	Importing application sites_framework
+29293	Importing application sites_tests
+29294	Importing application sphinx_tests
+29295	Importing application staticfiles_tests
+29296	Importing application str
+29297	Importing application string_lookup
+29298	Importing application swappable_models
+29299	Importing application syndication_tests
+29300	Importing application tasks
+29301	Importing application template_backends
+29302	Importing application template_loader
+29303	Importing application template_tests
+29304	Importing application test_client
+29305	Importing application test_client_regress
+29306	Importing application test_exceptions
+29307	Importing application test_runner
+29308	Importing application test_utils
+29309	Importing application timezones
+29310	Importing application transactions
+29311	Importing application transaction_hooks
+29312	Importing application unmanaged_models
+29313	Importing application update
+29314	Importing application update_only_fields
+29315	Importing application urlpatterns
+29316	Importing application urlpatterns_reverse
+29317	Importing application user_commands
+29318	Importing application utils_tests
+29319	Importing application validation
+29320	Importing application validators
+29321	Importing application version
+29322	Importing application view_tests
+29323	Importing application wsgi
+29324	Importing application xor_lookups
+29325	Importing application absolute_url_overrides
+29326	Importing application admin_autodiscover
+29327	Importing application admin_changelist
+29328	Importing application admin_checks
+29329	Importing application admin_custom_urls
+29330	Importing application admin_default_site
+29331	Importing application admin_docs
+29332	Importing application admin_filters
+29333	Importing application admin_inlines
+29334	Importing application admin_ordering
+29335	Importing application admin_registration
+29336	Importing application admin_scripts
+29337	Importing application admin_utils
+29338	Importing application admin_views
+29339	Importing application admin_widgets
+29340	Importing application aggregation
+29341	Importing application aggregation_regress
+29342	Importing application annotations
+29343	Importing application apps
+29344	Importing application app_loading
+29345	Importing application asgi
+29346	Importing application async
+29347	Importing application auth_tests
+29348	Importing application backends
+29349	Importing application base
+29350	Importing application bash_completion
+29351	Importing application basic
+29352	Importing application builtin_server
+29353	Importing application bulk_create
+29354	Importing application cache
+29355	Importing application check_framework
+29356	Importing application composite_pk
+29357	Importing application conditional_processing
+29358	Importing application constraints
+29359	Importing application contenttypes_tests
+29360	Importing application context_processors
+29361	Importing application csrf_tests
+29362	Importing application custom_columns
+29363	Importing application custom_lookups
+29364	Importing application custom_managers
+29365	Importing application custom_methods
+29366	Importing application custom_migration_operations
+29367	Importing application custom_pk
+29368	Importing application datatypes
+29369	Importing application dates
+29370	Importing application datetimes
+29371	Importing application dbshell
+29372	Importing application db_functions
+29373	Importing application db_typecasts
+29374	Importing application db_utils
+29375	Importing application decorators
+29376	Importing application defer
+29377	Importing application defer_regress
+29378	Importing application delete
+29379	Importing application delete_regress
+29380	Importing application django.contrib.flatpages
+29381	Importing application django.contrib.redirects
+29382	Importing application deprecation
+29383	Importing application dispatch
+29384	Importing application distinct_on_fields
+29385	Importing application empty
+29386	Importing application empty_models
+29387	Importing application expressions
+29388	Importing application expressions_case
+29389	Importing application expressions_window
+29390	Importing application extra_regress
+29391	Importing application field_deconstruction
+29392	Importing application field_defaults
+29393	Importing application field_subclassing
+29394	Importing application files
+29395	Importing application file_storage
+29396	Importing application file_uploads
+29397	Importing application filtered_relation
+29398	Importing application fixtures
+29399	Importing application fixtures_model_package
+29400	Importing application fixtures_regress
+29401	Importing application flatpages_tests
+29402	Importing application force_insert_update
+29403	Importing application foreign_object
+29404	Importing application forms_tests
+29405	Importing application from_db_value
+29406	Importing application generic_inline_admin
+29407	Importing application generic_relations
+29408	Importing application generic_relations_regress
+29409	Importing application generic_views
+29410	Importing application get_earliest_or_latest
+29411	Importing application get_object_or_404
+29412	Importing application get_or_create
+29413	Importing application handlers
+29414	Importing application httpwrappers
+29415	Importing application humanize_tests
+29416	Importing application i18n
+29417	Importing application indexes
+29418	Importing application inline_formsets
+29419	Importing application inspectdb
+29420	Importing application introspection
+29421	Importing application invalid_models_tests
+29422	Importing application known_related_objects
+29423	Importing application logging_tests
+29424	Importing application lookup
+29425	Importing application m2m_and_m2o
+29426	Importing application m2m_intermediary
+29427	Importing application m2m_multiple
+29428	Importing application m2m_recursive
+29429	Importing application m2m_regress
+29430	Importing application m2m_signals
+29431	Importing application m2m_through
+29432	Importing application m2m_through_regress
+29433	Importing application m2o_recursive
+29434	Importing application mail
+29435	Importing application managers_regress
+29436	Importing application many_to_many
+29437	Importing application many_to_one
+29438	Importing application many_to_one_null
+29439	Importing application max_lengths
+29440	Importing application messages_tests
+29441	Importing application middleware
+29442	Importing application middleware_exceptions
+29443	Importing application migrate_signals
+29444	Importing application migrations
+29445	Importing application migrations2
+29446	Importing application migration_test_data_persistence
+29447	Importing application modeladmin
+29448	Importing application model_enums
+29449	Importing application model_fields
+29450	Importing application model_forms
+29451	Importing application model_formsets
+29452	Importing application model_formsets_regress
+29453	Importing application model_indexes
+29454	Importing application model_inheritance
+29455	Importing application model_inheritance_regress
+29456	Importing application model_meta
+29457	Importing application model_options
+29458	Importing application model_package
+29459	Importing application model_regress
+29460	Importing application model_utils
+29461	Importing application multiple_database
+29462	Importing application mutually_referential
+29463	Importing application nested_foreign_keys
+29464	Importing application no_models
+29465	Importing application null_fk
+29466	Importing application null_fk_ordering
+29467	Importing application null_queries
+29468	Importing application one_to_one
+29469	Importing application ordering
+29470	Importing application order_with_respect_to
+29471	Importing application or_lookups
+29472	Importing application pagination
+29473	Importing application postgres_tests
+29474	Importing application prefetch_related
+29475	Importing application project_template
+29476	Importing application properties
+29477	Importing application proxy_models
+29478	Importing application proxy_model_inheritance
+29479	Importing application queries
+29480	Importing application queryset_pickle
+29481	Importing application raw_query
+29482	Importing application redirects_tests
+29483	Importing application requests_tests
+29484	Importing application reserved_names
+29485	Importing application resolve_url
+29486	Importing application responses
+29487	Importing application reverse_lookup
+29488	Importing application save_delete_hooks
+29489	Importing application schema
+29490	Importing application select_for_update
+29491	Importing application select_related
+29492	Importing application select_related_onetoone
+29493	Importing application select_related_regress
+29494	Importing application serializers
+29495	Importing application servers
+29496	Importing application sessions_tests
+29497	Importing application settings_tests
+29498	Importing application shell
+29499	Importing application shortcuts
+29500	Importing application signals
+29501	Importing application signed_cookies_tests
+29502	Importing application signing
+29503	Importing application sitemaps_tests
+29504	Importing application sites_framework
+29505	Importing application sites_tests
+29506	Importing application sphinx_tests
+29507	Importing application staticfiles_tests
+29508	Importing application str
+29509	Importing application string_lookup
+29510	Importing application swappable_models
+29511	Importing application syndication_tests
+29512	Importing application tasks
+29513	Importing application template_backends
+29514	Importing application template_loader
+29515	Importing application template_tests
+29516	Importing application test_client
+29517	Importing application test_client_regress
+29518	Importing application test_exceptions
+29519	Importing application test_runner
+29520	Importing application test_utils
+29521	Importing application timezones
+29522	Importing application transactions
+29523	Importing application transaction_hooks
+29524	Importing application unmanaged_models
+29525	Importing application update
+29526	Importing application update_only_fields
+29527	Importing application urlpatterns
+29528	Importing application urlpatterns_reverse
+29529	Importing application user_commands
+29530	Importing application utils_tests
+29531	Importing application validation
+29532	Importing application validators
+29533	Importing application version
+29534	Importing application view_tests
+29535	Importing application wsgi
+29536	Importing application xor_lookups
+29537
+29538	======================================================================
+29539	ERROR: test_custom_changelist (admin_views.tests.TestCustomChangeList.test_custom_changelist)
+29540	Validate that a custom ChangeList class can be used (#9749)
+29541	----------------------------------------------------------------------
+29542	Traceback (most recent call last):
+29543	  File "C:\hostedtoolcache\windows\Python\3.15.3\x64\Lib\unittest\case.py", line 58, in testPartExecutor
+29544	    yield
+29545	  File "C:\hostedtoolcache\windows\Python\3.15.3\x64\Lib\unittest\case.py", line 691, in run
+29546	    self._callTestMethod(testMethod)
+29547
+29548	  File "C:\hostedtoolcache\windows\Python\3.15.3\x64\Lib\unittest\case.py", line 637, in _callTestMethod
+29549	    result = method()
+29550	    ^^^^^^^^^^^^^^^
+29551	  File "D:\a\django\django\tests\admin_views\tests.py", line 5578, in test_custom_changelist
+29552	    response = self.client.get(reverse("admin:admin_views_gadget_changelist"))
+29553	    ^^^^^^^^^^^^^^^
+29554	  File "D:\a\django\django\django\test\client.py", line 1162, in get
+29555	    response = super().get(
+29556	    ^^^^^^^^^^^^^^^
+29557	  File "D:\a\django\django\django\test\client.py", line 480, in get
+29558	    return self.generic(
+29559	    ^^^^^^^^^^^^^^^
+29560	  File "D:\a\django\django\django\test\client.py", line 700, in generic
+29561	    return self.request(**r)
+29562	    ^^^^^^^^^^^^^^^
+29563	  File "D:\a\django\django\django\test\client.py", line 1125, in request
+29564	    self.check_exception(response)
+29565	    ^^^^^^^^^^^^^^^
+29566	  File "D:\a\django\django\django\test\client.py", line 834, in check_exception
+29567	    raise exc_value
+29568	    ^^^^^^^
+29569	  File "D:\a\django\django\django\core\handlers\exception.py", line 56, in inner
+29570	    response = get_response(request)
+29571	    ^^^^^^^
+29572	  File "D:\a\django\django\django\core\handlers\base.py", line 199, in _get_response
+29573	    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+29574	    ^^^^^^^
+29575	  File "D:\a\django\django\django\contrib\admin\options.py", line 781, in wrapper
+29576	    return self.admin_site.admin_view(view)(*args, **kwargs)
+29577	    ^^^^^^^
+29578	  File "D:\a\django\django\django\utils\decorators.py", line 191, in _view_wrapper
+29579	    result = _process_exception(request, e)
+29580
+29581	  File "D:\a\django\django\django\utils\decorators.py", line 189, in _view_wrapper
+29582	    response = view_func(request, *args, **kwargs)
+29583
+29584	  File "D:\a\django\django\django\views\decorators\cache.py", line 79, in _view_wrapper
+29585	    response = view_func(request, *args, **kwargs)
+29586	    ^^^^^^^^^^^
+29587	  File "D:\a\django\django\django\contrib\admin\sites.py", line 248, in inner
+29588	    return view(request, *args, **kwargs)
+29589	    ^^^^^^^^^^^
+29590	  File "D:\a\django\django\django\utils\decorators.py", line 47, in _wrapper
+29591	    return bound_method(*args, **kwargs)
+29592	    ^^^^^^^^^^^^^^^
+29593	  File "D:\a\django\django\django\utils\decorators.py", line 191, in _view_wrapper
+29594	    result = _process_exception(request, e)
+29595
+29596	  File "D:\a\django\django\django\utils\decorators.py", line 189, in _view_wrapper
+29597	    response = view_func(request, *args, **kwargs)
+29598
+29599	  File "D:\a\django\django\django\contrib\admin\options.py", line 2447, in changelist_view
+29600	    for filter_spec in cl.filter_specs:
+29601	    ^^^^^^^^^^^^^^^
+29602	AttributeError: 'CustomChangeList' object has no attribute 'filter_specs'
+29603
+29604	======================================================================
+29605	FAIL: test_changelist_includes_custom_list_filter_media (admin_filters.tests.ListFilterMediaTests.test_changelist_includes_custom_list_filter_media)
+29606	----------------------------------------------------------------------
+29607	Traceback (most recent call last):
+29608	  File "C:\hostedtoolcache\windows\Python\3.15.3\x64\Lib\unittest\case.py", line 58, in testPartExecutor
+29609	    yield
+29610	  File "C:\hostedtoolcache\windows\Python\3.15.3\x64\Lib\unittest\case.py", line 691, in run
+29611	    self._callTestMethod(testMethod)
+29612
+29613	  File "C:\hostedtoolcache\windows\Python\3.15.3\x64\Lib\unittest\case.py", line 637, in _callTestMethod
+29614	    result = method()
+29615	    ^^^^^^^^^^^^^^^
+29616	  File "D:\a\django\django\django\test\utils.py", line 471, in inner
+29617	    return func(*args, **kwargs)
+29618	    ^^^
+29619	  File "D:\a\django\django\tests\admin_filters\tests.py", line 2174, in test_changelist_includes_custom_list_filter_media
+29620	    self.assertIn("custom_filter/filter.css", media._css.get("all", []))
+29621	    ^^^^^^^^^^^^^^^
+29622	  File "C:\hostedtoolcache\windows\Python\3.15.3\x64\Lib\unittest\case.py", line 1216, in assertIn
+29623	    self.fail(self._formatMessage(msg, standardMsg))
+29624	    ^^^^^^^^^^^
+29625	  File "C:\hostedtoolcache\windows\Python\3.15.3\x64\Lib\unittest\case.py", line 772, in fail
+29626	    raise self.failureException(msg)
+29627	    ^^^^^^^^^^^^^^^
+29628	AssertionError: 'custom_filter/filter.css' not found in [Stylesheet('custom_filter/filter.css')]
+29629
+29630	----------------------------------------------------------------------
+29631	Ran 20166 tests in 221.794s
+29632
+29633	FAILED (failures=1, errors=1, skipped=1534, expected failures=7)
+29634	Destroying test database for alias 'default' ('default_1.sqlite3')...
+29635
+29636	Destroying test database for alias 'default' ('default_2.sqlite3')...
+29637
+29638	Destroying test database for alias 'default' ('default_3.sqlite3')...
+29639
+29640	Destroying test database for alias 'default' ('default_4.sqlite3')...
+29641
+29642	Destroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+29643
+29644	Destroying test database for alias 'other' ('other_1.sqlite3')...
+29645
+29646	Destroying test database for alias 'other' ('other_2.sqlite3')...
+29647
+29648	Destroying test database for alias 'other' ('other_3.sqlite3')...
+29649
+29650	Destroying test database for alias 'other' ('other_4.sqlite3')...
+29651
+29652	Destroying test database for alias 'other' ('file:memorydb_other?mode=memory&cache=shared')...
+29653
+29654	 OK
+29655	System check identified no issues (17 silenced).
+29656	##[error]Process completed with exit code 1.
+29657	Post job cleanup.
+29658	[command]"C:\Program Files\Git\bin\git.exe" version
+29659	git version 2.56.1.windows.2
+29660	Temporarily overriding HOME='D:\a\_temp\c3988cfc-4f13-4997-8223-4db9c5399721' before making global git config changes
+29661	Adding repository directory to the temporary git global config as a safe directory
+29662	[command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\django\django
+29663	Removing SSH command configuration
+29664	[command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+29665	[command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+29666	Removing HTTP extra header
+29667	[command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+29668	[command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+29669	Removing includeIf entries pointing to credentials config files
+29670	[command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+29671	[command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+29672	Cleaning up orphan processes

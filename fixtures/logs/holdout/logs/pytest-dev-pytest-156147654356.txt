@@ -1,0 +1,401 @@
+0	Process completed with exit code 1.
+566	##[start-action display=Install tox;id=__self.__run]
+567	##[group]Run if [ -n "$PYTHON_VERSION" ]; then
+568	if [ -n "$PYTHON_VERSION" ]; then
+569	  uv tool install --python "$PYTHON_VERSION" tox --with tox-uv
+570	else
+571	  uv tool install tox --with tox-uv
+572	fi
+573	shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+574	env:
+575	  PYTEST_ADDOPTS: --color=yes
+576	  pythonLocation: C:\hostedtoolcache\windows\Python\3.12.10\x64
+577	  PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.12.10\x64/lib/pkgconfig
+578	  Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+579	  Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+580	  Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+581	  UV_TOOL_BIN_DIR: D:\a\_temp\uv-tool-bin-dir
+582	  UV_TOOL_DIR: D:\a\_temp\uv-tool-dir
+583	  UV_PYTHON_INSTALL_DIR: D:\a\_temp\uv-python-dir
+584	  UV_CACHE_DIR: D:\a\_temp\setup-uv-cache
+585	  PYTHON_VERSION: 3.12
+586	##[endgroup]
+587	Resolved 16 packages in 225ms
+588	Downloading uv (15.2MiB)
+589	Downloading virtualenv (2.9MiB)
+590	 Downloaded virtualenv
+591	 Downloaded uv
+592	Prepared 16 packages in 372ms
+593	Installed 16 packages in 356ms
+594	 + cachetools==8.0.5
+595	 + colorama==0.4.6
+596	 + distlib==0.4.5
+597	 + filelock==4.7.0
+598	 + packaging==26.4
+599	 + platformdirs==4.16.0
+600	 + pluggy==1.7.0
+601	 + pyproject-api==1.14.2
+602	 + python-discovery==1.9.15
+603	 + tomli-w==1.2.0
+604	 + tox==4.71.1
+605	 + tox-uv==1.40.1
+606	 + tox-uv-bare==1.40.1
+607	 + typing-extensions==4.16.0
+608	 + uv==0.14.0
+609	 + virtualenv==21.19.0
+610	Installed 1 executable: tox
+611	##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=1212]
+612	##[group]Run tox run -e py312 --installpkg `find dist/*.tar.gz`
+613	tox run -e py312 --installpkg `find dist/*.tar.gz`
+614	shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+615	env:
+616	  PYTEST_ADDOPTS: --color=yes
+617	  pythonLocation: C:\hostedtoolcache\windows\Python\3.12.10\x64
+618	  PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.12.10\x64/lib/pkgconfig
+619	  Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+620	  Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+621	  Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+622	  UV_TOOL_BIN_DIR: D:\a\_temp\uv-tool-bin-dir
+623	  UV_TOOL_DIR: D:\a\_temp\uv-tool-dir
+624	  UV_PYTHON_INSTALL_DIR: D:\a\_temp\uv-python-dir
+625	  UV_CACHE_DIR: D:\a\_temp\setup-uv-cache
+626	  _PYTEST_TOX_POSARGS_JUNIT: --junitxml=junit.xml
+627	##[endgroup]
+628	py312: venv> D:\a\_temp\uv-tool-dir\tox\Scripts\uv.exe venv -p cpython3.12 --allow-existing --prompt=pytest[py312] --python-preference system D:\a\pytest\pytest\.tox\py312
+629	py312: install_dependency-groups> D:\a\_temp\uv-tool-dir\tox\Scripts\uv.exe pip install argcomplete "asynctest; python_version < \"3.11\"" attrs>=23.1 coverage>=7.5 hypothesis>=6.75 "mock; python_version < \"3.16\"" numpy>=1.26 pexpect>=4.9 pytest-xdist>=3.5 pyyaml requests setuptools xmlschema
+630	.pkg_external: venv> D:\a\_temp\uv-tool-dir\tox\Scripts\uv.exe venv -p D:\a\_temp\uv-tool-dir\tox\Scripts\python.exe --allow-existing --prompt=pytest[.pkg_external] --python-preference system D:\a\pytest\pytest\.tox\.pkg_external
+631	.pkg_external: freeze> D:\a\_temp\uv-tool-dir\tox\Scripts\uv.exe --color never pip freeze
+632	.pkg_external:
+633	.pkg_external_sdist_meta: install_requires> python -I -m pip install setuptools-scm[toml]>=10.1 setuptools>=77
+634	.pkg_external_sdist_meta: _optional_hooks D:\a\pytest\pytest\.tox\.pkg_external\tmp\sdist-extract-3_i9y9w8\pytest-10.0.0.dev179+gaec8816ac> python D:\a\_temp\uv-tool-dir\tox\Lib\site-packages\pyproject_api\_backend.py True setuptools.build_meta
+635	.pkg_external_sdist_meta: get_requires_for_build_sdist D:\a\pytest\pytest\.tox\.pkg_external\tmp\sdist-extract-3_i9y9w8\pytest-10.0.0.dev179+gaec8816ac> python D:\a\_temp\uv-tool-dir\tox\Lib\site-packages\pyproject_api\_backend.py True setuptools.build_meta
+636	.pkg_external_sdist_meta: get_requires_for_build_wheel D:\a\pytest\pytest\.tox\.pkg_external\tmp\sdist-extract-3_i9y9w8\pytest-10.0.0.dev179+gaec8816ac> python D:\a\_temp\uv-tool-dir\tox\Lib\site-packages\pyproject_api\_backend.py True setuptools.build_meta
+637	.pkg_external_sdist_meta: freeze> python -Es -c "import sys; sys.path[:] = filter(None, sys.path); import runpy; runpy.run_module('pip', run_name='__main__', alter_sys=True)" freeze --all
+638	.pkg_external_sdist_meta: packaging==26.4,pip==26.3.1,setuptools==84.2.1,setuptools-scm==10.3.4,vcs-versioning==2.6.0
+639	.pkg_external_sdist_meta: prepare_metadata_for_build_wheel D:\a\pytest\pytest\.tox\.pkg_external\tmp\sdist-extract-3_i9y9w8\pytest-10.0.0.dev179+gaec8816ac> python D:\a\_temp\uv-tool-dir\tox\Lib\site-packages\pyproject_api\_backend.py True setuptools.build_meta
+640	py312: install_package_deps> D:\a\_temp\uv-tool-dir\tox\Scripts\uv.exe pip install "colorama>=0.4; sys_platform == \"win32\"" "exceptiongroup>=1; python_version < \"3.11\"" iniconfig>=2 packaging>=24 pluggy<2,>=1.6 pygments>=2.15 "tomli>=2; python_version < \"3.11\""
+641	py312: install_package> D:\a\_temp\uv-tool-dir\tox\Scripts\uv.exe pip install --reinstall --no-deps pytest@file:///D:/a/pytest/pytest/dist/pytest-10.0.0.dev179%2Bgaec8816ac.tar.gz
+642	py312: freeze> D:\a\_temp\uv-tool-dir\tox\Scripts\uv.exe --color never pip freeze
+643	py312: argcomplete==3.9.3,attrs==26.1.0,certifi==2026.11.20,charset-normalizer==3.5.3,colorama==0.4.6,coverage==7.18.0,elementpath==5.1.4,execnet==2.1.2,hypothesis==6.177.1,idna==3.22,iniconfig==2.3.1,mock==5.2.0,numpy==2.5.5,packaging==26.4,pexpect==4.9.0,pluggy==1.7.0,ptyprocess==0.7.0,pygments==2.21.0,pytest @ file:///D:/a/pytest/pytest/dist/pytest-10.0.0.dev179+gaec8816ac.tar.gz,pytest-xdist==3.9.0,pyyaml==6.0.5,requests==2.34.2,setuptools==84.2.1,sortedcontainers==2.4.0,urllib3==2.8.1,xmlschema==4.3.2
+644	py312: commands[0]> pytest --junitxml=junit.xml
+645	============================= test session starts =============================
+646	platform win32 -- Python 3.12.10, pytest-10.0.0.dev179+gaec8816ac, pluggy-1.7.0
+647	cachedir: .tox\py312\.pytest_cache
+648	rootdir: D:\a\pytest\pytest
+649	configfile: pyproject.toml
+650	testpaths: testing
+651	plugins: hypothesis-6.177.1, xdist-3.9.0
+652	collected 4893 items
+653
+654	testing\_py\test_local.py .............................................. [  0%]
+655	....................s......ss......................x.....X.ssssssssss... [  2%]
+656	...............................ssssssssssssssssssssssssssssx...          [  3%]
+657	testing\acceptance_test.py .....                                         [  3%]
+658	testing\code\test_code.py .................                              [  4%]
+659	testing\code\test_excinfo.py .................s........s................ [  5%]
+660	........................................................................ [  6%]
+661	...................................................                      [  7%]
+662	testing\code\test_source.py ............................................ [  8%]
+663	..............                                                           [  8%]
+664	testing\deprecated_test.py ......                                        [  8%]
+665	testing\freeze\tests\test_doctest.txt .                                  [  8%]
+666	testing\freeze\tests\test_trivial.py ..                                  [  8%]
+667	testing\io\test_pprint.py .............................................. [  9%]
+668	.............................s........                                   [ 10%]
+669	testing\io\test_saferepr.py .................                            [ 10%]
+670	testing\io\test_terminalwriter.py ...............ssssssss......s........ [ 11%]
+671	...........                                                              [ 11%]
+672	testing\io\test_wcwidth.py .................                             [ 12%]
+673	testing\logging\test_fixture.py ......................                   [ 12%]
+674	testing\logging\test_formatter.py ....                                   [ 12%]
+675	testing\logging\test_reporting.py ..                                     [ 12%]
+676	testing\python\approx.py ............................................... [ 13%]
+677	........................................................................ [ 15%]
+678	........................................................................ [ 16%]
+679	.........                                                                [ 16%]
+680	testing\python\collect.py ..                                             [ 17%]
+681	testing\python\fixtures.py ....................                          [ 17%]
+682	testing\python\integration.py .....                                      [ 17%]
+683	testing\python\metafunc.py ............................................. [ 18%]
+684	.................                                                        [ 18%]
+685	testing\python\raises.py ..............................                  [ 19%]
+686	testing\python\raises_group.py .............s..............              [ 19%]
+687	testing\test_argcomplete.py ss                                           [ 20%]
+688	testing\test_assertion.py .............................................. [ 20%]
+689	..................................................................       [ 22%]
+690	testing\test_assertrewrite.py .......................................... [ 23%]
+691	........                                                                 [ 23%]
+692	testing\test_assertrewrite_coverage.py ................................. [ 24%]
+693	.....................................................                    [ 25%]
+694	testing\test_cacheprovider.py .                                          [ 25%]
+695	testing\test_capture.py ................................................ [ 26%]
+696	........s.......                                                         [ 26%]
+697	testing\test_collection.py ..                                            [ 26%]
+698	testing\test_compat.py ...........                                       [ 26%]
+699	testing\test_config.py .............................................ss.. [ 27%]
+700	...........................                                              [ 28%]
+701	testing\test_conftest.py ...........                                     [ 28%]
+702	testing\test_debugging.py .                                              [ 28%]
+703	testing\test_doctest.py .............                                    [ 28%]
+704	testing\test_entry_points.py .                                           [ 28%]
+705	testing\test_faulthandler.py ...                                         [ 28%]
+706	testing\test_findpaths.py .........................                      [ 29%]
+707	testing\test_helpconfig.py .                                             [ 29%]
+708	testing\test_junitxml.py ..................                              [ 29%]
+709	testing\test_legacypath.py ....                                          [ 29%]
+710	testing\test_main.py .....                                               [ 29%]
+711	testing\test_mark.py .......................                             [ 30%]
+712	testing\test_mark_expression.py ........................................ [ 31%]
+713	........................................................................ [ 32%]
+714	.....................................                                    [ 33%]
+715	testing\test_monkeypatch.py ............................................ [ 34%]
+716	.....                                                                    [ 34%]
+717	testing\test_nodeid.py ...............................                   [ 35%]
+718	testing\test_nodes.py ..........                                         [ 35%]
+719	testing\test_parseopt.py ............................................... [ 36%]
+720	.                                                                        [ 36%]
+721	testing\test_pastebin.py .....                                           [ 36%]
+722	testing\test_pluginmanager.py ............                               [ 36%]
+723	testing\test_pytester.py .....................                           [ 37%]
+724	testing\test_recwarn.py ................................................ [ 38%]
+725	.............                                                            [ 38%]
+726	testing\test_runner.py ...................                               [ 38%]
+727	testing\test_scope.py ....                                               [ 38%]
+728	testing\test_skipping.py .                                               [ 38%]
+729	testing\test_stash.py .                                                  [ 38%]
+730	testing\test_subtests.py .                                               [ 38%]
+731	testing\test_terminal.py ............................................... [ 39%]
+732	..................                                                       [ 40%]
+733	testing\test_tmpdir.py ..........s...................s..ss.....s.sss.    [ 41%]
+734	testing\test_warning_types.py ...............                            [ 41%]
+735	testing\test_warnings.py .                                               [ 41%]
+736	testing\acceptance_test.py ............................................. [ 42%]
+737	.....s...x...................................s.s...                      [ 43%]
+738	testing\code\test_excinfo.py .............sssssssss.............         [ 44%]
+739	testing\deprecated_test.py .......................                       [ 44%]
+740	testing\examples\test_issue519.py .                                      [ 44%]
+741	testing\logging\test_fixture.py .........                                [ 44%]
+742	testing\logging\test_reporting.py ...................................... [ 45%]
+743	...................                                                      [ 45%]
+744	testing\python\approx.py .....                                           [ 46%]
+745	testing\python\collect.py .............................................. [ 46%]
+746	...................................                                      [ 47%]
+747	testing\python\fixtures.py ......................x...................... [ 48%]
+748	......................................x................................. [ 50%]
+749	........................................................................ [ 51%]
+750	.......................................                                  [ 52%]
+751	testing\python\integration.py .................                          [ 52%]
+752	testing\python\metafunc.py ............................................. [ 53%]
+753	...........................                                              [ 54%]
+754	testing\python\raises.py ......                                          [ 54%]
+755	testing\python\raises_group.py ..                                        [ 54%]
+756	testing\python\show_fixtures_per_test.py ..........                      [ 54%]
+757	testing\test_assertion.py .............................................. [ 55%]
+758	............................................                             [ 56%]
+759	testing\test_assertrewrite.py ..........s............................... [ 57%]
+760	.........s............                                                   [ 57%]
+761	testing\test_cacheprovider.py .............ss........................... [ 58%]
+762	.........................                                                [ 59%]
+763	testing\test_capture.py ......x..........................s...........    [ 59%]
+764	testing\test_collect_imported_tests.py ...                               [ 60%]
+765	testing\test_collection.py ................x............................ [ 60%]
+766	.................s................F.....s...........................     [ 62%]
+767	testing\test_config.py ...................................x............. [ 63%]
+768	..................s..................................................... [ 64%]
+769	........................................................................ [ 66%]
+770	...........................................                              [ 67%]
+771	testing\test_conftest.py ............................................... [ 68%]
+772	..                                                                       [ 68%]
+773	testing\test_debugging.py .............                                  [ 68%]
+774	testing\test_doctest.py ................................................ [ 69%]
+775	..................................x..................................... [ 70%]
+776	............................                                             [ 71%]
+777	testing\test_error_diffs.py ............                                 [ 71%]
+778	testing\test_faulthandler.py ......                                      [ 71%]
+779	testing\test_helpconfig.py ..........                                    [ 72%]
+780	testing\test_junitxml.py ............................................... [ 72%]
+781	........................................................................ [ 74%]
+782	...............                                                          [ 74%]
+783	testing\test_legacypath.py ..........                                    [ 74%]
+784	testing\test_link_resolve.py .                                           [ 74%]
+785	testing\test_main.py ...................                                 [ 75%]
+786	testing\test_mark.py ................................................... [ 76%]
+787	.......................................x................................ [ 77%]
+788	..                                                                       [ 77%]
+789	testing\test_monkeypatch.py ...s                                         [ 78%]
+790	testing\test_nodes.py ......                                             [ 78%]
+791	testing\test_parseopt.py s                                               [ 78%]
+792	testing\test_pastebin.py ....                                            [ 78%]
+793	testing\test_pathlib.py ................................................ [ 79%]
+794	..................................................................       [ 80%]
+795	testing\test_pluginmanager.py ..................                         [ 80%]
+796	testing\test_pytester.py x............................                   [ 81%]
+797	testing\test_python_path.py ......                                       [ 81%]
+798	testing\test_recwarn.py .....                                            [ 81%]
+799	testing\test_reports.py .......................                          [ 82%]
+800	testing\test_runner.py .........................x....................... [ 83%]
+801	....                                                                     [ 83%]
+802	testing\test_runner_xunit.py .............                               [ 83%]
+803	testing\test_session.py ..........................                       [ 84%]
+804	testing\test_setuponly.py ..........................                     [ 84%]
+805	testing\test_setupplan.py ...                                            [ 84%]
+806	testing\test_skipping.py ............................................... [ 85%]
+807	............................................................             [ 86%]
+808	testing\test_stepwise.py ..................                              [ 87%]
+809	testing\test_subtests.py ...................................             [ 87%]
+810	testing\test_terminal.py ............................................... [ 88%]
+811	........................................................................ [ 90%]
+812	........................................................                 [ 91%]
+813	testing\test_threadexception.py ........                                 [ 91%]
+814	testing\test_tmpdir.py ..........................s..                     [ 92%]
+815	testing\test_unittest.py .......................sssssss................. [ 93%]
+816	..................s............                                          [ 93%]
+817	testing\test_unraisableexception.py .......                              [ 94%]
+818	testing\test_warning_types.py .                                          [ 94%]
+819	testing\test_warnings.py .....s...............sss....................... [ 95%]
+820	..                                                                       [ 95%]
+821	testing\acceptance_test.py .....                                         [ 95%]
+822	testing\logging\test_fixture.py .                                        [ 95%]
+823	testing\python\collect.py .                                              [ 95%]
+824	testing\python\fixtures.py x.                                            [ 95%]
+825	testing\test_assertion.py ............                                   [ 95%]
+826	testing\test_assertrewrite.py ............s.                             [ 95%]
+827	testing\test_capture.py ........................s                        [ 96%]
+828	testing\test_collection.py ...                                           [ 96%]
+829	testing\test_config.py ....                                              [ 96%]
+830	testing\test_debugging.py sssssssssss.ssssssssssssssss.sssss....ssss.sss [ 97%]
+831	                                                                         [ 97%]
+832	testing\test_faulthandler.py ......                                      [ 97%]
+833	testing\test_helpconfig.py ....                                          [ 97%]
+834	testing\test_legacypath.py .                                             [ 97%]
+835	testing\test_meta.py ................................................... [ 98%]
+836	...........................                                              [ 99%]
+837	testing\test_pytester.py ....s..                                         [ 99%]
+838	testing\test_recwarn.py .                                                [ 99%]
+839	testing\test_reports.py .                                                [ 99%]
+840	testing\test_subtests.py ..                                              [ 99%]
+841	testing\test_terminal.py ss..                                            [ 99%]
+842	testing\test_unittest.py s.                                              [ 99%]
+843	testing\test_unraisableexception.py .......                              [ 99%]
+844	testing\test_warnings.py ................                                [100%]
+845
+846	================================== FAILURES ===================================
+847	_______________________ test_collect_short_file_windows _______________________
+848
+849	pytester = <Pytester WindowsPath('C:/Users/runneradmin/AppData/Local/Temp/pytest-of-unknown/pytest-0/test_collect_short_file_windows0')>
+850
+851	    @pytest.mark.skipif(not sys.platform.startswith("win"), reason="Windows only")
+852	    def test_collect_short_file_windows(pytester: Pytester) -> None:
+853	        """Reproducer for #11895: short paths not collected on Windows."""
+854	        short_path = tempfile.mkdtemp()
+855	        if "~" not in short_path:  # pragma: no cover
+856	            if running_on_ci():
+857	                # On CI, we are expecting that under the current GitHub actions configuration,
+858	                # tempfile.mkdtemp() is producing short paths, so we want to fail to prevent
+859	                # this from silently changing without us noticing.
+860	                pytest.fail(
+861	                    f"tempfile.mkdtemp() failed to produce a short path on CI: {short_path}"
+862	                )
+863	            else:
+864	                # We want to skip failing this test locally in this situation because
+865	                # depending on the local configuration tempfile.mkdtemp() might not produce a short path:
+866	                # For example, user might have configured %TEMP% exactly to avoid generating short paths.
+867	                pytest.skip(
+868	                    f"tempfile.mkdtemp() failed to produce a short path: {short_path}, skipping"
+869	                )
+870
+871	        test_file = Path(short_path).joinpath("test_collect_short_file_windows.py")
+872	        test_file.write_text("def test(): pass", encoding="UTF-8")
+873	        result = pytester.runpytest(short_path)
+874	>       assert result.parseoutcomes() == {"passed": 1}
+875	E       AssertionError: assert {'errors': 1} == {'passed': 1}
+876	E
+877	E         Left contains 1 more item:
+878	E         {'errors': 1}
+879	E         Right contains 1 more item:
+880	E         {'passed': 1}
+881	E         Use -v to get more diff
+882
+883	D:\a\pytest\pytest\testing\test_collection.py:1794: AssertionError
+884	---------------------------- Captured stdout call -----------------------------
+885	============================= test session starts =============================
+886	platform win32 -- Python 3.12.10, pytest-10.0.0.dev179+gaec8816ac, pluggy-1.7.0
+887	rootdir: C:\Users
+888	collected 0 items / 1 error
+889
+890	=================================== ERRORS ====================================
+891	________________________ ERROR collecting test session ________________________
+892	C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\pathlib.py:847: in lstat
+893	    return self.stat(follow_symlinks=False)
+894	           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+895	C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\pathlib.py:840: in stat
+896	    return os.stat(self, follow_symlinks=follow_symlinks)
+897	           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+898	E   FileNotFoundError: [WinError 2] The system cannot find the file specified: 'C:\\Users\\runneradmin\\AppData\\Local\\Temp\\firefox'
+899	=========================== short test summary info ===========================
+900	ERROR ..\..\..\..\..\..\.. - FileNotFoundError: [WinError 2] The system canno...
+901	!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+902	============================== 1 error in 0.34s ===============================
+903	============================== warnings summary ===============================
+904	testing/python/fixtures.py::TestShowFixtures::test_show_fixtures_deprecated_nodeid_fixture
+905	  C:\Users\runneradmin\AppData\Local\Temp\pytest-of-unknown\pytest-0\test_show_fixtures_deprecated_nodeid_fixture0\conftest.py:4: PytestRemovedIn10Warning: Passing nodeid to _register_fixture is deprecated. Pass node instead for fixture scoping.
+906	    session._fixturemanager._register_fixture(
+907
+908	testing/python/fixtures.py::TestShowFixtures::test_show_fixtures_deprecated_nodeid_fixture
+909	  D:\a\pytest\pytest\.tox\py312\Lib\site-packages\_pytest\fixtures.py:2114: PytestRemovedIn10Warning: Passing baseid to FixtureDef is deprecated. Pass node instead for fixture scoping.
+910	    fixture_def = FixtureDef(
+911
+912	-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+913	=================================== XPASSES ===================================
+914	___________ TestLocalPath.test_make_numbered_dir_multiprocess_safe ____________
+915	---------------------------- Captured stderr call -----------------------------
+916	D:\a\pytest\pytest\.tox\py312\Lib\site-packages\_pytest\_py\path.py:1308: EncodingWarning: 'encoding' argument not specified
+917
+918	  with os.fdopen(fd, "w") as f:
+919
+920	D:\a\pytest\pytest\.tox\py312\Lib\site-packages\_pytest\_py\path.py:1308: EncodingWarning: 'encoding' argument not specified
+921
+922	  with os.fdopen(fd, "w") as f:
+923
+924	D:\a\pytest\pytest\.tox\py312\Lib\site-packages\_pytest\_py\path.py:1308: EncodingWarning: 'encoding' argument not specified
+925
+926	  with os.fdopen(fd, "w") as f:
+927
+928	D:\a\pytest\pytest\.tox\py312\Lib\site-packages\_pytest\_py\path.py:1308: EncodingWarning: 'encoding' argument not specified
+929
+930	  with os.fdopen(fd, "w") as f:
+931
+932	-------------- generated xml file: D:\a\pytest\pytest\junit.xml ---------------
+933	=========================== short test summary info ===========================
+934	FAILED testing/test_collection.py::test_collect_short_file_windows - AssertionError: assert {'errors': 1} == {'passed': 1}
+935
+936	  Left contains 1 more item:
+937	  {'errors': 1}
+938	  Right contains 1 more item:
+939	  {'passed': 1}
+940	  Use -v to get more diff
+941	XPASS testing/_py/test_local.py::TestLocalPath::test_make_numbered_dir_multiprocess_safe - #11603
+942	= 1 failed, 4731 passed, 147 skipped, 13 xfailed, 1 xpassed, 2 warnings in 293.73s (0:04:53) =
+943	py312: exit 1 (295.67 seconds) D:\a\pytest\pytest> pytest --junitxml=junit.xml pid=2640
+944	  py312: FAIL code 1 (308.83=setup[13.16]+cmd[295.67] seconds)
+945	  evaluation failed :( (308.95 seconds)
+946	##[error]Process completed with exit code 1.
+947	Post job cleanup.
+948	##[start-action display=Install uv;id=__3e74f3c4-b8ad-4d63-9925-538c55ee3747.__astral-sh_setup-uv]
+949	##[end-action id=__3e74f3c4-b8ad-4d63-9925-538c55ee3747.__astral-sh_setup-uv;outcome=skipped;conclusion=skipped;duration_ms=0]
+950	Post job cleanup.
+951	[command]"C:\Program Files\Git\bin\git.exe" version
+952	git version 2.56.1.windows.2
+953	Temporarily overriding HOME='D:\a\_temp\61833e20-ac3b-4216-bc71-7f67402d1c6e' before making global git config changes
+954	Adding repository directory to the temporary git global config as a safe directory
+955	[command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\pytest\pytest
+956	Removing SSH command configuration
+957	[command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+958	[command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+959	Removing HTTP extra header
+960	[command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+961	[command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+962	Removing includeIf entries pointing to credentials config files
+963	[command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+964	[command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+965	Cleaning up orphan processes

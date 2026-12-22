@@ -1,0 +1,411 @@
+0	Process completed with exit code 2.
+0	no @param for <A>
+0	no @param for <A>
+0	no @param for <A>
+0	no @param for <A>
+0	no @param for <A>
+0	no @param for <A>
+0	no @param for <A>
+0	no @param for <A>
+0	zooKeeperContainerSecurityContext(io.strimzi.plugin.security.profiles.ContainerSecurityProviderContext) in io.strimzi.plugin.security.profiles.PodSecurityProvider has been deprecated
+0	zooKeeperPodSecurityContext(io.strimzi.plugin.security.profiles.PodSecurityProviderContext) in io.strimzi.plugin.security.profiles.PodSecurityProvider has been deprecated
+6282	make[1]: Entering directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/cluster-operator'
+6283	mvn -B -DskipTests -Dmaven.javadoc.skip=true spotbugs:check
+6284	[INFO] Scanning for projects...
+6285	[INFO]
+6286	[INFO] --------------------< io.strimzi:cluster-operator >---------------------
+6287	[INFO] Building Strimzi Cluster Operator 1.4.0-SNAPSHOT
+6288	[INFO]   from pom.xml
+6289	[INFO] --------------------------------[ jar ]---------------------------------
+6290	[INFO]
+6291	[INFO] >>> spotbugs:4.7.3.4:check (default-cli) > :spotbugs @ cluster-operator >>>
+6292	[INFO]
+6293	[INFO] --- spotbugs:4.7.3.4:spotbugs (spotbugs) @ cluster-operator ---
+6294	[INFO] Fork Value is true
+6295	[INFO] Done SpotBugs Analysis....
+6296	[INFO]
+6297	[INFO] <<< spotbugs:4.7.3.4:check (default-cli) < :spotbugs @ cluster-operator <<<
+6298	[INFO]
+6299	[INFO]
+6300	[INFO] --- spotbugs:4.7.3.4:check (default-cli) @ cluster-operator ---
+6301	[INFO] BugInstance size is 0
+6302	[INFO] Error size is 0
+6303	[INFO] No errors/warnings found
+6304	[INFO] ------------------------------------------------------------------------
+6305	[INFO] BUILD SUCCESS
+6306	[INFO] ------------------------------------------------------------------------
+6307	[INFO] Total time:  22.698 s
+6308	[INFO] Finished at: 2026-12-01T11:33:29Z
+6309	[INFO] ------------------------------------------------------------------------
+6310	make[1]: Leaving directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/cluster-operator'
+6311	make -C topic-operator spotbugs
+6312	make[1]: Entering directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/topic-operator'
+6313	mvn -B -DskipTests -Dmaven.javadoc.skip=true spotbugs:check
+6314	[INFO] Scanning for projects...
+6315	[INFO]
+6316	[INFO] ---------------------< io.strimzi:topic-operator >----------------------
+6317	[INFO] Building Strimzi Topic Operator 1.4.0-SNAPSHOT
+6318	[INFO]   from pom.xml
+6319	[INFO] --------------------------------[ jar ]---------------------------------
+6320	[INFO]
+6321	[INFO] >>> spotbugs:4.7.3.4:check (default-cli) > :spotbugs @ topic-operator >>>
+6322	[INFO]
+6323	[INFO] --- spotbugs:4.7.3.4:spotbugs (spotbugs) @ topic-operator ---
+6324	[INFO] Fork Value is true
+6325	[INFO] Done SpotBugs Analysis....
+6326	[INFO]
+6327	[INFO] <<< spotbugs:4.7.3.4:check (default-cli) < :spotbugs @ topic-operator <<<
+6328	[INFO]
+6329	[INFO]
+6330	[INFO] --- spotbugs:4.7.3.4:check (default-cli) @ topic-operator ---
+6331	[INFO] BugInstance size is 0
+6332	[INFO] Error size is 0
+6333	[INFO] No errors/warnings found
+6334	[INFO] ------------------------------------------------------------------------
+6335	[INFO] BUILD SUCCESS
+6336	[INFO] ------------------------------------------------------------------------
+6337	[INFO] Total time:  9.385 s
+6338	[INFO] Finished at: 2026-12-01T11:33:39Z
+6339	[INFO] ------------------------------------------------------------------------
+6340	make[1]: Leaving directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/topic-operator'
+6341	make -C user-operator spotbugs
+6342	make[1]: Entering directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/user-operator'
+6343	mvn -B -DskipTests -Dmaven.javadoc.skip=true spotbugs:check
+6344	[INFO] Scanning for projects...
+6345	[INFO]
+6346	[INFO] ----------------------< io.strimzi:user-operator >----------------------
+6347	[INFO] Building Strimzi User Operator 1.4.0-SNAPSHOT
+6348	[INFO]   from pom.xml
+6349	[INFO] --------------------------------[ jar ]---------------------------------
+6350	[INFO]
+6351	[INFO] >>> spotbugs:4.7.3.4:check (default-cli) > :spotbugs @ user-operator >>>
+6352	[INFO]
+6353	[INFO] --- spotbugs:4.7.3.4:spotbugs (spotbugs) @ user-operator ---
+6354	[INFO] Fork Value is true
+6355	[INFO] Done SpotBugs Analysis....
+6356	[INFO]
+6357	[INFO] <<< spotbugs:4.7.3.4:check (default-cli) < :spotbugs @ user-operator <<<
+6358	[INFO]
+6359	[INFO]
+6360	[INFO] --- spotbugs:4.7.3.4:check (default-cli) @ user-operator ---
+6361	[INFO] BugInstance size is 0
+6362	[INFO] Error size is 0
+6363	[INFO] No errors/warnings found
+6364	[INFO] ------------------------------------------------------------------------
+6365	[INFO] BUILD SUCCESS
+6366	[INFO] ------------------------------------------------------------------------
+6367	[INFO] Total time:  9.063 s
+6368	[INFO] Finished at: 2026-12-01T11:33:50Z
+6369	[INFO] ------------------------------------------------------------------------
+6370	make[1]: Leaving directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/user-operator'
+6371	make -C kafka-init spotbugs
+6372	make[1]: Entering directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/kafka-init'
+6373	mvn -B -DskipTests -Dmaven.javadoc.skip=true spotbugs:check
+6374	[INFO] Scanning for projects...
+6375	[INFO]
+6376	[INFO] -----------------------< io.strimzi:kafka-init >------------------------
+6377	[INFO] Building Kafka Init Container application 1.4.0-SNAPSHOT
+6378	[INFO]   from pom.xml
+6379	[INFO] --------------------------------[ jar ]---------------------------------
+6380	[INFO]
+6381	[INFO] >>> spotbugs:4.7.3.4:check (default-cli) > :spotbugs @ kafka-init >>>
+6382	[INFO]
+6383	[INFO] --- spotbugs:4.7.3.4:spotbugs (spotbugs) @ kafka-init ---
+6384	[INFO] Fork Value is true
+6385	[INFO] Done SpotBugs Analysis....
+6386	[INFO]
+6387	[INFO] <<< spotbugs:4.7.3.4:check (default-cli) < :spotbugs @ kafka-init <<<
+6388	[INFO]
+6389	[INFO]
+6390	[INFO] --- spotbugs:4.7.3.4:check (default-cli) @ kafka-init ---
+6391	[INFO] BugInstance size is 0
+6392	[INFO] Error size is 0
+6393	[INFO] No errors/warnings found
+6394	[INFO] ------------------------------------------------------------------------
+6395	[INFO] BUILD SUCCESS
+6396	[INFO] ------------------------------------------------------------------------
+6397	[INFO] Total time:  6.189 s
+6398	[INFO] Finished at: 2026-12-01T11:33:57Z
+6399	[INFO] ------------------------------------------------------------------------
+6400	make[1]: Leaving directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/kafka-init'
+6401	make -C systemtest spotbugs
+6402	make[1]: Entering directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/systemtest'
+6403	mvn -B -DskipTests -Dmaven.javadoc.skip=true spotbugs:check
+6404	[INFO] Scanning for projects...
+6405	[INFO]
+6406	[INFO] -----------------------< io.strimzi:systemtest >------------------------
+6407	[INFO] Building Strimzi system tests 1.4.0-SNAPSHOT
+6408	[INFO]   from pom.xml
+6409	[INFO] --------------------------------[ jar ]---------------------------------
+6410	[INFO]
+6411	[INFO] >>> spotbugs:4.7.3.4:check (default-cli) > :spotbugs @ systemtest >>>
+6412	[INFO]
+6413	[INFO] --- spotbugs:4.7.3.4:spotbugs (spotbugs) @ systemtest ---
+6414	[INFO] Fork Value is true
+6415	[INFO] Done SpotBugs Analysis....
+6416	[INFO]
+6417	[INFO] <<< spotbugs:4.7.3.4:check (default-cli) < :spotbugs @ systemtest <<<
+6418	[INFO]
+6419	[INFO]
+6420	[INFO] --- spotbugs:4.7.3.4:check (default-cli) @ systemtest ---
+6421	[INFO] BugInstance size is 0
+6422	[INFO] Error size is 0
+6423	[INFO] No errors/warnings found
+6424	[INFO] ------------------------------------------------------------------------
+6425	[INFO] BUILD SUCCESS
+6426	[INFO] ------------------------------------------------------------------------
+6427	[INFO] Total time:  17.380 s
+6428	[INFO] Finished at: 2026-12-01T11:34:16Z
+6429	[INFO] ------------------------------------------------------------------------
+6430	make[1]: Leaving directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/systemtest'
+6431	make -C docker-images/artifacts spotbugs
+6432	make[1]: Entering directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/docker-images/artifacts'
+6433	make[1]: Nothing to be done for 'spotbugs'.
+6434	make[1]: Leaving directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/docker-images/artifacts'
+6435	make -C packaging/helm-charts/helm3 spotbugs
+6436	make[1]: Entering directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/packaging/helm-charts/helm3'
+6437	make[1]: Nothing to be done for 'spotbugs'.
+6438	make[1]: Leaving directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/packaging/helm-charts/helm3'
+6439	make -C packaging/install spotbugs
+6440	make[1]: Entering directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/packaging/install'
+6441	make[1]: Nothing to be done for 'spotbugs'.
+6442	make[1]: Leaving directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/packaging/install'
+6443	make -C packaging/examples spotbugs
+6444	make[1]: Entering directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/packaging/examples'
+6445	make[1]: Nothing to be done for 'spotbugs'.
+6446	make[1]: Leaving directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/packaging/examples'
+6447	##[end-action id=__strimzi_github-actions_5.__run_2;outcome=success;conclusion=success;duration_ms=180739]
+6448	##[start-action display=Setup dashboards for Helm Chart;id=__strimzi_github-actions_5.__run_3]
+6449	##[group]Run /home/runner/work/_actions/strimzi/github-actions/bb4758d4afacd9c0ff8f426395bbbece41fd142a/.github/actions/build/build-binaries/make.sh dashboard_install
+6450	/home/runner/work/_actions/strimzi/github-actions/bb4758d4afacd9c0ff8f426395bbbece41fd142a/.github/actions/build/build-binaries/make.sh dashboard_install
+6451	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+6452	env:
+6453	  JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+6454	  JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+6455	  MAVEN_ARGS: -ntp
+6456	  MVN_ARGS: -B -DskipTests -Dmaven.javadoc.skip=true
+6457	##[endgroup]
+6458	Running 'make dashboard_install'...
+6459	make -C packaging/examples dashboard_install
+6460	make[1]: Entering directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/packaging/examples'
+6461	mkdir -p ../helm-charts/helm3/strimzi-kafka-operator/files/grafana-dashboards/
+6462	rm -f ../helm-charts/helm3/strimzi-kafka-operator/files/grafana-dashboards//*.json
+6463	cp metrics/grafana-dashboards//*.json ../helm-charts/helm3/strimzi-kafka-operator/files/grafana-dashboards/
+6464	make[1]: Leaving directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/packaging/examples'
+6465	##[end-action id=__strimzi_github-actions_5.__run_3;outcome=success;conclusion=success;duration_ms=49]
+6466	##[start-action display=Generate YAMLs from Helm Chart;id=__strimzi_github-actions_5.__run_4]
+6467	##[group]Run /home/runner/work/_actions/strimzi/github-actions/bb4758d4afacd9c0ff8f426395bbbece41fd142a/.github/actions/build/build-binaries/make.sh helm_install
+6468	/home/runner/work/_actions/strimzi/github-actions/bb4758d4afacd9c0ff8f426395bbbece41fd142a/.github/actions/build/build-binaries/make.sh helm_install
+6469	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+6470	env:
+6471	  JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+6472	  JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+6473	  MAVEN_ARGS: -ntp
+6474	  MVN_ARGS: -B -DskipTests -Dmaven.javadoc.skip=true
+6475	##[endgroup]
+6476	Running 'make helm_install'...
+6477	make -C packaging/helm-charts/helm3 helm_install
+6478	make[1]: Entering directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/packaging/helm-charts/helm3'
+6479	rm -rf ../../../target/charts
+6480	rm -rf strimzi-latest/charts/
+6481	rm -f strimzi-kafka-operator-*.tgz
+6482	../kafka-version-tpl.sh strimzi-kafka-operator/templates/_kafka_image_map.tpl
+6483	# Generating rendered template files to: ../../../target/charts
+6484	mkdir -p ../../../target/charts
+6485	helm template --namespace myproject --output-dir ../../../target/charts ../helm3/strimzi-kafka-operator/
+6486	wrote ../../../target/charts/strimzi-kafka-operator/templates/010-ServiceAccount-strimzi-cluster-operator.yaml
+6487	wrote ../../../target/charts/strimzi-kafka-operator/templates/050-ConfigMap-strimzi-cluster-operator.yaml
+6488	wrote ../../../target/charts/strimzi-kafka-operator/templates/020-ClusterRole-strimzi-cluster-operator-role.yaml
+6489	wrote ../../../target/charts/strimzi-kafka-operator/templates/021-ClusterRole-strimzi-cluster-operator-role.yaml
+6490	wrote ../../../target/charts/strimzi-kafka-operator/templates/022-ClusterRole-strimzi-cluster-operator-role.yaml
+6491	wrote ../../../target/charts/strimzi-kafka-operator/templates/023-ClusterRole-strimzi-cluster-operator-role.yaml
+6492	wrote ../../../target/charts/strimzi-kafka-operator/templates/030-ClusterRole-strimzi-kafka-broker.yaml
+6493	wrote ../../../target/charts/strimzi-kafka-operator/templates/031-ClusterRole-strimzi-entity-operator.yaml
+6494	wrote ../../../target/charts/strimzi-kafka-operator/templates/033-ClusterRole-strimzi-kafka-client.yaml
+6495	wrote ../../../target/charts/strimzi-kafka-operator/templates/021-ClusterRoleBinding-strimzi-cluster-operator.yaml
+6496	wrote ../../../target/charts/strimzi-kafka-operator/templates/030-ClusterRoleBinding-strimzi-cluster-operator-kafka-broker-delegation.yaml
+6497	wrote ../../../target/charts/strimzi-kafka-operator/templates/033-ClusterRoleBinding-strimzi-cluster-operator-kafka-client-delegation.yaml
+6498	wrote ../../../target/charts/strimzi-kafka-operator/templates/020-RoleBinding-strimzi-cluster-operator.yaml
+6499	wrote ../../../target/charts/strimzi-kafka-operator/templates/022-RoleBinding-strimzi-cluster-operator.yaml
+6500	wrote ../../../target/charts/strimzi-kafka-operator/templates/023-RoleBinding-strimzi-cluster-operator.yaml
+6501	wrote ../../../target/charts/strimzi-kafka-operator/templates/031-RoleBinding-strimzi-cluster-operator-entity-operator-delegation.yaml
+6502	wrote ../../../target/charts/strimzi-kafka-operator/templates/060-Deployment-strimzi-cluster-operator.yaml
+6503
+6504	# Remove Helm-related labels
+6505	find ../../../target/charts -type f -name '*.yaml' -exec sed -i '/^---/d' {} \;
+6506	find ../../../target/charts -type f -name '*.yaml' -exec sed -i '/^# Source: /d' {} \;
+6507	find ../../../target/charts -type f -name '*.yaml' -exec yq eval -i 'del .metadata.labels.chart' {} \;
+6508	find ../../../target/charts -type f -name '*.yaml' -exec yq eval -i 'del .metadata.labels.component' {}  \;
+6509	find ../../../target/charts -type f -name '*.yaml' -exec yq eval -i 'del .metadata.labels.release' {} \;
+6510	find ../../../target/charts -type f -name '*.yaml' -exec yq eval -i 'del .metadata.labels.heritage' {} \;
+6511	find ../../../target/charts -type f -name '*.yaml' -exec yq eval -i 'del .metadata.namespace' {} \;
+6512	# Copying rendered template files to: ../../install/cluster-operator/
+6513	mkdir -p ../../install/cluster-operator/
+6514	# Find rendered resources which are not CustomResourceDefinition and move them
+6515	find ../../../target/charts -type f -name '*.yaml' -printf "%p " -exec yq eval '.kind' {} \; \
+6516	| grep -v 'CustomResourceDefinition$' \
+6517	| sed -E 's/([^ ]*) ([a-zA-Z0-9]*)$/\1/' \
+6518	| xargs -IFILE cp FILE ../../install/cluster-operator/
+6519	# Copying rendered template files to: ../../../cluster-operator/src/main/resources/cluster-roles/
+6520	mkdir -p ../../../cluster-operator/src/main/resources/cluster-roles/
+6521	# Find rendered resources which are not CustomResourceDefinition and move them
+6522	find ../../../target/charts -type f -name '*ClusterRole-strimzi-entity-operator.yaml' -printf "%p " -exec yq eval '.kind' {} \; \
+6523	| sed -E 's/([^ ]*) ([a-zA-Z0-9]*)$/\1/' \
+6524	| xargs -IFILE cp FILE ../../../cluster-operator/src/main/resources/cluster-roles/
+6525	make[1]: Leaving directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/packaging/helm-charts/helm3'
+6526	##[end-action id=__strimzi_github-actions_5.__run_4;outcome=success;conclusion=success;duration_ms=1497]
+6527	##[start-action display=Distribute CRDs;id=__strimzi_github-actions_5.__run_5]
+6528	##[group]Run /home/runner/work/_actions/strimzi/github-actions/bb4758d4afacd9c0ff8f426395bbbece41fd142a/.github/actions/build/build-binaries/make.sh crd_install
+6529	/home/runner/work/_actions/strimzi/github-actions/bb4758d4afacd9c0ff8f426395bbbece41fd142a/.github/actions/build/build-binaries/make.sh crd_install
+6530	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+6531	env:
+6532	  JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+6533	  JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+6534	  MAVEN_ARGS: -ntp
+6535	  MVN_ARGS: -B -DskipTests -Dmaven.javadoc.skip=true
+6536	##[endgroup]
+6537	Running 'make crd_install'...
+6538	make -C packaging/install crd_install
+6539	make[1]: Entering directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/packaging/install'
+6540	cp ./cluster-operator/043-Crd-kafkatopic.yaml ./topic-operator/04-Crd-kafkatopic.yaml
+6541	cp ./cluster-operator/044-Crd-kafkauser.yaml ./user-operator/04-Crd-kafkauser.yaml
+6542	cp ./cluster-operator/040-Crd-kafka.yaml ../helm-charts/helm3/strimzi-kafka-operator/crds/040-Crd-kafka.yaml
+6543	cp ./cluster-operator/041-Crd-kafkaconnect.yaml ../helm-charts/helm3/strimzi-kafka-operator/crds/041-Crd-kafkaconnect.yaml
+6544	cp ./cluster-operator/042-Crd-strimzipodset.yaml ../helm-charts/helm3/strimzi-kafka-operator/crds/042-Crd-strimzipodset.yaml
+6545	cp ./cluster-operator/043-Crd-kafkatopic.yaml ../helm-charts/helm3/strimzi-kafka-operator/crds/043-Crd-kafkatopic.yaml
+6546	cp ./cluster-operator/044-Crd-kafkauser.yaml ../helm-charts/helm3/strimzi-kafka-operator/crds/044-Crd-kafkauser.yaml
+6547	cp ./cluster-operator/046-Crd-kafkabridge.yaml ../helm-charts/helm3/strimzi-kafka-operator/crds/046-Crd-kafkabridge.yaml
+6548	cp ./cluster-operator/047-Crd-kafkaconnector.yaml ../helm-charts/helm3/strimzi-kafka-operator/crds/047-Crd-kafkaconnector.yaml
+6549	cp ./cluster-operator/048-Crd-kafkamirrormaker2.yaml ../helm-charts/helm3/strimzi-kafka-operator/crds/048-Crd-kafkamirrormaker2.yaml
+6550	cp ./cluster-operator/049-Crd-kafkarebalance.yaml ../helm-charts/helm3/strimzi-kafka-operator/crds/049-Crd-kafkarebalance.yaml
+6551	cp ./cluster-operator/045-Crd-kafkanodepool.yaml ../helm-charts/helm3/strimzi-kafka-operator/crds/045-Crd-kafkanodepool.yaml
+6552	yq eval -i '.metadata.labels.component="kafkas.kafka.strimzi.io-crd"' ../helm-charts/helm3/strimzi-kafka-operator/crds/040-Crd-kafka.yaml
+6553	yq eval -i '.metadata.labels.component="kafkaconnects.kafka.strimzi.io-crd"' ../helm-charts/helm3/strimzi-kafka-operator/crds/041-Crd-kafkaconnect.yaml
+6554	yq eval -i '.metadata.labels.component="stirmzipodsets.core.strimzi.io-crd"' ../helm-charts/helm3/strimzi-kafka-operator/crds/042-Crd-strimzipodset.yaml
+6555	yq eval -i '.metadata.labels.component="kafkatopics.kafka.strimzi.io-crd"' ../helm-charts/helm3/strimzi-kafka-operator/crds/043-Crd-kafkatopic.yaml
+6556	yq eval -i '.metadata.labels.component="kafkausers.kafka.strimzi.io-crd"' ../helm-charts/helm3/strimzi-kafka-operator/crds/044-Crd-kafkauser.yaml
+6557	yq eval -i '.metadata.labels.component="kafkabridges.kafka.strimzi.io-crd"' ../helm-charts/helm3/strimzi-kafka-operator/crds/046-Crd-kafkabridge.yaml
+6558	yq eval -i '.metadata.labels.component="kafkaconnectors.kafka.strimzi.io-crd"' ../helm-charts/helm3/strimzi-kafka-operator/crds/047-Crd-kafkaconnector.yaml
+6559	yq eval -i '.metadata.labels.component="kafkamirrormaker2.kafka.strimzi.io-crd"' ../helm-charts/helm3/strimzi-kafka-operator/crds/048-Crd-kafkamirrormaker2.yaml
+6560	yq eval -i '.metadata.labels.component="kafkarebalances.kafka.strimzi.io-crd"' ../helm-charts/helm3/strimzi-kafka-operator/crds/049-Crd-kafkarebalance.yaml
+6561	yq eval -i '.metadata.labels.component="kafkanodepools.kafka.strimzi.io-crd"' ../helm-charts/helm3/strimzi-kafka-operator/crds/045-Crd-kafkanodepool.yaml
+6562	make[1]: Leaving directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/packaging/install'
+6563	##[end-action id=__strimzi_github-actions_5.__run_5;outcome=success;conclusion=success;duration_ms=218]
+6564	##[start-action display=Run Helm Chart unit tests;id=__strimzi_github-actions_5.__run_6]
+6565	##[group]Run /home/runner/work/_actions/strimzi/github-actions/bb4758d4afacd9c0ff8f426395bbbece41fd142a/.github/actions/build/build-binaries/make.sh helm_unittest
+6566	/home/runner/work/_actions/strimzi/github-actions/bb4758d4afacd9c0ff8f426395bbbece41fd142a/.github/actions/build/build-binaries/make.sh helm_unittest
+6567	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+6568	env:
+6569	  JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+6570	  JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+6571	  MAVEN_ARGS: -ntp
+6572	  MVN_ARGS: -B -DskipTests -Dmaven.javadoc.skip=true
+6573	##[endgroup]
+6574	Running 'make helm_unittest'...
+6575	make -C packaging/helm-charts/helm3 helm_unittest
+6576	make[1]: Entering directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/packaging/helm-charts/helm3'
+6577	# Running Helm Chart unit tests
+6578	helm unittest ../helm3/strimzi-kafka-operator/
+6579
+6580	### Chart [ strimzi-kafka-operator ] ../helm3/strimzi-kafka-operator/
+6581
+6582	 PASS  strimzi operator deployment	strimzi-kafka-operator/tests/operator_deployment_test.yaml
+6583	 PASS  strimzi operator network policy	strimzi-kafka-operator/tests/operator_network_policy_test.yaml
+6584	 PASS  strimzi operator pod disruption budget	strimzi-kafka-operator/tests/operator_pdb_test.yaml
+6585	 PASS  strimzi operator RBAC	strimzi-kafka-operator/tests/operator_rbac_test.yaml
+6586
+6587	Charts:      1 passed, 1 total
+6588	Test Suites: 4 passed, 4 total
+6589	Tests:       38 passed, 38 total
+6590	Snapshot:    0 passed, 0 total
+6591	Time:        184.993539ms
+6592
+6593	make[1]: Leaving directory '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/packaging/helm-charts/helm3'
+6594	##[end-action id=__strimzi_github-actions_5.__run_6;outcome=success;conclusion=success;duration_ms=278]
+6595	##[start-action display=Generate docs version files;id=__strimzi_github-actions_5.__run_7]
+6596	##[group]Run /home/runner/work/_actions/strimzi/github-actions/bb4758d4afacd9c0ff8f426395bbbece41fd142a/.github/actions/build/build-binaries/make.sh docu_versions
+6597	/home/runner/work/_actions/strimzi/github-actions/bb4758d4afacd9c0ff8f426395bbbece41fd142a/.github/actions/build/build-binaries/make.sh docu_versions
+6598	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+6599	env:
+6600	  JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+6601	  JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+6602	  MAVEN_ARGS: -ntp
+6603	  MVN_ARGS: -B -DskipTests -Dmaven.javadoc.skip=true
+6604	##[endgroup]
+6605	Running 'make docu_versions'...
+6606	documentation/version-dependent-attrs.sh > documentation/shared/version-dependent-attrs.adoc
+6607	documentation/snip-images.sh > documentation/modules/snip-images.adoc
+6608	##[end-action id=__strimzi_github-actions_5.__run_7;outcome=success;conclusion=success;duration_ms=706]
+6609	##[start-action display=Check docs;id=__strimzi_github-actions_5.__run_8]
+6610	##[group]Run /home/runner/work/_actions/strimzi/github-actions/bb4758d4afacd9c0ff8f426395bbbece41fd142a/.github/actions/build/build-binaries/make.sh docu_check
+6611	/home/runner/work/_actions/strimzi/github-actions/bb4758d4afacd9c0ff8f426395bbbece41fd142a/.github/actions/build/build-binaries/make.sh docu_check
+6612	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+6613	env:
+6614	  JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+6615	  JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+6616	  MAVEN_ARGS: -ntp
+6617	  MVN_ARGS: -B -DskipTests -Dmaven.javadoc.skip=true
+6618	##[endgroup]
+6619	Running 'make docu_check'...
+6620	./.azure/scripts/check_docs.sh
+6621	Replace 'e.g'. with 'for example, ':
+6622	documentation/modules/cruise-control/proc-auto-rebalance-on-imbalance.adoc:374:  - **Labels**: `goal` - the violated Cruise Control goal short name (e.g., `DiskUsageDistributionGoal`, `RackAwareGoal`)
+6623	Replace 'i.e'. with 'that is, ':
+6624	documentation/modules/cruise-control/proc-auto-rebalance-on-imbalance.adoc:254:The resource will go through the complete flow of `KafkaRebalance` custom resource i.e. a proposal is requested to Cruise Control, and then it's automatically approved to be executed.
+6625	ERROR: 2 docs problems found.
+6626	make: *** [Makefile:144: docu_check] Error 1
+6627	##[error]Process completed with exit code 2.
+6628	##[end-action id=__strimzi_github-actions_5.__run_8;outcome=failure;conclusion=failure;duration_ms=118]
+6629	##[start-action display=Run Shellcheck;id=__strimzi_github-actions_5.__run_9]
+6630	##[end-action id=__strimzi_github-actions_5.__run_9;outcome=skipped;conclusion=skipped;duration_ms=0]
+6631	##[start-action display=Check released files;id=__strimzi_github-actions_5.__run_10]
+6632	##[end-action id=__strimzi_github-actions_5.__run_10;outcome=skipped;conclusion=skipped;duration_ms=0]
+6633	##[start-action display=Check for uncommitted files;id=__strimzi_github-actions_5.__run_11]
+6634	##[end-action id=__strimzi_github-actions_5.__run_11;outcome=skipped;conclusion=skipped;duration_ms=0]
+6635	##[start-action display=Run tests and verification;id=__strimzi_github-actions_5.__run_12]
+6636	##[end-action id=__strimzi_github-actions_5.__run_12;outcome=skipped;conclusion=skipped;duration_ms=0]
+6637	##[start-action display=Save Maven cache;id=__strimzi_github-actions_5.__actions_cache_2]
+6638	##[end-action id=__strimzi_github-actions_5.__actions_cache_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+6639	##[start-action display=Create artifact tarball;id=__strimzi_github-actions_5.__run_13]
+6640	##[end-action id=__strimzi_github-actions_5.__run_13;outcome=skipped;conclusion=skipped;duration_ms=0]
+6641	##[start-action display=Upload artifact;id=__strimzi_github-actions_5.__actions_upload-artifact]
+6642	##[end-action id=__strimzi_github-actions_5.__actions_upload-artifact;outcome=skipped;conclusion=skipped;duration_ms=0]
+6643	##[start-action display=Publish test results;id=__strimzi_github-actions_5.__dorny_test-reporter]
+6644	##[end-action id=__strimzi_github-actions_5.__dorny_test-reporter;outcome=skipped;conclusion=skipped;duration_ms=0]
+6645	Post job cleanup.
+6646	##[start-action display=Run actions/setup-java@77dd5b2ce225ea11469928ac317850245a74ae78;id=__ad3063a3-f48f-4d71-b3e0-ad8ce7d58d9a.__actions_setup-java]
+6647	Post job cleanup.
+6648	##[end-action id=__ad3063a3-f48f-4d71-b3e0-ad8ce7d58d9a.__actions_setup-java;outcome=success;conclusion=success;duration_ms=90]
+6649	Post job cleanup.
+6650	[command]/usr/bin/git version
+6651	git version 2.56.1
+6652	Temporarily overriding HOME='/home/runner/work/_temp/9e796fcc-5ed2-40f4-802a-f65848cf81d7' before making global git config changes
+6653	Adding repository directory to the temporary git global config as a safe directory
+6654	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator
+6655	Removing SSH command configuration
+6656	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+6657	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+6658	Removing HTTP extra header
+6659	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+6660	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+6661	Removing includeIf entries pointing to credentials config files
+6662	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+6663	includeif.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/.git.path
+6664	includeif.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/.git/worktrees/*.path
+6665	includeif.gitdir:/github/workspace/.git.path
+6666	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+6667	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/.git.path
+6668	/home/runner/work/_temp/git-credentials-d40f9be9-f171-458b-b243-9ae97c718548.config
+6669	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-d40f9be9\-f171\-458b\-b243\-9ae97c718548\.config
+6670	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/.git/worktrees/*.path
+6671	/home/runner/work/_temp/git-credentials-d40f9be9-f171-458b-b243-9ae97c718548.config
+6672	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-d40f9be9\-f171\-458b\-b243\-9ae97c718548\.config
+6673	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+6674	/github/runner_temp/git-credentials-d40f9be9-f171-458b-b243-9ae97c718548.config
+6675	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-d40f9be9\-f171\-458b\-b243\-9ae97c718548\.config
+6676	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+6677	/github/runner_temp/git-credentials-d40f9be9-f171-458b-b243-9ae97c718548.config
+6678	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-d40f9be9\-f171\-458b\-b243\-9ae97c718548\.config
+6679	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+6680	Removing credentials config '/home/runner/work/_temp/git-credentials-d40f9be9-f171-458b-b243-9ae97c718548.config'
+6681	Cleaning up orphan processes

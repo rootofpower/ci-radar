@@ -1,0 +1,402 @@
+0	Process completed with exit code 1.
+0	Process completed with exit code 1.
+596		C:/hostedtoolcache/windows/go/1.26.12/x64/src/testing/testing.go:2583 +0x9f8 fp=0xc0001e39f8 sp=0xc0001e38a8 pc=0x1402684d8
+597	testing.(*M).Run(0xc0001bcfa0)
+598		C:/hostedtoolcache/windows/go/1.26.12/x64/src/testing/testing.go:2443 +0xf4c fp=0xc0001e3d78 sp=0xc0001e39f8 pc=0x140265a4c
+599	go.uber.org/goleak.VerifyTestMain({0x141f86520, 0xc0001bcfa0}, {0x0, 0x0, 0x0})
+600		C:/Users/runneradmin/go/pkg/mod/go.uber.org/goleak@v1.3.0/testmain.go:53 +0x65 fp=0xc0001e3e60 sp=0xc0001e3d78 pc=0x1418b3585
+601	github.com/open-telemetry/opentelemetry-collector-contrib/internal/aws/k8s/k8sclient.TestMain(...)
+602		D:/a/opentelemetry-collector-contrib/opentelemetry-collector-contrib/internal/aws/k8s/k8sclient/package_test.go:13
+603	main.main()
+604		_testmain.go:100 +0x185 fp=0xc0001e3f48 sp=0xc0001e3e60 pc=0x1418d2a25
+605	runtime.main()
+606		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:290 +0x2c7 fp=0xc0001e3fe0 sp=0xc0001e3f48 pc=0x140054327
+607	runtime.goexit({})
+608		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/asm_amd64.s:1771 +0x1 fp=0xc0001e3fe8 sp=0xc0001e3fe0 pc=0x140093d61
+609
+610	goroutine 2 gp=0xc00007c780 m=nil [force gc (idle)]:
+611	runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+612		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:462 +0xce fp=0xc000081fa8 sp=0xc000081f88 pc=0x14008c10e
+613	runtime.goparkunlock(...)
+614		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:468
+615	runtime.forcegchelper()
+616		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:375 +0xb8 fp=0xc000081fe0 sp=0xc000081fa8 pc=0x140054618
+617	runtime.goexit({})
+618		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/asm_amd64.s:1771 +0x1 fp=0xc000081fe8 sp=0xc000081fe0 pc=0x140093d61
+619	created by runtime.init.7 in goroutine 1
+620		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:363 +0x1a
+621
+622	goroutine 3 gp=0xc00007cb40 m=nil [runnable]:
+623	runtime.goschedIfBusy()
+624		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:414 +0x28 fp=0xc000083f88 sp=0xc000083f70 pc=0x1400546c8
+625	runtime.bgsweep(0xc000034100)
+626		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgcsweep.go:303 +0xe5 fp=0xc000083fc8 sp=0xc000083f88 pc=0x14003a145
+627	runtime.gcenable.gowrap1()
+628		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:214 +0x17 fp=0xc000083fe0 sp=0xc000083fc8 pc=0x14002b4b7
+629	runtime.goexit({})
+630		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/asm_amd64.s:1771 +0x1 fp=0xc000083fe8 sp=0xc000083fe0 pc=0x140093d61
+631	created by runtime.gcenable in goroutine 1
+632		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:214 +0x66
+633
+634	goroutine 4 gp=0xc00007cd20 m=nil [sleep]:
+635	runtime.gopark(0xc000096000?, 0xb513fe2888?, 0x0?, 0x0?, 0x0?)
+636		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:462 +0xce fp=0xc00008ff38 sp=0xc00008ff18 pc=0x14008c10e
+637	runtime.goparkunlock(...)
+638		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:468
+639	runtime.(*scavengerState).sleep(0x142b4dce0, 0x412fd6c800000000)
+640		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgcscavenge.go:504 +0xfb fp=0xc00008ffa8 sp=0xc00008ff38 pc=0x140037dfb
+641	runtime.bgscavenge(0xc000034100)
+642		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgcscavenge.go:662 +0x74 fp=0xc00008ffc8 sp=0xc00008ffa8 pc=0x1400381d4
+643	runtime.gcenable.gowrap2()
+644		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:215 +0x17 fp=0xc00008ffe0 sp=0xc00008ffc8 pc=0x14002b477
+645	runtime.goexit({})
+646		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/asm_amd64.s:1771 +0x1 fp=0xc00008ffe8 sp=0xc00008ffe0 pc=0x140093d61
+647	created by runtime.gcenable in goroutine 1
+648		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:215 +0xa5
+649
+650	goroutine 5 gp=0xc00007d0e0 m=nil [GOMAXPROCS updater (idle)]:
+651	runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+652		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:462 +0xce fp=0xc000091f88 sp=0xc000091f68 pc=0x14008c10e
+653	runtime.goparkunlock(...)
+654		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:468
+655	runtime.updateMaxProcsGoroutine()
+656		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:7095 +0xe7 fp=0xc000091fe0 sp=0xc000091f88 pc=0x140062e47
+657	runtime.goexit({})
+658		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/asm_amd64.s:1771 +0x1 fp=0xc000091fe8 sp=0xc000091fe0 pc=0x140093d61
+659	created by runtime.defaultGOMAXPROCSUpdateEnable in goroutine 1
+660		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:7083 +0x37
+661
+662	goroutine 6 gp=0xc00007d4a0 m=nil [finalizer wait]:
+663	runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+664		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:462 +0xce fp=0xc00008be20 sp=0xc00008be00 pc=0x14008c10e
+665	runtime.runFinalizers()
+666		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mfinal.go:210 +0x145 fp=0xc00008bfe0 sp=0xc00008be20 pc=0x14002a445
+667	runtime.goexit({})
+668		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/asm_amd64.s:1771 +0x1 fp=0xc00008bfe8 sp=0xc00008bfe0 pc=0x140093d61
+669	created by runtime.createfing in goroutine 1
+670		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mfinal.go:172 +0x3d
+671
+672	goroutine 18 gp=0xc000274000 m=nil [cleanup wait]:
+673	runtime.gopark(0x47cb0e00?, 0xc00027bf58?, 0xd5?, 0xf2?, 0x47cb0e00?)
+674		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:462 +0xce fp=0xc00027bf30 sp=0xc00027bf10 pc=0x14008c10e
+675	runtime.goparkunlock(...)
+676		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:468
+677	runtime.(*cleanupQueue).dequeue(0x142b4e100)
+678		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mcleanup.go:522 +0xd4 fp=0xc00027bf68 sp=0xc00027bf30 pc=0x140027014
+679	runtime.runCleanups()
+680		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mcleanup.go:718 +0x45 fp=0xc00027bfe0 sp=0xc00027bf68 pc=0x140027685
+681	runtime.goexit({})
+682		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/asm_amd64.s:1771 +0x1 fp=0xc00027bfe8 sp=0xc00027bfe0 pc=0x140093d61
+683	created by runtime.(*cleanupQueue).createGs in goroutine 1
+684		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mcleanup.go:672 +0xa5
+685
+686	goroutine 19 gp=0xc0002743c0 m=nil [GC worker (idle)]:
+687	runtime.gopark(0xb4d5e0c9c0?, 0x0?, 0x0?, 0x0?, 0x0?)
+688		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:462 +0xce fp=0xc00027df40 sp=0xc00027df20 pc=0x14008c10e
+689	runtime.gcBgMarkWorker(0xc0002841c0)
+690		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:1791 +0xeb fp=0xc00027dfc8 sp=0xc00027df40 pc=0x14002dfeb
+691	runtime.gcBgMarkStartWorkers.gowrap1()
+692		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:1695 +0x17 fp=0xc00027dfe0 sp=0xc00027dfc8 pc=0x14002ded7
+693	runtime.goexit({})
+694		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/asm_amd64.s:1771 +0x1 fp=0xc00027dfe8 sp=0xc00027dfe0 pc=0x140093d61
+695	created by runtime.gcBgMarkStartWorkers in goroutine 1
+696		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:1695 +0x105
+697
+698	goroutine 7 gp=0xc00007dc20 m=nil [GC worker (idle)]:
+699	runtime.gopark(0xb4c5a527f4?, 0x3?, 0x5c?, 0xf5?, 0x0?)
+700		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:462 +0xce fp=0xc000085f40 sp=0xc000085f20 pc=0x14008c10e
+701	runtime.gcBgMarkWorker(0xc0002841c0)
+702		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:1791 +0xeb fp=0xc000085fc8 sp=0xc000085f40 pc=0x14002dfeb
+703	runtime.gcBgMarkStartWorkers.gowrap1()
+704		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:1695 +0x17 fp=0xc000085fe0 sp=0xc000085fc8 pc=0x14002ded7
+705	runtime.goexit({})
+706		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/asm_amd64.s:1771 +0x1 fp=0xc000085fe8 sp=0xc000085fe0 pc=0x140093d61
+707	created by runtime.gcBgMarkStartWorkers in goroutine 1
+708		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:1695 +0x105
+709
+710	goroutine 34 gp=0xc0001081e0 m=nil [GC worker (idle)]:
+711	runtime.gopark(0xb4d5d68730?, 0x3?, 0x0?, 0x0?, 0x0?)
+712		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:462 +0xce fp=0xc000277f40 sp=0xc000277f20 pc=0x14008c10e
+713	runtime.gcBgMarkWorker(0xc0002841c0)
+714		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:1791 +0xeb fp=0xc000277fc8 sp=0xc000277f40 pc=0x14002dfeb
+715	runtime.gcBgMarkStartWorkers.gowrap1()
+716		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:1695 +0x17 fp=0xc000277fe0 sp=0xc000277fc8 pc=0x14002ded7
+717	runtime.goexit({})
+718		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/asm_amd64.s:1771 +0x1 fp=0xc000277fe8 sp=0xc000277fe0 pc=0x140093d61
+719	created by runtime.gcBgMarkStartWorkers in goroutine 1
+720		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:1695 +0x105
+721
+722	goroutine 35 gp=0xc0001083c0 m=nil [GC worker (idle)]:
+723	runtime.gopark(0xb4d5d68730?, 0x0?, 0x0?, 0x0?, 0x0?)
+724		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:462 +0xce fp=0xc000279f40 sp=0xc000279f20 pc=0x14008c10e
+725	runtime.gcBgMarkWorker(0xc0002841c0)
+726		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:1791 +0xeb fp=0xc000279fc8 sp=0xc000279f40 pc=0x14002dfeb
+727	runtime.gcBgMarkStartWorkers.gowrap1()
+728		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:1695 +0x17 fp=0xc000279fe0 sp=0xc000279fc8 pc=0x14002ded7
+729	runtime.goexit({})
+730		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/asm_amd64.s:1771 +0x1 fp=0xc000279fe8 sp=0xc000279fe0 pc=0x140093d61
+731	created by runtime.gcBgMarkStartWorkers in goroutine 1
+732		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:1695 +0x105
+733
+734	=== FAIL: k8sclient TestAdd (re-run 1) (unknown)
+735	fatal error: exception dispatched below goroutine stack bottom
+736
+737	goroutine 19 gp=0xc000108960 m=0 mp=0x142b4fd20 [running]:
+738	runtime.throw({0x141e7c7d2?, 0xc000046af8?})
+739		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/panic.go:1229 +0x4d fp=0xc00005fdf8 sp=0xc00005fdc8 pc=0x14008bfcd
+740	runtime.sigtrampgo(0x6?, 0xc0001d297d?)
+741		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/signal_windows.go:141 +0x185 fp=0xc00005fe58 sp=0xc00005fdf8 pc=0x14006ad25
+742	sigtramp()
+743		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/sys_windows_amd64.s:48 +0xaa fp=0xc00005ff60 sp=0xc00005fe58 pc=0x1400959ca
+744	runtime: g 19: unexpected return pc for sigtramp called from 0x7ffe353d3436
+745	stack: frame={sp:0xc00005fe58, fp:0xc00005ff60} stack=[0xc000060000,0xc000064000)
+746	                   7 6 5 4  3 2 1 0   f e d c  b a 9 8  0123456789abcdef
+747	000000c000060000: 00000000 00000000  00000001 40095aa0  .........Z.@....
+748	                                     ^ <runtime.exceptiontramp+0x0>
+749	000000c000060010: 00000000 00000000  00000000 00000000  ................
+750	000000c000060020: 00000000 00000000  00000000 00000000  ................
+751	000000c000060030: 00000000 00000000  00000000 00000000  ................
+752	000000c000060040: 00000000 00000000  00000000 00000000  ................
+753	000000c000060050: 00000000 00000000  00000000 00000000  ................
+754	created by testing.(*T).Run in goroutine 1
+755		C:/hostedtoolcache/windows/go/1.26.12/x64/src/testing/testing.go:2101 +0xb2b
+756
+757	goroutine 1 gp=0xc00007c000 m=nil [chan receive]:
+758	runtime.gopark(0x18?, 0x142b4fd20?, 0xe0?, 0xa1?, 0xc000307618?)
+759		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:462 +0xce fp=0xc0003075b0 sp=0xc000307590 pc=0x14008c10e
+760	runtime.chanrecv(0xc000034180, 0xc000307696, 0x1)
+761		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/chan.go:667 +0x44f fp=0xc000307628 sp=0xc0003075b0 pc=0x14001926f
+762	runtime.chanrecv1(0x1d2a27202?, 0x141b39b20?)
+763		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/chan.go:509 +0x12 fp=0xc000307650 sp=0xc000307628 pc=0x140018df2
+764	testing.(*T).Run(0xc000002800, {0x141e3c0ee, 0x7}, 0x141f7a420)
+765		C:/hostedtoolcache/windows/go/1.26.12/x64/src/testing/testing.go:2109 +0xb56 fp=0xc000307798 sp=0xc000307650 pc=0x1402640d6
+766	testing.runTests.func1(0xc000002800)
+767		C:/hostedtoolcache/windows/go/1.26.12/x64/src/testing/testing.go:2585 +0x85 fp=0xc0003077e8 sp=0xc000307798 pc=0x1402686a5
+768	testing.tRunner(0xc000002800, 0xc0003079c8)
+769		C:/hostedtoolcache/windows/go/1.26.12/x64/src/testing/testing.go:2036 +0x1cb fp=0xc0003078a8 sp=0xc0003077e8 pc=0x1402623ab
+770	testing.runTests({0x141ea8309, 0x4a}, {0x141ead0fa, 0x54}, 0xc00000a108, {0x141a6b380, 0x16, 0x16}, {0xc2c26e59ed87fadc, 0xd18ecf1b65, ...})
+771		C:/hostedtoolcache/windows/go/1.26.12/x64/src/testing/testing.go:2583 +0x9f8 fp=0xc0003079f8 sp=0xc0003078a8 pc=0x1402684d8
+772	testing.(*M).Run(0xc0002db4a0)
+773		C:/hostedtoolcache/windows/go/1.26.12/x64/src/testing/testing.go:2443 +0xf4c fp=0xc000307d78 sp=0xc0003079f8 pc=0x140265a4c
+774	go.uber.org/goleak.VerifyTestMain({0x141f86520, 0xc0002db4a0}, {0x0, 0x0, 0x0})
+775		C:/Users/runneradmin/go/pkg/mod/go.uber.org/goleak@v1.3.0/testmain.go:53 +0x65 fp=0xc000307e60 sp=0xc000307d78 pc=0x1418b3585
+776	github.com/open-telemetry/opentelemetry-collector-contrib/internal/aws/k8s/k8sclient.TestMain(...)
+777		D:/a/opentelemetry-collector-contrib/opentelemetry-collector-contrib/internal/aws/k8s/k8sclient/package_test.go:13
+778	main.main()
+779		_testmain.go:100 +0x185 fp=0xc000307f48 sp=0xc000307e60 pc=0x1418d2a25
+780	runtime.main()
+781		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:290 +0x2c7 fp=0xc000307fe0 sp=0xc000307f48 pc=0x140054327
+782	runtime.goexit({})
+783		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/asm_amd64.s:1771 +0x1 fp=0xc000307fe8 sp=0xc000307fe0 pc=0x140093d61
+784
+785	goroutine 2 gp=0xc00007c780 m=nil [force gc (idle)]:
+786	runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+787		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:462 +0xce fp=0xc000081fa8 sp=0xc000081f88 pc=0x14008c10e
+788	runtime.goparkunlock(...)
+789		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:468
+790	runtime.forcegchelper()
+791		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:375 +0xb8 fp=0xc000081fe0 sp=0xc000081fa8 pc=0x140054618
+792	runtime.goexit({})
+793		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/asm_amd64.s:1771 +0x1 fp=0xc000081fe8 sp=0xc000081fe0 pc=0x140093d61
+794	created by runtime.init.7 in goroutine 1
+795		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:363 +0x1a
+796
+797	goroutine 3 gp=0xc00007cb40 m=nil [GC sweep wait]:
+798	runtime.gopark(0x1?, 0x0?, 0x0?, 0x0?, 0x0?)
+799		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:462 +0xce fp=0xc000083f88 sp=0xc000083f68 pc=0x14008c10e
+800	runtime.goparkunlock(...)
+801		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:468
+802	runtime.bgsweep(0xc000034100)
+803		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgcsweep.go:324 +0x151 fp=0xc000083fc8 sp=0xc000083f88 pc=0x14003a1b1
+804	runtime.gcenable.gowrap1()
+805		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:214 +0x17 fp=0xc000083fe0 sp=0xc000083fc8 pc=0x14002b4b7
+806	runtime.goexit({})
+807		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/asm_amd64.s:1771 +0x1 fp=0xc000083fe8 sp=0xc000083fe0 pc=0x140093d61
+808	created by runtime.gcenable in goroutine 1
+809		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:214 +0x66
+810
+811	goroutine 4 gp=0xc00007cd20 m=nil [GC scavenge wait]:
+812	runtime.gopark(0x142b4dce0?, 0x141f7dbe8?, 0x0?, 0x0?, 0x0?)
+813		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:462 +0xce fp=0xc00008ff78 sp=0xc00008ff58 pc=0x14008c10e
+814	runtime.goparkunlock(...)
+815		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:468
+816	runtime.(*scavengerState).park(0x142b4dce0)
+817		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgcscavenge.go:425 +0x49 fp=0xc00008ffa8 sp=0xc00008ff78 pc=0x140037c29
+818	runtime.bgscavenge(0xc000034100)
+819		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgcscavenge.go:658 +0x59 fp=0xc00008ffc8 sp=0xc00008ffa8 pc=0x1400381b9
+820	runtime.gcenable.gowrap2()
+821		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:215 +0x17 fp=0xc00008ffe0 sp=0xc00008ffc8 pc=0x14002b477
+822	runtime.goexit({})
+823		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/asm_amd64.s:1771 +0x1 fp=0xc00008ffe8 sp=0xc00008ffe0 pc=0x140093d61
+824	created by runtime.gcenable in goroutine 1
+825		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:215 +0xa5
+826
+827	goroutine 5 gp=0xc00007d0e0 m=nil [GOMAXPROCS updater (idle)]:
+828	runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+829		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:462 +0xce fp=0xc000091f88 sp=0xc000091f68 pc=0x14008c10e
+830	runtime.goparkunlock(...)
+831		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:468
+832	runtime.updateMaxProcsGoroutine()
+833		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:7095 +0xe7 fp=0xc000091fe0 sp=0xc000091f88 pc=0x140062e47
+834	runtime.goexit({})
+835		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/asm_amd64.s:1771 +0x1 fp=0xc000091fe8 sp=0xc000091fe0 pc=0x140093d61
+836	created by runtime.defaultGOMAXPROCSUpdateEnable in goroutine 1
+837		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:7083 +0x37
+838
+839	goroutine 6 gp=0xc00007d4a0 m=nil [finalizer wait]:
+840	runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+841		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:462 +0xce fp=0xc00008be20 sp=0xc00008be00 pc=0x14008c10e
+842	runtime.runFinalizers()
+843		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mfinal.go:210 +0x145 fp=0xc00008bfe0 sp=0xc00008be20 pc=0x14002a445
+844	runtime.goexit({})
+845		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/asm_amd64.s:1771 +0x1 fp=0xc00008bfe8 sp=0xc00008bfe0 pc=0x140093d61
+846	created by runtime.createfing in goroutine 1
+847		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mfinal.go:172 +0x3d
+848
+849	goroutine 7 gp=0xc00007dc20 m=nil [cleanup wait]:
+850	runtime.gopark(0x142b4fd20?, 0xc000085fd0?, 0xbe?, 0x42?, 0x1419d9a60?)
+851		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:462 +0xce fp=0xc000085f30 sp=0xc000085f10 pc=0x14008c10e
+852	runtime.goparkunlock(...)
+853		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:468
+854	runtime.(*cleanupQueue).dequeue(0x142b4e100)
+855		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mcleanup.go:522 +0xd4 fp=0xc000085f68 sp=0xc000085f30 pc=0x140027014
+856	runtime.runCleanups()
+857		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mcleanup.go:718 +0x45 fp=0xc000085fe0 sp=0xc000085f68 pc=0x140027685
+858	runtime.goexit({})
+859		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/asm_amd64.s:1771 +0x1 fp=0xc000085fe8 sp=0xc000085fe0 pc=0x140093d61
+860	created by runtime.(*cleanupQueue).createGs in goroutine 1
+861		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mcleanup.go:672 +0xa5
+862
+863	goroutine 8 gp=0xc0002205a0 m=nil [GC worker (idle)]:
+864	runtime.gopark(0xb645cc4aec?, 0x0?, 0x0?, 0x0?, 0x0?)
+865		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:462 +0xce fp=0xc00008df40 sp=0xc00008df20 pc=0x14008c10e
+866	runtime.gcBgMarkWorker(0xc0000490a0)
+867		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:1791 +0xeb fp=0xc00008dfc8 sp=0xc00008df40 pc=0x14002dfeb
+868	runtime.gcBgMarkStartWorkers.gowrap1()
+869		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:1695 +0x17 fp=0xc00008dfe0 sp=0xc00008dfc8 pc=0x14002ded7
+870	runtime.goexit({})
+871		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/asm_amd64.s:1771 +0x1 fp=0xc00008dfe8 sp=0xc00008dfe0 pc=0x140093d61
+872	created by runtime.gcBgMarkStartWorkers in goroutine 1
+873		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:1695 +0x105
+874
+875	goroutine 18 gp=0xc000282000 m=nil [GC worker (idle)]:
+876	runtime.gopark(0xb645cc4aec?, 0x0?, 0x0?, 0x0?, 0x0?)
+877		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:462 +0xce fp=0xc000289f40 sp=0xc000289f20 pc=0x14008c10e
+878	runtime.gcBgMarkWorker(0xc0000490a0)
+879		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:1791 +0xeb fp=0xc000289fc8 sp=0xc000289f40 pc=0x14002dfeb
+880	runtime.gcBgMarkStartWorkers.gowrap1()
+881		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:1695 +0x17 fp=0xc000289fe0 sp=0xc000289fc8 pc=0x14002ded7
+882	runtime.goexit({})
+883		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/asm_amd64.s:1771 +0x1 fp=0xc000289fe8 sp=0xc000289fe0 pc=0x140093d61
+884	created by runtime.gcBgMarkStartWorkers in goroutine 1
+885		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:1695 +0x105
+886
+887	goroutine 9 gp=0xc000220780 m=nil [GC worker (idle)]:
+888	runtime.gopark(0xb645cc4aec?, 0x0?, 0x0?, 0x0?, 0x0?)
+889		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:462 +0xce fp=0xc000285f40 sp=0xc000285f20 pc=0x14008c10e
+890	runtime.gcBgMarkWorker(0xc0000490a0)
+891		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:1791 +0xeb fp=0xc000285fc8 sp=0xc000285f40 pc=0x14002dfeb
+892	runtime.gcBgMarkStartWorkers.gowrap1()
+893		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:1695 +0x17 fp=0xc000285fe0 sp=0xc000285fc8 pc=0x14002ded7
+894	runtime.goexit({})
+895		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/asm_amd64.s:1771 +0x1 fp=0xc000285fe8 sp=0xc000285fe0 pc=0x140093d61
+896	created by runtime.gcBgMarkStartWorkers in goroutine 1
+897		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:1695 +0x105
+898
+899	goroutine 34 gp=0xc0001081e0 m=nil [GC worker (idle)]:
+900	runtime.gopark(0xb645c4dcf8?, 0x0?, 0x0?, 0x0?, 0x0?)
+901		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/proc.go:462 +0xce fp=0xc000115f40 sp=0xc000115f20 pc=0x14008c10e
+902	runtime.gcBgMarkWorker(0xc0000490a0)
+903		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:1791 +0xeb fp=0xc000115fc8 sp=0xc000115f40 pc=0x14002dfeb
+904	runtime.gcBgMarkStartWorkers.gowrap1()
+905		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:1695 +0x17 fp=0xc000115fe0 sp=0xc000115fc8 pc=0x14002ded7
+906	runtime.goexit({})
+907		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/asm_amd64.s:1771 +0x1 fp=0xc000115fe8 sp=0xc000115fe0 pc=0x140093d61
+908	created by runtime.gcBgMarkStartWorkers in goroutine 1
+909		C:/hostedtoolcache/windows/go/1.26.12/x64/src/runtime/mgc.go:1695 +0x105
+910
+911	DONE 2 runs, 19 tests, 2 skipped, 2 failures in 7.999s
+912	make[2]: *** [../../../Makefile.Common:190: test-with-junit-and-cover] Error 1
+913	make[1]: *** [Makefile:309: internal/aws/k8s] Error 2
+914	make[1]: Leaving directory 'D:/a/opentelemetry-collector-contrib/opentelemetry-collector-contrib'
+915	make: *** [Makefile:238: gotest-with-junit-and-cover] Error 2
+916	##[error]Process completed with exit code 1.
+917	##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+918	with:
+919	  name: test-results-windows-windows-2025-internal
+920	  path: internal/tools/testresults/
+921	  retention-days: 4
+922	  if-no-files-found: warn
+923	  compression-level: 6
+924	  overwrite: false
+925	  include-hidden-files: false
+926	  archive: true
+927	env:
+928	  TEST_RESULTS: testbed/tests/results/junit/results.xml
+929	  SEGMENT_DOWNLOAD_TIMEOUT_MINS: 2
+930	  MATRIX_GROUP: internal
+931	  GOGC: 50
+932	  GOMEMLIMIT: 2GiB
+933	  CGO_ENABLED:
+934	  BASELINE_SPACE: 25694
+935	  GOTOOLCHAIN: local
+936	  GOPROXY: https://proxy.golang.org|https://proxy.golang.org/|https://proxy.golang.org:443,direct
+937	##[endgroup]
+938	With the provided path, there will be 5 files uploaded
+939	Artifact name is valid!
+940	Root directory input is valid!
+941	Uploading artifact: test-results-windows-windows-2025-internal.zip
+942	Beginning upload of artifact content to blob storage
+943	Uploaded bytes 7440
+944	Finished uploading artifact content to blob storage!
+945	SHA256 digest of uploaded artifact is 47346b6a2b2743515a79ee4101df32fe34e6dbb4c646160da2c3c14ee477b0c6
+946	Finalizing artifact upload
+947	Artifact test-results-windows-windows-2025-internal successfully finalized. Artifact ID 17449537977
+948	Artifact test-results-windows-windows-2025-internal has been successfully uploaded! Final size is 7440 bytes. Artifact ID is 17449537977
+949	Artifact download URL: https://github.com/open-telemetry/opentelemetry-collector-contrib/actions/runs/50821235021/artifacts/17449537977
+950	##[group]Run if [[ "${TESTS_WITH_JUNIT_OUTCOME}" == "failure" || "${TESTS_OUTCOME}" == "failure" ]]; then
+951	if [[ "${TESTS_WITH_JUNIT_OUTCOME}" == "failure" || "${TESTS_OUTCOME}" == "failure" ]]; then
+952	  echo "Tests failed. Failing workflow."
+953	  exit 1
+954	else
+955	  echo "Tests passed or were skipped. Continuing."
+956	fi
+957	shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+958	env:
+959	  TEST_RESULTS: testbed/tests/results/junit/results.xml
+960	  SEGMENT_DOWNLOAD_TIMEOUT_MINS: 2
+961	  MATRIX_GROUP: internal
+962	  GOGC: 50
+963	  GOMEMLIMIT: 2GiB
+964	  CGO_ENABLED:
+965	  BASELINE_SPACE: 25694
+966	  GOTOOLCHAIN: local
+967	  GOPROXY: https://proxy.golang.org|https://proxy.golang.org/|https://proxy.golang.org:443,direct
+968	  TESTS_OUTCOME: skipped
+969	  TESTS_WITH_JUNIT_OUTCOME: failure
+970	##[endgroup]
+971	Tests failed. Failing workflow.
+972	##[error]Process completed with exit code 1.
+973	Post job cleanup.
+974	##[start-action display=Restore Go build cache (per OS/arch);id=__ed8e8299-9611-454e-ba67-a10fc02f07bb.gocache]
+975	##[end-action id=__ed8e8299-9611-454e-ba67-a10fc02f07bb.gocache;outcome=skipped;conclusion=skipped;duration_ms=0]
+976	##[start-action display=Restore Go module cache (shared across OS/arch);id=__ed8e8299-9611-454e-ba67-a10fc02f07bb.gomodcache]
+977	##[end-action id=__ed8e8299-9611-454e-ba67-a10fc02f07bb.gomodcache;outcome=skipped;conclusion=skipped;duration_ms=0]
+978	##[start-action display=Setup Go;id=__ed8e8299-9611-454e-ba67-a10fc02f07bb.__actions_setup-go]
+979	##[end-action id=__ed8e8299-9611-454e-ba67-a10fc02f07bb.__actions_setup-go;outcome=skipped;conclusion=skipped;duration_ms=0]
+980	Post job cleanup.
+981	[command]"C:\Program Files\Git\bin\git.exe" version
+982	git version 2.56.1.windows.2
+983	Temporarily overriding HOME='D:\a\_temp\23305351-af18-4d66-b981-bebef0c64710' before making global git config changes
+984	Adding repository directory to the temporary git global config as a safe directory
+985	[command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\opentelemetry-collector-contrib\opentelemetry-collector-contrib
+986	Removing SSH command configuration
+987	[command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+988	[command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+989	Removing HTTP extra header
+990	[command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+991	[command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+992	Removing includeIf entries pointing to credentials config files
+993	[command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+994	[command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+995	Cleaning up orphan processes

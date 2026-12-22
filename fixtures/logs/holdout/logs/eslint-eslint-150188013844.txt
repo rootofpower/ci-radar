@@ -1,0 +1,321 @@
+0	Dependabot encountered an error performing the update
+0
+0	Error: The updater encountered one or more errors.
+0
+0	For more information see: https://github.com/eslint/eslint/network/updates/1781181427 (write access to the repository is required to view the log)
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261111.635
+5	Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+6	Build Date: 2026-11-11T01:49:01Z
+7	Worker ID: {b812d2d6-7200-4a92-b3ca-2389f42bf17b}
+8	Region: eastus
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	26.04.1
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-26.04
+18	Version: 20261129.15.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Contents: read
+24	Metadata: read
+25	Packages: read
+26	##[endgroup]
+27	Secret source: None
+28	Cache mode: read
+29	Prepare workflow directory
+30	Prepare all required actions
+31	Getting action download info
+32	Download action repository 'github/dependabot-action@main' (SHA:25fd4b0e346d902dfa37cbe6e55a2e8afe926365)
+33	Complete job name: Dependabot
+34	##[group]Run sudo -n rm -rf -- /usr/local/lib/android /usr/share/dotnet > /dev/null 2>&1 &
+35	sudo -n rm -rf -- /usr/local/lib/android /usr/share/dotnet > /dev/null 2>&1 &
+36	shell: /usr/bin/bash -e {0}
+37	##[endgroup]
+38	##[group]Run mkdir -p  ./dependabot-job-1781181427-1797012207
+39	mkdir -p  ./dependabot-job-1781181427-1797012207
+40	shell: /usr/bin/bash -e {0}
+41	##[endgroup]
+42	##[group]Run github/dependabot-action@main
+43	env:
+44	  DEPENDABOT_DISABLE_CLEANUP: 1
+45	  DEPENDABOT_ENABLE_CONNECTIVITY_CHECK: 0
+46	  GITHUB_TOKEN: [REDACTED]
+47	  GITHUB_DEPENDABOT_JOB_TOKEN: [REDACTED]
+48	  GITHUB_DEPENDABOT_CRED_TOKEN: [REDACTED]
+49	  GITHUB_REGISTRIES_PROXY: ***
+50	##[endgroup]
+51	🤖 ~ starting update ~
+52	Fetching job details
+53	Adding GitHub Packages credential
+54	##[group]Pulling updater images
+55	Pulling image ghcr.io/dependabot/dependabot-updater-npm:377a29f8e2ff93df27e36d22254e7bdb50e77cc5 (attempt 1)...
+56	Successfully sent metric (dependabot.action.ghcr_image_pull) to remote API endpoint
+57	Pulled image ghcr.io/dependabot/dependabot-updater-npm:377a29f8e2ff93df27e36d22254e7bdb50e77cc5
+58	Pulling image ghcr.io/dependabot/proxy:v2.0.20261209165351@sha256:34a3aa26d6030d26d0332063667f5ab5e61c86865ab4fef297c8bd376738353b (attempt 1)...
+59	Successfully sent metric (dependabot.action.ghcr_image_pull) to remote API endpoint
+60	Pulled image ghcr.io/dependabot/proxy:v2.0.20261209165351@sha256:34a3aa26d6030d26d0332063667f5ab5e61c86865ab4fef297c8bd376738353b
+61	##[endgroup]
+62	Starting update process
+63	Created proxy container: e1544aa9287c00758260a5616d15a0332f50c00f4f57b3902f0319ea71a89c07
+64	  proxy | 2026/12/11 18:03:59 proxy starting, commit: e4f3a32cbca2fefba56a608b08b08b4380317ca3
+65	  proxy | 2026/12/11 18:03:59 Listening (:1080)
+66	Created container: 7c6780208da82523ebfa371f2725402f7846004a408c840522fc041c54b6e0b9
+67	Started container 7c6780208da82523ebfa371f2725402f7846004a408c840522fc041c54b6e0b9
+68	updater | Updating certificates in /etc/ssl/certs...
+69	updater | rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+70	updater | 1 added, 0 removed; done.
+71	updater | Running hooks in /etc/ca-certificates/update.d...
+72	updater | done.
+73	updater | fetch_files command is no longer used directly
+74	updater | 2026/12/11 18:04:03 INFO <job_1781181427> Starting job processing
+75	updater | 2026/12/11 18:04:03 INFO <job_1781181427> Job definition: {"job":{"command":"security","allowed-updates":[{"dependency-type":"direct","update-type":"all"}],"commit-message-options":{"prefix":null,"prefix-development":null,"include-scope":null},"credentials-metadata":[{"type":"git_source","host":"github.com"}],"debug":null,"dependencies":["glob"],"dependency-groups":[],"dependency-group-to-refresh":null,"existing-pull-requests":[],"existing-group-pull-requests":[],"experiments":{"record-ecosystem-versions":true,"record-update-job-unknown-error":true,"github-actions-lockfile":true,"async-retry":true,"automatic-github-packages-auth":true,"azure-registry-backup":true,"blocked-versions":true,"enable-npmrc-credential-generation":true,"enable-yarn-berry-conflicting-dependencies":true,"maven-wrapper-updater":true,"prioritize-scm-source":true,"proxy-egress-enforce":true,"proxy-egress-observe":true,"workflow-job-summary":true},"ignore-conditions":[],"lockfile-only":false,"package-manag
+76	  proxy | 2026/12/11 18:04:03 [002] GET https://github.com:443/eslint/eslint.git/info/refs?service=git-upload-pack
+77	  proxy | 2026/12/11 18:04:03 [002] * authenticating git server request (host: github.com)
+78	  proxy | 2026/12/11 18:04:03 [002] 200 https://github.com:443/eslint/eslint.git/info/refs?service=git-upload-pack
+79	updater | 2026/12/11 18:04:03 INFO <job_1781181427> Started process PID: 939 with command: {} git clone --no-tags --depth 1 --recurse-submodules --shallow-submodules https://github.com/eslint/eslint /home/dependabot/dependabot-updater/repo {}
+80	  proxy | 2026/12/11 18:04:03 [004] GET https://github.com:443/eslint/eslint/info/refs?service=git-upload-pack
+81	  proxy | 2026/12/11 18:04:03 [004] * authenticating git server request (host: github.com)
+82	  proxy | 2026/12/11 18:04:03 [004] 200 https://github.com:443/eslint/eslint/info/refs?service=git-upload-pack
+83	  proxy | 2026/12/11 18:04:03 [005] POST https://github.com:443/eslint/eslint/git-upload-pack
+84	  proxy | 2026/12/11 18:04:03 [005] * authenticating git server request (host: github.com)
+85	  proxy | 2026/12/11 18:04:03 [005] 200 https://github.com:443/eslint/eslint/git-upload-pack
+86	  proxy | 2026/12/11 18:04:03 [006] POST https://github.com:443/eslint/eslint/git-upload-pack
+87	  proxy | 2026/12/11 18:04:03 [006] * authenticating git server request (host: github.com)
+88	  proxy | 2026/12/11 18:04:03 [006] 200 https://github.com:443/eslint/eslint/git-upload-pack
+89	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Process PID: 939 completed with status: pid 939 exit 0
+90	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Total execution time: 1.0 seconds
+91	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Started process PID: 980 with command: {} git -C /home/dependabot/dependabot-updater/repo ls-files --stage {}
+92	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Process PID: 980 completed with status: pid 980 exit 0
+93	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Total execution time: 0.01 seconds
+94	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Started process PID: 1077 with command: {} git lfs pull --include .yarn,./.yarn/cache {}
+95	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Process PID: 1077 completed with status: pid 1077 exit 0
+96	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Total execution time: 0.04 seconds
+97	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Started process PID: 1200 with command: {} git rev-parse HEAD {}
+98	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Process PID: 1200 completed with status: pid 1200 exit 0
+99	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Total execution time: 0.01 seconds
+100	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Default package manager used: npm
+101	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Resolving package manager for: npm
+102	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Fetching version for package manager: npm
+103	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Started process PID: 1208 with command: {} node -v {}
+104	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Process PID: 1208 completed with status: pid 1208 exit 0
+105	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Total execution time: 0.0 seconds
+106	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Started process PID: 1210 with command: node /opt/npm_and_yarn/dist/node-version.js
+107	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Process PID: 1210 completed with status: pid 1210 exit 0
+108	2026/12/11 18:04:04 INFO <job_1781181427> Total execution time: 0.11 seconds
+109	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Started process PID: 1219 with command: {} corepack npm -v {}
+110	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Process PID: 1219 completed with status: pid 1219 exit 0
+111	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Total execution time: 0.16 seconds
+112	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Installed version of npm: 12.2.0
+113	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Installed version for npm: 12.2.0
+114	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Processing engine constraints for npm
+115	updater | 2026/12/11 18:04:04 INFO <job_1781181427> No version requirement found for npm
+116	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Default package manager used: npm
+117	2026/12/11 18:04:04 INFO <job_1781181427> Resolving package manager for: npm
+118	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Installed version for npm: 12.2.0
+119	2026/12/11 18:04:04 INFO <job_1781181427> Processing engine constraints for npm
+120	2026/12/11 18:04:04 INFO <job_1781181427> No version requirement found for npm
+121	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Default package manager used: npm
+122	2026/12/11 18:04:04 INFO <job_1781181427> Resolving package manager for: npm
+123	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Installed version for npm: 12.2.0
+124	2026/12/11 18:04:04 INFO <job_1781181427> Processing engine constraints for npm
+125	2026/12/11 18:04:04 INFO <job_1781181427> No version requirement found for npm
+126	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Default package manager used: npm
+127	2026/12/11 18:04:04 INFO <job_1781181427> Resolving package manager for: npm
+128	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Installed version for npm: 12.2.0
+129	2026/12/11 18:04:04 INFO <job_1781181427> Processing engine constraints for npm
+130	updater | 2026/12/11 18:04:04 INFO <job_1781181427> No version requirement found for npm
+131	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Default package manager used: npm
+132	2026/12/11 18:04:04 INFO <job_1781181427> Resolving package manager for: npm
+133	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Installed version for npm: 12.2.0
+134	2026/12/11 18:04:04 INFO <job_1781181427> Processing engine constraints for npm
+135	2026/12/11 18:04:04 INFO <job_1781181427> No version requirement found for npm
+136	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Default package manager used: npm
+137	2026/12/11 18:04:04 INFO <job_1781181427> Resolving package manager for: npm
+138	2026/12/11 18:04:04 INFO <job_1781181427> Installed version for npm: 12.2.0
+139	2026/12/11 18:04:04 INFO <job_1781181427> Processing engine constraints for npm
+140	updater | 2026/12/11 18:04:04 INFO <job_1781181427> No version requirement found for npm
+141	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Default package manager used: npm
+142	2026/12/11 18:04:04 INFO <job_1781181427> Resolving package manager for: npm
+143	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Installed version for npm: 12.2.0
+144	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Processing engine constraints for npm
+145	2026/12/11 18:04:04 INFO <job_1781181427> No version requirement found for npm
+146	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Default package manager used: npm
+147	2026/12/11 18:04:04 INFO <job_1781181427> Resolving package manager for: npm
+148	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Installed version for npm: 12.2.0
+149	2026/12/11 18:04:04 INFO <job_1781181427> Processing engine constraints for npm
+150	2026/12/11 18:04:04 INFO <job_1781181427> No version requirement found for npm
+151	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Default package manager used: npm
+152	2026/12/11 18:04:04 INFO <job_1781181427> Resolving package manager for: npm
+153	2026/12/11 18:04:04 INFO <job_1781181427> Installed version for npm: 12.2.0
+154	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Processing engine constraints for npm
+155	2026/12/11 18:04:04 INFO <job_1781181427> No version requirement found for npm
+156	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Default package manager used: npm
+157	2026/12/11 18:04:04 INFO <job_1781181427> Resolving package manager for: npm
+158	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Installed version for npm: 12.2.0
+159	2026/12/11 18:04:04 INFO <job_1781181427> Processing engine constraints for npm
+160	2026/12/11 18:04:04 INFO <job_1781181427> No version requirement found for npm
+161	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Default package manager used: npm
+162	2026/12/11 18:04:04 INFO <job_1781181427> Resolving package manager for: npm
+163	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Installed version for npm: 12.2.0
+164	2026/12/11 18:04:04 INFO <job_1781181427> Processing engine constraints for npm
+165	2026/12/11 18:04:04 INFO <job_1781181427> No version requirement found for npm
+166	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Default package manager used: npm
+167	2026/12/11 18:04:04 INFO <job_1781181427> Resolving package manager for: npm
+168	2026/12/11 18:04:04 INFO <job_1781181427> Installed version for npm: 12.2.0
+169	2026/12/11 18:04:04 INFO <job_1781181427> Processing engine constraints for npm
+170	2026/12/11 18:04:04 INFO <job_1781181427> No version requirement found for npm
+171	updater | 2026/12/11 18:04:04 INFO <job_1781181427> DEBUG filter_excluded: entries=2, exclude_paths=[]
+172	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Default package manager used: npm
+173	2026/12/11 18:04:04 INFO <job_1781181427> Resolving package manager for: npm
+174	2026/12/11 18:04:04 INFO <job_1781181427> Installed version for npm: 12.2.0
+175	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Processing engine constraints for npm
+176	2026/12/11 18:04:04 INFO <job_1781181427> No version requirement found for npm
+177	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Default package manager used: npm
+178	2026/12/11 18:04:04 INFO <job_1781181427> Resolving package manager for: npm
+179	2026/12/11 18:04:04 INFO <job_1781181427> Installed version for npm: 12.2.0
+180	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Processing engine constraints for npm
+181	updater | 2026/12/11 18:04:04 INFO <job_1781181427> No version requirement found for npm
+182	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Default package manager used: npm
+183	2026/12/11 18:04:04 INFO <job_1781181427> Resolving package manager for: npm
+184	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Installed version for npm: 12.2.0
+185	2026/12/11 18:04:04 INFO <job_1781181427> Processing engine constraints for npm
+186	2026/12/11 18:04:04 INFO <job_1781181427> No version requirement found for npm
+187	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Default package manager used: npm
+188	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Resolving package manager for: npm
+189	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Installed version for npm: 12.2.0
+190	2026/12/11 18:04:04 INFO <job_1781181427> Processing engine constraints for npm
+191	2026/12/11 18:04:04 INFO <job_1781181427> No version requirement found for npm
+192	2026/12/11 18:04:04 INFO <job_1781181427> Default package manager used: npm
+193	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Resolving package manager for: npm
+194	2026/12/11 18:04:04 INFO <job_1781181427> Installed version for npm: 12.2.0
+195	2026/12/11 18:04:04 INFO <job_1781181427> Processing engine constraints for npm
+196	2026/12/11 18:04:04 INFO <job_1781181427> No version requirement found for npm
+197	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Default package manager used: npm
+198	2026/12/11 18:04:04 INFO <job_1781181427> Resolving package manager for: npm
+199	2026/12/11 18:04:04 INFO <job_1781181427> Installed version for npm: 12.2.0
+200	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Processing engine constraints for npm
+201	2026/12/11 18:04:04 INFO <job_1781181427> No version requirement found for npm
+202	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Default package manager used: npm
+203	2026/12/11 18:04:04 INFO <job_1781181427> Resolving package manager for: npm
+204	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Installed version for npm: 12.2.0
+205	2026/12/11 18:04:04 INFO <job_1781181427> Processing engine constraints for npm
+206	2026/12/11 18:04:04 INFO <job_1781181427> No version requirement found for npm
+207	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Default package manager used: npm
+208	2026/12/11 18:04:04 INFO <job_1781181427> Resolving package manager for: npm
+209	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Installed version for npm: 12.2.0
+210	2026/12/11 18:04:04 INFO <job_1781181427> Processing engine constraints for npm
+211	updater | 2026/12/11 18:04:04 INFO <job_1781181427> No version requirement found for npm
+212	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Default package manager used: npm
+213	2026/12/11 18:04:04 INFO <job_1781181427> Resolving package manager for: npm
+214	2026/12/11 18:04:04 INFO <job_1781181427> Installed version for npm: 12.2.0
+215	2026/12/11 18:04:04 INFO <job_1781181427> Processing engine constraints for npm
+216	2026/12/11 18:04:04 INFO <job_1781181427> No version requirement found for npm
+217	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Default package manager used: npm
+218	2026/12/11 18:04:04 INFO <job_1781181427> Resolving package manager for: npm
+219	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Installed version for npm: 12.2.0
+220	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Processing engine constraints for npm
+221	updater | 2026/12/11 18:04:04 INFO <job_1781181427> No version requirement found for npm
+222	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Default package manager used: npm
+223	2026/12/11 18:04:04 INFO <job_1781181427> Resolving package manager for: npm
+224	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Installed version for npm: 12.2.0
+225	2026/12/11 18:04:04 INFO <job_1781181427> Processing engine constraints for npm
+226	2026/12/11 18:04:04 INFO <job_1781181427> No version requirement found for npm
+227	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Default package manager used: npm
+228	updater | 2026/12/11 18:04:04 INFO <job_1781181427> Resolving package manager for: npm
+229	2026/12/11 18:04:04 INFO <job_1781181427> Installed version for npm: 12.2.0
+230	2026/12/11 18:04:04 INFO <job_1781181427> Processing engine constraints for npm
+231	2026/12/11 18:04:04 INFO <job_1781181427> No version requirement found for npm
+232	  proxy | 2026/12/11 18:04:05 [008] POST /update_jobs/1781181427/record_ecosystem_versions
+233	  proxy | 2026/12/11 18:04:05 [008] 204 /update_jobs/1781181427/record_ecosystem_versions
+234	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Base commit SHA: aada8abbce6371a87fbc4b21426d7b3eec3f97b2
+235	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Finished job processing
+236	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Starting job processing
+237	  proxy | 2026/12/11 18:04:05 [010] GET /update_jobs/1781181427/blocked_versions?package-manager=npm_and_yarn
+238	  proxy | 2026/12/11 18:04:05 [010] 200 /update_jobs/1781181427/blocked_versions?package-manager=npm_and_yarn
+239	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Default package manager used: npm
+240	2026/12/11 18:04:05 INFO <job_1781181427> Resolving package manager for: npm
+241	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Fetching version for package manager: npm
+242	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Started process PID: 1232 with command: {} corepack npm -v {}
+243	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Process PID: 1232 completed with status: pid 1232 exit 0
+244	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Total execution time: 0.2 seconds
+245	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Installed version of npm: 12.2.0
+246	2026/12/11 18:04:05 INFO <job_1781181427> Installed version for npm: 12.2.0
+247	2026/12/11 18:04:05 INFO <job_1781181427> Processing engine constraints for npm
+248	2026/12/11 18:04:05 INFO <job_1781181427> No version requirement found for npm
+249	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Default package manager used: npm
+250	2026/12/11 18:04:05 INFO <job_1781181427> Resolving package manager for: npm
+251	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Installed version for npm: 12.2.0
+252	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Processing engine constraints for npm
+253	2026/12/11 18:04:05 INFO <job_1781181427> No version requirement found for npm
+254	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Default package manager used: npm
+255	2026/12/11 18:04:05 INFO <job_1781181427> Resolving package manager for: npm
+256	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Installed version for npm: 12.2.0
+257	2026/12/11 18:04:05 INFO <job_1781181427> Processing engine constraints for npm
+258	2026/12/11 18:04:05 INFO <job_1781181427> No version requirement found for npm
+259	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Running node command: node -v
+260	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Started process PID: 1245 with command: {} node -v {}
+261	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Process PID: 1245 completed with status: pid 1245 exit 0
+262	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Total execution time: 0.01 seconds
+263	2026/12/11 18:04:05 INFO <job_1781181427> Command executed successfully: node -v
+264	2026/12/11 18:04:05 INFO <job_1781181427> Using node version: 24.24.0
+265	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Processing engine constraints for node
+266	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Parsed constraints for node: >=20.19.0 <21.0.0 || >=22.13.0 <23.0.0 || >=24
+267	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Running node command: node -v
+268	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Started process PID: 1247 with command: {} node -v {}
+269	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Process PID: 1247 completed with status: pid 1247 exit 0
+270	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Total execution time: 0.01 seconds
+271	2026/12/11 18:04:05 INFO <job_1781181427> Command executed successfully: node -v
+272	2026/12/11 18:04:05 INFO <job_1781181427> Using node version: 24.24.0
+273	  proxy | 2026/12/11 18:04:05 [012] POST /update_jobs/1781181427/update_dependency_list
+274	  proxy | 2026/12/11 18:04:05 [012] 204 /update_jobs/1781181427/update_dependency_list
+275	  proxy | 2026/12/11 18:04:05 [014] POST /update_jobs/1781181427/increment_metric
+276	  proxy | 2026/12/11 18:04:05 [014] 204 /update_jobs/1781181427/increment_metric
+277	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Starting security update job for eslint/eslint
+278	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Default package manager used: npm
+279	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Default package manager used: npm
+280	updater | 2026/12/11 18:04:05 INFO <job_1781181427> Checking if glob  needs updating
+281	  proxy | 2026/12/11 18:04:05 [016] GET https://registry.npmjs.org:443/glob
+282	  proxy | 2026/12/11 18:04:06 [016] 200 https://registry.npmjs.org:443/glob
+283	  proxy | 2026/12/11 18:04:06 [018] HEAD https://registry.npmjs.org:443/glob/-/glob-15.0.3.tgz
+284	  proxy | 2026/12/11 18:04:06 [018] 200 https://registry.npmjs.org:443/glob/-/glob-15.0.3.tgz
+285	updater | 2026/12/11 18:04:06 INFO <job_1781181427> Latest version is 15.0.3
+286	updater | 2026/12/11 18:04:06 INFO <job_1781181427> Dependabot can't update vulnerable dependencies for projects without a lockfile or pinned version requirement as the currently installed version of glob isn't known.
+287	  proxy | 2026/12/11 18:04:06 [020] POST /update_jobs/1781181427/record_update_job_error
+288	  proxy | 2026/12/11 18:04:06 [020] 204 /update_jobs/1781181427/record_update_job_error
+289	  proxy | 2026/12/11 18:04:06 [022] POST /update_jobs/1781181427/record_ecosystem_meta
+290	  proxy | 2026/12/11 18:04:06 [022] 204 /update_jobs/1781181427/record_ecosystem_meta
+291	  proxy | 2026/12/11 18:04:06 [024] PATCH /update_jobs/1781181427/mark_as_processed
+292	updater | 2026/12/11 18:04:06 INFO <job_1781181427> Finished job processing
+293	updater | 2026/12/11 18:04:06 INFO Results:
+294	Dependabot encountered '1' error(s) during execution, please check the logs for more details.
+295	+-------------------------------------------------------------+
+296	|                           Errors                            |
+297	+-------------------------------+-----------------------------+
+298	| Type                          | Details                     |
+299	+-------------------------------+-----------------------------+
+300	| dependency_file_not_supported | {                           |
+301	|                               |   "dependency-name": "glob" |
+302	|                               | }                           |
+303	+-------------------------------+-----------------------------+
+304	  proxy | 2026/12/11 18:04:06 [024] 204 /update_jobs/1781181427/mark_as_processed
+305	Failure running container 7c6780208da82523ebfa371f2725402f7846004a408c840522fc041c54b6e0b9: Error: Command failed with exit code 1: /bin/sh -c $DEPENDABOT_HOME/dependabot-updater/bin/run update_files
+306	Cleaned up container 7c6780208da82523ebfa371f2725402f7846004a408c840522fc041c54b6e0b9
+307	  proxy | 2026/12/11 18:04:07 0/13 calls cached (0%)
+308	2026/12/11 18:04:07 Posting metrics to remote API endpoint
+309	##[error]Dependabot encountered an error performing the update
+310
+311	Error: The updater encountered one or more errors.
+312
+313	For more information see: https://github.com/eslint/eslint/network/updates/1781181427 (write access to the repository is required to view the log)
+314	🤖 ~ finished: error reported to Dependabot ~
+315	Post job cleanup.
+316	Cleaning up orphan processes

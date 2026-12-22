@@ -1,0 +1,401 @@
+0	Process completed with exit code 125.
+32	Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+33	Uses: strimzi/github-actions/.github/workflows/reusable-test-integrations.yml@bb4758d4afacd9c0ff8f426395bbbece41fd142a
+34	##[group] Inputs
+35	  repo: strimzi/strimzi-kafka-operator
+36	  ref: f9b508600c7a99a5fa75f0fc1ccb957321e77ec6
+37	  architecture: amd64
+38	  artifactSuffix: operators
+39	  buildContainers: true
+40	  modules: ./,crd-annotations,crd-generator,test,api
+41	  nexusCheck: strimzi
+42	  javaVersion: 21
+43	  helmChartName: strimzi-kafka-operator-helm-3-chart
+44	  releaseVersion: 6.6.6
+45	  imagesLocation: ./docker-images/container-archives
+46	  clusterOperatorBuild: true
+47	  skipTests: true
+48	  checkTests: false
+49	  githubActionsRef:
+50	  helmVersion: v3.16.0
+51	  helmUnitTestVersion: v1.0.3
+52	##[endgroup]
+53	Complete job name: github-actions-validation / Publish Helm Charts
+54	##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+55	with:
+56	  repository: strimzi/strimzi-kafka-operator
+57	  ref: f9b508600c7a99a5fa75f0fc1ccb957321e77ec6
+58	  persist-credentials: false
+59	  token: [REDACTED]
+60	  ssh-strict: true
+61	  ssh-user: git
+62	  clean: true
+63	  sparse-checkout-cone-mode: true
+64	  fetch-depth: 1
+65	  fetch-tags: false
+66	  show-progress: true
+67	  lfs: false
+68	  submodules: false
+69	  set-safe-directory: true
+70	  allow-unsafe-pr-checkout: false
+71	##[endgroup]
+72	Syncing repository: strimzi/strimzi-kafka-operator
+73	##[group]Getting Git version info
+74	Working directory is '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator'
+75	[command]/usr/bin/git version
+76	git version 2.56.1
+77	##[endgroup]
+78	Temporarily overriding HOME='/home/runner/work/_temp/ea1203fa-153b-4b7d-9367-4b80c65965c2' before making global git config changes
+79	Adding repository directory to the temporary git global config as a safe directory
+80	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator
+81	Deleting the contents of '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator'
+82	##[group]Determining repository object format
+83	##[endgroup]
+84	##[group]Initializing the repository
+85	[command]/usr/bin/git init /home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator
+86	hint: Using 'master' as the name for the initial branch. This default branch name
+87	hint: will change to "main" in Git 3.0. To configure the initial branch name
+88	hint: to use in all of your new repositories, which will suppress this warning,
+89	hint: call:
+90	hint:
+91	hint: 	git config --global init.defaultBranch <name>
+92	hint:
+93	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+94	hint: 'development'. The just-created branch can be renamed via this command:
+95	hint:
+96	hint: 	git branch -m <name>
+97	hint:
+98	hint: Disable this message with "git config set advice.defaultBranchName false"
+99	Initialized empty Git repository in /home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/.git/
+100	[command]/usr/bin/git remote add origin https://github.com/strimzi/strimzi-kafka-operator
+101	##[endgroup]
+102	##[group]Disabling automatic garbage collection
+103	[command]/usr/bin/git config --local gc.auto 0
+104	##[endgroup]
+105	##[group]Setting up auth
+106	Removing SSH command configuration
+107	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+108	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+109	Removing HTTP extra header
+110	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+111	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+112	Removing includeIf entries pointing to credentials config files
+113	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+114	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+115	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-d665afd0-40cc-4e35-bcd5-95b7fdd3fa04.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+116	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/.git.path /home/runner/work/_temp/git-credentials-d665afd0-40cc-4e35-bcd5-95b7fdd3fa04.config
+117	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-d665afd0-40cc-4e35-bcd5-95b7fdd3fa04.config
+118	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-d665afd0-40cc-4e35-bcd5-95b7fdd3fa04.config
+119	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-d665afd0-40cc-4e35-bcd5-95b7fdd3fa04.config
+120	##[endgroup]
+121	##[group]Fetching the repository
+122	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin f9b508600c7a99a5fa75f0fc1ccb957321e77ec6
+123	From https://github.com/strimzi/strimzi-kafka-operator
+124	 * branch            f9b508600c7a99a5fa75f0fc1ccb957321e77ec6 -> FETCH_HEAD
+125	[command]/usr/bin/git rev-parse --verify --quiet f9b508600c7a99a5fa75f0fc1ccb957321e77ec6^{object}
+126	f9b508600c7a99a5fa75f0fc1ccb957321e77ec6
+127	##[endgroup]
+128	##[group]Determining the checkout info
+129	##[endgroup]
+130	[command]/usr/bin/git sparse-checkout disable
+131	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+132	##[group]Checking out the ref
+133	[command]/usr/bin/git checkout --progress --force f9b508600c7a99a5fa75f0fc1ccb957321e77ec6
+134	Note: switching to 'f9b508600c7a99a5fa75f0fc1ccb957321e77ec6'.
+135
+136	You are in 'detached HEAD' state. You can look around, make experimental
+137	changes and commit them, and you can discard any commits you make in this
+138	state without impacting any branches by switching back to a branch.
+139
+140	If you want to create a new branch to retain commits you create, you may
+141	do so (now or later) by using -c with the switch command. Example:
+142
+143	  git switch -c <new-branch-name>
+144
+145	Or undo this operation with:
+146
+147	  git switch -
+148
+149	Turn off this advice by setting config variable advice.detachedHead to false
+150
+151	HEAD is now at f9b5086 Move artifact downloads to download stage in Connect Build (#13507)
+152	##[endgroup]
+153	[command]/usr/bin/git log -1 --format=%H
+154	f9b508600c7a99a5fa75f0fc1ccb957321e77ec6
+155	##[group]Removing auth
+156	Removing SSH command configuration
+157	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+158	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+159	Removing HTTP extra header
+160	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+161	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+162	Removing includeIf entries pointing to credentials config files
+163	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+164	includeif.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/.git.path
+165	includeif.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/.git/worktrees/*.path
+166	includeif.gitdir:/github/workspace/.git.path
+167	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+168	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/.git.path
+169	/home/runner/work/_temp/git-credentials-d665afd0-40cc-4e35-bcd5-95b7fdd3fa04.config
+170	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-d665afd0\-40cc\-4e35\-bcd5\-95b7fdd3fa04\.config
+171	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/.git/worktrees/*.path
+172	/home/runner/work/_temp/git-credentials-d665afd0-40cc-4e35-bcd5-95b7fdd3fa04.config
+173	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-d665afd0\-40cc\-4e35\-bcd5\-95b7fdd3fa04\.config
+174	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+175	/github/runner_temp/git-credentials-d665afd0-40cc-4e35-bcd5-95b7fdd3fa04.config
+176	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-d665afd0\-40cc\-4e35\-bcd5\-95b7fdd3fa04\.config
+177	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+178	/github/runner_temp/git-credentials-d665afd0-40cc-4e35-bcd5-95b7fdd3fa04.config
+179	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-d665afd0\-40cc\-4e35\-bcd5\-95b7fdd3fa04\.config
+180	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+181	Removing credentials config '/home/runner/work/_temp/git-credentials-d665afd0-40cc-4e35-bcd5-95b7fdd3fa04.config'
+182	##[endgroup]
+183	##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+184	with:
+185	  repository: strimzi/github-actions
+186	  ref: bb4758d4afacd9c0ff8f426395bbbece41fd142a
+187	  path: github-actions
+188	  persist-credentials: false
+189	  token: [REDACTED]
+190	  ssh-strict: true
+191	  ssh-user: git
+192	  clean: true
+193	  sparse-checkout-cone-mode: true
+194	  fetch-depth: 1
+195	  fetch-tags: false
+196	  show-progress: true
+197	  lfs: false
+198	  submodules: false
+199	  set-safe-directory: true
+200	  allow-unsafe-pr-checkout: false
+201	##[endgroup]
+202	Syncing repository: strimzi/github-actions
+203	##[group]Getting Git version info
+204	Working directory is '/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/github-actions'
+205	[command]/usr/bin/git version
+206	git version 2.56.1
+207	##[endgroup]
+208	Temporarily overriding HOME='/home/runner/work/_temp/26c443de-57eb-485f-8021-e072291dcfdf' before making global git config changes
+209	Adding repository directory to the temporary git global config as a safe directory
+210	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/github-actions
+211	##[group]Determining repository object format
+212	##[endgroup]
+213	##[group]Initializing the repository
+214	[command]/usr/bin/git init /home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/github-actions
+215	hint: Using 'master' as the name for the initial branch. This default branch name
+216	hint: will change to "main" in Git 3.0. To configure the initial branch name
+217	hint: to use in all of your new repositories, which will suppress this warning,
+218	hint: call:
+219	hint:
+220	hint: 	git config --global init.defaultBranch <name>
+221	hint:
+222	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+223	hint: 'development'. The just-created branch can be renamed via this command:
+224	hint:
+225	hint: 	git branch -m <name>
+226	hint:
+227	hint: Disable this message with "git config set advice.defaultBranchName false"
+228	Initialized empty Git repository in /home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/github-actions/.git/
+229	[command]/usr/bin/git remote add origin https://github.com/strimzi/github-actions
+230	##[endgroup]
+231	##[group]Disabling automatic garbage collection
+232	[command]/usr/bin/git config --local gc.auto 0
+233	##[endgroup]
+234	##[group]Setting up auth
+235	Removing SSH command configuration
+236	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+237	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+238	Removing HTTP extra header
+239	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+240	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+241	Removing includeIf entries pointing to credentials config files
+242	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+243	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+244	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-73e9589b-06df-448f-8fbe-09a6701bc8a8.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+245	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/github-actions/.git.path /home/runner/work/_temp/git-credentials-73e9589b-06df-448f-8fbe-09a6701bc8a8.config
+246	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/github-actions/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-73e9589b-06df-448f-8fbe-09a6701bc8a8.config
+247	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/github-actions/.git.path /github/runner_temp/git-credentials-73e9589b-06df-448f-8fbe-09a6701bc8a8.config
+248	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/github-actions/.git/worktrees/*.path /github/runner_temp/git-credentials-73e9589b-06df-448f-8fbe-09a6701bc8a8.config
+249	##[endgroup]
+250	##[group]Fetching the repository
+251	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin bb4758d4afacd9c0ff8f426395bbbece41fd142a
+252	From https://github.com/strimzi/github-actions
+253	 * branch            bb4758d4afacd9c0ff8f426395bbbece41fd142a -> FETCH_HEAD
+254	[command]/usr/bin/git rev-parse --verify --quiet bb4758d4afacd9c0ff8f426395bbbece41fd142a^{object}
+255	bb4758d4afacd9c0ff8f426395bbbece41fd142a
+256	##[endgroup]
+257	##[group]Determining the checkout info
+258	##[endgroup]
+259	[command]/usr/bin/git sparse-checkout disable
+260	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+261	##[group]Checking out the ref
+262	[command]/usr/bin/git checkout --progress --force bb4758d4afacd9c0ff8f426395bbbece41fd142a
+263	Note: switching to 'bb4758d4afacd9c0ff8f426395bbbece41fd142a'.
+264
+265	You are in 'detached HEAD' state. You can look around, make experimental
+266	changes and commit them, and you can discard any commits you make in this
+267	state without impacting any branches by switching back to a branch.
+268
+269	If you want to create a new branch to retain commits you create, you may
+270	do so (now or later) by using -c with the switch command. Example:
+271
+272	  git switch -c <new-branch-name>
+273
+274	Or undo this operation with:
+275
+276	  git switch -
+277
+278	Turn off this advice by setting config variable advice.detachedHead to false
+279
+280	HEAD is now at bb4758d Bump the all-dependencies group in /configs with 2 updates (#106)
+281	##[endgroup]
+282	[command]/usr/bin/git log -1 --format=%H
+283	bb4758d4afacd9c0ff8f426395bbbece41fd142a
+284	##[group]Removing auth
+285	Removing SSH command configuration
+286	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+287	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+288	Removing HTTP extra header
+289	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+290	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+291	Removing includeIf entries pointing to credentials config files
+292	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+293	includeif.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/github-actions/.git.path
+294	includeif.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/github-actions/.git/worktrees/*.path
+295	includeif.gitdir:/github/workspace/github-actions/.git.path
+296	includeif.gitdir:/github/workspace/github-actions/.git/worktrees/*.path
+297	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/github-actions/.git.path
+298	/home/runner/work/_temp/git-credentials-73e9589b-06df-448f-8fbe-09a6701bc8a8.config
+299	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/github-actions/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-73e9589b\-06df\-448f\-8fbe\-09a6701bc8a8\.config
+300	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/github-actions/.git/worktrees/*.path
+301	/home/runner/work/_temp/git-credentials-73e9589b-06df-448f-8fbe-09a6701bc8a8.config
+302	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/github-actions/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-73e9589b\-06df\-448f\-8fbe\-09a6701bc8a8\.config
+303	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/github-actions/.git.path
+304	/github/runner_temp/git-credentials-73e9589b-06df-448f-8fbe-09a6701bc8a8.config
+305	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/github-actions/.git.path \/github\/runner_temp\/git\-credentials\-73e9589b\-06df\-448f\-8fbe\-09a6701bc8a8\.config
+306	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/github-actions/.git/worktrees/*.path
+307	/github/runner_temp/git-credentials-73e9589b-06df-448f-8fbe-09a6701bc8a8.config
+308	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/github-actions/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-73e9589b\-06df\-448f\-8fbe\-09a6701bc8a8\.config
+309	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+310	Removing credentials config '/home/runner/work/_temp/git-credentials-73e9589b-06df-448f-8fbe-09a6701bc8a8.config'
+311	##[endgroup]
+312	##[group]Run mkdir -p .github/actions
+313	mkdir -p .github/actions
+314	cp -r github-actions/.github/actions/* .github/actions/
+315	shell: /usr/bin/bash -e {0}
+316	##[endgroup]
+317	##[group]Run github-actions/.github/tests/setup-registry.sh
+318	github-actions/.github/tests/setup-registry.sh
+319	shell: /usr/bin/bash -e {0}
+320	env:
+321	  REGISTRY_IMAGE: registry:3
+322	  REGISTRY_USERNAME: strimzi
+323	  REGISTRY_PASSWORD: [REDACTED]
+324	##[endgroup]
+325	>>> Setting up Docker Registry with TLS...
+326	Registry URL: registry.strimzi:443 (HTTPS)
+327	Username: strimzi
+328	Using docker
+329	>>> Adding registry.strimzi to /etc/hosts...
+330	✓ Hostname added to /etc/hosts
+331	Auth directory: /tmp/tmp.rOOrirdiKY
+332	Certs directory: /tmp/tmp.ODMRLeLmiI
+333	>>> Generating self-signed TLS certificate for registry.strimzi...
+334	✓ TLS certificate generated
+335	>>> Installing certificate to system trust store...
+336	Updating certificates in /etc/ssl/certs...
+337	rehash: warning: skipping ca-certificates.crt, it does not contain exactly one certificate or CRL
+338	1 added, 0 removed; done.
+339	Running hooks in /etc/ca-certificates/update.d...
+340	/etc/ssl/certs/adoptium/cacerts successfully populated.
+341	done.
+342	>>> Configuring Docker to trust the registry certificate...
+343	✓ Docker configured to trust registry certificate
+344	>>> Restarting Docker daemon to apply certificate configuration...
+345	>>> Waiting for Docker daemon to be ready...
+346	✓ Docker daemon restarted and ready
+347	Unable to find image 'httpd:2' locally
+348	>>> Generating htpasswd file...
+349	2: Pulling from library/httpd
+350	4f4fb700ef54: Pulling fs layer
+351	95e67d9a68c4: Pulling fs layer
+352	dbfc01095bbc: Pulling fs layer
+353	f5dd2d869eab: Pulling fs layer
+354	0d55393ce028: Pulling fs layer
+355	f87a63f3f9bc: Pulling fs layer
+356	f87a63f3f9bc: Download complete
+357	4f4fb700ef54: Already exists
+358	f5dd2d869eab: Download complete
+359	1ea56a313b2a: Download complete
+360	dbfc01095bbc: Download complete
+361	0d55393ce028: Download complete
+362	36c0a5a28052: Download complete
+363	95e67d9a68c4: Download complete
+364	95e67d9a68c4: Pull complete
+365	f87a63f3f9bc: Pull complete
+366	4f4fb700ef54: Pull complete
+367	dbfc01095bbc: Pull complete
+368	f5dd2d869eab: Pull complete
+369	0d55393ce028: Pull complete
+370	Digest: sha256:1d8c9f08f254f0c26dd44956602919754ee47cc82290f6ab57ea8b89ee9490fc
+371	Status: Downloaded newer image for httpd:2
+372	✓ htpasswd file generated
+373	>>> Starting Docker Registry with TLS on port 443...
+374	Unable to find image 'registry:3' locally
+375	3: Pulling from library/registry
+376	da0a1c98e295: Pulling fs layer
+377	9bf56d94e40a: Pulling fs layer
+378	2966b2662943: Pulling fs layer
+379	b4af416520b6: Pulling fs layer
+380	a0173da0e7a3: Pulling fs layer
+381	b4af416520b6: Download complete
+382	2966b2662943: Download complete
+383	a0173da0e7a3: Download complete
+384	1978774db88a: Download complete
+385	d2541d557120: Download complete
+386	da0a1c98e295: Download complete
+387	9bf56d94e40a: Download complete
+388	b4af416520b6: Pull complete
+389	da0a1c98e295: Pull complete
+390	9bf56d94e40a: Pull complete
+391	2966b2662943: Pull complete
+392	a0173da0e7a3: Pull complete
+393	Digest: sha256:5899cc96578f6bebce9d7cf8a910ced5f15b42ca5914544d2552ba8e89cfb92a
+394	Status: Downloaded newer image for registry:3
+395	4805ca70aa7cf98225d1486602b47b1e71c18937dc93f078764d7502c4c213d2
+396	docker: Error response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint test-registry (b62441611408ec5de67aa8f4ad4deebc12a892498e5e0d22ca9442fda850367f): failed to bind host port 0.0.0.0:443/tcp: address already in use
+397
+398	Run 'docker run --help' for more information
+399	##[error]Process completed with exit code 125.
+400	Post job cleanup.
+401	[command]/usr/bin/git version
+402	git version 2.56.1
+403	Temporarily overriding HOME='/home/runner/work/_temp/9d0997c4-206c-48e0-815e-001868034160' before making global git config changes
+404	Adding repository directory to the temporary git global config as a safe directory
+405	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator/github-actions
+406	Removing SSH command configuration
+407	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+408	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+409	Removing HTTP extra header
+410	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+411	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+412	Removing includeIf entries pointing to credentials config files
+413	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+414	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+415	Post job cleanup.
+416	[command]/usr/bin/git version
+417	git version 2.56.1
+418	Temporarily overriding HOME='/home/runner/work/_temp/c2a30e17-506c-409c-9824-73e47e70e343' before making global git config changes
+419	Adding repository directory to the temporary git global config as a safe directory
+420	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/strimzi-kafka-operator/strimzi-kafka-operator
+421	Removing SSH command configuration
+422	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+423	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+424	Removing HTTP extra header
+425	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+426	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+427	Removing includeIf entries pointing to credentials config files
+428	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+429	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+430	Evaluate and set job outputs
+431	Cleaning up orphan processes

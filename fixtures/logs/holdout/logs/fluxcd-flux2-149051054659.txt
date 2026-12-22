@@ -1,0 +1,404 @@
+0	Process completed with exit code 1.
+0	Process completed with exit code 1.
+0	Process completed with exit code 2.
+0	syntax error: unexpected <<, expected }
+128	Turn off this advice by setting config variable advice.detachedHead to false
+129
+130	HEAD is now at 6ce0662 Merge 4a2a20118e3a7c263a662b830a8c73beca4e698c into e96f6bfbaf36e1a9c82944132a1327ed9b25d1c5
+131	##[endgroup]
+132	[command]/usr/bin/git log -1 --format=%H
+133	6ce066240052376f8209742a7c7b65a0a0648d27
+134	##[group]Run actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e
+135	with:
+136	  go-version: 1.27.x
+137	  cache-dependency-path: **/go.sum
+138	**/go.mod
+139
+140	  check-latest: false
+141	  token: [REDACTED]
+142	  cache: true
+143	##[endgroup]
+144	Setup go version spec 1.27.x
+145	Found in cache @ /opt/hostedtoolcache/go/1.27.4/x64
+146	Added go to the path
+147	Successfully set up Go version 1.27.x
+148	[command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOMODCACHE
+149	[command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOCACHE
+150	/home/runner/go/pkg/mod
+151	/home/runner/.cache/go-build
+152	Cache hit for: setup-go-Linux-x64-ubuntu26-go-1.27.4-f293308054ca0525bffa9d8b45b29a86e89922aceaa611f74ebe028302d93b88
+153	Received 125829120 of 756803814 (16.6%), 120.0 MBs/sec
+154	Received 301989888 of 756803814 (39.9%), 144.1 MBs/sec
+155	Received 494927872 of 756803814 (65.4%), 157.3 MBs/sec
+156	Received 671088640 of 756803814 (88.7%), 160.0 MBs/sec
+157	Received 756803814 of 756803814 (100.0%), 164.8 MBs/sec
+158	Cache Size: ~722 MB (756803814 B)
+159	[command]/usr/bin/tar -xf /home/runner/work/_temp/ef77eee9-06af-4db9-a363-2da71efaca91/cache.tzst -P -C /home/runner/work/flux2/flux2 --use-compress-program unzstd
+160	Cache restored successfully
+161	Cache restored from key: setup-go-Linux-x64-ubuntu26-go-1.27.4-f293308054ca0525bffa9d8b45b29a86e89922aceaa611f74ebe028302d93b88
+162	go version go1.27.4 linux/amd64
+163
+164	##[group]go env
+165	AR='ar'
+166	CC='gcc'
+167	CGO_CFLAGS='-O2 -g'
+168	CGO_CPPFLAGS=''
+169	CGO_CXXFLAGS='-O2 -g'
+170	CGO_ENABLED='1'
+171	CGO_FFLAGS='-O2 -g'
+172	CGO_LDFLAGS='-O2 -g'
+173	CXX='g++'
+174	GCCGO='gccgo'
+175	GO111MODULE=''
+176	GOAMD64='v1'
+177	GOARCH='amd64'
+178	GOAUTH='netrc'
+179	GOBIN='/home/runner/go/bin'
+180	GOCACHE='/home/runner/.cache/go-build'
+181	GOCACHEPROG=''
+182	GODEBUG=''
+183	GOENV='/home/runner/.config/go/env'
+184	GOEXE=''
+185	GOEXPERIMENT=''
+186	GOFIPS140='off'
+187	GOFLAGS=''
+188	GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build2715320821=/tmp/go-build -gno-record-gcc-switches'
+189	GOHOSTARCH='amd64'
+190	GOHOSTOS='linux'
+191	GOINSECURE=''
+192	GOMOD='/home/runner/work/flux2/flux2/go.mod'
+193	GOMODCACHE='/home/runner/go/pkg/mod'
+194	GONOPROXY=''
+195	GONOSUMDB=''
+196	GOOS='linux'
+197	GOPACKAGESDRIVER=''
+198	GOPATH='/home/runner/go'
+199	GOPRIVATE=''
+200	GOPROXY='https://proxy.golang.org,direct'
+201	GOROOT='/opt/hostedtoolcache/go/1.27.4/x64'
+202	GOSUMDB='sum.golang.org'
+203	GOTELEMETRY='local'
+204	GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+205	GOTMPDIR=''
+206	GOTOOLCHAIN='local'
+207	GOTOOLDIR='/opt/hostedtoolcache/go/1.27.4/x64/pkg/tool/linux_amd64'
+208	GOVCS=''
+209	GOVERSION='go1.27.4'
+210	GOWORK=''
+211	PKG_CONFIG='pkg-config'
+212
+213	##[endgroup]
+214	##[group]Run helm/kind-action@1544676c07bb3570fcb70166beaa07c4528fd4aa
+215	with:
+216	  version: v0.32.0
+217	  cluster_name: kind
+218	  node_image: ghcr.io/fluxcd/kindest/node:v1.37.0-amd64
+219	  kubectl_version: v1.37.0
+220	  wait: 60s
+221	  verbosity: 0
+222	  registry: false
+223	  registry_image: registry:2
+224	  registry_name: kind-registry
+225	  registry_port: 5000
+226	  registry_enable_delete: false
+227	  install_only: false
+228	  ignore_failed_clean: false
+229	  cloud_provider: false
+230	env:
+231	  GOTOOLCHAIN: local
+232	##[endgroup]
+233	Installing kind...
+234	/opt/hostedtoolcache/kind/v0.32.0/amd64/kind/bin ~/work/flux2/flux2
+235	kind-linux-amd64: OK
+236	~/work/flux2/flux2
+237	Adding kind directory to PATH...
+238	Installing kubectl...
+239	/opt/hostedtoolcache/kind/v0.32.0/amd64/kubectl/bin ~/work/flux2/flux2
+240	kubectl: OK
+241	~/work/flux2/flux2
+242	Adding kubectl directory to PATH...
+243	kind v0.32.0 go1.26.3 linux/amd64
+244	Client Version: v1.37.0
+245	Kustomize Version: v5.8.1
+246	Creating kind cluster...
+247	Creating cluster "kind" ...
+248	 • Ensuring node image (ghcr.io/fluxcd/kindest/node:v1.37.0-amd64) 🖼  ...
+249	 ✓ Ensuring node image (ghcr.io/fluxcd/kindest/node:v1.37.0-amd64) 🖼
+250	 • Preparing nodes 📦   ...
+251	 ✓ Preparing nodes 📦
+252	 • Writing configuration 📜  ...
+253	 ✓ Writing configuration 📜
+254	 • Starting control-plane 🕹️  ...
+255	 ✓ Starting control-plane 🕹️
+256	 • Installing CNI 🔌  ...
+257	 ✓ Installing CNI 🔌
+258	 • Installing StorageClass 💾  ...
+259	 ✓ Installing StorageClass 💾
+260	 • Waiting ≤ 1m0s for control-plane = Ready ⏳  ...
+261	 ✓ Waiting ≤ 1m0s for control-plane = Ready ⏳
+262	 • Ready after 16s 💚
+263	Set kubectl context to "kind-kind"
+264	You can now use your cluster with:
+265
+266	kubectl cluster-info --context kind-kind
+267
+268	Thanks for using kind! 😊
+269	##[group]Run fluxcd/pkg/actions/kustomize@fc29ca0375323410da6588eb84a304444943f898
+270	with:
+271	  version: 5.3.0
+272	env:
+273	  GOTOOLCHAIN: local
+274	##[endgroup]
+275	##[start-action display=Download the binary to the runner's cache dir;id=__fluxcd_pkg.__run]
+276	##[group]Run VERSION=5.3.0
+277	VERSION=5.3.0
+278	if [[ -z "$VERSION" ]] || [[ "$VERSION" == "latest" ]]; then
+279	  VERSION=$(curl -fsSL -H "Authorization: token ***" https://api.github.com/repos/kubernetes-sigs/kustomize/releases/latest | grep tag_name | cut -d '"' -f 4)
+280	fi
+281	if [[ -z "$VERSION" ]]; then
+282	  echo "Unable to determine Kustomize version"
+283	exit 1
+284	fi
+285	if [[ ! $VERSION = v* ]]; then
+286	  VERSION="v${VERSION}"
+287	fi
+288
+289	OS=$(echo "${RUNNER_OS}" | tr '[:upper:]' '[:lower:]')
+290	if [[ "$OS" == "macos" ]]; then
+291	  OS="darwin"
+292	fi
+293
+294	ARCH=$(echo "${RUNNER_ARCH}" | tr '[:upper:]' '[:lower:]')
+295	if [[ "$ARCH" == "x64" ]]; then
+296	  ARCH="amd64"
+297	fi
+298
+299	KUSTOMIZE_EXEC_FILE="kustomize"
+300	if [[ "$OS" == "windows" ]]; then
+301	    KUSTOMIZE_EXEC_FILE="${KUSTOMIZE_EXEC_FILE}.exe"
+302	fi
+303
+304	KUSTOMIZE_TOOL_DIR="${RUNNER_TOOL_CACHE}/kustomize/${VERSION}/${OS}/${ARCH}"
+305	if [[ ! -x "$KUSTOMIZE_TOOL_DIR/$KUSTOMIZE_EXEC_FILE" ]]; then
+306	  DL_DIR="$(mktemp -dt kustomize-XXXXXX)"
+307	  trap 'rm -rf $DL_DIR' EXIT
+308
+309	  echo "Downloading kustomize ${VERSION} for ${OS}/${ARCH}"
+310	  KUSTOMIZE_TARGET_FILE="kustomize_${VERSION}_${OS}_${ARCH}.tar.gz"
+311	  if [[ "$OS" == "windows" ]]; then
+312	    KUSTOMIZE_TARGET_FILE="kustomize_${VERSION}_${OS}_${ARCH}.zip"
+313	  fi
+314
+315	  KUSTOMIZE_CHECKSUMS_FILE="checksums.txt"
+316
+317	  KUSTOMIZE_DOWNLOAD_URL="https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2F${VERSION}/"
+318
+319	  curl -fsSL -o "$DL_DIR/$KUSTOMIZE_TARGET_FILE" "$KUSTOMIZE_DOWNLOAD_URL/$KUSTOMIZE_TARGET_FILE"
+320	  curl -fsSL -o "$DL_DIR/$KUSTOMIZE_CHECKSUMS_FILE" "$KUSTOMIZE_DOWNLOAD_URL/$KUSTOMIZE_CHECKSUMS_FILE"
+321
+322	  echo "Verifying checksum"
+323	  sum=$(openssl sha1 -sha256 "$DL_DIR/$KUSTOMIZE_TARGET_FILE" | awk '{print $2}')
+324	  expected_sum=$(grep " $KUSTOMIZE_TARGET_FILE\$" "$DL_DIR/$KUSTOMIZE_CHECKSUMS_FILE" | awk '{print $1}')
+325	  if [ "$sum" != "$expected_sum" ]; then
+326	    echo "SHA sum of ${KUSTOMIZE_TARGET_FILE} does not match. Aborting."
+327	    exit 1
+328	  fi
+329
+330	  echo "Installing kustomize to ${KUSTOMIZE_TOOL_DIR}"
+331	  mkdir -p "$KUSTOMIZE_TOOL_DIR"
+332	  if [[ "$OS" == "windows" ]]; then
+333	    unzip "$DL_DIR/$KUSTOMIZE_TARGET_FILE" "$KUSTOMIZE_EXEC_FILE" -d "$KUSTOMIZE_TOOL_DIR"
+334	  else
+335	    tar xzf "$DL_DIR/$KUSTOMIZE_TARGET_FILE" -C "$KUSTOMIZE_TOOL_DIR" $KUSTOMIZE_EXEC_FILE
+336	  fi
+337	  chmod +x "$KUSTOMIZE_TOOL_DIR/$KUSTOMIZE_EXEC_FILE"
+338	fi
+339
+340	echo "Adding kustomize to path"
+341	echo "$KUSTOMIZE_TOOL_DIR" >> "$GITHUB_PATH"
+342	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+343	env:
+344	  GOTOOLCHAIN: local
+345	##[endgroup]
+346	Downloading kustomize v5.3.0 for linux/amd64
+347	Verifying checksum
+348	Installing kustomize to /opt/hostedtoolcache/kustomize/v5.3.0/linux/amd64
+349	Adding kustomize to path
+350	##[end-action id=__fluxcd_pkg.__run;outcome=success;conclusion=success;duration_ms=869]
+351	##[start-action display=Print installed kustomize version;id=__fluxcd_pkg.__run_2]
+352	##[group]Run kustomize version
+353	kustomize version
+354	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+355	env:
+356	  GOTOOLCHAIN: local
+357	##[endgroup]
+358	v5.3.0
+359	##[end-action id=__fluxcd_pkg.__run_2;outcome=success;conclusion=success;duration_ms=26]
+360	##[group]Run fluxcd/pkg/actions/yq@fc29ca0375323410da6588eb84a304444943f898
+361	with:
+362	env:
+363	  GOTOOLCHAIN: local
+364	##[endgroup]
+365	##[start-action display=Download the binary to the runner's cache dir;id=__fluxcd_pkg_2.__run]
+366	##[group]Run VERSION=
+367	VERSION=
+368	if [[ -z "$VERSION" ]] || [[ "$VERSION" == "latest" ]]; then
+369	  VERSION=$(curl -fsSL -H "Authorization: token ***" https://api.github.com/repos/mikefarah/yq/releases/latest | grep tag_name | cut -d '"' -f 4)
+370	fi
+371	if [[ -z "$VERSION" ]]; then
+372	  echo "Unable to determine yq version"
+373	exit 1
+374	fi
+375	if [[ ! $VERSION = v* ]]; then
+376	  VERSION="v${VERSION}"
+377	fi
+378
+379	OS=$(echo "${RUNNER_OS}" | tr '[:upper:]' '[:lower:]')
+380	if [[ "$OS" == "macos" ]]; then
+381	  OS="darwin"
+382	fi
+383
+384	ARCH=$(echo "${RUNNER_ARCH}" | tr '[:upper:]' '[:lower:]')
+385	if [[ "$ARCH" == "x64" ]]; then
+386	  ARCH="amd64"
+387	fi
+388
+389	YQ_EXEC_FILE="yq_${OS}_${ARCH}"
+390	if [[ "$OS" == "windows" ]]; then
+391	    YQ_EXEC_FILE="${YQ_EXEC_FILE}.exe"
+392	fi
+393
+394	YQ_TOOL_DIR="${RUNNER_TOOL_CACHE}/yq/${VERSION}/${OS}/${ARCH}"
+395	if [[ ! -x "$YQ_TOOL_DIR/$YQ_EXEC_FILE" ]]; then
+396	  DL_DIR="$(mktemp -dt yq-XXXXXX)"
+397	  trap 'rm -rf $DL_DIR' EXIT
+398
+399	  echo "Downloading yq ${VERSION} for ${OS}/${ARCH}"
+400	  YQ_TARGET_FILE="yq"
+401	  if [[ "$OS" == "windows" ]]; then
+402	    YQ_TARGET_FILE="yq.exe"
+403	  fi
+404
+405	  YQ_CHECKSUMS_FILE="checksums"
+406
+407	  YQ_DOWNLOAD_URL="https://github.com/mikefarah/yq/releases/download/${VERSION}/"
+408
+409	  curl -fsSL -o "$DL_DIR/$YQ_TARGET_FILE" "$YQ_DOWNLOAD_URL/$YQ_EXEC_FILE"
+410	  curl -fsSL -o "$DL_DIR/$YQ_CHECKSUMS_FILE" "$YQ_DOWNLOAD_URL/$YQ_CHECKSUMS_FILE"
+411
+412	  echo "Verifying checksum"
+413	  sum=$(openssl sha1 -sha256 "$DL_DIR/$YQ_TARGET_FILE" | awk '{print $2}')
+414
+415	  expected_sum=$(grep "^$YQ_EXEC_FILE " "$DL_DIR/$YQ_CHECKSUMS_FILE" | awk '{print $19}')
+416	  if [ "$sum" != "$expected_sum" ]; then
+417	    echo "SHA sum of $DL_DIR/$YQ_TARGET_FILE and $YQ_EXEC_FILE does not match. Aborting."
+418	    exit 1
+419	  fi
+420
+421	  echo "Installing yq to ${YQ_TOOL_DIR}"
+422	  mkdir -p "$YQ_TOOL_DIR"
+423
+424	  cp "$DL_DIR/$YQ_TARGET_FILE" "$YQ_TOOL_DIR/$YQ_TARGET_FILE"
+425	  chmod +x "$YQ_TOOL_DIR/$YQ_TARGET_FILE"
+426	fi
+427
+428	echo "Adding yq to path"
+429	echo "$YQ_TOOL_DIR" >> "$GITHUB_PATH"
+430	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+431	env:
+432	  GOTOOLCHAIN: local
+433	##[endgroup]
+434	Downloading yq v4.54.3 for linux/amd64
+435	Verifying checksum
+436	Installing yq to /opt/hostedtoolcache/yq/v4.54.3/linux/amd64
+437	Adding yq to path
+438	##[end-action id=__fluxcd_pkg_2.__run;outcome=success;conclusion=success;duration_ms=1180]
+439	##[start-action display=Print installed yq version;id=__fluxcd_pkg_2.__run_2]
+440	##[group]Run yq --version
+441	yq --version
+442	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+443	env:
+444	  GOTOOLCHAIN: local
+445	##[endgroup]
+446	yq (https://github.com/mikefarah/yq/) version v4.54.3
+447	##[end-action id=__fluxcd_pkg_2.__run_2;outcome=success;conclusion=success;duration_ms=17]
+448	##[group]Run make build-dev
+449	make build-dev
+450	shell: /usr/bin/bash -e {0}
+451	env:
+452	  GOTOOLCHAIN: local
+453	##[endgroup]
+454	./manifests/scripts/bundle.sh
+455	[INFO]  using kustomize v5.3.0
+456	[INFO]  building helm-controller.yaml
+457	[INFO]  building image-automation-controller.yaml
+458	[INFO]  building image-reflector-controller.yaml
+459	[INFO]  building kustomize-controller.yaml
+460	[INFO]  building notification-controller.yaml
+461	[INFO]  building source-controller.yaml
+462	[INFO]  building source-watcher.yaml
+463	[INFO]  building rbac.yaml
+464	[INFO]  building policies.yaml
+465	touch cmd/flux/.manifests.done
+466	CGO_ENABLED=0 go build -ldflags="-s -w -X main.VERSION=0.0.0-HEAD-6ce0662-1796895849" -o ./bin/flux ./cmd/flux
+467	# github.com/fluxcd/flux2/v2/internal/build
+468	##[error]internal/build/diff.go:366:1: syntax error: unexpected <<, expected }
+469	make: *** [Makefile:61: build-dev] Error 1
+470	##[error]Process completed with exit code 2.
+471	##[group]Run gh repo delete fluxcd-testing/ --yes
+472	gh repo delete fluxcd-testing/ --yes
+473	shell: /usr/bin/bash -e {0}
+474	env:
+475	  GOTOOLCHAIN: local
+476	  GITHUB_TOKEN: [REDACTED]
+477	##[endgroup]
+478	argument error: expected the "[HOST/]OWNER/REPO" format, got "fluxcd-testing/"
+479	##[error]Process completed with exit code 1.
+480	##[group]Run kubectl -n flux-system get all
+481	kubectl -n flux-system get all
+482	kubectl -n flux-system logs deploy/source-controller
+483	kubectl -n flux-system logs deploy/kustomize-controller
+484	shell: /usr/bin/bash -e {0}
+485	env:
+486	  GOTOOLCHAIN: local
+487	##[endgroup]
+488	No resources found in flux-system namespace.
+489	error: error from server (NotFound): namespaces "flux-system" not found in namespace "flux-system"
+490	##[error]Process completed with exit code 1.
+491	Post job cleanup.
+492	Error response from daemon: No such container: kind-registry
+493	Deleting cluster "kind" ...
+494	Deleted nodes: ["kind-control-plane"]
+495	Post job cleanup.
+496	[command]/usr/bin/git version
+497	git version 2.56.1
+498	Temporarily overriding HOME='/home/runner/work/_temp/3f74f0e5-8b10-4577-8ea4-7f9d2d25e4b3' before making global git config changes
+499	Adding repository directory to the temporary git global config as a safe directory
+500	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/flux2/flux2
+501	Removing SSH command configuration
+502	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+503	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+504	Removing HTTP extra header
+505	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+506	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+507	Removing includeIf entries pointing to credentials config files
+508	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+509	includeif.gitdir:/home/runner/work/flux2/flux2/.git.path
+510	includeif.gitdir:/home/runner/work/flux2/flux2/.git/worktrees/*.path
+511	includeif.gitdir:/github/workspace/.git.path
+512	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+513	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/flux2/flux2/.git.path
+514	/home/runner/work/_temp/git-credentials-3dcd603f-355c-4082-8707-27fac9c4b410.config
+515	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/flux2/flux2/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-3dcd603f\-355c\-4082\-8707\-27fac9c4b410\.config
+516	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/flux2/flux2/.git/worktrees/*.path
+517	/home/runner/work/_temp/git-credentials-3dcd603f-355c-4082-8707-27fac9c4b410.config
+518	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/flux2/flux2/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-3dcd603f\-355c\-4082\-8707\-27fac9c4b410\.config
+519	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+520	/github/runner_temp/git-credentials-3dcd603f-355c-4082-8707-27fac9c4b410.config
+521	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-3dcd603f\-355c\-4082\-8707\-27fac9c4b410\.config
+522	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+523	/github/runner_temp/git-credentials-3dcd603f-355c-4082-8707-27fac9c4b410.config
+524	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-3dcd603f\-355c\-4082\-8707\-27fac9c4b410\.config
+525	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+526	Removing credentials config '/home/runner/work/_temp/git-credentials-3dcd603f-355c-4082-8707-27fac9c4b410.config'
+527	Cleaning up orphan processes

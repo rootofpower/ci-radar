@@ -1,0 +1,314 @@
+0	Process completed with exit code 1.
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261207.648
+5	Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+6	Build Date: 2026-12-07T12:11:09Z
+7	Worker ID: {c618b633-e34d-4bb3-80b1-bb6266d9e441}
+8	Region: eastus2
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	26.04.1
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-26.04
+18	Version: 20261214.36.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Contents: read
+24	Metadata: read
+25	PullRequests: read
+26	##[endgroup]
+27	Secret source: None
+28	Cache mode: write
+29	Using locked action versions from the workflow's lockfile
+30	Prepare workflow directory
+31	Prepare all required actions
+32	Getting action download info
+33	Download action repository 'actions/checkout@v7.0.1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+34	Download action repository 'actions/setup-python@v7.1.0' (SHA:6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)
+35	Download action repository 'actions/upload-artifact@v7.0.2' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+36	Complete job name: Run deterministic requirement checks
+37	##[group]Run actions/checkout@v7.0.1
+38	with:
+39	  persist-credentials: false
+40	  repository: home-assistant/core
+41	  token: [REDACTED]
+42	  ssh-strict: true
+43	  ssh-user: git
+44	  clean: true
+45	  sparse-checkout-cone-mode: true
+46	  fetch-depth: 1
+47	  fetch-tags: false
+48	  show-progress: true
+49	  lfs: false
+50	  submodules: false
+51	  set-safe-directory: true
+52	  allow-unsafe-pr-checkout: false
+53	##[endgroup]
+54	Syncing repository: home-assistant/core
+55	##[group]Getting Git version info
+56	Working directory is '/home/runner/work/core/core'
+57	[command]/usr/bin/git version
+58	git version 2.56.1
+59	##[endgroup]
+60	Temporarily overriding HOME='/home/runner/work/_temp/08f1dd8c-c8e6-47dc-855c-d67be738cea8' before making global git config changes
+61	Adding repository directory to the temporary git global config as a safe directory
+62	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/core/core
+63	Deleting the contents of '/home/runner/work/core/core'
+64	##[group]Determining repository object format
+65	##[endgroup]
+66	##[group]Initializing the repository
+67	[command]/usr/bin/git init /home/runner/work/core/core
+68	hint: Using 'master' as the name for the initial branch. This default branch name
+69	hint: will change to "main" in Git 3.0. To configure the initial branch name
+70	hint: to use in all of your new repositories, which will suppress this warning,
+71	hint: call:
+72	hint:
+73	hint: 	git config --global init.defaultBranch <name>
+74	hint:
+75	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+76	hint: 'development'. The just-created branch can be renamed via this command:
+77	hint:
+78	hint: 	git branch -m <name>
+79	hint:
+80	hint: Disable this message with "git config set advice.defaultBranchName false"
+81	Initialized empty Git repository in /home/runner/work/core/core/.git/
+82	[command]/usr/bin/git remote add origin https://github.com/home-assistant/core
+83	##[endgroup]
+84	##[group]Disabling automatic garbage collection
+85	[command]/usr/bin/git config --local gc.auto 0
+86	##[endgroup]
+87	##[group]Setting up auth
+88	Removing SSH command configuration
+89	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+90	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+91	Removing HTTP extra header
+92	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+93	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+94	Removing includeIf entries pointing to credentials config files
+95	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+96	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+97	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-52bcaaee-8240-4133-a926-102f4fa6660c.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+98	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/core/core/.git.path /home/runner/work/_temp/git-credentials-52bcaaee-8240-4133-a926-102f4fa6660c.config
+99	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/core/core/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-52bcaaee-8240-4133-a926-102f4fa6660c.config
+100	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-52bcaaee-8240-4133-a926-102f4fa6660c.config
+101	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-52bcaaee-8240-4133-a926-102f4fa6660c.config
+102	##[endgroup]
+103	##[group]Fetching the repository
+104	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +4293b086a4d02b1fde2aae0ae8920c4049735c5e:refs/remotes/pull/194051/merge
+105	From https://github.com/home-assistant/core
+106	 * [new ref]           4293b086a4d02b1fde2aae0ae8920c4049735c5e -> pull/194051/merge
+107	##[endgroup]
+108	##[group]Determining the checkout info
+109	##[endgroup]
+110	[command]/usr/bin/git sparse-checkout disable
+111	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+112	##[group]Checking out the ref
+113	[command]/usr/bin/git checkout --progress --force refs/remotes/pull/194051/merge
+114	Updating files:  76% (24577/31933)
+115	Updating files:  77% (24589/31933)
+116	Updating files:  78% (24908/31933)
+117	Updating files:  79% (25228/31933)
+118	Updating files:  80% (25547/31933)
+119	Updating files:  81% (25866/31933)
+120	Updating files:  82% (26186/31933)
+121	Updating files:  83% (26505/31933)
+122	Updating files:  84% (26824/31933)
+123	Updating files:  85% (27144/31933)
+124	Updating files:  86% (27463/31933)
+125	Updating files:  87% (27782/31933)
+126	Updating files:  88% (28102/31933)
+127	Updating files:  89% (28421/31933)
+128	Updating files:  90% (28740/31933)
+129	Updating files:  91% (29060/31933)
+130	Updating files:  92% (29379/31933)
+131	Updating files:  93% (29698/31933)
+132	Updating files:  94% (30018/31933)
+133	Updating files:  95% (30337/31933)
+134	Updating files:  96% (30656/31933)
+135	Updating files:  97% (30976/31933)
+136	Updating files:  98% (31295/31933)
+137	Updating files:  99% (31614/31933)
+138	Updating files: 100% (31933/31933)
+139	Updating files: 100% (31933/31933), done.
+140	Note: switching to 'refs/remotes/pull/194051/merge'.
+141
+142	You are in 'detached HEAD' state. You can look around, make experimental
+143	changes and commit them, and you can discard any commits you make in this
+144	state without impacting any branches by switching back to a branch.
+145
+146	If you want to create a new branch to retain commits you create, you may
+147	do so (now or later) by using -c with the switch command. Example:
+148
+149	  git switch -c <new-branch-name>
+150
+151	Or undo this operation with:
+152
+153	  git switch -
+154
+155	Turn off this advice by setting config variable advice.detachedHead to false
+156
+157	HEAD is now at 4293b086 Merge 79cd950de6826591af1aad34187da97d0b4c6c33 into 15cc9b9a33ebee15724c19ae79a5e9030c99039e
+158	##[endgroup]
+159	[command]/usr/bin/git log -1 --format=%H
+160	4293b086a4d02b1fde2aae0ae8920c4049735c5e
+161	##[group]Removing auth
+162	Removing SSH command configuration
+163	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+164	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+165	Removing HTTP extra header
+166	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+167	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+168	Removing includeIf entries pointing to credentials config files
+169	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+170	includeif.gitdir:/home/runner/work/core/core/.git.path
+171	includeif.gitdir:/home/runner/work/core/core/.git/worktrees/*.path
+172	includeif.gitdir:/github/workspace/.git.path
+173	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+174	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/core/core/.git.path
+175	/home/runner/work/_temp/git-credentials-52bcaaee-8240-4133-a926-102f4fa6660c.config
+176	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/core/core/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-52bcaaee\-8240\-4133\-a926\-102f4fa6660c\.config
+177	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/core/core/.git/worktrees/*.path
+178	/home/runner/work/_temp/git-credentials-52bcaaee-8240-4133-a926-102f4fa6660c.config
+179	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/core/core/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-52bcaaee\-8240\-4133\-a926\-102f4fa6660c\.config
+180	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+181	/github/runner_temp/git-credentials-52bcaaee-8240-4133-a926-102f4fa6660c.config
+182	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-52bcaaee\-8240\-4133\-a926\-102f4fa6660c\.config
+183	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+184	/github/runner_temp/git-credentials-52bcaaee-8240-4133-a926-102f4fa6660c.config
+185	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-52bcaaee\-8240\-4133\-a926\-102f4fa6660c\.config
+186	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+187	Removing credentials config '/home/runner/work/_temp/git-credentials-52bcaaee-8240-4133-a926-102f4fa6660c.config'
+188	##[endgroup]
+189	##[group]Run actions/setup-python@v7.1.0
+190	with:
+191	  python-version-file: .python-version
+192	  check-latest: true
+193	  token: [REDACTED]
+194	  mirror: https://raw.githubusercontent.com/actions/python-versions/main
+195	  update-environment: true
+196	  allow-prereleases: false
+197	  freethreaded: false
+198	##[endgroup]
+199	Resolved .python-version as 3.14.10
+200	##[group]Installed versions
+201	Resolved as '3.14.10'
+202	Version 3.14.10 was not found in the local cache
+203	Version 3.14.10 is available for downloading
+204	Download from "https://github.com/actions/python-versions/releases/download/3.14.10-40336797752/python-3.14.10-linux-26.04-x64.tar.gz"
+205	Extract downloaded archive
+206	[command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/2474bc4a-9c6c-4209-a673-3b46c59030ed -f /home/runner/work/_temp/d782749a-a47b-47aa-993c-22b636dd9d8d
+207	Execute installation script
+208	Check if Python hostedtoolcache folder exist...
+209	Create Python 3.14.10 folder
+210	Copy Python binaries to hostedtoolcache folder
+211	Create additional symlinks (Required for the UsePythonVersion Azure Pipelines task and the setup-python GitHub Action)
+212	Upgrading pip...
+213	Collecting pip
+214	Downloading pip-26.3.1-py3-none-any.whl.metadata (4.6 kB)
+215	Downloading pip-26.3.1-py3-none-any.whl (2.0 MB)
+216	━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 10.9 MB/s  0:00:00
+217
+218	Installing collected packages: pip
+219	Attempting uninstall: pip
+220	Found existing installation: pip 26.2.2
+221	Uninstalling pip-26.2.2:
+222	Successfully uninstalled pip-26.2.2
+223	Successfully installed pip-26.3.1
+224	Create complete file
+225	Successfully set up CPython (3.14.10)
+226	##[endgroup]
+227	##[group]Run pip install -r script/check_requirements/requirements.txt
+228	pip install -r script/check_requirements/requirements.txt
+229	shell: /usr/bin/bash -e {0}
+230	env:
+231	  pythonLocation: /opt/hostedtoolcache/Python/3.14.10/x64
+232	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.14.10/x64/lib/pkgconfig
+233	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+234	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+235	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+236	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.14.10/x64/lib
+237	##[endgroup]
+238	Collecting PyGithub==2.11.0 (from -r script/check_requirements/requirements.txt (line 1))
+239	  Downloading pygithub-2.11.0-py3-none-any.whl.metadata (3.9 kB)
+240	Collecting requests==2.34.2 (from -r script/check_requirements/requirements.txt (line 2))
+241	  Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+242	Collecting unidiff==1.0.1 (from -r script/check_requirements/requirements.txt (line 3))
+243	  Downloading unidiff-1.0.1-py3-none-any.whl.metadata (8.2 kB)
+244	Collecting pynacl>=1.4.0 (from PyGithub==2.11.0->-r script/check_requirements/requirements.txt (line 1))
+245	  Downloading pynacl-1.6.2-cp38-abi3-manylinux_2_34_x86_64.whl.metadata (10.0 kB)
+246	Collecting pyjwt>=2.4.0 (from pyjwt[crypto]>=2.4.0->PyGithub==2.11.0->-r script/check_requirements/requirements.txt (line 1))
+247	  Downloading pyjwt-2.15.1-py3-none-any.whl.metadata (3.5 kB)
+248	Collecting urllib3>=1.26.0 (from PyGithub==2.11.0->-r script/check_requirements/requirements.txt (line 1))
+249	  Downloading urllib3-2.8.1-py3-none-any.whl.metadata (6.9 kB)
+250	Collecting charset_normalizer<4,>=2 (from requests==2.34.2->-r script/check_requirements/requirements.txt (line 2))
+251	  Downloading charset_normalizer-3.5.3-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+252	Collecting idna<4,>=2.5 (from requests==2.34.2->-r script/check_requirements/requirements.txt (line 2))
+253	  Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+254	Collecting certifi>=2023.5.7 (from requests==2.34.2->-r script/check_requirements/requirements.txt (line 2))
+255	  Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+256	Collecting cryptography>=3.4.0 (from pyjwt[crypto]>=2.4.0->PyGithub==2.11.0->-r script/check_requirements/requirements.txt (line 1))
+257	  Downloading cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl.metadata (4.5 kB)
+258	Collecting cffi>=2.0.0 (from cryptography>=3.4.0->pyjwt[crypto]>=2.4.0->PyGithub==2.11.0->-r script/check_requirements/requirements.txt (line 1))
+259	  Downloading cffi-2.1.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+260	Collecting pycparser (from cffi>=2.0.0->cryptography>=3.4.0->pyjwt[crypto]>=2.4.0->PyGithub==2.11.0->-r script/check_requirements/requirements.txt (line 1))
+261	  Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+262	Downloading pygithub-2.11.0-py3-none-any.whl (473 kB)
+263	Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+264	Downloading unidiff-1.0.1-py3-none-any.whl (18 kB)
+265	Downloading charset_normalizer-3.5.3-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (257 kB)
+266	Downloading idna-3.22-py3-none-any.whl (70 kB)
+267	Downloading urllib3-2.8.1-py3-none-any.whl (137 kB)
+268	Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+269	Downloading pyjwt-2.15.1-py3-none-any.whl (33 kB)
+270	Downloading cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl (4.9 MB)
+271	   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 119.9 MB/s  0:00:00
+272	Downloading cffi-2.1.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (221 kB)
+273	Downloading pynacl-1.6.2-cp38-abi3-manylinux_2_34_x86_64.whl (1.4 MB)
+274	   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 303.3 MB/s  0:00:00
+275	Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+276	Installing collected packages: urllib3, unidiff, pyjwt, pycparser, idna, charset_normalizer, certifi, requests, cffi, pynacl, cryptography, PyGithub
+277
+278	Successfully installed PyGithub-2.11.0 certifi-2026.11.20 cffi-2.1.1 charset_normalizer-3.5.3 cryptography-51.0.1 idna-3.22 pycparser-3.12 pyjwt-2.15.1 pynacl-1.6.2 requests-2.34.2 unidiff-1.0.1 urllib3-2.8.1
+279	##[group]Run mkdir -p deterministic
+280	mkdir -p deterministic
+281	gh pr diff "${PR_NUMBER}" > deterministic/pr.diff
+282	HEAD_SHA=$(gh pr view "${PR_NUMBER}" --json headRefOid --jq '.headRefOid')
+283	echo "head_sha=${HEAD_SHA}" >> "${GITHUB_OUTPUT}"
+284	shell: /usr/bin/bash -e {0}
+285	env:
+286	  pythonLocation: /opt/hostedtoolcache/Python/3.14.10/x64
+287	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.14.10/x64/lib/pkgconfig
+288	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+289	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+290	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+291	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.14.10/x64/lib
+292	  GH_TOKEN: [REDACTED]
+293	  PR_NUMBER: 194051
+294	##[endgroup]
+295	could not find pull request diff: HTTP 406: Sorry, the diff exceeded the maximum number of lines (20000) (https://api.github.com/repos/home-assistant/core/pulls/194051)
+296	PullRequest.diff too_large
+297	##[error]Process completed with exit code 1.
+298	Post job cleanup.
+299	[command]/usr/bin/git version
+300	git version 2.56.1
+301	Temporarily overriding HOME='/home/runner/work/_temp/0e399a5d-bf64-4974-8d84-c971c05db405' before making global git config changes
+302	Adding repository directory to the temporary git global config as a safe directory
+303	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/core/core
+304	Removing SSH command configuration
+305	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+306	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+307	Removing HTTP extra header
+308	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+309	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+310	Removing includeIf entries pointing to credentials config files
+311	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+312	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+313	Cleaning up orphan processes

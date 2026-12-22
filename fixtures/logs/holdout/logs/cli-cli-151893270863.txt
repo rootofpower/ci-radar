@@ -1,0 +1,402 @@
+0	The job has exceeded the maximum execution time of 59m0s
+0	The operation was canceled.
+3347	[cca-engine] turn=82 assistant.message: 0 chars, 4 tool call(s)
+3348	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=82)
+3349	[cca-engine] turn=82 tool.execution_start: view — /tmp/gh-15060-evidence/fixed-final/result.json
+3350	[cca-engine] turn=82 tool.execution_start: view — /tmp/gh-15060-evidence/control-final/result.json
+3351	[cca-engine] turn=82 tool.execution_start: read_bash
+3352	[cca-engine] turn=82 tool.execution_start: bash — git diff --check && git status --short --branch
+3353	[cca-engine] turn=82 tool.execution_complete: view success=true
+3354	[cca-engine] turn=82 tool.execution_complete: view success=true
+3355	[cca-engine] turn=82 tool.execution_complete: read_bash success=true
+3356	[cca-engine] turn=82 tool.execution_complete: bash success=true
+3357	[cca-engine] turn=82 assistant.turn_end
+3358	[cca-engine] turn=83 assistant.turn_start
+3359	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=82)
+3360	[cca-engine] turn=83 assistant.usage: model=gpt-6-luna input=209169 output=776
+3361	[cca-engine] turn=83 assistant.message: 0 chars, 1 tool call(s)
+3362	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=83)
+3363	[cca-engine] turn=83 tool.execution_start: bash — python3 - <<'PY'
+3364	[cca-engine] turn=83 tool.execution_complete: bash success=true
+3365	[cca-engine] turn=83 assistant.turn_end
+3366	[cca-engine] turn=84 assistant.turn_start
+3367	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=83)
+3368	[cca-engine] turn=84 assistant.usage: model=gpt-6-luna input=209971 output=35
+3369	[cca-engine] turn=84 assistant.message: 0 chars, 1 tool call(s)
+3370	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=84)
+3371	[cca-engine] turn=84 tool.execution_start: read_bash
+3372	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=84)
+3373	[cca-engine] turn=84 tool.execution_complete: read_bash success=true
+3374	[cca-engine] turn=84 assistant.turn_end
+3375	[cca-engine] turn=85 assistant.turn_start
+3376	[cca-engine] turn=85 session.compaction_start
+3377	[cca-engine] turn=85 assistant.usage: model=gpt-6-luna input=214422 output=368
+3378	[cca-engine] turn=85 assistant.message: 0 chars, 1 tool call(s)
+3379	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=85)
+3380	[cca-engine] turn=85 tool.execution_start: bash — jq -r '.decodedFrames.mp4 | to_entries[] | select(.key|tonumber==0 or tonumber==240 or tonumber==300 or tonumber==305 or…
+3381	[cca-engine] turn=85 tool.execution_complete: bash success=true
+3382	[cca-engine] turn=85 assistant.turn_end
+3383	[cca-engine] turn=86 assistant.turn_start
+3384	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=85)
+3385	[cca-engine] turn=86 assistant.usage: model=gpt-6-luna input=215156 output=321
+3386	[cca-engine] turn=86 assistant.message: 0 chars, 6 tool call(s)
+3387	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=86)
+3388	[cca-engine] turn=86 tool.execution_start: view — /tmp/gh-15060-evidence/video/session-render-694061174/overview-001.png
+3389	[cca-engine] turn=86 tool.execution_start: view — /tmp/gh-15060-evidence/video/session-render-694061174/inspection/images/image-000009.png
+3390	[cca-engine] turn=86 tool.execution_start: view — /tmp/gh-15060-evidence/video/session-render-694061174/inspection/images/image-000023.png
+3391	[cca-engine] turn=86 tool.execution_start: view — /tmp/gh-15060-evidence/video/session-render-694061174/inspection/images/image-000033.png
+3392	[cca-engine] turn=86 tool.execution_start: view — /tmp/gh-15060-evidence/video/session-render-694061174/inspection/images/image-000039.png
+3393	[cca-engine] turn=86 tool.execution_start: view — /tmp/gh-15060-evidence/video/session-render-694061174/inspection/images/image-000002.png
+3394	[cca-engine] turn=86 tool.execution_complete: view success=true
+3395	[cca-engine] turn=86 tool.execution_complete: view success=true
+3396	[cca-engine] turn=86 tool.execution_complete: view success=true
+3397	[cca-engine] turn=86 tool.execution_complete: view success=true
+3398	[cca-engine] turn=86 tool.execution_complete: view success=true
+3399	[cca-engine] turn=86 tool.execution_complete: view success=true
+3400	[cca-engine] turn=86 assistant.turn_end
+3401	[cca-engine] turn=87 assistant.turn_start
+3402	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=86)
+3403	[cca-engine] turn=87 assistant.usage: model=gpt-6-luna input=229759 output=569
+3404	[cca-engine] turn=87 assistant.message: 0 chars, 3 tool call(s)
+3405	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=87)
+3406	[cca-engine] turn=87 tool.execution_start: view — /tmp/gh-15060-evidence/session/artifacts/render-3263457158/inspection/encoded/mp4/frame-000030.png
+3407	[cca-engine] turn=87 tool.execution_start: view — /tmp/gh-15060-evidence/fixed-final/artifacts/render-756999957/inspection/encoded/mp4/frame-000030.png
+3408	[cca-engine] turn=87 tool.execution_start: view — /tmp/gh-15060-evidence/control-final/artifacts/render-3771788812/inspection/encoded/mp4/frame-000030.png
+3409	[cca-engine] turn=87 tool.execution_complete: view success=true
+3410	[cca-engine] turn=87 tool.execution_complete: view success=true
+3411	[cca-engine] turn=87 tool.execution_complete: view success=true
+3412	[cca-engine] turn=87 assistant.turn_end
+3413	[cca-engine] turn=88 assistant.turn_start
+3414	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=87)
+3415	[cca-engine] turn=88 assistant.usage: model=gpt-6-luna input=237470 output=1279
+3416	[cca-engine] turn=88 assistant.message: 0 chars, 1 tool call(s)
+3417	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=88)
+3418	[cca-engine] turn=88 tool.execution_start: bash — python3 - <<'PY'
+3419	[cca-engine] turn=88 tool.execution_complete: bash success=true
+3420	[cca-engine] turn=88 assistant.turn_end
+3421	[cca-engine] turn=89 assistant.turn_start
+3422	[cca-engine] turn=89 session.compaction_complete: success=true tokens_removed=193853
+3423	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=88)
+3424	[cca-engine] turn=89 assistant.usage: model=gpt-6-luna input=47258 output=230
+3425	[cca-engine] turn=89 assistant.message: 0 chars, 1 tool call(s)
+3426	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=89)
+3427	[cca-engine] turn=89 tool.execution_start: bash — mkdir -p /home/runner/work/_temp/copilot-artifacts-3JfsaE && cp /tmp/gh-15060-evidence/video/session-render-694061174/se…
+3428	[cca-engine] turn=89 tool.execution_complete: bash success=true
+3429	[cca-engine] turn=89 assistant.turn_end
+3430	[cca-engine] turn=90 assistant.turn_start
+3431	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=89)
+3432	[cca-engine] turn=90 assistant.usage: model=gpt-6-luna input=47584 output=38
+3433	[cca-engine] turn=90 assistant.message: 0 chars, 1 tool call(s)
+3434	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=90)
+3435	[cca-engine] turn=90 tool.execution_start: runtime-tools-upload_attachment — gh-15060-quoted-search-before-after.mp4
+3436	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=90)
+3437	[cca-engine] turn=90 tool.execution_complete: runtime-tools-upload_attachment success=true
+3438	[cca-engine] turn=90 assistant.turn_end
+3439	[cca-engine] turn=91 assistant.turn_start
+3440	[cca-engine] turn=91 assistant.usage: model=gpt-6-luna input=47664 output=470
+3441	[cca-engine] turn=91 assistant.message: 0 chars, 3 tool call(s)
+3442	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=91)
+3443	[cca-engine] turn=91 tool.execution_start: bash — git status --short && git diff --check && git diff -- pkg/search/query.go pkg/search/query_test.go && git log -1 --oneli…
+3444	[cca-engine] turn=91 tool.execution_start: view — /home/runner/work/cli/cli/.github/PULL_REQUEST_TEMPLATE.md
+3445	[cca-engine] turn=91 tool.execution_start: github-mcp-server-issue_read
+3446	[cca-engine] turn=91 tool.execution_complete: view success=true
+3447	[cca-engine] turn=91 tool.execution_complete: bash success=true
+3448	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=91)
+3449	[cca-engine] turn=91 tool.execution_complete: github-mcp-server-issue_read success=true
+3450	[cca-engine] turn=91 assistant.turn_end
+3451	[cca-engine] turn=92 assistant.turn_start
+3452	[cca-engine] turn=92 assistant.usage: model=gpt-6-luna input=50530 output=577
+3453	[cca-engine] turn=92 assistant.message: 0 chars, 1 tool call(s)
+3454	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=92)
+3455	[cca-engine] turn=92 tool.execution_start: report_progress
+3456	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=92)
+3457	calling secret-scanning API @ https://scanning-api.github.com/api/v1/scan/multipart
+3458	finished calling secret-scanning in 652ms
+3459	[cca-engine] turn=92 tool.execution_complete: report_progress success=true
+3460	[cca-engine] turn=92 assistant.turn_end
+3461	[cca-engine] turn=93 assistant.turn_start
+3462	[cca-engine] turn=93 assistant.usage: model=gpt-6-luna input=51259 output=251
+3463	[cca-engine] turn=93 assistant.message: 0 chars, 1 tool call(s)
+3464	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=93)
+3465	[cca-engine] turn=93 tool.execution_start: github-artifacts-issue_artifact_read
+3466	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=93)
+3467	[cca-engine] turn=93 tool.execution_complete: github-artifacts-issue_artifact_read success=true
+3468	[cca-engine] turn=93 assistant.turn_end
+3469	[cca-engine] turn=94 assistant.turn_start
+3470	[cca-engine] turn=94 assistant.usage: model=gpt-6-luna input=53112 output=1540
+3471	[cca-engine] turn=94 assistant.message: 0 chars, 1 tool call(s)
+3472	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=94)
+3473	[cca-engine] turn=94 tool.execution_start: runtime-tools-create_pull_request
+3474	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=94)
+3475	[cca-engine] turn=94 tool.execution_complete: runtime-tools-create_pull_request success=true
+3476	[cca-engine] turn=94 assistant.turn_end
+3477	[cca-engine] turn=95 assistant.turn_start
+3478	[cca-engine] turn=95 assistant.usage: model=gpt-6-luna input=54689 output=130
+3479	[cca-engine] turn=95 assistant.message: 0 chars, 1 tool call(s)
+3480	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=95)
+3481	[cca-engine] turn=95 tool.execution_start: github-mcp-server-pull_request_read
+3482	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=95)
+3483	[cca-engine] turn=95 tool.execution_complete: github-mcp-server-pull_request_read success=true
+3484	[cca-engine] turn=95 assistant.turn_end
+3485	[cca-engine] turn=96 assistant.turn_start
+3486	[cca-engine] turn=96 assistant.usage: model=gpt-6-luna input=56248 output=152
+3487	[cca-engine] turn=96 assistant.message: 0 chars, 1 tool call(s)
+3488	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=96)
+3489	[cca-engine] turn=96 tool.execution_start: github-mcp-server-issue_read
+3490	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=96)
+3491	[cca-engine] turn=96 tool.execution_complete: github-mcp-server-issue_read success=false
+3492	[cca-engine] turn=96 assistant.turn_end
+3493	[cca-engine] turn=97 assistant.turn_start
+3494	[cca-engine] turn=97 assistant.usage: model=gpt-6-luna input=56445 output=257
+3495	[cca-engine] turn=97 assistant.message: 0 chars, 1 tool call(s)
+3496	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=97)
+3497	[cca-engine] turn=97 tool.execution_start: playwright-browser_navigate
+3498	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=97)
+3499	[cca-engine] turn=97 tool.execution_complete: playwright-browser_navigate success=false
+3500	[cca-engine] turn=97 assistant.turn_end
+3501	[cca-engine] turn=98 assistant.turn_start
+3502	[cca-engine] turn=98 assistant.usage: model=gpt-6-luna input=56736 output=294
+3503	[cca-engine] turn=98 assistant.message: 0 chars, 1 tool call(s)
+3504	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=98)
+3505	[cca-engine] turn=98 tool.execution_start: playwright-browser_snapshot
+3506	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=98)
+3507	[cca-engine] turn=98 tool.execution_complete: playwright-browser_snapshot success=true
+3508	[cca-engine] turn=98 assistant.turn_end
+3509	[cca-engine] turn=99 assistant.turn_start
+3510	[cca-engine] turn=99 assistant.usage: model=gpt-6-luna input=57069 output=451
+3511	[cca-engine] turn=99 assistant.message: 0 chars, 1 tool call(s)
+3512	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=99)
+3513	[cca-engine] turn=99 tool.execution_start: github-mcp-server-update_issue_labels
+3514	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=99)
+3515	[cca-engine] turn=99 tool.execution_complete: github-mcp-server-update_issue_labels success=true
+3516	[cca-engine] turn=99 assistant.turn_end
+3517	[cca-engine] turn=100 assistant.turn_start
+3518	[cca-engine] turn=100 assistant.usage: model=gpt-6-luna input=57560 output=130
+3519	[cca-engine] turn=100 assistant.message: 0 chars, 1 tool call(s)
+3520	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=100)
+3521	[cca-engine] turn=100 tool.execution_start: playwright-browser_navigate
+3522	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=100)
+3523	[cca-engine] turn=100 tool.execution_complete: playwright-browser_navigate success=true
+3524	[cca-engine] turn=100 assistant.turn_end
+3525	[cca-engine] turn=101 assistant.turn_start
+3526	[cca-engine] turn=101 assistant.usage: model=gpt-6-luna input=57939 output=188
+3527	[cca-engine] turn=101 assistant.message: 0 chars, 3 tool call(s)
+3528	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=101)
+3529	[cca-engine] turn=101 tool.execution_start: playwright-browser_snapshot
+3530	[cca-engine] turn=101 tool.execution_start: rg — /tmp/1797272899925-copilot-tool-output-e6d0ba8e2c4a4b81abb9a44a6b1155a1.txt
+3531	[cca-engine] turn=101 tool.execution_start: github-mcp-server-issue_read
+3532	[cca-engine] turn=101 tool.execution_complete: rg success=true
+3533	[cca-engine] turn=101 tool.execution_complete: playwright-browser_snapshot success=true
+3534	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=101)
+3535	[cca-engine] turn=101 tool.execution_complete: github-mcp-server-issue_read success=true
+3536	[cca-engine] turn=101 assistant.turn_end
+3537	[cca-engine] turn=102 assistant.turn_start
+3538	[cca-engine] turn=102 assistant.usage: model=gpt-6-luna input=58624 output=157
+3539	[cca-engine] turn=102 assistant.message: 0 chars, 1 tool call(s)
+3540	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=102)
+3541	[cca-engine] turn=102 tool.execution_start: rg — auto-bugfix|Labels|label
+3542	[cca-engine] turn=102 tool.execution_complete: rg success=true
+3543	[cca-engine] turn=102 assistant.turn_end
+3544	[cca-engine] turn=103 assistant.turn_start
+3545	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=102)
+3546	[cca-engine] turn=103 assistant.usage: model=gpt-6-luna input=59024 output=360
+3547	[cca-engine] turn=103 assistant.message: 0 chars, 1 tool call(s)
+3548	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=103)
+3549	[cca-engine] turn=103 tool.execution_start: github-mcp-server-update_issue_labels
+3550	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=103)
+3551	[cca-engine] turn=103 tool.execution_complete: github-mcp-server-update_issue_labels success=true
+3552	[cca-engine] turn=103 assistant.turn_end
+3553	[cca-engine] turn=104 assistant.turn_start
+3554	[cca-engine] turn=104 assistant.usage: model=gpt-6-luna input=59424 output=50
+3555	[cca-engine] turn=104 assistant.message: 0 chars, 1 tool call(s)
+3556	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=104)
+3557	[cca-engine] turn=104 tool.execution_start: playwright-browser_navigate
+3558	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=104)
+3559	[cca-engine] turn=104 tool.execution_complete: playwright-browser_navigate success=true
+3560	[cca-engine] turn=104 assistant.turn_end
+3561	[cca-engine] turn=105 assistant.turn_start
+3562	[cca-engine] turn=105 assistant.usage: model=gpt-6-luna input=59716 output=91
+3563	[cca-engine] turn=105 assistant.message: 0 chars, 1 tool call(s)
+3564	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=105)
+3565	[cca-engine] turn=105 tool.execution_start: rg — heading "Labels"|auto-bugfix-origin|None yet
+3566	[cca-engine] turn=105 tool.execution_complete: rg success=true
+3567	[cca-engine] turn=105 assistant.turn_end
+3568	[cca-engine] turn=106 assistant.turn_start
+3569	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=105)
+3570	[cca-engine] turn=106 assistant.usage: model=gpt-6-luna input=60241 output=816
+3571	[cca-engine] turn=106 assistant.message: 0 chars, 0 tool call(s)
+3572	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=106)
+3573	[cca-engine] turn=106 assistant.message: 0 chars, 1 tool call(s)
+3574	[cca-engine] turn=106 tool.execution_start: github-mcp-server-update_issue_labels
+3575	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=106)
+3576	[cca-engine] turn=106 tool.execution_complete: github-mcp-server-update_issue_labels success=true
+3577	[cca-engine] turn=106 assistant.turn_end
+3578	[cca-engine] turn=107 assistant.turn_start
+3579	[cca-engine] turn=107 assistant.usage: model=gpt-6-luna input=61096 output=163
+3580	[cca-engine] turn=107 assistant.message: 0 chars, 3 tool call(s)
+3581	[cca-engine] turn=107 tool.execution_start: github-mcp-server-issue_read
+3582	[cca-engine] turn=107 tool.execution_start: github-mcp-server-pull_request_read
+3583	[cca-engine] turn=107 tool.execution_start: playwright-browser_navigate
+3584	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=107)
+3585	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=107)
+3586	[cca-engine] turn=107 tool.execution_complete: playwright-browser_navigate success=true
+3587	[cca-engine] turn=107 tool.execution_complete: github-mcp-server-pull_request_read success=true
+3588	[cca-engine] turn=107 tool.execution_complete: github-mcp-server-issue_read success=true
+3589	[cca-engine] turn=107 assistant.turn_end
+3590	[cca-engine] turn=108 assistant.turn_start
+3591	[cca-engine] turn=108 assistant.usage: model=gpt-6-luna input=64080 output=584
+3592	[cca-engine] turn=108 assistant.message: 0 chars, 1 tool call(s)
+3593	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=108)
+3594	[cca-engine] turn=108 tool.execution_start: github-mcp-server-update_issue_labels
+3595	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=108)
+3596	[cca-engine] turn=108 tool.execution_complete: github-mcp-server-update_issue_labels success=true
+3597	[cca-engine] turn=108 assistant.turn_end
+3598	[cca-engine] turn=109 assistant.turn_start
+3599	[cca-engine] turn=109 assistant.usage: model=gpt-6-luna input=64703 output=110
+3600	[cca-engine] turn=109 assistant.message: 0 chars, 2 tool call(s)
+3601	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=109)
+3602	[cca-engine] turn=109 tool.execution_start: github-mcp-server-issue_read
+3603	[cca-engine] turn=109 tool.execution_start: playwright-browser_navigate
+3604	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=109)
+3605	[cca-engine] turn=109 tool.execution_complete: playwright-browser_navigate success=true
+3606	[cca-engine] turn=109 tool.execution_complete: github-mcp-server-issue_read success=true
+3607	[cca-engine] turn=109 assistant.turn_end
+3608	[cca-engine] turn=110 assistant.turn_start
+3609	[cca-engine] turn=110 assistant.usage: model=gpt-6-luna input=66207 output=185
+3610	[cca-engine] turn=110 assistant.message: 0 chars, 1 tool call(s)
+3611	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=110)
+3612	[cca-engine] turn=110 tool.execution_start: rg — heading "Labels"|auto-bugfix-origin|None yet
+3613	[cca-engine] turn=110 tool.execution_complete: rg success=true
+3614	[cca-engine] turn=110 assistant.turn_end
+3615	[cca-engine] turn=111 assistant.turn_start
+3616	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=110)
+3617	[cca-engine] turn=111 assistant.usage: model=gpt-6-luna input=66734 output=547
+3618	[cca-engine] turn=111 assistant.message: 0 chars, 1 tool call(s)
+3619	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=111)
+3620	[cca-engine] turn=111 tool.execution_start: report_progress
+3621	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=111)
+3622	[cca-engine] turn=111 tool.execution_complete: report_progress success=true
+3623	[cca-engine] turn=111 assistant.turn_end
+3624	[cca-engine] turn=112 assistant.turn_start
+3625	[cca-engine] turn=112 assistant.usage: model=gpt-6-luna input=67460 output=208
+3626	[cca-engine] turn=112 assistant.message: 0 chars, 1 tool call(s)
+3627	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=112)
+3628	[cca-engine] turn=112 tool.execution_start: runtime-tools-report_automation_failure
+3629	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=112)
+3630	[cca-engine] turn=112 tool.execution_complete: runtime-tools-report_automation_failure success=true
+3631	[cca-engine] turn=112 assistant.turn_end
+3632	[cca-engine] turn=113 assistant.turn_start
+3633	[cca-engine] turn=113 assistant.usage: model=gpt-6-luna input=67696 output=692
+3634	[cca-engine] turn=113 assistant.message: 744 chars, 0 tool call(s)
+3635	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=113)
+3636	[cca-engine] turn=113 assistant.turn_end
+3637	Dependabot Checker
+3638	  [cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=113)
+3639	  Got 3 changed file(s) from GitHub API for base commit 'trunk'
+3640	  3 changed file(s) detected, but none are dependency manifests.
+3641	  No manifest ecosystems detected; skipping dependabot graph runs.
+3642	[cca-engine] Failed to compute changed paths for JIT steering: Error: unknown revision git error: Command failed with exit code 128: git --no-optional-locks diff --name-only REDACTED REDACTED
+3643	[cca-engine] [session=3002fa65-c0e9-55ae-839a-faa9d3f498bd] MCP server 'engine-tools': connected
+3644	[cca-engine] [session=3002fa65-c0e9-55ae-839a-faa9d3f498bd] MCP server 'github-artifacts': connected
+3645	[cca-engine] [session=3002fa65-c0e9-55ae-839a-faa9d3f498bd] MCP server 'github-mcp-server': connected
+3646	[cca-engine] [session=3002fa65-c0e9-55ae-839a-faa9d3f498bd] MCP server 'playwright': connected
+3647	[cca-engine] [session=3002fa65-c0e9-55ae-839a-faa9d3f498bd] MCP server 'runtime-tools': connected
+3648	[cca-engine] turn=113 user.message: 145 chars source=jit-instruction
+3649	[cca-engine] turn=114 assistant.turn_start
+3650	[cca-engine] turn=114 assistant.usage: model=gpt-6-luna input=68448 output=191
+3651	[cca-engine] turn=114 assistant.message: 132 chars, 0 tool call(s)
+3652	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=114)
+3653	[cca-engine] turn=114 assistant.turn_end
+3654	Dependabot Checker
+3655	  [cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=114)
+3656	  Got 3 changed file(s) from GitHub API for base commit 'trunk'
+3657	  3 changed file(s) detected, but none are dependency manifests.
+3658	  No manifest ecosystems detected; skipping dependabot graph runs.
+3659	[cca-engine] [session=3002fa65-c0e9-55ae-839a-faa9d3f498bd] MCP server 'engine-tools': connected
+3660	[cca-engine] [session=3002fa65-c0e9-55ae-839a-faa9d3f498bd] MCP server 'github-artifacts': connected
+3661	[cca-engine] [session=3002fa65-c0e9-55ae-839a-faa9d3f498bd] MCP server 'github-mcp-server': connected
+3662	[cca-engine] [session=3002fa65-c0e9-55ae-839a-faa9d3f498bd] MCP server 'playwright': connected
+3663	[cca-engine] [session=3002fa65-c0e9-55ae-839a-faa9d3f498bd] MCP server 'runtime-tools': connected
+3664	[cca-engine] turn=114 user.message: 154 chars source=jit-instruction
+3665	[cca-engine] turn=115 assistant.turn_start
+3666	[cca-engine] turn=115 assistant.usage: model=gpt-6-luna input=68701 output=165
+3667	[cca-engine] turn=115 assistant.message: 0 chars, 1 tool call(s)
+3668	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=115)
+3669	[cca-engine] turn=115 tool.execution_start: report_progress
+3670	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=115)
+3671	[cca-engine] turn=115 tool.execution_complete: report_progress success=true
+3672	[cca-engine] turn=115 assistant.turn_end
+3673	[cca-engine] turn=116 assistant.turn_start
+3674	[cca-engine] turn=116 assistant.usage: model=gpt-6-luna input=68992 output=48
+3675	[cca-engine] turn=116 assistant.message: 177 chars, 0 tool call(s)
+3676	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=116)
+3677	[cca-engine] turn=116 assistant.turn_end
+3678	Dependabot Checker
+3679	  [cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=116)
+3680	  Got 3 changed file(s) from GitHub API for base commit 'trunk'
+3681	  3 changed file(s) detected, but none are dependency manifests.
+3682	  No manifest ecosystems detected; skipping dependabot graph runs.
+3683	[cca-engine] [session=3002fa65-c0e9-55ae-839a-faa9d3f498bd] MCP server 'engine-tools': connected
+3684	[cca-engine] [session=3002fa65-c0e9-55ae-839a-faa9d3f498bd] MCP server 'github-artifacts': connected
+3685	[cca-engine] [session=3002fa65-c0e9-55ae-839a-faa9d3f498bd] MCP server 'github-mcp-server': connected
+3686	[cca-engine] [session=3002fa65-c0e9-55ae-839a-faa9d3f498bd] MCP server 'playwright': connected
+3687	[cca-engine] [session=3002fa65-c0e9-55ae-839a-faa9d3f498bd] MCP server 'runtime-tools': connected
+3688	[cca-engine] turn=116 user.message: 208 chars source=jit-instruction
+3689	[cca-engine] turn=117 assistant.turn_start
+3690	[cca-engine] turn=117 assistant.usage: model=gpt-6-luna input=69113 output=133
+3691	[cca-engine] turn=117 assistant.message: 437 chars, 0 tool call(s)
+3692	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=117)
+3693	[cca-engine] turn=117 assistant.turn_end
+3694	Dependabot Checker
+3695	  [cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=117)
+3696	  Got 3 changed file(s) from GitHub API for base commit 'trunk'
+3697	  3 changed file(s) detected, but none are dependency manifests.
+3698	  No manifest ecosystems detected; skipping dependabot graph runs.
+3699	Stopping git-proxy (pid=13572)...
+3700	::***::
+3701	##[error]The operation was canceled.
+3702	##[group]Run echo "Cleaning up..." && \
+3703	echo "Cleaning up..." && \
+3704	mkdir -p "/home/runner/work/_temp/runtime-logs" && \
+3705	cleanup_list="***,***,***," && \
+3706
+3707
+3708	curl -L -H "Content-Type: application/json" -H "Accept: application/json" --data '{"oid":'$GITHUB_REPOSITORY_OWNER_ID',"rid":'$GITHUB_REPOSITORY_ID',"wid":'$GITHUB_RUN_ID'}' \
+3709	  -H "Authorization: ***" -H "X-GitHub-Copilot-Cleanup-List: $cleanup_list" \
+3710	  "https://api.enterprise.githubcopilot.com/agents/swe/agent/cleanup" > "/home/runner/work/_temp/runtime-logs/clean.log" 2>&1
+3711	shell: /usr/bin/bash -e {0}
+3712	env:
+3713	  SHOULD_CONTINUE: true
+3714	  COPILOT_PREINSTALLED_RUNTIME: false
+3715	  COPILOT_AGENT_START_TIME_SEC: 1797271863
+3716	  COPILOT_AGENT_TIMEOUT_MIN: 59
+3717	  GOTOOLCHAIN: local
+3718	##[endgroup]
+3719	Cleaning up...
+3720	Post job cleanup.
+3721	[command]/usr/bin/git version
+3722	git version 2.56.1
+3723	Temporarily overriding HOME='/home/runner/work/_temp/6ed24859-a4e3-41ff-9cf1-3bff9262b159' before making global git config changes
+3724	Adding repository directory to the temporary git global config as a safe directory
+3725	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/cli/cli
+3726	Removing SSH command configuration
+3727	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+3728	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+3729	Removing HTTP extra header
+3730	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+3731	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+3732	Removing includeIf entries pointing to credentials config files
+3733	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+3734	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+3735	Cleaning up orphan processes
+3736	Terminate orphan process: pid (13396) (MainThread)
+3737	Terminate orphan process: pid (13422) (docker)
+3738	Terminate orphan process: pid (13594) (launch.sh)
+3739	Terminate orphan process: pid (15101) (MainThread)
+3740	Terminate orphan process: pid (15176) (MainThread)
+3741	Terminate orphan process: pid (15227) (MainThread)
+3742	Terminate orphan process: pid (15228) (MainThread)
+3743	Terminate orphan process: pid (15229) (MainThread)
+3744	Terminate orphan process: pid (15230) (MainThread)
+3745	Terminate orphan process: pid (15231) (MainThread)
+3746	Terminate orphan process: pid (20103) (python3)

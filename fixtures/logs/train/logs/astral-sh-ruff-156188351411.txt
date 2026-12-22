@@ -1,0 +1,402 @@
+0	No files were found with the provided path: /home/runner/work/_temp/pull-request-review/codex/sessions. No artifacts will be uploaded.
+0	Process completed with exit code 1.
+248	1e285826e604f66f7208f7ac4dba0fe8341d1f57
+249	##[endgroup]
+250	##[group]Determining the checkout info
+251	##[endgroup]
+252	##[group]Setting up sparse checkout
+253	[command]/usr/bin/git sparse-checkout set .agents/plugins plugins/codex-security
+254	##[endgroup]
+255	##[group]Checking out the ref
+256	[command]/usr/bin/git checkout --progress --force 1e285826e604f66f7208f7ac4dba0fe8341d1f57
+257	Note: switching to '1e285826e604f66f7208f7ac4dba0fe8341d1f57'.
+258
+259	You are in 'detached HEAD' state. You can look around, make experimental
+260	changes and commit them, and you can discard any commits you make in this
+261	state without impacting any branches by switching back to a branch.
+262
+263	If you want to create a new branch to retain commits you create, you may
+264	do so (now or later) by using -c with the switch command. Example:
+265
+266	  git switch -c <new-branch-name>
+267
+268	Or undo this operation with:
+269
+270	  git switch -
+271
+272	Turn off this advice by setting config variable advice.detachedHead to false
+273
+274	HEAD is now at 1e28582 Add CrowdStrike Foundry and Fusion to curated marketplaces (#391)
+275	##[endgroup]
+276	[command]/usr/bin/git log -1 --format=%H
+277	1e285826e604f66f7208f7ac4dba0fe8341d1f57
+278	##[group]Removing auth
+279	Removing SSH command configuration
+280	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+281	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+282	Removing HTTP extra header
+283	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+284	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+285	Removing includeIf entries pointing to credentials config files
+286	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+287	includeif.gitdir:/home/runner/work/ruff/ruff/.git.path
+288	includeif.gitdir:/home/runner/work/ruff/ruff/.git/worktrees/*.path
+289	includeif.gitdir:/github/workspace/.git.path
+290	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+291	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/ruff/ruff/.git.path
+292	/home/runner/work/_temp/git-credentials-7a7ce47a-e2c9-4878-9e45-b45f37c4ae77.config
+293	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/ruff/ruff/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-7a7ce47a\-e2c9\-4878\-9e45\-b45f37c4ae77\.config
+294	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/ruff/ruff/.git/worktrees/*.path
+295	/home/runner/work/_temp/git-credentials-7a7ce47a-e2c9-4878-9e45-b45f37c4ae77.config
+296	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/ruff/ruff/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-7a7ce47a\-e2c9\-4878\-9e45\-b45f37c4ae77\.config
+297	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+298	/github/runner_temp/git-credentials-7a7ce47a-e2c9-4878-9e45-b45f37c4ae77.config
+299	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-7a7ce47a\-e2c9\-4878\-9e45\-b45f37c4ae77\.config
+300	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+301	/github/runner_temp/git-credentials-7a7ce47a-e2c9-4878-9e45-b45f37c4ae77.config
+302	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-7a7ce47a\-e2c9\-4878\-9e45\-b45f37c4ae77\.config
+303	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+304	Removing credentials config '/home/runner/work/_temp/git-credentials-7a7ce47a-e2c9-4878-9e45-b45f37c4ae77.config'
+305	##[endgroup]
+306	##[group]Run mkdir "$RUNNER_TEMP/codex-security-plugin"
+307	mkdir "$RUNNER_TEMP/codex-security-plugin"
+308	cp -R .agents plugins "$RUNNER_TEMP/codex-security-plugin/"
+309	shell: /usr/bin/bash -e {0}
+310	env:
+311	  UV_LOCKED: 1
+312	##[endgroup]
+313	##[group]Run astral-sh/github-actions/pull-request-review/checkout@ff43423cbbeb19ef26cde92fe1636bcf871232cc
+314	with:
+315	  ref: refs/heads/main
+316	env:
+317	  UV_LOCKED: 1
+318	##[endgroup]
+319	##[start-action display=Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1;id=__self.__actions_checkout]
+320	##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+321	with:
+322	  ref: refs/heads/main
+323	  fetch-depth: 1
+324	  filter: blob:none
+325	  persist-credentials: false
+326	  repository: astral-sh/ruff
+327	  token: [REDACTED]
+328	  ssh-strict: true
+329	  ssh-user: git
+330	  clean: true
+331	  sparse-checkout-cone-mode: true
+332	  fetch-tags: false
+333	  show-progress: true
+334	  lfs: false
+335	  submodules: false
+336	  set-safe-directory: true
+337	  allow-unsafe-pr-checkout: false
+338	env:
+339	  UV_LOCKED: 1
+340	##[endgroup]
+341	Syncing repository: astral-sh/ruff
+342	##[group]Getting Git version info
+343	Working directory is '/home/runner/work/ruff/ruff'
+344	[command]/usr/bin/git version
+345	git version 2.56.0
+346	##[endgroup]
+347	Temporarily overriding HOME='/home/runner/work/_temp/ecb7d39f-bc3a-4cb6-85e6-7ffab3af45f3' before making global git config changes
+348	Adding repository directory to the temporary git global config as a safe directory
+349	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/ruff/ruff
+350	[command]/usr/bin/git config --local --get remote.origin.url
+351	https://github.com/openai/plugins
+352	Deleting the contents of '/home/runner/work/ruff/ruff'
+353	##[group]Determining repository object format
+354	##[endgroup]
+355	##[group]Initializing the repository
+356	[command]/usr/bin/git init /home/runner/work/ruff/ruff
+357	hint: Using 'master' as the name for the initial branch. This default branch name
+358	hint: will change to "main" in Git 3.0. To configure the initial branch name
+359	hint: to use in all of your new repositories, which will suppress this warning,
+360	hint: call:
+361	hint:
+362	hint: 	git config --global init.defaultBranch <name>
+363	hint:
+364	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+365	hint: 'development'. The just-created branch can be renamed via this command:
+366	hint:
+367	hint: 	git branch -m <name>
+368	hint:
+369	hint: Disable this message with "git config set advice.defaultBranchName false"
+370	Initialized empty Git repository in /home/runner/work/ruff/ruff/.git/
+371	[command]/usr/bin/git remote add origin https://github.com/astral-sh/ruff
+372	##[endgroup]
+373	##[group]Disabling automatic garbage collection
+374	[command]/usr/bin/git config --local gc.auto 0
+375	##[endgroup]
+376	##[group]Setting up auth
+377	Removing SSH command configuration
+378	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+379	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+380	Removing HTTP extra header
+381	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+382	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+383	Removing includeIf entries pointing to credentials config files
+384	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+385	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+386	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-6e48d304-353a-4c1b-8140-3a6cdc5ae125.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+387	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/ruff/ruff/.git.path /home/runner/work/_temp/git-credentials-6e48d304-353a-4c1b-8140-3a6cdc5ae125.config
+388	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/ruff/ruff/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-6e48d304-353a-4c1b-8140-3a6cdc5ae125.config
+389	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-6e48d304-353a-4c1b-8140-3a6cdc5ae125.config
+390	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-6e48d304-353a-4c1b-8140-3a6cdc5ae125.config
+391	##[endgroup]
+392	##[group]Fetching the repository
+393	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --filter=blob:none --depth=1 origin +refs/heads/main:refs/remotes/origin/main
+394	From https://github.com/astral-sh/ruff
+395	 * [new branch]      main       -> origin/main
+396	##[endgroup]
+397	##[group]Determining the checkout info
+398	##[endgroup]
+399	[command]/usr/bin/git sparse-checkout disable
+400	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+401	##[group]Checking out the ref
+402	[command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+403	Switched to a new branch 'main'
+404	branch 'main' set up to track 'origin/main'.
+405	##[endgroup]
+406	[command]/usr/bin/git log -1 --format=%H
+407	01397a117be1973821743ecb44715606de277111
+408	##[group]Removing auth
+409	Removing SSH command configuration
+410	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+411	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+412	Removing HTTP extra header
+413	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+414	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+415	Removing includeIf entries pointing to credentials config files
+416	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+417	includeif.gitdir:/home/runner/work/ruff/ruff/.git.path
+418	includeif.gitdir:/home/runner/work/ruff/ruff/.git/worktrees/*.path
+419	includeif.gitdir:/github/workspace/.git.path
+420	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+421	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/ruff/ruff/.git.path
+422	/home/runner/work/_temp/git-credentials-6e48d304-353a-4c1b-8140-3a6cdc5ae125.config
+423	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/ruff/ruff/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-6e48d304\-353a\-4c1b\-8140\-3a6cdc5ae125\.config
+424	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/ruff/ruff/.git/worktrees/*.path
+425	/home/runner/work/_temp/git-credentials-6e48d304-353a-4c1b-8140-3a6cdc5ae125.config
+426	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/ruff/ruff/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-6e48d304\-353a\-4c1b\-8140\-3a6cdc5ae125\.config
+427	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+428	/github/runner_temp/git-credentials-6e48d304-353a-4c1b-8140-3a6cdc5ae125.config
+429	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-6e48d304\-353a\-4c1b\-8140\-3a6cdc5ae125\.config
+430	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+431	/github/runner_temp/git-credentials-6e48d304-353a-4c1b-8140-3a6cdc5ae125.config
+432	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-6e48d304\-353a\-4c1b\-8140\-3a6cdc5ae125\.config
+433	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+434	Removing credentials config '/home/runner/work/_temp/git-credentials-6e48d304-353a-4c1b-8140-3a6cdc5ae125.config'
+435	##[endgroup]
+436	##[end-action id=__self.__actions_checkout;outcome=success;conclusion=success;duration_ms=1581]
+437	##[start-action display=Fetch review revisions;id=__self.__run]
+438	##[group]Run fetch() {
+439	fetch() {
+440	  git -c credential.helper= -c 'credential.helper=!gh auth git-credential' \
+441	    fetch --no-tags --no-recurse-submodules "$@"
+442	}
+443
+444	# The setup revision can be the base tip. Remove its shallow boundary
+445	# so Git can find a merge base even when the PR is behind its target.
+446	depth=()
+447	if [[ "$(git rev-parse --is-shallow-repository)" == true ]]; then
+448	  depth=(--unshallow)
+449	fi
+450	fetch "${depth[@]}" --filter=tree:0 origin "${BASE_SHA:?}" "${HEAD_SHA:?}"
+451	merge_base="$(git merge-base "$BASE_SHA" "$HEAD_SHA")"
+452
+453	# Fetch complete snapshots without switching away from the trusted setup files.
+454	roots="$(git log --no-walk --format=%T "$BASE_SHA" "$HEAD_SHA" "$merge_base" -- | sort -u)"
+455	mapfile -t trees <<< "$roots"
+456	# Skip negotiation so the server can't base deltas on objects omitted by tree:0.
+457	fetch --refetch --no-filter origin "${trees[@]}"
+458	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+459	env:
+460	  UV_LOCKED: 1
+461	  GH_TOKEN: [REDACTED]
+462	  BASE_SHA: 9f85b805155ef2b864e12d72ed67e447ae416482
+463	  HEAD_SHA: c0648fa6a6c44736b66d53420ff0be17891efad7
+464	  GIT_NO_LAZY_FETCH: 1
+465	##[endgroup]
+466	From https://github.com/astral-sh/ruff
+467	 * branch              9f85b805155ef2b864e12d72ed67e447ae416482 -> FETCH_HEAD
+468	 * branch              c0648fa6a6c44736b66d53420ff0be17891efad7 -> FETCH_HEAD
+469	From https://github.com/astral-sh/ruff
+470	 * branch              739bc2dd31112b045789e6ae508694fb72305f7b -> FETCH_HEAD
+471	 * branch              8830f90c4013387e158adde844fcea2bd44f122d -> FETCH_HEAD
+472	##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=6423]
+473	##[group]Run astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951
+474	with:
+475	  version: latest-known
+476	  require-checksums: true
+477	  enable-cache: false
+478	  activate-environment: false
+479	  no-project: false
+480	  working-directory: /home/runner/work/ruff/ruff
+481	  github-token: [REDACTED]
+482	  cache-dependency-glob: **/*requirements*.txt
+483	**/*requirements*.in
+484	**/*constraints*.txt
+485	**/*constraints*.in
+486	**/pyproject.toml
+487	**/uv.lock
+488	**/*.py.lock
+489
+490	  restore-cache: true
+491	  save-cache: auto
+492	  prune-cache: false
+493	  cache-python: false
+494	  ignore-nothing-to-cache: false
+495	  ignore-empty-workdir: false
+496	  download-from-astral-mirror: true
+497	  add-problem-matchers: true
+498	  quiet: false
+499	  resolution-strategy: highest
+500	env:
+501	  UV_LOCKED: 1
+502	##[endgroup]
+503	Fetching manifest data from https://releases.astral.sh/github/versions/main/v1/uv.ndjson ...
+504	Downloading uv from "https://releases.astral.sh/github/uv/releases/download/0.13.12/uv-x86_64-unknown-linux-gnu.tar.gz" ...
+505	[command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/fb36c472-b476-4b91-9cdf-4610d9c8b92d -f /home/runner/work/_temp/80f6e35d-981d-4800-a120-1a00f5ab8094
+506	Added /home/runner/.local/bin to the path
+507	Added /opt/hostedtoolcache/uv-0bc2e0afabc7791518b20545e54bc5dec8c401b4063ce4b5060133a73210f8ee/0.13.12/x86_64 to the path
+508	Set UV_PYTHON_INSTALL_DIR to /home/runner/.local/share/uv/python
+509	Added /home/runner/.local/share/uv/python to the path
+510	Successfully installed uv version 0.13.12
+511	##[group]Run bash "$RUNNER_TEMP/pull-request-review-source/scripts/setup.sh"
+512	bash "$RUNNER_TEMP/pull-request-review-source/scripts/setup.sh"
+513	shell: /usr/bin/bash -e {0}
+514	env:
+515	  UV_LOCKED: 1
+516	  UV_PYTHON_INSTALL_DIR: /home/runner/.local/share/uv/python
+517	  REVIEW_SETUP: uv-sync-dev
+518	  THREAT_MODELS: .agents/references
+519	##[endgroup]
+520	Using CPython 3.12.3 interpreter at: /usr/bin/python3
+521	Creating virtual environment at: /home/runner/work/_temp/pull-request-review-tools
+522	Resolved 86 packages in 1ms
+523	Downloading astral-dev-toolchain-jaq (1.9MiB)
+524	Downloading astral-dev-toolchain-cargo-deny (4.7MiB)
+525	Downloading astral-dev-toolchain-cargo-insta (2.0MiB)
+526	Downloading prek (5.6MiB)
+527	Downloading astral-dev-toolchain-cargo-shear (1.5MiB)
+528	Downloading astral-dev-toolchain-cargo-nextest (9.6MiB)
+529	 Downloaded astral-dev-toolchain-jaq
+530	 Downloaded astral-dev-toolchain-cargo-shear
+531	 Downloaded astral-dev-toolchain-cargo-insta
+532	 Downloaded astral-dev-toolchain-cargo-deny
+533	 Downloaded prek
+534	 Downloaded astral-dev-toolchain-cargo-nextest
+535	Prepared 9 packages in 136ms
+536	Installed 9 packages in 3ms
+537	 + astral-dev-toolchain-cargo-codspeed==6.0.0
+538	 + astral-dev-toolchain-cargo-deny==0.20.2
+539	 + astral-dev-toolchain-cargo-fuzz==0.13.2
+540	 + astral-dev-toolchain-cargo-insta==1.48.0
+541	 + astral-dev-toolchain-cargo-nextest==0.9.143
+542	 + astral-dev-toolchain-cargo-shear==1.13.4
+543	 + astral-dev-toolchain-hyperfine==2.0.0
+544	 + astral-dev-toolchain-jaq==3.1.1
+545	 + prek==0.5.10
+546	##[group]Run "$REVIEW_CONFIG/scripts/install-codex-security.sh" "$REVIEW_CONFIG/codex"
+547	"$REVIEW_CONFIG/scripts/install-codex-security.sh" "$REVIEW_CONFIG/codex"
+548	shell: /usr/bin/bash -e {0}
+549	env:
+550	  UV_LOCKED: 1
+551	  UV_PYTHON_INSTALL_DIR: /home/runner/.local/share/uv/python
+552	  REVIEW_CONFIG: /home/runner/work/_temp/pull-request-review
+553	##[endgroup]
+554	/home/runner/work/_temp/codex.tar.gz: OK
+555	Added marketplace `openai-curated-ci` from /home/runner/work/_temp/codex-security-plugin.
+556	Installed marketplace root: /home/runner/work/_temp/codex-security-plugin
+557	Added plugin `codex-security` from marketplace `openai-curated-ci`.
+558	Installed plugin root: /home/runner/work/_temp/pull-request-review/codex/plugins/cache/openai-curated-ci/codex-security/0.1.22
+559	##[group]Run git checkout --detach "$HEAD_SHA"
+560	git checkout --detach "$HEAD_SHA"
+561	shell: /usr/bin/bash -e {0}
+562	env:
+563	  UV_LOCKED: 1
+564	  UV_PYTHON_INSTALL_DIR: /home/runner/.local/share/uv/python
+565	  REVIEW_CONFIG: /home/runner/work/_temp/pull-request-review
+566	  HEAD_SHA: c0648fa6a6c44736b66d53420ff0be17891efad7
+567	##[endgroup]
+568	HEAD is now at c0648fa6 Migrate CRLF formatter tests to mdtest
+569	##[group]Run bash "$REVIEW_CONFIG/scripts/collect-context.sh"
+570	bash "$REVIEW_CONFIG/scripts/collect-context.sh"
+571	shell: /usr/bin/bash -e {0}
+572	env:
+573	  UV_LOCKED: 1
+574	  UV_PYTHON_INSTALL_DIR: /home/runner/.local/share/uv/python
+575	  REVIEW_CONFIG: /home/runner/work/_temp/pull-request-review
+576	  GH_TOKEN: [REDACTED]
+577	  PULL_REQUEST_NUMBER: 32071
+578	  BASE_SHA: 9f85b805155ef2b864e12d72ed67e447ae416482
+579	  HEAD_SHA: c0648fa6a6c44736b66d53420ff0be17891efad7
+580	##[endgroup]
+581	Post "https://api.github.com/graphql": dial tcp 140.82.114.5:443: i/o timeout
+582	##[error]Process completed with exit code 1.
+583	##[group]Run actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+584	with:
+585	  name: codex-thread-pull-request-security-review-50617691162-1
+586	  path: /home/runner/work/_temp/pull-request-review/codex/sessions
+587	  if-no-files-found: warn
+588	  compression-level: 6
+589	  overwrite: false
+590	  include-hidden-files: false
+591	  archive: true
+592	env:
+593	  UV_LOCKED: 1
+594	  UV_PYTHON_INSTALL_DIR: /home/runner/.local/share/uv/python
+595	  REVIEW_CONFIG: /home/runner/work/_temp/pull-request-review
+596	##[endgroup]
+597	##[warning]No files were found with the provided path: /home/runner/work/_temp/pull-request-review/codex/sessions. No artifacts will be uploaded.
+598	Post job cleanup.
+599	##[start-action display=Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1;id=__05159faa-2086-49b0-93f2-2a8f99012f38.__actions_checkout]
+600	Post job cleanup.
+601	[command]/usr/bin/git version
+602	git version 2.56.0
+603	Temporarily overriding HOME='/home/runner/work/_temp/c04d9a7f-9054-4c98-8763-40e5334c1fd6' before making global git config changes
+604	Adding repository directory to the temporary git global config as a safe directory
+605	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/ruff/ruff
+606	Removing SSH command configuration
+607	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+608	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+609	Removing HTTP extra header
+610	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+611	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+612	Removing includeIf entries pointing to credentials config files
+613	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+614	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+615	##[end-action id=__05159faa-2086-49b0-93f2-2a8f99012f38.__actions_checkout;outcome=success;conclusion=success;duration_ms=100]
+616	Post job cleanup.
+617	[command]/usr/bin/git version
+618	git version 2.56.0
+619	Temporarily overriding HOME='/home/runner/work/_temp/b757c6b9-1d6d-48d9-9d5f-5e2e55ac0785' before making global git config changes
+620	Adding repository directory to the temporary git global config as a safe directory
+621	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/ruff/ruff
+622	Removing SSH command configuration
+623	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+624	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+625	Removing HTTP extra header
+626	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+627	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+628	Removing includeIf entries pointing to credentials config files
+629	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+630	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+631	Post job cleanup.
+632	[command]/usr/bin/git version
+633	git version 2.56.0
+634	Temporarily overriding HOME='/home/runner/work/_temp/e43ca6b3-362b-4ac4-8350-ac294f20ccc7' before making global git config changes
+635	Adding repository directory to the temporary git global config as a safe directory
+636	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/ruff/ruff
+637	Removing SSH command configuration
+638	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+639	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+640	Removing HTTP extra header
+641	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+642	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+643	Removing includeIf entries pointing to credentials config files
+644	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+645	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+646	Evaluate and set job outputs
+647	Cleaning up orphan processes

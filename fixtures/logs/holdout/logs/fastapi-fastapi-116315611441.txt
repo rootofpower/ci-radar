@@ -1,0 +1,49 @@
+0	The job has exceeded the maximum execution time of 5m0s
+0	The operation was canceled.
+0	"The ubuntu-latest label will migrate to Ubuntu 26 beginning October 19, 2026. For more information, see https://github.com/actions/runner-images/issues/14748"
+1	Current runner version: '2.337.0'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261002.596
+5	Commit: c3d12f3313a95f25162a1503be624f3b0617f8c0
+6	Build Date: 2026-10-02T22:28:27Z
+7	Worker ID: {0d68da40-c455-452b-b8a3-9ad023bd6fcc}
+8	Region: eastus
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	24.04.5
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-24.04
+18	Version: 20261004.327.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261004.327/images/ubuntu/Ubuntu2404-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261004.327
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Contents: read
+24	Metadata: read
+25	PullRequests: write
+26	##[endgroup]
+27	Secret source: Actions
+28	Cache mode: write
+29	Prepare workflow directory
+30	Prepare all required actions
+31	Getting action download info
+32	Download action repository 'eps1lon/actions-label-merge-conflict@0273be72a0bbd58fcd71d0d6c02c209b50d1e5e1' (SHA:0273be72a0bbd58fcd71d0d6c02c209b50d1e5e1)
+33	Complete job name: main
+34	##[group]Run eps1lon/actions-label-merge-conflict@0273be72a0bbd58fcd71d0d6c02c209b50d1e5e1
+35	with:
+36	  dirtyLabel: conflicts
+37	  repoToken: ***
+38	  commentOnDirty: This pull request has a merge conflict that needs to be resolved.
+39	##[endgroup]
+40	for PR "♻️ Refactor `jsonable_encoder` to optimize subclass encoder resolution using MRO": Retrying after 120s.
+41	retrying with 5 retries remaining.
+42	for PR "♻️ Refactor `jsonable_encoder` to optimize subclass encoder resolution using MRO": Retrying after 120s.
+43	retrying with 4 retries remaining.
+44	for PR "♻️ Refactor `jsonable_encoder` to optimize subclass encoder resolution using MRO": Retrying after 120s.
+45	##[error]The operation was canceled.
+46	Cleaning up orphan processes

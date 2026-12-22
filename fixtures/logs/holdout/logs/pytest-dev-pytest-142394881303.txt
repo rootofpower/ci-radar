@@ -1,0 +1,401 @@
+0	Process completed with exit code 1.
+649	  UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+650	  _PYTEST_TOX_POSARGS_JUNIT: --junitxml=junit.xml
+651	##[endgroup]
+652	py310-lsof-numpy-pexpect-coverage: venv> /home/runner/.local/share/uv/tools/tox/bin/uv venv -p cpython3.10 --allow-existing '--prompt=pytest[py310-lsof-numpy-pexpect-coverage]' --python-preference system /home/runner/work/pytest/pytest/.tox/py310-lsof-numpy-pexpect-coverage
+653	py310-lsof-numpy-pexpect-coverage: install_dependency-groups> /home/runner/.local/share/uv/tools/tox/bin/uv pip install argcomplete 'asynctest; python_version < "3.11"' 'attrs>=23.1' 'coverage>=7.5' 'hypothesis>=6.75' mock 'numpy>=1.26' 'pexpect>=4.9' 'pytest-xdist>=3.5' pyyaml requests setuptools xmlschema
+654	.pkg_external: venv> /home/runner/.local/share/uv/tools/tox/bin/uv venv -p /home/runner/.local/share/uv/tools/tox/bin/python --allow-existing '--prompt=pytest[.pkg_external]' --python-preference system /home/runner/work/pytest/pytest/.tox/.pkg_external
+655	.pkg_external: freeze> /home/runner/.local/share/uv/tools/tox/bin/uv --color never pip freeze
+656	.pkg_external:
+657	.pkg_external_sdist_meta: install_requires> python -I -m pip install 'setuptools-scm[toml]>=10.1' 'setuptools>=77'
+658	.pkg_external_sdist_meta: _optional_hooks /home/runner/work/pytest/pytest/.tox/.pkg_external/tmp/sdist-extract/pytest-10.0.0.dev110+g3cbe5bef5> python /home/runner/.local/share/uv/tools/tox/lib/python3.10/site-packages/pyproject_api/_backend.py True setuptools.build_meta
+659	.pkg_external_sdist_meta: get_requires_for_build_sdist /home/runner/work/pytest/pytest/.tox/.pkg_external/tmp/sdist-extract/pytest-10.0.0.dev110+g3cbe5bef5> python /home/runner/.local/share/uv/tools/tox/lib/python3.10/site-packages/pyproject_api/_backend.py True setuptools.build_meta
+660	.pkg_external_sdist_meta: get_requires_for_build_wheel /home/runner/work/pytest/pytest/.tox/.pkg_external/tmp/sdist-extract/pytest-10.0.0.dev110+g3cbe5bef5> python /home/runner/.local/share/uv/tools/tox/lib/python3.10/site-packages/pyproject_api/_backend.py True setuptools.build_meta
+661	.pkg_external_sdist_meta: freeze> python -m pip freeze --all
+662	.pkg_external_sdist_meta: packaging==26.4,pip==26.3,setuptools==84.2.1,setuptools-scm==10.3.4,tomli==2.5.0,typing_extensions==4.16.0,vcs-versioning==2.6.0
+663	.pkg_external_sdist_meta: prepare_metadata_for_build_wheel /home/runner/work/pytest/pytest/.tox/.pkg_external/tmp/sdist-extract/pytest-10.0.0.dev110+g3cbe5bef5> python /home/runner/.local/share/uv/tools/tox/lib/python3.10/site-packages/pyproject_api/_backend.py True setuptools.build_meta
+664	py310-lsof-numpy-pexpect-coverage: install_package_deps> /home/runner/.local/share/uv/tools/tox/bin/uv pip install 'colorama>=0.4; sys_platform == "win32"' 'exceptiongroup>=1; python_version < "3.11"' 'iniconfig>=2' 'packaging>=24' 'pluggy<2,>=1.6' 'pygments>=2.15' 'tomli>=2; python_version < "3.11"'
+665	py310-lsof-numpy-pexpect-coverage: install_package> /home/runner/.local/share/uv/tools/tox/bin/uv pip install --reinstall --no-deps pytest@/home/runner/work/pytest/pytest/dist/pytest-10.0.0.dev110+g3cbe5bef5.tar.gz
+666	py310-lsof-numpy-pexpect-coverage: freeze> /home/runner/.local/share/uv/tools/tox/bin/uv --color never pip freeze
+667	py310-lsof-numpy-pexpect-coverage: argcomplete==3.8.0,asynctest==0.13.0,attrs==26.1.0,certifi==2026.11.20,charset-normalizer==3.5.3,coverage==7.16.2,elementpath==5.1.4,exceptiongroup==1.3.2,execnet==2.1.2,hypothesis==6.168.5,idna==3.20,iniconfig==2.3.1,mock==5.2.0,numpy==2.2.6,packaging==26.4,pexpect==4.9.0,pluggy==1.7.0,ptyprocess==0.7.0,pygments==2.21.0,pytest @ file:///home/runner/work/pytest/pytest/dist/pytest-10.0.0.dev110+g3cbe5bef5.tar.gz,pytest-xdist==3.8.0,pyyaml==6.0.4,requests==2.34.2,setuptools==84.2.1,sortedcontainers==2.4.0,tomli==2.5.0,typing-extensions==4.16.0,urllib3==2.8.0,xmlschema==4.3.2
+668	py310-lsof-numpy-pexpect-coverage: commands[0]> coverage run -m pytest --junitxml=junit.xml --lsof
+669	lsof version information:
+670	    revision: 4.99.4
+671	    copyright notice: Copyright 1998 Purdue Research Foundation. All rights reserved.
+672	    latest revision: https://github.com/lsof-org/lsof
+673	    latest FAQ: https://github.com/lsof-org/lsof/blob/master/00FAQ
+674	    latest (non-formatted) man page: https://github.com/lsof-org/lsof/blob/master/Lsof.8
+675	    constructed on: x86_64-pc-linux-gnu
+676	    compiler: gcc
+677	    compiler flags: -g -O2 -Werror=implicit-function-declaration -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -ffile-prefix-map=/build/lsof-1YUBRm/lsof-4.99.4+dfsg=. -flto=auto -ffat-lto-objects -fstack-protector-strong -fstack-clash-protection -Wformat -Werror=format-security -fcf-protection -march=x86-64-v3 -fdebug-prefix-map=/build/lsof-1YUBRm/lsof-4.99.4+dfsg=/usr/src/lsof-4.99.4+dfsg-2build2 -D_FILE_OFFSET_BITS=64 -I/usr/include/tirpc
+678	    loader flags: -Wl,-Bsymbolic-functions -Wl,--package-metadata=%7B%22type%22:%22deb%22%2C%22os%22:%22ubuntu%22%2C%22name%22:%22lsof%22%2C%22version%22:%224.99.4+dfsg-2build2%22%2C%22architecture%22:%22amd64%22%2C%22architectureVariant%22:%22amd64v3%22%7D -flto=auto -ffat-lto-objects -Wl,-z,relro -Wl,-z,now -march=x86-64-v3 -ltirpc -lselinux
+679	    features enabled: ipv6 ptyept rpc selinux soopt sostate tasks uxsockept
+680	    Anyone can list all files.
+681	    /dev warnings are disabled.
+682	    Kernel ID check is disabled.
+683	============================= test session starts ==============================
+684	platform linux -- Python 3.10.22, pytest-10.0.0.dev110+g3cbe5bef5, pluggy-1.7.0
+685	cachedir: .tox/py310-lsof-numpy-pexpect-coverage/.pytest_cache
+686	rootdir: /home/runner/work/pytest/pytest
+687	configfile: pyproject.toml
+688	testpaths: testing
+689	plugins: xdist-3.8.0, hypothesis-6.168.5
+690	collected 4872 items
+691
+692	testing/_py/test_local.py .............................................. [  0%]
+693	.................................s.................x.....Xs............. [  2%]
+694	........................sssssss............................x...          [  3%]
+695	testing/acceptance_test.py .....                                         [  3%]
+696	testing/code/test_code.py .................                              [  4%]
+697	testing/code/test_excinfo.py .................s........s................ [  5%]
+698	...................s.................................................... [  6%]
+699	...................................................                      [  7%]
+700	testing/code/test_source.py ............................................ [  8%]
+701	..............                                                           [  8%]
+702	testing/deprecated_test.py ......                                        [  8%]
+703	testing/freeze/tests/test_doctest.txt .                                  [  8%]
+704	testing/freeze/tests/test_trivial.py ..                                  [  8%]
+705	testing/io/test_pprint.py .............................................. [  9%]
+706	.............................s........                                   [ 10%]
+707	testing/io/test_saferepr.py .................                            [ 11%]
+708	testing/io/test_terminalwriter.py ...................................... [ 11%]
+709	...........                                                              [ 12%]
+710	testing/io/test_wcwidth.py .................                             [ 12%]
+711	testing/logging/test_fixture.py ......................                   [ 12%]
+712	testing/logging/test_formatter.py ....                                   [ 12%]
+713	testing/logging/test_reporting.py ..                                     [ 12%]
+714	testing/python/approx.py ............................................... [ 13%]
+715	........................................................................ [ 15%]
+716	........................................................................ [ 16%]
+717	.....                                                                    [ 16%]
+718	testing/python/collect.py ..                                             [ 17%]
+719	testing/python/fixtures.py ....................                          [ 17%]
+720	testing/python/integration.py ....                                       [ 17%]
+721	testing/python/metafunc.py ............................................. [ 18%]
+722	.................                                                        [ 18%]
+723	testing/python/raises.py ..............................                  [ 19%]
+724	testing/python/raises_group.py .............s..............              [ 19%]
+725	testing/test_argcomplete.py ..                                           [ 20%]
+726	testing/test_assertion.py .............................................. [ 20%]
+727	.............................................................            [ 22%]
+728	testing/test_assertrewrite.py .......................................... [ 23%]
+729	.......                                                                  [ 23%]
+730	testing/test_assertrewrite_coverage.py ................................. [ 23%]
+731	.....................................................                    [ 24%]
+732	testing/test_cacheprovider.py .                                          [ 25%]
+733	testing/test_capture.py ................................................ [ 25%]
+734	.............s..                                                         [ 26%]
+735	testing/test_collection.py ..                                            [ 26%]
+736	testing/test_compat.py ...........                                       [ 26%]
+737	testing/test_config.py ................................................. [ 27%]
+738	...........................                                              [ 28%]
+739	testing/test_conftest.py ...........                                     [ 28%]
+740	testing/test_debugging.py .                                              [ 28%]
+741	testing/test_doctest.py .............                                    [ 28%]
+742	testing/test_entry_points.py .                                           [ 28%]
+743	testing/test_faulthandler.py ...                                         [ 28%]
+744	testing/test_findpaths.py .....................s...                      [ 29%]
+745	testing/test_helpconfig.py .                                             [ 29%]
+746	testing/test_junitxml.py ..................                              [ 29%]
+747	testing/test_legacypath.py ....                                          [ 29%]
+748	testing/test_main.py .....                                               [ 29%]
+749	testing/test_mark.py .......................                             [ 30%]
+750	testing/test_mark_expression.py ........................................ [ 31%]
+751	........................................................................ [ 32%]
+752	.....................................                                    [ 33%]
+753	testing/test_monkeypatch.py ............................................ [ 34%]
+754	.....                                                                    [ 34%]
+755	testing/test_nodeid.py ...............................                   [ 34%]
+756	testing/test_nodes.py ..........                                         [ 35%]
+757	testing/test_parseopt.py ............................................... [ 36%]
+758	.                                                                        [ 36%]
+759	testing/test_pastebin.py .....                                           [ 36%]
+760	testing/test_pluginmanager.py ............                               [ 36%]
+761	testing/test_pytester.py .....................                           [ 36%]
+762	testing/test_recwarn.py ................................................ [ 37%]
+763	.............                                                            [ 38%]
+764	testing/test_runner.py .................                                 [ 38%]
+765	testing/test_scope.py ....                                               [ 38%]
+766	testing/test_skipping.py .                                               [ 38%]
+767	testing/test_stash.py .                                                  [ 38%]
+768	testing/test_subtests.py .                                               [ 38%]
+769	testing/test_terminal.py:2080: PytestFDWarning: ***** 2 FD leakage detected
+770	('11', '/dev/null')
+771	('12', '/dev/null')
+772	*** Before:
+773	('rtd', '/')
+774	('0', '/dev/null')
+775	('3', '/dev/null')
+776	('4', '/dev/null')
+777	('10', '/dev/null')
+778	*** After:
+779	('rtd', '/')
+780	('0', '/dev/null')
+781	('3', '/dev/null')
+782	('4', '/dev/null')
+783	('10', '/dev/null')
+784	('11', '/dev/null')
+785	('12', '/dev/null')
+786	***** 2 FD leakage detected
+787	*** function testing/test_terminal.py:2079: test_summary_stats[red-exp_line0-stats_arg0]
+788	See issue #2366
+789	  @pytest.mark.parametrize(
+790	testing/test_terminal.py ............................................... [ 39%]
+791	..................                                                       [ 40%]
+792	testing/test_tmpdir.py ...........s..................................    [ 40%]
+793	testing/test_warning_types.py ...............                            [ 41%]
+794	testing/test_warnings.py .                                               [ 41%]
+795	testing/acceptance_test.py ............................................. [ 42%]
+796	.....s...x.....................................s...                      [ 43%]
+797	testing/code/test_excinfo.py ....sssssssss......................         [ 44%]
+798	testing/deprecated_test.py .......................                       [ 44%]
+799	testing/examples/test_issue519.py .                                      [ 44%]
+800	testing/logging/test_fixture.py .........                                [ 44%]
+801	testing/logging/test_reporting.py ...................................... [ 45%]
+802	...................                                                      [ 45%]
+803	testing/python/approx.py ....                                            [ 45%]
+804	testing/python/collect.py .............................................. [ 46%]
+805	...................................                                      [ 47%]
+806	testing/python/fixtures.py ......................x...................... [ 48%]
+807	......................................x................................. [ 50%]
+808	........................................................................ [ 51%]
+809	.......................................                                  [ 52%]
+810	testing/python/integration.py ................                           [ 52%]
+811	testing/python/metafunc.py ............................................. [ 53%]
+812	...........................                                              [ 54%]
+813	testing/python/raises.py ......                                          [ 54%]
+814	testing/python/raises_group.py ..                                        [ 54%]
+815	testing/python/show_fixtures_per_test.py ..........                      [ 54%]
+816	testing/test_assertion.py .............................................. [ 55%]
+817	testing/test_assertion.py:2524: PytestFDWarning: ***** 6 FD leakage detected
+818	('DEL', '/dev/shm/sem.K9C3XH')
+819	('DEL', '/dev/shm/sem.6JVuxo')
+820	('DEL', '/dev/shm/sem.snopZz')
+821	('DEL', '/dev/shm/sem.o2oiO3')
+822	('DEL', '/dev/shm/sem.vD6agI')
+823	('DEL', '/dev/shm/sem.d5Dcz3')
+824	*** Before:
+825	('rtd', '/')
+826	('0', '/dev/null')
+827	('3', '/dev/null')
+828	('4', '/dev/null')
+829	('10', '/dev/null')
+830	('11', '/dev/null')
+831	('12', '/dev/null')
+832	*** After:
+833	('rtd', '/')
+834	('DEL', '/dev/shm/sem.K9C3XH')
+835	('DEL', '/dev/shm/sem.6JVuxo')
+836	('DEL', '/dev/shm/sem.snopZz')
+837	('DEL', '/dev/shm/sem.o2oiO3')
+838	('DEL', '/dev/shm/sem.vD6agI')
+839	('DEL', '/dev/shm/sem.d5Dcz3')
+840	('0', '/dev/null')
+841	('3', '/dev/null')
+842	('4', '/dev/null')
+843	('10', '/dev/null')
+844	('11', '/dev/null')
+845	('12', '/dev/null')
+846	***** 6 FD leakage detected
+847	*** function testing/test_assertion.py:2523: test_exception_handling_no_traceback
+848	See issue #2366
+849	  def test_exception_handling_no_traceback(pytester: Pytester) -> None:
+850	...........................................                              [ 56%]
+851	testing/test_assertrewrite.py .......................................... [ 57%]
+852	.....................                                                    [ 57%]
+853	testing/test_cacheprovider.py .......................................... [ 58%]
+854	.........................                                                [ 58%]
+855	testing/test_capture.py ......x......................................    [ 59%]
+856	testing/test_collect_imported_tests.py ...                               [ 59%]
+857	testing/test_collection.py ................x............................ [ 60%]
+858	.................s................s.....s...........................     [ 62%]
+859	testing/test_config.py ...................................x............. [ 63%]
+860	........................................................................ [ 64%]
+861	........................................................................ [ 66%]
+862	...........................................                              [ 67%]
+863	testing/test_conftest.py .............ss................................ [ 68%]
+864	..                                                                       [ 68%]
+865	testing/test_debugging.py .............                                  [ 68%]
+866	testing/test_doctest.py ................................................ [ 69%]
+867	...........s......................x..................................... [ 70%]
+868	............................                                             [ 71%]
+869	testing/test_error_diffs.py ............                                 [ 71%]
+870	testing/test_faulthandler.py ......                                      [ 71%]
+871	testing/test_helpconfig.py ..........                                    [ 71%]
+872	testing/test_junitxml.py ............................................... [ 72%]
+873	........................................................................ [ 74%]
+874	...............                                                          [ 74%]
+875	testing/test_legacypath.py ..........                                    [ 74%]
+876	testing/test_link_resolve.py .                                           [ 74%]
+877	testing/test_main.py ...................                                 [ 75%]
+878	testing/test_mark.py ................................................... [ 76%]
+879	.................................x..................................     [ 77%]
+880	testing/test_monkeypatch.py ...s                                         [ 77%]
+881	testing/test_nodes.py ......                                             [ 77%]
+882	testing/test_parseopt.py .                                               [ 78%]
+883	testing/test_pastebin.py ....                                            [ 78%]
+884	testing/test_pathlib.py ................................................ [ 79%]
+885	.............s....................................................       [ 80%]
+886	testing/test_pluginmanager.py ....s.............                         [ 80%]
+887	testing/test_pytester.py x..................FF..........                 [ 81%]
+888	testing/test_python_path.py ......                                       [ 81%]
+889	testing/test_recwarn.py .....                                            [ 81%]
+890	testing/test_reports.py .......................                          [ 82%]
+891	testing/test_runner.py .........................x....................... [ 83%]
+892	....                                                                     [ 83%]
+893	testing/test_runner_xunit.py .............                               [ 83%]
+894	testing/test_session.py ..........................                       [ 84%]
+895	testing/test_setuponly.py ..........................                     [ 84%]
+896	testing/test_setupplan.py ...                                            [ 84%]
+897	testing/test_skipping.py ............................................... [ 85%]
+898	............................................................             [ 86%]
+899	testing/test_stepwise.py ..................                              [ 87%]
+900	testing/test_subtests.py ...................................             [ 87%]
+901	testing/test_terminal.py ............................................... [ 88%]
+902	........................................................................ [ 90%]
+903	....................................................s...                 [ 91%]
+904	testing/test_threadexception.py ........                                 [ 91%]
+905	testing/test_tmpdir.py .............................                     [ 92%]
+906	testing/test_unittest.py .......................sssssss................. [ 93%]
+907	...............................                                          [ 93%]
+908	testing/test_unraisableexception.py .......                              [ 94%]
+909	testing/test_warning_types.py .                                          [ 94%]
+910	testing/test_warnings.py .....s...............sss....................... [ 94%]
+911	..                                                                       [ 95%]
+912	testing/acceptance_test.py .....                                         [ 95%]
+913	testing/logging/test_fixture.py .                                        [ 95%]
+914	testing/python/collect.py .                                              [ 95%]
+915	testing/python/fixtures.py x.                                            [ 95%]
+916	testing/test_assertion.py ............                                   [ 95%]
+917	testing/test_assertrewrite.py ............s.                             [ 95%]
+918	testing/test_capture.py .........................                        [ 96%]
+919	testing/test_collection.py ...                                           [ 96%]
+920	testing/test_config.py ....                                              [ 96%]
+921	testing/test_debugging.py ............X.......XX..........s......X....XX [ 97%]
+922	                                                                         [ 97%]
+923	testing/test_faulthandler.py ......                                      [ 97%]
+924	testing/test_helpconfig.py ....                                          [ 97%]
+925	testing/test_legacypath.py .                                             [ 97%]
+926	testing/test_meta.py ................................................... [ 98%]
+927	...........................                                              [ 99%]
+928	testing/test_pytester.py .......                                         [ 99%]
+929	testing/test_recwarn.py .                                                [ 99%]
+930	testing/test_reports.py .                                                [ 99%]
+931	testing/test_subtests.py ..                                              [ 99%]
+932	testing/test_terminal.py ....                                            [ 99%]
+933	testing/test_unittest.py s.                                              [ 99%]
+934	testing/test_unraisableexception.py .......                              [ 99%]
+935	testing/test_warnings.py ................                                [100%]
+936
+937	=================================== FAILURES ===================================
+938	________________________ test_popen_honors_explicit_env ________________________
+939
+940	pytester = <Pytester PosixPath('/tmp/pytest-of-runner/pytest-0/test_popen_honors_explicit_env0')>
+941
+942	    def test_popen_honors_explicit_env(pytester: Pytester) -> None:
+943	        proc = pytester.popen(
+944	            [
+945	                sys.executable,
+946	                "-c",
+947	                "import os; print(os.environ.get('PYTESTER_POPEN_ENV', 'missing'))",
+948	            ],
+949	            stdout=subprocess.PIPE,
+950	            stderr=subprocess.PIPE,
+951	            env={**os.environ, "PYTESTER_POPEN_ENV": "explicit"},
+952	        )
+953	>       stdout, stderr = proc.communicate()
+954
+955	/home/runner/work/pytest/pytest/testing/test_pytester.py:688:
+956	_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+957	/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/subprocess.py:1154: in communicate
+958	    stdout, stderr = self._communicate(input, endtime, timeout)
+959	_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+960
+961	self = <Popen: returncode: None args: ['/home/runner/work/pytest/pytest/.tox/py310-...>
+962	input = None, endtime = None, orig_timeout = None
+963
+964	    def _communicate(self, input, endtime, orig_timeout):
+965	        if self.stdin and not self._communication_started:
+966	            # Flush stdio buffer.  This might block, if the user has
+967	            # been writing to .stdin in an uncontrolled fashion.
+968	            try:
+969	>               self.stdin.flush()
+970	E               ValueError: flush of closed file
+971
+972	/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/subprocess.py:1973: ValueError
+973	________________ test_popen_default_env_adds_cwd_to_pythonpath _________________
+974
+975	pytester = <Pytester PosixPath('/tmp/pytest-of-runner/pytest-0/test_popen_default_env_adds_cwd_to_pythonpath0')>
+976
+977	    def test_popen_default_env_adds_cwd_to_pythonpath(pytester: Pytester) -> None:
+978	        proc = pytester.popen(
+979	            [sys.executable, "-c", "import os; print(os.environ['PYTHONPATH'])"],
+980	            stdout=subprocess.PIPE,
+981	            stderr=subprocess.PIPE,
+982	        )
+983	>       stdout, stderr = proc.communicate()
+984
+985	/home/runner/work/pytest/pytest/testing/test_pytester.py:699:
+986	_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+987	/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/subprocess.py:1154: in communicate
+988	    stdout, stderr = self._communicate(input, endtime, timeout)
+989	_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+990
+991	self = <Popen: returncode: None args: ['/home/runner/work/pytest/pytest/.tox/py310-...>
+992	input = None, endtime = None, orig_timeout = None
+993
+994	    def _communicate(self, input, endtime, orig_timeout):
+995	        if self.stdin and not self._communication_started:
+996	            # Flush stdio buffer.  This might block, if the user has
+997	            # been writing to .stdin in an uncontrolled fashion.
+998	            try:
+999	>               self.stdin.flush()
+1000	E               ValueError: flush of closed file
+1001
+1002	/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/subprocess.py:1973: ValueError
+1003	=============================== warnings summary ===============================
+1004	testing/python/fixtures.py::TestShowFixtures::test_show_fixtures_deprecated_nodeid_fixture
+1005	  /tmp/pytest-of-runner/pytest-0/test_show_fixtures_deprecated_nodeid_fixture0/conftest.py:4: PytestRemovedIn10Warning: Passing nodeid to _register_fixture is deprecated. Pass node instead for fixture scoping.
+1006	    session._fixturemanager._register_fixture(
+1007
+1008	testing/python/fixtures.py::TestShowFixtures::test_show_fixtures_deprecated_nodeid_fixture
+1009	  /home/runner/work/pytest/pytest/.tox/py310-lsof-numpy-pexpect-coverage/lib/python3.10/site-packages/_pytest/fixtures.py:2114: PytestRemovedIn10Warning: Passing baseid to FixtureDef is deprecated. Pass node instead for fixture scoping.
+1010	    fixture_def = FixtureDef(
+1011
+1012	-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+1013	=================================== XPASSES ====================================
+1014	-------- generated xml file: /home/runner/work/pytest/pytest/junit.xml ---------
+1015	=========================== short test summary info ============================
+1016	FAILED testing/test_pytester.py::test_popen_honors_explicit_env - ValueError: flush of closed file
+1017	FAILED testing/test_pytester.py::test_popen_default_env_adds_cwd_to_pythonpath - ValueError: flush of closed file
+1018	XPASS testing/_py/test_local.py::TestLocalPath::test_make_numbered_dir_multiprocess_safe - #11603
+1019	XPASS testing/test_debugging.py::TestPDB::test_pdb_interaction_capturing_simple - #10042
+1020	XPASS testing/test_debugging.py::TestPDB::test_pdb_interaction_capturing_twice - #10042
+1021	XPASS testing/test_debugging.py::TestPDB::test_pdb_with_injected_do_debug - #10042
+1022	XPASS testing/test_debugging.py::TestDebuggingBreakpoints::test_pdb_not_altered - #10042
+1023	XPASS testing/test_debugging.py::test_pdb_suspends_fixture_capturing[capfd] - #10042
+1024	XPASS testing/test_debugging.py::test_pdb_suspends_fixture_capturing[capsys] - #10042
+1025	= 2 failed, 4798 passed, 52 skipped, 13 xfailed, 7 xpassed, 2 warnings in 393.09s (0:06:33) =
+1026	py310-lsof-numpy-pexpect-coverage: exit 1 (395.45 seconds) /home/runner/work/pytest/pytest> coverage run -m pytest --junitxml=junit.xml --lsof pid=2607
+1027	  py310-lsof-numpy-pexpect-coverage: FAIL code 1 (400.86=setup[5.41]+cmd[395.45] seconds)
+1028	  evaluation failed :( (400.95 seconds)
+1029	##[error]Process completed with exit code 1.
+1030	Post job cleanup.
+1031	##[start-action display=Install uv;id=__5ad31e1b-39fb-4f01-9c10-3bfa8afc630b.__astral-sh_setup-uv]
+1032	##[end-action id=__5ad31e1b-39fb-4f01-9c10-3bfa8afc630b.__astral-sh_setup-uv;outcome=skipped;conclusion=skipped;duration_ms=0]
+1033	Post job cleanup.
+1034	[command]/usr/bin/git version
+1035	git version 2.56.1
+1036	Temporarily overriding HOME='/home/runner/work/_temp/e36bd9e4-944d-401c-aef4-c9f018aaa254' before making global git config changes
+1037	Adding repository directory to the temporary git global config as a safe directory
+1038	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/pytest/pytest
+1039	Removing SSH command configuration
+1040	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+1041	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+1042	Removing HTTP extra header
+1043	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+1044	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+1045	Removing includeIf entries pointing to credentials config files
+1046	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+1047	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+1048	Cleaning up orphan processes

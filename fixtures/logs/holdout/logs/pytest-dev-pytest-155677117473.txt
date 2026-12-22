@@ -1,0 +1,243 @@
+0	Dependabot encountered an error performing the update
+0
+0	Error: The updater encountered one or more errors.
+0
+0	For more information see: https://github.com/pytest-dev/pytest/network/updates/1802532578 (write access to the repository is required to view the log)
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261207.648
+5	Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+6	Build Date: 2026-12-07T12:11:09Z
+7	Worker ID: {645a29d6-0c10-4bae-ac2e-d0d17f1c58fe}
+8	Region: centralus
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	26.04.1
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-26.04
+18	Version: 20261214.36.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Contents: read
+24	Metadata: read
+25	Packages: read
+26	##[endgroup]
+27	Secret source: None
+28	Cache mode: read
+29	Prepare workflow directory
+30	Prepare all required actions
+31	Getting action download info
+32	Download action repository 'github/dependabot-action@main' (SHA:d2cc5de30c2d9fd70730ccd8e8c7b0d90297a6b6)
+33	Complete job name: Dependabot
+34	##[group]Run sudo -n rm -rf -- /usr/local/lib/android /usr/share/dotnet > /dev/null 2>&1 &
+35	sudo -n rm -rf -- /usr/local/lib/android /usr/share/dotnet > /dev/null 2>&1 &
+36	shell: /usr/bin/bash -e {0}
+37	##[endgroup]
+38	##[group]Run mkdir -p  ./dependabot-job-1802532578-1797661143
+39	mkdir -p  ./dependabot-job-1802532578-1797661143
+40	shell: /usr/bin/bash -e {0}
+41	##[endgroup]
+42	##[group]Run github/dependabot-action@main
+43	env:
+44	  DEPENDABOT_DISABLE_CLEANUP: 1
+45	  DEPENDABOT_ENABLE_CONNECTIVITY_CHECK: 0
+46	  GITHUB_TOKEN: [REDACTED]
+47	  GITHUB_DEPENDABOT_JOB_TOKEN: [REDACTED]
+48	  GITHUB_DEPENDABOT_CRED_TOKEN: [REDACTED]
+49	  GITHUB_REGISTRIES_PROXY: ***
+50	##[endgroup]
+51	🤖 ~ starting update ~
+52	Fetching job details
+53	##[group]Pulling updater images
+54	Pulling image ghcr.io/dependabot/dependabot-updater-uv:68fa0bf36e52e516f94afe7ea1861449a6913188 (attempt 1)...
+55	Successfully sent metric (dependabot.action.ghcr_image_pull) to remote API endpoint
+56	Pulled image ghcr.io/dependabot/dependabot-updater-uv:68fa0bf36e52e516f94afe7ea1861449a6913188
+57	Pulling image ghcr.io/dependabot/proxy:v2.0.20261209165351@sha256:34a3aa26d6030d26d0332063667f5ab5e61c86865ab4fef297c8bd376738353b (attempt 1)...
+58	Successfully sent metric (dependabot.action.ghcr_image_pull) to remote API endpoint
+59	Pulled image ghcr.io/dependabot/proxy:v2.0.20261209165351@sha256:34a3aa26d6030d26d0332063667f5ab5e61c86865ab4fef297c8bd376738353b
+60	##[endgroup]
+61	Starting update process
+62	Created proxy container: a667db6e32bfdc69c8d09f215e24373aaf92804323c75237b3948121e5234ff9
+63	  proxy | 2026/12/19 06:21:47 proxy starting, commit: e4f3a32cbca2fefba56a608b08b08b4380317ca3
+64	  proxy | 2026/12/19 06:21:47 Listening (:1080)
+65	Created container: 962837a7230524e58c9b53d65a9eec01331509a3799a387a675a7aa61e4ea5bd
+66	Started container 962837a7230524e58c9b53d65a9eec01331509a3799a387a675a7aa61e4ea5bd
+67	updater | Updating certificates in /etc/ssl/certs...
+68	updater | rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+69	updater | 1 added, 0 removed; done.
+70	updater | Running hooks in /etc/ca-certificates/update.d...
+71	updater | done.
+72	updater | fetch_files command is no longer used directly
+73	updater | 2026/12/19 06:21:50 INFO <job_1802532578> Starting job processing
+74	updater | 2026/12/19 06:21:50 INFO <job_1802532578> Job definition: {"job":{"command":"security","allowed-updates":[{"dependency-type":"direct","update-type":"all"}],"commit-message-options":{"prefix":null,"prefix-development":null,"include-scope":null},"credentials-metadata":[{"type":"git_source","host":"github.com"}],"debug":null,"dependencies":["setuptools"],"dependency-groups":[],"dependency-group-to-refresh":null,"existing-pull-requests":[],"existing-group-pull-requests":[],"experiments":{"record-ecosystem-versions":true,"record-update-job-unknown-error":true,"github-actions-lockfile":true,"async-retry":true,"automatic-github-packages-auth":true,"azure-registry-backup":true,"blocked-versions":true,"enable-npmrc-credential-generation":true,"enable-yarn-berry-conflicting-dependencies":true,"maven-wrapper-updater":true,"prioritize-scm-source":true,"proxy-egress-enforce":true,"proxy-egress-observe":true,"workflow-job-summary":true},"ignore-conditions":[],"lockfile-only":false,"package
+75	  proxy | 2026/12/19 06:21:50 [002] GET https://github.com:443/pytest-dev/pytest.git/info/refs?service=git-upload-pack
+76	  proxy | 2026/12/19 06:21:50 [002] * authenticating git server request (host: github.com)
+77	  proxy | 2026/12/19 06:21:50 [002] 200 https://github.com:443/pytest-dev/pytest.git/info/refs?service=git-upload-pack
+78	updater | 2026/12/19 06:21:51 INFO <job_1802532578> Started process PID: 941 with command: {} git clone --no-tags --depth 1 --recurse-submodules --shallow-submodules https://github.com/pytest-dev/pytest /home/dependabot/dependabot-updater/repo {}
+79	  proxy | 2026/12/19 06:21:51 [004] GET https://github.com:443/pytest-dev/pytest/info/refs?service=git-upload-pack
+80	  proxy | 2026/12/19 06:21:51 [004] * authenticating git server request (host: github.com)
+81	  proxy | 2026/12/19 06:21:51 [004] 200 https://github.com:443/pytest-dev/pytest/info/refs?service=git-upload-pack
+82	  proxy | 2026/12/19 06:21:51 [005] POST https://github.com:443/pytest-dev/pytest/git-upload-pack
+83	  proxy | 2026/12/19 06:21:51 [005] * authenticating git server request (host: github.com)
+84	  proxy | 2026/12/19 06:21:51 [005] 200 https://github.com:443/pytest-dev/pytest/git-upload-pack
+85	  proxy | 2026/12/19 06:21:51 [006] POST https://github.com:443/pytest-dev/pytest/git-upload-pack
+86	  proxy | 2026/12/19 06:21:51 [006] * authenticating git server request (host: github.com)
+87	  proxy | 2026/12/19 06:21:51 [006] 200 https://github.com:443/pytest-dev/pytest/git-upload-pack
+88	updater | 2026/12/19 06:21:51 INFO <job_1802532578> Process PID: 941 completed with status: pid 941 exit 0
+89	2026/12/19 06:21:51 INFO <job_1802532578> Total execution time: 0.77 seconds
+90	updater | 2026/12/19 06:21:51 INFO <job_1802532578> Started process PID: 983 with command: {} git -C /home/dependabot/dependabot-updater/repo ls-files --stage {}
+91	updater | 2026/12/19 06:21:51 INFO <job_1802532578> Process PID: 983 completed with status: pid 983 exit 0
+92	updater | 2026/12/19 06:21:51 INFO <job_1802532578> Total execution time: 0.0 seconds
+93	updater | 2026/12/19 06:21:51 INFO <job_1802532578> Started process PID: 1077 with command: {} git rev-parse HEAD {}
+94	updater | 2026/12/19 06:21:51 INFO <job_1802532578> Process PID: 1077 completed with status: pid 1077 exit 0
+95	2026/12/19 06:21:51 INFO <job_1802532578> Total execution time: 0.0 seconds
+96	updater | 2026/12/19 06:21:51 INFO <job_1802532578> DEBUG filter_excluded: entries=31, exclude_paths=[]
+97	updater | 2026/12/19 06:21:51 INFO <job_1802532578> DEBUG filter_excluded: entries=11, exclude_paths=[]
+98	updater | 2026/12/19 06:21:51 INFO <job_1802532578> DEBUG filter_excluded: entries=10, exclude_paths=[]
+99	updater | 2026/12/19 06:21:51 INFO <job_1802532578> DEBUG filter_excluded: entries=7, exclude_paths=[]
+100	updater | 2026/12/19 06:21:51 INFO <job_1802532578> DEBUG filter_excluded: entries=40, exclude_paths=[]
+101	updater | 2026/12/19 06:21:51 INFO <job_1802532578> DEBUG filter_excluded: entries=1, exclude_paths=[]
+102	updater | 2026/12/19 06:21:51 INFO <job_1802532578> DEBUG filter_excluded: entries=1, exclude_paths=[]
+103	updater | 2026/12/19 06:21:51 INFO <job_1802532578> DEBUG filter_excluded: entries=10, exclude_paths=[]
+104	updater | 2026/12/19 06:21:51 INFO <job_1802532578> DEBUG filter_excluded: entries=3, exclude_paths=[]
+105	updater | 2026/12/19 06:21:51 INFO <job_1802532578> DEBUG filter_excluded: entries=67, exclude_paths=[]
+106	updater | 2026/12/19 06:21:51 INFO <job_1802532578> Dependabot is using Python version '3.10.22'.
+107	  proxy | 2026/12/19 06:21:52 [008] POST /update_jobs/1802532578/record_ecosystem_versions
+108	  proxy | 2026/12/19 06:21:52 [008] 204 /update_jobs/1802532578/record_ecosystem_versions
+109	updater | 2026/12/19 06:21:52 INFO <job_1802532578> Base commit SHA: 9769a73f607cdee3cbf08c79d4ad6b4c38b88b86
+110	2026/12/19 06:21:52 INFO <job_1802532578> Finished job processing
+111	updater | 2026/12/19 06:21:52 INFO <job_1802532578> Starting job processing
+112	  proxy | 2026/12/19 06:21:52 [010] GET /update_jobs/1802532578/blocked_versions?package-manager=uv
+113	  proxy | 2026/12/19 06:21:52 [010] 200 /update_jobs/1802532578/blocked_versions?package-manager=uv
+114	updater | 2026/12/19 06:21:52 INFO <job_1802532578> Started process PID: 1085 with command: {} pyenv exec uv --version {}
+115	updater | 2026/12/19 06:21:52 INFO <job_1802532578> Process PID: 1085 completed with status: pid 1085 exit 0
+116	updater | 2026/12/19 06:21:52 INFO <job_1802532578> Total execution time: 0.05 seconds
+117	2026/12/19 06:21:52 INFO <job_1802532578> Package manager uv, Info : uv 0.13.7 (x86_64-unknown-linux-gnu)
+118
+119	updater | 2026/12/19 06:21:52 INFO <job_1802532578> Started process PID: 1132 with command: {} pyenv exec python --version {}
+120	updater | 2026/12/19 06:21:52 INFO <job_1802532578> Process PID: 1132 completed with status: pid 1132 exit 0
+121	2026/12/19 06:21:52 INFO <job_1802532578> Total execution time: 0.06 seconds
+122	updater | 2026/12/19 06:21:52 INFO <job_1802532578> Started process PID: 1179 with command: pyenv exec python3 /opt/python/run.py
+123	updater | 2026/12/19 06:21:55 INFO <job_1802532578> Process PID: 1179 completed with status: pid 1179 exit 0
+124	2026/12/19 06:21:55 INFO <job_1802532578> Total execution time: 2.54 seconds
+125	  proxy | 2026/12/19 06:21:55 [012] POST /update_jobs/1802532578/update_dependency_list
+126	  proxy | 2026/12/19 06:21:55 [012] 204 /update_jobs/1802532578/update_dependency_list
+127	  proxy | 2026/12/19 06:21:55 [014] POST /update_jobs/1802532578/increment_metric
+128	  proxy | 2026/12/19 06:21:55 [014] 204 /update_jobs/1802532578/increment_metric
+129	updater | 2026/12/19 06:21:55 INFO <job_1802532578> Starting security update job for pytest-dev/pytest
+130	updater | 2026/12/19 06:21:55 INFO <job_1802532578> Checking if setuptools 80.9.0 needs updating
+131	updater | 2026/12/19 06:21:55 INFO <job_1802532578> Fetching release information from json registry at https://pypi.org/pypi/ for setuptools
+132	  proxy | 2026/12/19 06:21:55 [016] GET https://pypi.org:443/pypi/setuptools/json
+133	  proxy | 2026/12/19 06:21:55 [016] 200 https://pypi.org:443/pypi/setuptools/json
+134	updater | 2026/12/19 06:21:55 INFO <job_1802532578> Filtered out 10 yanked versions
+135	updater | 2026/12/19 06:21:55 INFO <job_1802532578> Filtered out 16 pre-release versions
+136	updater | 2026/12/19 06:21:55 INFO <job_1802532578> Latest version is 84.2.1
+137	  proxy | 2026/12/19 06:21:55 [018] GET https://pypi.org:443/pypi/pytest/json/
+138	  proxy | 2026/12/19 06:21:55 [018] 301 https://pypi.org:443/pypi/pytest/json/
+139	  proxy | 2026/12/19 06:21:55 [020] GET https://pypi.org:443/pypi/pytest/json
+140	  proxy | 2026/12/19 06:21:55 [020] 200 https://pypi.org:443/pypi/pytest/json
+141	updater | 2026/12/19 06:21:55 INFO <job_1802532578> Filtered out 10 yanked versions
+142	updater | 2026/12/19 06:21:56 INFO <job_1802532578> Fetching release information from json registry at https://pypi.org/pypi/ for setuptools
+143	  proxy | 2026/12/19 06:21:56 [022] GET https://pypi.org:443/pypi/setuptools/json
+144	  proxy | 2026/12/19 06:21:56 [022] 200 https://pypi.org:443/pypi/setuptools/json (cached)
+145	updater | 2026/12/19 06:21:56 INFO <job_1802532578> Filtered out 10 yanked versions
+146	updater | 2026/12/19 06:21:56 INFO <job_1802532578> Requirements to unlock own
+147	2026/12/19 06:21:56 INFO <job_1802532578> Requirements update strategy widen_ranges
+148	updater | 2026/12/19 06:21:56 INFO <job_1802532578> Updating setuptools from 80.9.0 to 84.1.0
+149	updater | 2026/12/19 06:21:56 INFO <job_1802532578> Started process PID: 1227 with command: {} pyenv versions {}
+150	updater | 2026/12/19 06:21:56 INFO <job_1802532578> Process PID: 1227 completed with status: pid 1227 exit 0
+151	2026/12/19 06:21:56 INFO <job_1802532578> Total execution time: 0.09 seconds
+152	updater | 2026/12/19 06:21:56 INFO <job_1802532578> Started process PID: 1333 with command: {} tar -axf /usr/local/.pyenv/versions/3.10.22.tar.zst -C /usr/local/.pyenv/versions {}
+153	updater | 2026/12/19 06:21:57 INFO <job_1802532578> Process PID: 1333 completed with status: pid 1333 exit 0
+154	2026/12/19 06:21:57 INFO <job_1802532578> Total execution time: 0.45 seconds
+155	  proxy | 2026/12/19 06:21:57 [024] POST /update_jobs/1802532578/record_update_job_unknown_error
+156	  proxy | 2026/12/19 06:21:57 [024] 204 /update_jobs/1802532578/record_update_job_unknown_error
+157	  proxy | 2026/12/19 06:21:57 [026] POST /update_jobs/1802532578/record_update_job_error
+158	  proxy | 2026/12/19 06:21:57 [026] 204 /update_jobs/1802532578/record_update_job_error
+159	  proxy | 2026/12/19 06:21:57 [028] POST /update_jobs/1802532578/increment_metric
+160	  proxy | 2026/12/19 06:21:57 [028] 204 /update_jobs/1802532578/increment_metric
+161	  proxy | 2026/12/19 06:21:57 [030] POST /update_jobs/1802532578/record_update_job_unknown_error
+162	  proxy | 2026/12/19 06:21:57 [030] 204 /update_jobs/1802532578/record_update_job_unknown_error
+163	updater | 2026/12/19 06:21:57 ERROR <job_1802532578> Error processing setuptools (RuntimeError)
+164	2026/12/19 06:21:57 ERROR <job_1802532578> No files have changed!
+165	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/uv/lib/dependabot/uv/file_updater.rb:26:in 'Dependabot::Uv::FileUpdater#updated_dependency_files'
+166	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/call_validation.rb:331:in 'UnboundMethod#bind_call'
+167	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/call_validation.rb:331:in 'T::Private::Methods::CallValidation.validate_call'
+168	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/_methods.rb:463:in 'block in Dependabot::Uv::FileUpdater#_on_method_added'
+169	updater | 2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/lib/dependabot/dependency_change_builder.rb:186:in 'Dependabot::DependencyChangeBuilder#generate_dependency_files'
+170	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/call_validation.rb:331:in 'UnboundMethod#bind_call'
+171	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/call_validation.rb:331:in 'T::Private::Methods::CallValidation.validate_call'
+172	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/_methods.rb:463:in 'block in Dependabot::DependencyChangeBuilder#_on_method_added'
+173	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/lib/dependabot/dependency_change_builder.rb:95:in 'Dependabot::DependencyChangeBuilder#run'
+174	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/call_validation.rb:331:in 'UnboundMethod#bind_call'
+175	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/call_validation.rb:331:in 'T::Private::Methods::CallValidation.validate_call'
+176	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/_methods.rb:463:in 'block in Dependabot::DependencyChangeBuilder#_on_method_added'
+177	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/lib/dependabot/dependency_change_builder.rb:50:in 'Dependabot::DependencyChangeBuilder.create_from'
+178	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/call_validation.rb:331:in 'UnboundMethod#bind_call'
+179	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/call_validation.rb:331:in 'T::Private::Methods::CallValidation.validate_call'
+180	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/_methods.rb:463:in 'block in Dependabot::DependencyChangeBuilder._on_method_added'
+181	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/lib/dependabot/updater/operations/create_security_update_pull_request.rb:178:in 'Dependabot::Updater::Operations::CreateSecurityUpdatePullRequest#check_and_create_pull_request'
+182	updater | 2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/call_validation.rb:331:in 'UnboundMethod#bind_call'
+183	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/call_validation.rb:331:in 'T::Private::Methods::CallValidation.validate_call'
+184	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/_methods.rb:463:in 'block in Dependabot::Updater::Operations::CreateSecurityUpdatePullRequest#_on_method_added'
+185	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/lib/dependabot/updater/operations/create_security_update_pull_request.rb:98:in 'Dependabot::Updater::Operations::CreateSecurityUpdatePullRequest#check_and_create_pr_with_error_handling'
+186	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/call_validation.rb:331:in 'UnboundMethod#bind_call'
+187	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/call_validation.rb:331:in 'T::Private::Methods::CallValidation.validate_call'
+188	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/_methods.rb:463:in 'block in Dependabot::Updater::Operations::CreateSecurityUpdatePullRequest#_on_method_added'
+189	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/lib/dependabot/updater/operations/create_security_update_pull_request.rb:71:in 'block in Dependabot::Updater::Operations::CreateSecurityUpdatePullRequest#perform'
+190	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/lib/dependabot/updater/operations/create_security_update_pull_request.rb:71:in 'Array#each'
+191	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/lib/dependabot/updater/operations/create_security_update_pull_request.rb:71:in 'Dependabot::Updater::Operations::CreateSecurityUpdatePullRequest#perform'
+192	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/call_validation.rb:331:in 'UnboundMethod#bind_call'
+193	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/call_validation.rb:331:in 'T::Private::Methods::CallValidation.validate_call'
+194	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/_methods.rb:463:in 'block in Dependabot::Updater::Operations::CreateSecurityUpdatePullRequest#_on_method_added'
+195	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/lib/dependabot/updater.rb:61:in 'Dependabot::Updater#run'
+196	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/call_validation.rb:331:in 'UnboundMethod#bind_call'
+197	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/call_validation.rb:331:in 'T::Private::Methods::CallValidation.validate_call'
+198	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/_methods.rb:463:in 'block in Dependabot::Updater#_on_method_added'
+199	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/lib/dependabot/update_files_command.rb:53:in 'block in Dependabot::UpdateFilesCommand#perform_job'
+200	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/opentelemetry-api-1.11.0/lib/opentelemetry/trace/tracer.rb:37:in 'block in OpenTelemetry::Trace::Tracer#in_span'
+201	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/opentelemetry-api-1.11.0/lib/opentelemetry/trace.rb:70:in 'block in OpenTelemetry::Trace#with_span'
+202	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/opentelemetry-api-1.11.0/lib/opentelemetry/context.rb:88:in 'OpenTelemetry::Context.with_value'
+203	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/opentelemetry-api-1.11.0/lib/opentelemetry/trace.rb:70:in 'OpenTelemetry::Trace#with_span'
+204	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/opentelemetry-api-1.11.0/lib/opentelemetry/trace/tracer.rb:37:in 'OpenTelemetry::Trace::Tracer#in_span'
+205	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/lib/dependabot/update_files_command.rb:30:in 'Dependabot::UpdateFilesCommand#perform_job'
+206	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/call_validation.rb:331:in 'UnboundMethod#bind_call'
+207	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/call_validation.rb:331:in 'T::Private::Methods::CallValidation.validate_call'
+208	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/_methods.rb:463:in 'block in Dependabot::UpdateFilesCommand#_on_method_added'
+209	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/lib/dependabot/base_command.rb:43:in 'Dependabot::BaseCommand#run'
+210	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/call_validation_2_7.rb:652:in 'UnboundMethod#bind_call'
+211	2026/12/19 06:21:57 ERROR <job_1802532578> /home/dependabot/dependabot-updater/vendor/ruby/4.0.0/gems/sorbet-runtime-0.6.13449/lib/types/private/methods/call_validation_2_7.rb:652:in 'block in Dependabot::BaseCommand#create_validator_procedure_fast0'
+212	2026/12/19 06:21:57 ERROR <job_1802532578> bin/update_files.rb:48:in '<main>'
+213	  proxy | 2026/12/19 06:21:57 [032] POST /update_jobs/1802532578/record_ecosystem_meta
+214	  proxy | 2026/12/19 06:21:57 [032] 204 /update_jobs/1802532578/record_ecosystem_meta
+215	  proxy | 2026/12/19 06:21:57 [034] PATCH /update_jobs/1802532578/mark_as_processed
+216	  proxy | 2026/12/19 06:21:58 [034] 204 /update_jobs/1802532578/mark_as_processed
+217	updater | 2026/12/19 06:21:58 INFO <job_1802532578> Finished job processing
+218	updater | 2026/12/19 06:21:58 INFO Results:
+219	Dependabot encountered '1' error(s) during execution, please check the logs for more details.
+220	+--------------------------------------------+
+221	|       Dependencies failed to update        |
+222	+------------+---------------+---------------+
+223	| Dependency | Error Type    | Error Details |
+224	+------------+---------------+---------------+
+225	| setuptools | unknown_error | null          |
+226	+------------+---------------+---------------+
+227	Failure running container 962837a7230524e58c9b53d65a9eec01331509a3799a387a675a7aa61e4ea5bd: Error: Command failed with exit code 1: /bin/sh -c $DEPENDABOT_HOME/dependabot-updater/bin/run update_files
+228	Cleaned up container 962837a7230524e58c9b53d65a9eec01331509a3799a387a675a7aa61e4ea5bd
+229	  proxy | 2026/12/19 06:22:00 1/18 calls cached (5%)
+230	  proxy | 2026/12/19 06:22:00 Posting metrics to remote API endpoint
+231	##[error]Dependabot encountered an error performing the update
+232
+233	Error: The updater encountered one or more errors.
+234
+235	For more information see: https://github.com/pytest-dev/pytest/network/updates/1802532578 (write access to the repository is required to view the log)
+236	🤖 ~ finished: error reported to Dependabot ~
+237	Post job cleanup.
+238	Cleaning up orphan processes

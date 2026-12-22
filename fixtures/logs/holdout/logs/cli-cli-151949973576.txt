@@ -1,0 +1,407 @@
+0	Process completed with exit code 2.
+1371
+1372	No VM guests are running outdated hypervisor (qemu) binaries on this host.
+1373
+1374	added 68 packages in 2s
+1375	{"issues":[{"item":"tuistory","kind":"native-probe-failed","detail":"the adapter did not retain both raw and visible fixture output","needsInstall":false,"remedy":"Select a working existing capability and rerun check; system installation is a separate user decision."}],"next":"Resolve the listed blockers; full diagnostics are in the saved report.","reportPath":"/opt/cli-exercise/preflight.json","status":"blocked"}
+1376	##[error]Process completed with exit code 2.
+2252	    url: { scheme: ["http", "https"], domain: security.debian.org }
+2253	  - kind: http-rule
+2254	    url: { scheme: ["http", "https"], domain: keyring.debian.org }
+2255	  - kind: http-rule
+2256	    url: { scheme: ["http", "https"], domain: packages.debian.org }
+2257	  - kind: http-rule
+2258	    url: { scheme: ["http", "https"], domain: debian.map.fastlydns.net }
+2259	  - kind: http-rule
+2260	    url: { scheme: ["http", "https"], domain: apt.llvm.org }
+2261
+2262	  # Fedora
+2263	  - kind: http-rule
+2264	    url: { scheme: ["https"], domain: dl.fedoraproject.org }
+2265	  - kind: http-rule
+2266	    url: { scheme: ["https"], domain: mirrors.fedoraproject.org }
+2267	  - kind: http-rule
+2268	    url: { scheme: ["https"], domain: download.fedoraproject.org }
+2269
+2270	  # CentOS
+2271	  - kind: http-rule
+2272	    url: { scheme: ["https"], domain: mirror.centos.org }
+2273	  - kind: http-rule
+2274	    url: { scheme: ["https"], domain: vault.centos.org }
+2275
+2276	  # Alpine
+2277	  - kind: http-rule
+2278	    url: { scheme: ["https"], domain: dl-cdn.alpinelinux.org }
+2279	  - kind: http-rule
+2280	    url: { scheme: ["https"], domain: pkg.alpinelinux.org }
+2281
+2282	  # Arch
+2283	  - kind: http-rule
+2284	    url: { scheme: ["https"], domain: mirror.archlinux.org }
+2285	  - kind: http-rule
+2286	    url: { scheme: ["https"], domain: archlinux.org }
+2287
+2288	  # SUSE
+2289	  - kind: http-rule
+2290	    url: { scheme: ["https"], domain: download.opensuse.org }
+2291
+2292	  # Red Hat
+2293	  - kind: http-rule
+2294	    url: { scheme: ["https"], domain: cdn.redhat.com }
+2295
+2296	  # Common Package Mirrors
+2297	  - kind: http-rule
+2298	    url: { scheme: ["https"], domain: packagecloud.io }
+2299	  - kind: http-rule
+2300	    url: { scheme: ["https"], domain: packages.cloud.google.com }
+2301
+2302	  # Microsoft Sources
+2303	  - kind: http-rule
+2304	    url: { scheme: ["https"], domain: packages.microsoft.com }
+2305
+2306	---
+2307	version: 0.0.1
+2308	rules:
+2309	  - kind: http-rule
+2310	    url: { scheme: ["https"], domain: npmjs.org }
+2311	  - kind: http-rule
+2312	    url: { scheme: ["https"], domain: npmjs.com }
+2313	  - kind: http-rule
+2314	    url: { scheme: ["https"], domain: registry.npmjs.com }
+2315	  - kind: http-rule
+2316	    url: { scheme: ["https"], domain: registry.npmjs.org }
+2317	  - kind: http-rule
+2318	    url: { scheme: ["https"], domain: skimdb.npmjs.com }
+2319	  - kind: http-rule
+2320	    url: { scheme: ["https"], domain: npm.pkg.github.com }
+2321	  - kind: http-rule
+2322	    url: { scheme: ["https"], domain: api.npms.io }
+2323	  - kind: http-rule
+2324	    url: { scheme: ["https"], domain: nodejs.org }
+2325	  - kind: http-rule
+2326	    url: { scheme: ["https"], domain: yarnpkg.com }
+2327	  - kind: http-rule
+2328	    url: { scheme: ["https"], domain: registry.yarnpkg.com }
+2329	  - kind: http-rule
+2330	    url: { scheme: ["https"], domain: repo.yarnpkg.com }
+2331	  - kind: http-rule
+2332	    url: { domain: deb.nodesource.com }
+2333	  - kind: http-rule
+2334	    url: { scheme: ["https"], domain: get.pnpm.io }
+2335	  - kind: http-rule
+2336	    url: { scheme: ["https"], domain: bun.sh }
+2337	  - kind: http-rule
+2338	    url: { scheme: ["https"], domain: deno.land }
+2339	  - kind: http-rule
+2340	    url: { scheme: ["https"], domain: registry.bower.io }
+2341	  - kind: http-rule
+2342	    url: { scheme: ["https"], domain: binaries.prisma.sh }
+2343	  - kind: http-rule
+2344	    url: { scheme: ["https"], domain: aspire.dev }
+2345
+2346	---
+2347	version: 0.0.1
+2348	rules:
+2349	  - kind: http-rule
+2350	    url: { scheme: ["https"], domain: cpan.org }
+2351	  - kind: http-rule
+2352	    url: { scheme: ["https"], domain: www.cpan.org }
+2353	  - kind: http-rule
+2354	    url: { scheme: ["https"], domain: metacpan.org }
+2355	  - kind: http-rule
+2356	    url: { scheme: ["https"], domain: cpan.metacpan.org }
+2357
+2358	---
+2359	version: 0.0.1
+2360	rules:
+2361	  - kind: http-rule
+2362	    url: { scheme: ["https"], domain: repo.packagist.org }
+2363	  - kind: http-rule
+2364	    url: { scheme: ["https"], domain: packagist.org }
+2365	  - kind: http-rule
+2366	    url: { scheme: ["https"], domain: getcomposer.org }
+2367
+2368	---
+2369	version: 0.0.1
+2370	rules:
+2371	  - kind: http-rule
+2372	    url: { scheme: ["https"], domain: playwright.download.prss.microsoft.com }
+2373	  - kind: http-rule
+2374	    url: { scheme: ["https"], domain: cdn.playwright.dev }
+2375	  - kind: http-rule
+2376	    url: { scheme: ["https"], domain: playwright.azureedge.net }
+2377	  - kind: http-rule
+2378	    url: { scheme: ["https"], domain: playwright-akamai.azureedge.net }
+2379	  - kind: http-rule
+2380	    url: { scheme: ["https"], domain: playwright-verizon.azureedge.net }
+2381	  - kind: http-rule
+2382	    url:
+2383	      scheme: ["https"]
+2384	      domain: storage.googleapis.com
+2385	      path: "/chrome-for-testing-public"
+2386
+2387	---
+2388	version: 0.0.1
+2389	rules:
+2390	  - kind: http-rule
+2391	    url: { scheme: ["https"], domain: pypi.python.org }
+2392	  - kind: http-rule
+2393	    url: { scheme: ["https"], domain: pypi.org }
+2394	  - kind: http-rule
+2395	    url: { scheme: ["https"], domain: pip.pypa.io }
+2396	  - kind: http-rule
+2397	    url:
+2398	      { scheme: ["https"], domain: pythonhosted.org, allow-any-subdomain: true }
+2399	  - kind: http-rule
+2400	    url: { scheme: ["https"], domain: files.pythonhosted.org }
+2401	  - kind: http-rule
+2402	    url: { scheme: ["https"], domain: bootstrap.pypa.io }
+2403	  - kind: http-rule
+2404	    url: { scheme: ["https"], domain: conda.binstar.org }
+2405	  - kind: http-rule
+2406	    url: { scheme: ["https"], domain: conda.anaconda.org }
+2407	  - kind: http-rule
+2408	    url: { scheme: ["https"], domain: binstar.org }
+2409	  - kind: http-rule
+2410	    url: { scheme: ["https"], domain: anaconda.org }
+2411	  - kind: http-rule
+2412	    url: { scheme: ["https"], domain: download.pytorch.org }
+2413	  - kind: http-rule
+2414	    url: { scheme: ["https"], domain: repo.continuum.io }
+2415	  - kind: http-rule
+2416	    url: { scheme: ["https"], domain: repo.anaconda.com }
+2417
+2418	---
+2419	version: 0.0.1
+2420	rules:
+2421	  - kind: http-rule
+2422	    url: { scheme: ["https"], domain: rubygems.org }
+2423	  - kind: http-rule
+2424	    url: { scheme: ["https"], domain: api.rubygems.org }
+2425	  - kind: http-rule
+2426	    url: { scheme: ["https"], domain: rubygems.pkg.github.com }
+2427	  - kind: http-rule
+2428	    url: { scheme: ["https"], domain: bundler.rubygems.org }
+2429	  - kind: http-rule
+2430	    url: { scheme: ["https"], domain: gems.rubyforge.org }
+2431	  - kind: http-rule
+2432	    url: { scheme: ["https"], domain: gems.rubyonrails.org }
+2433	  - kind: http-rule
+2434	    url: { scheme: ["https"], domain: index.rubygems.org }
+2435	  - kind: http-rule
+2436	    url: { scheme: ["https"], domain: cache.ruby-lang.org }
+2437	  - kind: http-rule
+2438	    url: { domain: rvm.io, allow-any-subdomain: true }
+2439
+2440	---
+2441	version: 0.0.1
+2442	rules:
+2443	  - kind: http-rule
+2444	    url: { scheme: ["https"], domain: crates.io }
+2445	  - kind: http-rule
+2446	    url: { scheme: ["https"], domain: index.crates.io }
+2447	  - kind: http-rule
+2448	    url: { scheme: ["https"], domain: static.crates.io }
+2449	  - kind: http-rule
+2450	    url: { scheme: ["https"], domain: sh.rustup.rs }
+2451	  - kind: http-rule
+2452	    url: { scheme: ["https"], domain: static.rust-lang.org }
+2453
+2454	---
+2455	version: 0.0.1
+2456	rules:
+2457	  - kind: http-rule
+2458	    url: { scheme: ["https"], domain: download.swift.org }
+2459	  - kind: http-rule
+2460	    url: { scheme: ["https"], domain: swift.org }
+2461	  - kind: http-rule
+2462	    url: { scheme: ["https"], domain: cocoapods.org }
+2463	  - kind: http-rule
+2464	    url: { scheme: ["https"], domain: cdn.cocoapods.org }
+2465
+2466	----
+2467	Loaded 2 secrets
+2468	A value is from inputs.
+2469	A value is from inputs.
+2470	[cca-engine] Job 59704711-212613049-2f29e658-b3b2-57e1-8c82-94191e7cd6dd: action=task trigger=true repo=cli/cli branch=copilot/task-59704711-212613049-2f29e658-b3b2-57e1-8c82-94191e7cd6dd
+2471	Using "Bug Fixer (manual, single run)" (Bug Fixer (manual, single run) eb1a8ea7-2136-4bef-a56a-647343e423b6) with tools: github/issue_read, github/get_file_contents, github/search_code, report_progress, create_pull_request, github/update_pull_request_body, github/pull_request_read, upload_attachment, github/update_issue_labels, github/list_label, github/get_label, github-artifacts/issue_artifact_read
+2472	Additional custom agents available: agentic-workflows
+2473	[cca-engine] Factory artifact tools unavailable: invalid context, access, or proxy readiness
+2474	[cca-engine] Problem statement (11213 chars, source=agent_prompt): The automation instructions below are the complete task. Do not infer or invent work that they do not explicitly request.
+2475
+2476	<automation_instructions>
+2477	Fix exactly the issue that triggered this run, in this repository, and finish in this single run by opening a draft pull request from your own working branch. Run it only manually on issues a maintainer selected; do not process any other issue.
+2478
+2479	## 1. Understand and gate
+2480	- Read the triggering issue and its comments with `github/issue_read`, root `AG...
+2481	[cca-engine] Reusing existing GITHUB_WORKSPACE checkout at /home/runner/work/cli/cli
+2482	[cca-engine] Cloning through git proxy: http://localhost:26831/cli/cli
+2483	[cca-engine] Setting git remote origin to git proxy: http://localhost:26831/cli/cli
+2484	Using Git URL: http://localhost:26831/cli/cli
+2485	[cca-engine] Cloned to /home/runner/work/cli/cli
+2486	Auto-mode model override applied: auto
+2487	Using per-app CAPI integration ID from job metadata
+2488	Base commit 'trunk' not found locally, attempting to fetch from remote
+2489	From http://localhost:26831/cli/cli
+2490	 * branch            trunk      -> FETCH_HEAD
+2491	 * [new branch]      trunk      -> origin/trunk
+2492
+2493	Resolved base commit 'trunk' to SHA: 46f1565c7f32772bc99abba1602d2919135b154e (via FETCH_HEAD)
+2494	CodeQL directory found in toolcache at '/opt/hostedtoolcache/CodeQL/2.27.6/x64'.
+2495	[cca-engine] Model resolution: env="auto" settings="sweagent-capi:auto" → resolved="auto"
+2496	[cca-engine] Reasoning effort resolution: env="" settings="(not set)" → resolved="(not set)"
+2497	[cca-engine] Reasoning summary resolution: env="(not set)" → resolved="none"
+2498	[cca-engine] CopilotClient log level set to "info" (COPILOT_AGENT_DEBUG=false)
+2499	[cca-engine] Using explicit CLI path: /home/runner/work/_temp/***-action-main/dist-cca-v3/node_modules/@github/copilot-linux-x64/index.js
+2500	[cca-engine] Discovering MCP tools from proxy...
+2501	[cca-engine] Discovered MCP server: github-mcp-server
+2502	[cca-engine] Discovered MCP server: github-artifacts
+2503	[cca-engine] Discovered MCP server: playwright
+2504	[cca-engine] Custom agent "Bug Fixer (manual, single run)" modifies GitHub MCP server configuration, restarting server
+2505	[cca-engine] Successfully restarted GitHub MCP server for custom agent "Bug Fixer (manual, single run)" with 8 tools
+2506	[cca-engine] GitHub MCP server tools after restart (8): get_file_contents, get_label, issue_read, list_label, pull_request_read, search_code, update_issue_labels, update_pull_request_body
+2507	[cca-engine] fetchProgress returned 0 raw record(s).
+2508	[cca-engine] Parsed 0 session-events record(s): 0 v3, 0 manifest(s), 0 chunk(s); 0 candidate snapshot(s).
+2509	[cca-engine] Parsed 3 legacy V1 session log record(s).
+2510	[cca-engine] No prior session state found; starting fresh.
+2511	[cca-engine] MCP permission gate disabled — all tool calls auto-approved
+2512	[cca-engine] CCA V3 CAPI proxy listening on http://127.0.0.1:39463, forwarding to https://api.enterprise.githubcopilot.com
+2513	[cca-engine] Routing host-provided ExP assignment context into the SDK session for telemetry attribution (flights carried through: [none])
+2514	[cca-engine] Memory diagnostics: sdkFlagEnabled=true sdkEnabled=true sdkMode=user-prompt cloudEnabled=true cloudAvailableForContext=true testInjected=false testEnableVoteTool=false testVoteToolEnabled=false userPromptMemoryInjected=false userPromptMemoryChars=0
+2515	[cca-engine] Created new session 800de633-b9f4-53d6-a3a7-288669c24b5e
+2516	[cca-engine] Steering mode: mission-control session=800de633-b9f4-53d6-a3a7-288669c24b5e callback_accepts_user_messages=false
+2517	[cca-engine] Selecting custom agent "Bug Fixer (manual, single run)"
+2518	[cca-engine] Sending prompt for action=task...
+2519	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=0)
+2520	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=0)
+2521	[cca-engine] [session=800de633-b9f4-53d6-a3a7-288669c24b5e] MCP server 'engine-tools': connected
+2522	[cca-engine] [session=800de633-b9f4-53d6-a3a7-288669c24b5e] MCP server 'github-artifacts': connected
+2523	[cca-engine] [session=800de633-b9f4-53d6-a3a7-288669c24b5e] MCP server 'github-mcp-server': connected
+2524	[cca-engine] [session=800de633-b9f4-53d6-a3a7-288669c24b5e] MCP server 'playwright': connected
+2525	[cca-engine] [session=800de633-b9f4-53d6-a3a7-288669c24b5e] MCP server 'runtime-tools': connected
+2526	[cca-engine] turn=0 user.message: 12629 chars
+2527	[cca-engine] turn=1 assistant.turn_start
+2528	[cca-engine] turn=1 assistant.usage: model=gpt-6-luna input=17431 output=88
+2529	[cca-engine] turn=1 assistant.message: 0 chars, 1 tool call(s)
+2530	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=1)
+2531	[cca-engine] turn=1 tool.execution_start: skill
+2532	[cca-engine] turn=1 tool.execution_complete: skill success=true
+2533	[cca-engine] turn=1 skill.invoked: cli-exercise
+2534	[cca-engine] turn=1 assistant.turn_end
+2535	[cca-engine] turn=2 assistant.turn_start
+2536	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=1)
+2537	[cca-engine] turn=2 assistant.usage: model=gpt-6-luna input=21082 output=414
+2538	[cca-engine] turn=2 assistant.message: 0 chars, 5 tool call(s)
+2539	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=2)
+2540	[cca-engine] turn=2 tool.execution_start: view — /home/runner/work/cli/cli/AGENTS.md
+2541	[cca-engine] turn=2 tool.execution_start: view — /home/runner/work/cli/cli/.github/PULL_REQUEST_TEMPLATE.md
+2542	[cca-engine] turn=2 tool.execution_start: view — /home/runner/work/cli/cli/docs/testing.md
+2543	[cca-engine] turn=2 tool.execution_start: view — /home/runner/work/cli/cli/.github/skills/cli-exercise/SKILL.md
+2544	[cca-engine] turn=2 tool.execution_start: bash — git status --short --branch && git log -1 --oneline
+2545	[cca-engine] turn=2 tool.execution_complete: view success=true
+2546	[cca-engine] turn=2 tool.execution_complete: view success=true
+2547	[cca-engine] turn=2 tool.execution_complete: view success=true
+2548	[cca-engine] turn=2 tool.execution_complete: view success=true
+2549	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=2)
+2550	[cca-engine] turn=2 tool.execution_complete: bash success=true
+2551	[cca-engine] turn=2 assistant.turn_end
+2552	[cca-engine] turn=3 assistant.turn_start
+2553	[cca-engine] turn=3 assistant.usage: model=gpt-6-luna input=26807 output=245
+2554	[cca-engine] turn=3 assistant.message: 0 chars, 1 tool call(s)
+2555	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=3)
+2556	[cca-engine] turn=3 tool.execution_start: bash — printf 'GITHUB_EVENT_PATH=%s\n' "${GITHUB_EVENT_PATH:-}"; printf 'GITHUB_REPOSITORY=%s\n' "${GITHUB_REPOSITORY:-}"
+2557	[cca-engine] turn=3 tool.execution_complete: bash success=true
+2558	[cca-engine] turn=3 assistant.turn_end
+2559	[cca-engine] turn=4 assistant.turn_start
+2560	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=3)
+2561	[cca-engine] turn=4 assistant.usage: model=gpt-6-luna input=27104 output=149
+2562	[cca-engine] turn=4 assistant.message: 0 chars, 1 tool call(s)
+2563	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=4)
+2564	[cca-engine] turn=4 tool.execution_start: bash — python - <<'PY'
+2565	[cca-engine] turn=4 tool.execution_complete: bash success=true
+2566	[cca-engine] turn=4 assistant.turn_end
+2567	[cca-engine] turn=5 assistant.turn_start
+2568	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=4)
+2569	[cca-engine] turn=5 assistant.usage: model=gpt-6-luna input=27283 output=190
+2570	[cca-engine] turn=5 assistant.message: 0 chars, 1 tool call(s)
+2571	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=5)
+2572	[cca-engine] turn=5 tool.execution_start: bash — python - <<'PY'
+2573	[cca-engine] turn=5 tool.execution_complete: bash success=true
+2574	[cca-engine] turn=5 assistant.turn_end
+2575	[cca-engine] turn=6 assistant.turn_start
+2576	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=5)
+2577	[cca-engine] turn=6 assistant.usage: model=gpt-6-luna input=27585 output=325
+2578	[cca-engine] turn=6 assistant.message: 0 chars, 1 tool call(s)
+2579	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=6)
+2580	[cca-engine] turn=6 tool.execution_start: bash — python - <<'PY'
+2581	[cca-engine] turn=6 tool.execution_complete: bash success=true
+2582	[cca-engine] turn=6 assistant.turn_end
+2583	[cca-engine] turn=7 assistant.turn_start
+2584	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=6)
+2585	[cca-engine] turn=7 assistant.usage: model=gpt-6-luna input=27941 output=203
+2586	[cca-engine] turn=7 assistant.message: 0 chars, 1 tool call(s)
+2587	[cca-engine] in-session runtime checkQuota callback v3: preRequest invoked (turn=7)
+2588	[cca-engine] turn=7 tool.execution_start: runtime-tools-report_automation_failure
+2589	[cca-engine] in-session runtime checkQuota callback v3: quota is sufficient, continuing session (turn=7)
+2590	[cca-engine] turn=7 tool.execution_complete: runtime-tools-report_automation_failure success=true
+2591	[cca-engine] Critical automation failure reported; stopping the session
+2592	[cca-engine] turn=7 assistant.turn_end
+2593	[cca-engine] turn=8 assistant.turn_start
+2594	[cca-engine] turn=8 assistant.turn_end
+2595	[cca-engine] turn=8 session.idle
+2596	[cca-engine] Main session complete after 8 turns
+2597	[cca-engine] Session ending after a critical automation failure report
+2598	[cca-engine] Uploaded session state for 800de633-b9f4-53d6-a3a7-288669c24b5e (363866 bytes, single record, ~489406 document bytes).
+2599	[cca-engine] CCA V3 CAPI proxy stopped
+2600	forceExit is shutting down the process
+2601
+2602	⚠️ Warning: I tried to connect to the following addresses, but was blocked by firewall rules:
+2603
+2604	- `api.github.com`
+2605	  - Triggering Command: `/opt/hostedtoolcache/node/24.22.1/x64/bin/node` (http block)
+2606	  - Triggering Command: `REDACTED, pid is -1` (http block)
+2607
+2608	If you need me to access, download, or install something from one of these locations, you can either:
+2609
+2610	  - Configure Actions setup steps (https://gh.io/copilot/actions-setup-steps) to set up my env before the firewall is enabled.
+2611	  - Add the appropriate URLs or hosts to my firewall allow list (https://gh.io/copilot/firewall-config)
+2612
+2613	Stopping git-proxy (pid=13889)...
+2614	::***::
+2615	##[group]Run echo "Cleaning up..." && \
+2616	echo "Cleaning up..." && \
+2617	mkdir -p "/home/runner/work/_temp/runtime-logs" && \
+2618	cleanup_list="***,***,***," && \
+2619
+2620
+2621	curl -L -H "Content-Type: application/json" -H "Accept: application/json" --data '{"oid":'$GITHUB_REPOSITORY_OWNER_ID',"rid":'$GITHUB_REPOSITORY_ID',"wid":'$GITHUB_RUN_ID'}' \
+2622	  -H "Authorization: ***" -H "X-GitHub-Copilot-Cleanup-List: $cleanup_list" \
+2623	  "https://api.enterprise.githubcopilot.com/agents/swe/agent/cleanup" > "/home/runner/work/_temp/runtime-logs/clean.log" 2>&1
+2624	shell: /usr/bin/bash -e {0}
+2625	env:
+2626	  SHOULD_CONTINUE: true
+2627	  COPILOT_PREINSTALLED_RUNTIME: false
+2628	  COPILOT_AGENT_START_TIME_SEC: 1797276472
+2629	  COPILOT_AGENT_TIMEOUT_MIN: 59
+2630	  GOTOOLCHAIN: local
+2631	  GITHUB_COPILOT_SETUP_ERROR_REPORTED: 1
+2632	##[endgroup]
+2633	Cleaning up...
+2634	Post job cleanup.
+2635	[command]/usr/bin/git version
+2636	git version 2.56.1
+2637	Temporarily overriding HOME='/home/runner/work/_temp/ab24ffda-b5fc-4161-b6b2-0de57ba2c4cd' before making global git config changes
+2638	Adding repository directory to the temporary git global config as a safe directory
+2639	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/cli/cli
+2640	Removing SSH command configuration
+2641	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2642	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2643	Removing HTTP extra header
+2644	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2645	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2646	Removing includeIf entries pointing to credentials config files
+2647	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2648	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2649	Cleaning up orphan processes
+2650	Terminate orphan process: pid (13737) (MainThread)
+2651	Terminate orphan process: pid (13763) (docker)

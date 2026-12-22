@@ -1,0 +1,320 @@
+0	Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-go@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+0	Process completed with exit code 1.
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261111.635
+5	Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+6	Build Date: 2026-11-11T01:49:01Z
+7	Worker ID: {f47cca70-49dc-41cf-ad67-b2f428bcffca}
+8	Region: centralus
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	26.04.1
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-26.04
+18	Version: 20261129.15.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Contents: read
+24	Metadata: read
+25	##[endgroup]
+26	Secret source: None
+27	Cache mode: write
+28	Prepare workflow directory
+29	Prepare all required actions
+30	Getting action download info
+31	Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+32	Download action repository 'actions/setup-go@v5' (SHA:40f1582b2485089dde7abd97c1529aa768e1baff)
+33	Complete job name: static checks (latest-1)
+34	##[group]Run actions/checkout@v4
+35	with:
+36	  repository: grpc/grpc-go
+37	  token: [REDACTED]
+38	  ssh-strict: true
+39	  ssh-user: git
+40	  persist-credentials: true
+41	  clean: true
+42	  sparse-checkout-cone-mode: true
+43	  fetch-depth: 1
+44	  fetch-tags: false
+45	  show-progress: true
+46	  lfs: false
+47	  submodules: false
+48	  set-safe-directory: true
+49	  allow-unsafe-pr-checkout: false
+50	env:
+51	  GO111MODULE: on
+52	##[endgroup]
+53	Syncing repository: grpc/grpc-go
+54	##[group]Getting Git version info
+55	Working directory is '/home/runner/work/grpc-go/grpc-go'
+56	[command]/usr/bin/git version
+57	git version 2.56.1
+58	##[endgroup]
+59	Temporarily overriding HOME='/home/runner/work/_temp/f297310e-f942-471a-908d-8175c5082004' before making global git config changes
+60	Adding repository directory to the temporary git global config as a safe directory
+61	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/grpc-go/grpc-go
+62	Deleting the contents of '/home/runner/work/grpc-go/grpc-go'
+63	##[group]Initializing the repository
+64	[command]/usr/bin/git init /home/runner/work/grpc-go/grpc-go
+65	hint: Using 'master' as the name for the initial branch. This default branch name
+66	hint: will change to "main" in Git 3.0. To configure the initial branch name
+67	hint: to use in all of your new repositories, which will suppress this warning,
+68	hint: call:
+69	hint:
+70	hint: 	git config --global init.defaultBranch <name>
+71	hint:
+72	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+73	hint: 'development'. The just-created branch can be renamed via this command:
+74	hint:
+75	hint: 	git branch -m <name>
+76	hint:
+77	hint: Disable this message with "git config set advice.defaultBranchName false"
+78	Initialized empty Git repository in /home/runner/work/grpc-go/grpc-go/.git/
+79	[command]/usr/bin/git remote add origin https://github.com/grpc/grpc-go
+80	##[endgroup]
+81	##[group]Disabling automatic garbage collection
+82	[command]/usr/bin/git config --local gc.auto 0
+83	##[endgroup]
+84	##[group]Setting up auth
+85	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+86	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+87	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+88	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+89	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+90	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+91	[command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+92	##[endgroup]
+93	##[group]Fetching the repository
+94	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +7e3894d181ebe92cd8db15f6b2a970490e3f1ab5:refs/remotes/pull/9713/merge
+95	From https://github.com/grpc/grpc-go
+96	 * [new ref]         7e3894d181ebe92cd8db15f6b2a970490e3f1ab5 -> pull/9713/merge
+97	##[endgroup]
+98	##[group]Determining the checkout info
+99	##[endgroup]
+100	[command]/usr/bin/git sparse-checkout disable
+101	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+102	##[group]Checking out the ref
+103	[command]/usr/bin/git checkout --progress --force refs/remotes/pull/9713/merge
+104	Note: switching to 'refs/remotes/pull/9713/merge'.
+105
+106	You are in 'detached HEAD' state. You can look around, make experimental
+107	changes and commit them, and you can discard any commits you make in this
+108	state without impacting any branches by switching back to a branch.
+109
+110	If you want to create a new branch to retain commits you create, you may
+111	do so (now or later) by using -c with the switch command. Example:
+112
+113	  git switch -c <new-branch-name>
+114
+115	Or undo this operation with:
+116
+117	  git switch -
+118
+119	Turn off this advice by setting config variable advice.detachedHead to false
+120
+121	HEAD is now at 7e3894d Merge 36e49ed49f5810402c00667d8776b669a54d0433 into f3c26c5562831bc6f27653d06c21001676187456
+122	##[endgroup]
+123	[command]/usr/bin/git log -1 --format=%H
+124	7e3894d181ebe92cd8db15f6b2a970490e3f1ab5
+125	##[group]Run actions/setup-go@v5
+126	with:
+127	  go-version: 1.26
+128	  cache-dependency-path: **/*go.sum
+129	  check-latest: false
+130	  token: [REDACTED]
+131	  cache: true
+132	env:
+133	  GO111MODULE: on
+134	##[endgroup]
+135	Setup go version spec 1.26
+136	Found in cache @ /opt/hostedtoolcache/go/1.26.11/x64
+137	(node:2177) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+138	(Use `node --trace-deprecation ...` to show where the warning was created)
+139	Added go to the path
+140	Successfully set up Go version 1.26
+141	[command]/opt/hostedtoolcache/go/1.26.11/x64/bin/go env GOMODCACHE
+142	[command]/opt/hostedtoolcache/go/1.26.11/x64/bin/go env GOCACHE
+143	/home/runner/go/pkg/mod
+144	/home/runner/.cache/go-build
+145	Cache hit for: setup-go-Linux-x64-ubuntu26-go-1.26.11-db2ee0aa5d2808b666653d143cee666c68fb3b7542b9d72630dd59d36cc2d28f
+146	(node:2177) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+147	Received 113246208 of 541005729 (20.9%), 107.8 MBs/sec
+148	Received 281018368 of 541005729 (51.9%), 133.9 MBs/sec
+149	Received 486539264 of 541005729 (89.9%), 154.5 MBs/sec
+150	Received 541005729 of 541005729 (100.0%), 151.1 MBs/sec
+151	Cache Size: ~516 MB (541005729 B)
+152	[command]/usr/bin/tar -xf /home/runner/work/_temp/95925766-09ee-478f-8a43-67b4604f327e/cache.tzst -P -C /home/runner/work/grpc-go/grpc-go --use-compress-program unzstd
+153	Cache restored successfully
+154	Cache restored from key: setup-go-Linux-x64-ubuntu26-go-1.26.11-db2ee0aa5d2808b666653d143cee666c68fb3b7542b9d72630dd59d36cc2d28f
+155	go version go1.26.11 linux/amd64
+156
+157	##[group]go env
+158	AR='ar'
+159	CC='gcc'
+160	CGO_CFLAGS='-O2 -g'
+161	CGO_CPPFLAGS=''
+162	CGO_CXXFLAGS='-O2 -g'
+163	CGO_ENABLED='1'
+164	CGO_FFLAGS='-O2 -g'
+165	CGO_LDFLAGS='-O2 -g'
+166	CXX='g++'
+167	GCCGO='gccgo'
+168	GO111MODULE='on'
+169	GOAMD64='v1'
+170	GOARCH='amd64'
+171	GOAUTH='netrc'
+172	GOBIN=''
+173	GOCACHE='/home/runner/.cache/go-build'
+174	GOCACHEPROG=''
+175	GODEBUG=''
+176	GOENV='/home/runner/.config/go/env'
+177	GOEXE=''
+178	GOEXPERIMENT=''
+179	GOFIPS140='off'
+180	GOFLAGS=''
+181	GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build2346208151=/tmp/go-build -gno-record-gcc-switches'
+182	GOHOSTARCH='amd64'
+183	GOHOSTOS='linux'
+184	GOINSECURE=''
+185	GOMOD='/home/runner/work/grpc-go/grpc-go/go.mod'
+186	GOMODCACHE='/home/runner/go/pkg/mod'
+187	GONOPROXY=''
+188	GONOSUMDB=''
+189	GOOS='linux'
+190	GOPATH='/home/runner/go'
+191	GOPRIVATE=''
+192	GOPROXY='https://proxy.golang.org,direct'
+193	GOROOT='/opt/hostedtoolcache/go/1.26.11/x64'
+194	GOSUMDB='sum.golang.org'
+195	GOTELEMETRY='local'
+196	GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+197	GOTMPDIR=''
+198	GOTOOLCHAIN='auto'
+199	GOTOOLDIR='/opt/hostedtoolcache/go/1.26.11/x64/pkg/tool/linux_amd64'
+200	GOVCS=''
+201	GOVERSION='go1.26.11'
+202	GOWORK=''
+203	PKG_CONFIG='pkg-config'
+204
+205	##[endgroup]
+206	##[group]Run ./scripts/vet.sh -install && ./scripts/vet.sh
+207	./scripts/vet.sh -install && ./scripts/vet.sh
+208	shell: /usr/bin/bash -e {0}
+209	env:
+210	  GO111MODULE: on
+211	##[endgroup]
+212	+ set -o pipefail
+213	++ dirname ./scripts/vet.sh
+214	+ source ./scripts/common.sh
+215	+ git status --porcelain
+216	+ fail_on_output
+217	+ tee /dev/stderr
+218	+ not read
+219	+ read
+220	+ trap cleanup EXIT
+221	+ '[' -n '' ']'
+222	+ PATH=/home/runner/go/bin:/home/runner/go/bin:/opt/hostedtoolcache/go/1.26.11/x64/bin:/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+223	+ go version
+224	go version go1.26.11 linux/amd64
+225	+ [[ -install = \-install ]]
+226	+ pushd ./test/tools
+227	+ go install golang.org/x/tools/cmd/goimports honnef.co/go/tools/cmd/staticcheck github.com/client9/misspell/cmd/misspell github.com/mgechev/revive
+228	~/work/grpc-go/grpc-go/test/tools ~/work/grpc-go/grpc-go
+229	+ popd
+230	+ exit 0
+231	+ cleanup
+232	+ git reset --hard HEAD
+233	~/work/grpc-go/grpc-go
+234	HEAD is now at 7e3894d Merge 36e49ed49f5810402c00667d8776b669a54d0433 into f3c26c5562831bc6f27653d06c21001676187456
+235	+ set -o pipefail
+236	++ dirname ./scripts/vet.sh
+237	+ source ./scripts/common.sh
+238	+ git status --porcelain
+239	+ fail_on_output
+240	+ tee /dev/stderr
+241	+ not read
+242	+ read
+243	+ trap cleanup EXIT
+244	+ '[' -n '' ']'
+245	+ PATH=/home/runner/go/bin:/home/runner/go/bin:/opt/hostedtoolcache/go/1.26.11/x64/bin:/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+246	+ go version
+247	go version go1.26.11 linux/amd64
+248	+ [[ '' = \-install ]]
+249	+ [[ 0 -ne 0 ]]
+250	+ fail_on_output
+251	+ tee /dev/stderr
+252	++ git grep -L '\(Copyright [0-9]\{4,\} gRPC authors\)' -- '*.go'
+253	+ not read
+254	+ read
+255	+ grep -L 'DO NOT EDIT' balancer/autosharding/internal/proto/autosharding.pb.go balancer/autosharding/internal/proto/autosharding_grpc.pb.go balancer/grpclb/grpc_lb_v1/load_balancer.pb.go balancer/grpclb/grpc_lb_v1/load_balancer_grpc.pb.go binarylog/grpc_binarylog_v1/binarylog.pb.go channelz/grpc_channelz_v1/channelz.pb.go channelz/grpc_channelz_v1/channelz_grpc.pb.go credentials/alts/internal/proto/grpc_gcp/altscontext.pb.go credentials/alts/internal/proto/grpc_gcp/handshaker.pb.go credentials/alts/internal/proto/grpc_gcp/handshaker_grpc.pb.go credentials/alts/internal/proto/grpc_gcp/transport_security_common.pb.go health/grpc_health_v1/health.pb.go health/grpc_health_v1/health_grpc.pb.go internal/proto/grpc_lookup_v1/rls.pb.go internal/proto/grpc_lookup_v1/rls_config.pb.go internal/proto/grpc_lookup_v1/rls_grpc.pb.go interop/grpc_testing/messages.pb.go interop/grpc_testing/test.pb.go interop/grpc_testing/test_grpc.pb.go interop/stress/grpc_testing/metrics.pb.go interop/stress/grpc_te
+256	+ not grep 'func Test[^(]' -- balancer_wrapper_test.go clientconn_authority_test.go clientconn_parsed_target_test.go clientconn_test.go codec_test.go default_dial_option_server_option_test.go dial_test.go grpc_test.go picker_wrapper_test.go producer_ext_test.go resolver_balancer_ext_test.go resolver_test.go rpc_util_test.go server_ext_test.go server_test.go service_config_test.go stream_test.go trace_test.go
+257	+ grep 'func Test[^(]' -- balancer_wrapper_test.go clientconn_authority_test.go clientconn_parsed_target_test.go clientconn_test.go codec_test.go default_dial_option_server_option_test.go dial_test.go grpc_test.go picker_wrapper_test.go producer_ext_test.go resolver_balancer_ext_test.go resolver_test.go rpc_util_test.go server_ext_test.go server_test.go service_config_test.go stream_test.go trace_test.go
+258	+ not grep 'func Test[^(]' -- test/authority_test.go test/balancer_switching_test.go test/balancer_test.go test/channelz_linux_test.go test/channelz_test.go test/clientconn_provider_test.go test/clientconn_state_transition_test.go test/clientconn_test.go test/clienttester.go test/compressor_test.go test/config_selector_test.go test/context_canceled_test.go test/control_plane_status_test.go test/creds_test.go test/end2end_test.go test/goaway_test.go test/gracefulstop_test.go test/healthcheck_test.go test/http_header_end2end_test.go test/insecure_creds_test.go test/interceptor_test.go test/invoke_test.go test/local_creds_test.go test/logging.go test/malformed_method_test.go test/metadata_test.go test/parse_config.go test/race_test.go test/rawConnWrapper.go test/resolver_update_test.go test/retry_test.go test/roundrobin_test.go test/server_test.go test/servertester.go test/stats_test.go test/stream_cleanup_test.go test/subconn_test.go test/timeouts.go test/transport_test.go
+259	+ grep 'func Test[^(]' -- test/authority_test.go test/balancer_switching_test.go test/balancer_test.go test/channelz_linux_test.go test/channelz_test.go test/clientconn_provider_test.go test/clientconn_state_transition_test.go test/clientconn_test.go test/clienttester.go test/compressor_test.go test/config_selector_test.go test/context_canceled_test.go test/control_plane_status_test.go test/creds_test.go test/end2end_test.go test/goaway_test.go test/gracefulstop_test.go test/healthcheck_test.go test/http_header_end2end_test.go test/insecure_creds_test.go test/interceptor_test.go test/invoke_test.go test/local_creds_test.go test/logging.go test/malformed_method_test.go test/metadata_test.go test/parse_config.go test/race_test.go test/rawConnWrapper.go test/resolver_update_test.go test/retry_test.go test/roundrobin_test.go test/server_test.go test/servertester.go test/stats_test.go test/stream_cleanup_test.go test/subconn_test.go test/timeouts.go test/transport_test.go
+260	+ git grep 'func (s) ' -- '*_test.go'
+261	+ not grep -v 'func (s) Test'
+262	+ grep -v 'func (s) Test'
+263	+ git grep 'func [A-Z]' -- '*_test.go'
+264	+ not grep -v 'func Test\|Benchmark\|Example'
+265	+ grep -v 'func Test\|Benchmark\|Example'
+266	+ git grep -l 'time.After(' -- '*.go'
+267	+ not grep -v '_test.go\|soak_tests\|testutils'
+268	+ grep -v '_test.go\|soak_tests\|testutils'
+269	+ git grep -l 'interface{}' -- '*.go'
+270	+ not grep -v '\.pb\.go\|protoc-gen-go-grpc\|grpc_testing_not_regenerated'
+271	+ grep -v '\.pb\.go\|protoc-gen-go-grpc\|grpc_testing_not_regenerated'
+272	+ git grep -l -e grpclog.I --or -e grpclog.W --or -e grpclog.E --or -e grpclog.F --or -e grpclog.V -- '*.go'
+273	+ not grep -v '^grpclog/component.go\|^internal/grpctest/tlogger_test.go\|^internal/grpclog/prefix_logger.go'
+274	+ grep -v '^grpclog/component.go\|^internal/grpctest/tlogger_test.go\|^internal/grpclog/prefix_logger.go'
+275	+ not git grep '"github.com/golang/protobuf/*' -- '*.go' ':(exclude)testdata/grpc_testing_not_regenerated/*'
+276	+ git grep '"github.com/golang/protobuf/*' -- '*.go' ':(exclude)testdata/grpc_testing_not_regenerated/*'
+277	+ not git grep '\(import \|^\s*\)"google.golang.org/grpc/interop/grpc_testing' -- '*.go'
+278	+ git grep '\(import \|^\s*\)"google.golang.org/grpc/interop/grpc_testing' -- '*.go'
+279	+ not git grep -n '[[:blank:]]$'
+280	+ git grep -n '[[:blank:]]$'
+281	+ git ls-files
+282	+ not xargs -I '{}' sh -c '[ -n "$(tail -c 1 "{}" 2>/dev/null)" ] && echo "{}: No terminating new line found"'
+283	+ xargs -I '{}' sh -c '[ -n "$(tail -c 1 "{}" 2>/dev/null)" ] && echo "{}: No terminating new line found"'
+284	+ fail_on_output
+285	+ tee /dev/stderr
+286	+ not read
+287	+ read
+288	+ not git grep -n $'\t' -- '*.md'
+289	+ git grep -n $'\t' -- '*.md'
+290	+ git grep '"github.com/envoyproxy/go-control-plane/envoy' -- '*.go' ':(exclude)*.pb.go'
+291	+ not grep -v 'pb "\|grpc "'
+292	+ grep -v 'pb "\|grpc "'
+293	+ git grep -e 'context.Background()' --or -e 'context.TODO()' -- '*_test.go'
+294	+ grep -v benchmark/primitives/context_test.go
+295	+ grep -v 'context.WithTimeout('
+296	+ not grep -v 'context.WithCancel('
+297	+ grep -v 'context.WithCancel('
+298	internal/resolver/dns/dns_resolver_test.go:			ips, err := tr.LookupIP(context.Background(), network, host)
+299	+ cleanup
+300	+ git reset --hard HEAD
+301	HEAD is now at 7e3894d Merge 36e49ed49f5810402c00667d8776b669a54d0433 into f3c26c5562831bc6f27653d06c21001676187456
+302	##[error]Process completed with exit code 1.
+303	Post job cleanup.
+304	[command]/usr/bin/git version
+305	git version 2.56.1
+306	Temporarily overriding HOME='/home/runner/work/_temp/8ee24fbf-c02b-4756-8a20-19a013313728' before making global git config changes
+307	Adding repository directory to the temporary git global config as a safe directory
+308	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/grpc-go/grpc-go
+309	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+310	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+311	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+312	http.https://github.com/.extraheader
+313	[command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+314	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+315	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+316	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+317	Cleaning up orphan processes
+318	##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-go@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

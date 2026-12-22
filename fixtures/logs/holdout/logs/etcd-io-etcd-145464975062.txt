@@ -1,0 +1,270 @@
+0	Process completed with exit code 1.
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261111.635
+5	Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+6	Build Date: 2026-11-11T01:49:01Z
+7	Worker ID: {82a51fcb-5d58-405f-8e83-740306928b90}
+8	Region: eastus2
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	26.04.1
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-26.04
+18	Version: 20261129.15.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Actions: read
+24	ArtifactMetadata: read
+25	Attestations: read
+26	Checks: read
+27	CodeQuality: read
+28	Contents: read
+29	Deployments: read
+30	Discussions: read
+31	Drives: read
+32	Issues: read
+33	Metadata: read
+34	Models: read
+35	Packages: read
+36	Pages: read
+37	PullRequests: read
+38	RepositoryProjects: read
+39	SecurityEvents: read
+40	Statuses: read
+41	VulnerabilityAlerts: read
+42	##[endgroup]
+43	Secret source: Actions
+44	Cache mode: write
+45	Prepare workflow directory
+46	Prepare all required actions
+47	Getting action download info
+48	Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+49	Download action repository 'actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5' (SHA:d8cbb8045d7f43706b9177cceb36c1f91a6644d5)
+50	Complete job name: Measure TestGrid Flakiness
+51	##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+52	with:
+53	  repository: etcd-io/etcd
+54	  token: [REDACTED]
+55	  ssh-strict: true
+56	  ssh-user: git
+57	  persist-credentials: true
+58	  clean: true
+59	  sparse-checkout-cone-mode: true
+60	  fetch-depth: 1
+61	  fetch-tags: false
+62	  show-progress: true
+63	  lfs: false
+64	  submodules: false
+65	  set-safe-directory: true
+66	  allow-unsafe-pr-checkout: false
+67	##[endgroup]
+68	Syncing repository: etcd-io/etcd
+69	##[group]Getting Git version info
+70	Working directory is '/home/runner/work/etcd/etcd'
+71	[command]/usr/bin/git version
+72	git version 2.56.1
+73	##[endgroup]
+74	Temporarily overriding HOME='/home/runner/work/_temp/88798bac-8b0f-41b5-92da-0d26491e545c' before making global git config changes
+75	Adding repository directory to the temporary git global config as a safe directory
+76	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/etcd/etcd
+77	Deleting the contents of '/home/runner/work/etcd/etcd'
+78	##[group]Determining repository object format
+79	##[endgroup]
+80	##[group]Initializing the repository
+81	[command]/usr/bin/git init /home/runner/work/etcd/etcd
+82	hint: Using 'master' as the name for the initial branch. This default branch name
+83	hint: will change to "main" in Git 3.0. To configure the initial branch name
+84	hint: to use in all of your new repositories, which will suppress this warning,
+85	hint: call:
+86	hint:
+87	hint: 	git config --global init.defaultBranch <name>
+88	hint:
+89	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+90	hint: 'development'. The just-created branch can be renamed via this command:
+91	hint:
+92	hint: 	git branch -m <name>
+93	hint:
+94	hint: Disable this message with "git config set advice.defaultBranchName false"
+95	Initialized empty Git repository in /home/runner/work/etcd/etcd/.git/
+96	[command]/usr/bin/git remote add origin https://github.com/etcd-io/etcd
+97	##[endgroup]
+98	##[group]Disabling automatic garbage collection
+99	[command]/usr/bin/git config --local gc.auto 0
+100	##[endgroup]
+101	##[group]Setting up auth
+102	Removing SSH command configuration
+103	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+104	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+105	Removing HTTP extra header
+106	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+107	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+108	Removing includeIf entries pointing to credentials config files
+109	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+110	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+111	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-8e0bc88d-10e0-49d5-8b9e-e342a21a0b59.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+112	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/etcd/etcd/.git.path /home/runner/work/_temp/git-credentials-8e0bc88d-10e0-49d5-8b9e-e342a21a0b59.config
+113	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/etcd/etcd/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-8e0bc88d-10e0-49d5-8b9e-e342a21a0b59.config
+114	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-8e0bc88d-10e0-49d5-8b9e-e342a21a0b59.config
+115	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-8e0bc88d-10e0-49d5-8b9e-e342a21a0b59.config
+116	##[endgroup]
+117	##[group]Fetching the repository
+118	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +ba12fade988899cbf8e708feb38d23b0954f4587:refs/remotes/origin/main
+119	From https://github.com/etcd-io/etcd
+120	 * [new ref]         ba12fade988899cbf8e708feb38d23b0954f4587 -> origin/main
+121	[command]/usr/bin/git branch --list --remote origin/main
+122	  origin/main
+123	[command]/usr/bin/git rev-parse refs/remotes/origin/main
+124	ba12fade988899cbf8e708feb38d23b0954f4587
+125	##[endgroup]
+126	##[group]Determining the checkout info
+127	##[endgroup]
+128	[command]/usr/bin/git sparse-checkout disable
+129	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+130	##[group]Checking out the ref
+131	[command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+132	Switched to a new branch 'main'
+133	branch 'main' set up to track 'origin/main'.
+134	##[endgroup]
+135	[command]/usr/bin/git log -1 --format=%H
+136	ba12fade988899cbf8e708feb38d23b0954f4587
+137	##[group]Run echo "goversion=$(cat .go-version)" >> "$GITHUB_OUTPUT"
+138	echo "goversion=$(cat .go-version)" >> "$GITHUB_OUTPUT"
+139	shell: /usr/bin/bash -e {0}
+140	##[endgroup]
+141	##[group]Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5
+142	with:
+143	  go-version: 1.27.4
+144	  check-latest: false
+145	  token: [REDACTED]
+146	  cache: true
+147	##[endgroup]
+148	##[group]Installed version
+149	Setup go version spec 1.27.4
+150	Found in cache @ /opt/hostedtoolcache/go/1.27.4/x64
+151	Added go to the path
+152	Successfully set up Go version 1.27.4
+153	##[endgroup]
+154	[command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOMODCACHE
+155	[command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOCACHE
+156	/home/runner/go/pkg/mod
+157	/home/runner/.cache/go-build
+158	Cache is not found
+159	go version go1.27.4 linux/amd64
+160
+161	##[group]go env
+162	AR='ar'
+163	CC='gcc'
+164	CGO_CFLAGS='-O2 -g'
+165	CGO_CPPFLAGS=''
+166	CGO_CXXFLAGS='-O2 -g'
+167	CGO_ENABLED='1'
+168	CGO_FFLAGS='-O2 -g'
+169	CGO_LDFLAGS='-O2 -g'
+170	CXX='g++'
+171	GCCGO='gccgo'
+172	GO111MODULE=''
+173	GOAMD64='v1'
+174	GOARCH='amd64'
+175	GOAUTH='netrc'
+176	GOBIN='/home/runner/go/bin'
+177	GOCACHE='/home/runner/.cache/go-build'
+178	GOCACHEPROG=''
+179	GODEBUG=''
+180	GOENV='/home/runner/.config/go/env'
+181	GOEXE=''
+182	GOEXPERIMENT=''
+183	GOFIPS140='off'
+184	GOFLAGS=''
+185	GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build1898331955=/tmp/go-build -gno-record-gcc-switches'
+186	GOHOSTARCH='amd64'
+187	GOHOSTOS='linux'
+188	GOINSECURE=''
+189	GOMOD='/home/runner/work/etcd/etcd/go.mod'
+190	GOMODCACHE='/home/runner/go/pkg/mod'
+191	GONOPROXY=''
+192	GONOSUMDB=''
+193	GOOS='linux'
+194	GOPACKAGESDRIVER=''
+195	GOPATH='/home/runner/go'
+196	GOPRIVATE=''
+197	GOPROXY='https://proxy.golang.org,direct'
+198	GOROOT='/opt/hostedtoolcache/go/1.27.4/x64'
+199	GOSUMDB='sum.golang.org'
+200	GOTELEMETRY='local'
+201	GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+202	GOTMPDIR=''
+203	GOTOOLCHAIN='local'
+204	GOTOOLDIR='/opt/hostedtoolcache/go/1.27.4/x64/pkg/tool/linux_amd64'
+205	GOVCS=''
+206	GOVERSION='go1.27.4'
+207	GOWORK='/home/runner/work/etcd/etcd/go.work'
+208	PKG_CONFIG='pkg-config'
+209
+210	##[endgroup]
+211	##[group]Run set -euo pipefail
+212	set -euo pipefail
+213
+214	./scripts/measure-testgrid-flakiness.sh
+215	shell: /usr/bin/bash -e {0}
+216	env:
+217	  GOTOOLCHAIN: local
+218	  GITHUB_TOKEN: [REDACTED]
+219	##[endgroup]
+220	~/work/etcd/etcd/tools/testgrid-analysis ~/work/etcd/etcd
+221	go: downloading github.com/spf13/cobra v1.10.2
+222	go: downloading github.com/google/go-github/v60 v60.0.0
+223	go: downloading github.com/GoogleCloudPlatform/testgrid v0.0.179
+224	go: downloading google.golang.org/protobuf v1.36.12
+225	go: downloading github.com/spf13/pflag v1.1.0
+226	go: downloading github.com/google/go-querystring v1.1.0
+227	go: downloading google.golang.org/grpc v1.85.0
+228	go: downloading golang.org/x/net v0.63.0
+229	go: downloading google.golang.org/genproto/googleapis/rpc v0.0.0-20261104224025-d1e00e9f33ab
+230	go: downloading google.golang.org/genproto v0.0.0-20240123012728-ef4313101c80
+231	go: downloading golang.org/x/sys v0.50.0
+232	go: downloading golang.org/x/text v0.44.0
+233	flaky called, for sig-etcd-periodics#ci-etcd-e2e-amd64, createGithubIssue=true, githubRepo=etcd-io/etcd, flakyThreshold=0.100000, minRuns=20
+234	Error fetching test data: Get "http://testgrid-data.k8s.io/api/v1/dashboards/sig-etcd-periodics/tabs/ci-etcd-e2e-amd64/rows": dial tcp: lookup testgrid-data.k8s.io on 127.0.0.53:53: no such host
+235	exit status 1
+236	##[error]Process completed with exit code 1.
+237	Post job cleanup.
+238	[command]/usr/bin/git version
+239	git version 2.56.1
+240	Temporarily overriding HOME='/home/runner/work/_temp/d4988012-9287-45c1-9db9-f3d7cd55a285' before making global git config changes
+241	Adding repository directory to the temporary git global config as a safe directory
+242	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/etcd/etcd
+243	Removing SSH command configuration
+244	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+245	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+246	Removing HTTP extra header
+247	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+248	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+249	Removing includeIf entries pointing to credentials config files
+250	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+251	includeif.gitdir:/home/runner/work/etcd/etcd/.git.path
+252	includeif.gitdir:/home/runner/work/etcd/etcd/.git/worktrees/*.path
+253	includeif.gitdir:/github/workspace/.git.path
+254	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+255	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/etcd/etcd/.git.path
+256	/home/runner/work/_temp/git-credentials-8e0bc88d-10e0-49d5-8b9e-e342a21a0b59.config
+257	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/etcd/etcd/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-8e0bc88d\-10e0\-49d5\-8b9e\-e342a21a0b59\.config
+258	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/etcd/etcd/.git/worktrees/*.path
+259	/home/runner/work/_temp/git-credentials-8e0bc88d-10e0-49d5-8b9e-e342a21a0b59.config
+260	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/etcd/etcd/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-8e0bc88d\-10e0\-49d5\-8b9e\-e342a21a0b59\.config
+261	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+262	/github/runner_temp/git-credentials-8e0bc88d-10e0-49d5-8b9e-e342a21a0b59.config
+263	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-8e0bc88d\-10e0\-49d5\-8b9e\-e342a21a0b59\.config
+264	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+265	/github/runner_temp/git-credentials-8e0bc88d-10e0-49d5-8b9e-e342a21a0b59.config
+266	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-8e0bc88d\-10e0\-49d5\-8b9e\-e342a21a0b59\.config
+267	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+268	Removing credentials config '/home/runner/work/_temp/git-credentials-8e0bc88d-10e0-49d5-8b9e-e342a21a0b59.config'
+269	Cleaning up orphan processes

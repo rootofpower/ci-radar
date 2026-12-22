@@ -1,0 +1,402 @@
+0	The job has exceeded the maximum execution time of 25m0s
+0	The operation was canceled.
+33	  COMMON_MAVEN_ARGS: -e -B --settings .github/mvn-settings.xml --fail-at-end
+34	  COMMON_TEST_MAVEN_ARGS: -Dformat.skip -Denforcer.skip -DskipDocs -Dforbiddenapis.skip -DskipExtensionValidation -DskipCodestartValidation -Dscalpel.enabled=false
+35	  NATIVE_TEST_MAVEN_ARGS: -Dtest-containers -Dstart-containers -Dquarkus.native.native-image-xmx=6g -Dnative -Dnative.surefire.skip -Dno-descriptor-tests clean install -DskipDocs
+36	  JVM_TEST_MAVEN_ARGS: -Dtest-containers -Dstart-containers -Dquarkus.test.hang-detection-timeout=300
+37	  PTS_MAVEN_ARGS:
+38	  PULL_REQUEST_NUMBER: 59338
+39	  MVNW_REPOURL: https://maven-central.storage-download.googleapis.com/maven2
+40	  API_HOST: ***
+41	  TESTPILOT_CLIENT_ID: ***
+42	  TESTPILOT_TOKEN: [REDACTED]
+43	  NODE_EXTRA_CA_CERTS: ***
+44	  REQUESTS_CA_BUNDLE: ***
+45	  TESTPILOT_JAVA_TRUSTED_STORE: ***
+46	  TESTPILOT_JAVA_TRUSTED_STORE_PASSWORD: [REDACTED]
+47	  JAVA_TOOL_OPTIONS: -XX:-UseContainerSupport -Djavax.net.ssl.trustStore=*** -Djavax.net.ssl.trustStorePassword=***
+48	##[endgroup]
+49	##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+50	with:
+51	  repository: quarkusio/quarkus
+52	  token: [REDACTED]
+53	  ssh-strict: true
+54	  ssh-user: git
+55	  persist-credentials: true
+56	  clean: true
+57	  sparse-checkout-cone-mode: true
+58	  fetch-depth: 1
+59	  fetch-tags: false
+60	  show-progress: true
+61	  lfs: false
+62	  submodules: false
+63	  set-safe-directory: true
+64	  allow-unsafe-pr-checkout: false
+65	env:
+66	  LANG: en_US.UTF-8
+67	  COMMON_MAVEN_ARGS: -e -B --settings .github/mvn-settings.xml --fail-at-end
+68	  COMMON_TEST_MAVEN_ARGS: -Dformat.skip -Denforcer.skip -DskipDocs -Dforbiddenapis.skip -DskipExtensionValidation -DskipCodestartValidation -Dscalpel.enabled=false
+69	  NATIVE_TEST_MAVEN_ARGS: -Dtest-containers -Dstart-containers -Dquarkus.native.native-image-xmx=6g -Dnative -Dnative.surefire.skip -Dno-descriptor-tests clean install -DskipDocs
+70	  JVM_TEST_MAVEN_ARGS: -Dtest-containers -Dstart-containers -Dquarkus.test.hang-detection-timeout=300
+71	  PTS_MAVEN_ARGS:
+72	  PULL_REQUEST_NUMBER: 59338
+73	  MVNW_REPOURL: https://maven-central.storage-download.googleapis.com/maven2
+74	  API_HOST: ***
+75	  TESTPILOT_CLIENT_ID: ***
+76	  TESTPILOT_TOKEN: [REDACTED]
+77	  NODE_EXTRA_CA_CERTS: ***
+78	  REQUESTS_CA_BUNDLE: ***
+79	  TESTPILOT_JAVA_TRUSTED_STORE: ***
+80	  TESTPILOT_JAVA_TRUSTED_STORE_PASSWORD: [REDACTED]
+81	  JAVA_TOOL_OPTIONS: -XX:-UseContainerSupport -Djavax.net.ssl.trustStore=*** -Djavax.net.ssl.trustStorePassword=***
+82	  GE_TAGS: oracle-test-pilot-19c-native
+83	  GE_CUSTOM_VALUES: gh-job-name=Oracle Test Pilot 19c - Native
+84	##[endgroup]
+85	Syncing repository: quarkusio/quarkus
+86	##[group]Getting Git version info
+87	Working directory is '/home/ubuntu/actions-runner/_work/quarkus/quarkus'
+88	[command]/usr/bin/git version
+89	git version 2.43.0
+90	##[endgroup]
+91	Temporarily overriding HOME='/home/ubuntu/actions-runner/_work/_temp/0c765d55-ef37-4f53-ad3f-051cf8b91f50' before making global git config changes
+92	Adding repository directory to the temporary git global config as a safe directory
+93	[command]/usr/bin/git config --global --add safe.directory /home/ubuntu/actions-runner/_work/quarkus/quarkus
+94	Deleting the contents of '/home/ubuntu/actions-runner/_work/quarkus/quarkus'
+95	##[group]Determining repository object format
+96	##[endgroup]
+97	##[group]Initializing the repository
+98	[command]/usr/bin/git init /home/ubuntu/actions-runner/_work/quarkus/quarkus
+99	hint: Using 'master' as the name for the initial branch. This default branch name
+100	hint: is subject to change. To configure the initial branch name to use in all
+101	hint: of your new repositories, which will suppress this warning, call:
+102	hint:
+103	hint: 	git config --global init.defaultBranch <name>
+104	hint:
+105	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+106	hint: 'development'. The just-created branch can be renamed via this command:
+107	hint:
+108	hint: 	git branch -m <name>
+109	Initialized empty Git repository in /home/ubuntu/actions-runner/_work/quarkus/quarkus/.git/
+110	[command]/usr/bin/git remote add origin https://github.com/quarkusio/quarkus
+111	##[endgroup]
+112	##[group]Disabling automatic garbage collection
+113	[command]/usr/bin/git config --local gc.auto 0
+114	##[endgroup]
+115	##[group]Setting up auth
+116	Removing SSH command configuration
+117	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+118	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+119	Removing HTTP extra header
+120	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+121	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+122	Removing includeIf entries pointing to credentials config files
+123	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+124	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+125	[command]/usr/bin/git config --file /home/ubuntu/actions-runner/_work/_temp/git-credentials-2dc88377-87cf-46ce-b6e6-f8b08748d8fa.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+126	[command]/usr/bin/git config --local includeIf.gitdir:/home/ubuntu/actions-runner/_work/quarkus/quarkus/.git.path /home/ubuntu/actions-runner/_work/_temp/git-credentials-2dc88377-87cf-46ce-b6e6-f8b08748d8fa.config
+127	[command]/usr/bin/git config --local includeIf.gitdir:/home/ubuntu/actions-runner/_work/quarkus/quarkus/.git/worktrees/*.path /home/ubuntu/actions-runner/_work/_temp/git-credentials-2dc88377-87cf-46ce-b6e6-f8b08748d8fa.config
+128	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-2dc88377-87cf-46ce-b6e6-f8b08748d8fa.config
+129	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-2dc88377-87cf-46ce-b6e6-f8b08748d8fa.config
+130	##[endgroup]
+131	##[group]Fetching the repository
+132	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +89aab48d9acf475957fa279dad906d2446a8b633:refs/remotes/pull/59338/merge
+133	From https://github.com/quarkusio/quarkus
+134	 * [new ref]           89aab48d9acf475957fa279dad906d2446a8b633 -> pull/59338/merge
+135	##[endgroup]
+136	##[group]Determining the checkout info
+137	##[endgroup]
+138	[command]/usr/bin/git sparse-checkout disable
+139	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+140	##[group]Checking out the ref
+141	[command]/usr/bin/git checkout --progress --force refs/remotes/pull/59338/merge
+142	Updating files:  46% (15648/33461)
+143	Updating files:  47% (15727/33461)
+144	Updating files:  48% (16062/33461)
+145	Updating files:  49% (16396/33461)
+146	Updating files:  50% (16731/33461)
+147	Updating files:  51% (17066/33461)
+148	Updating files:  52% (17400/33461)
+149	Updating files:  53% (17735/33461)
+150	Updating files:  54% (18069/33461)
+151	Updating files:  55% (18404/33461)
+152	Updating files:  56% (18739/33461)
+153	Updating files:  57% (19073/33461)
+154	Updating files:  58% (19408/33461)
+155	Updating files:  59% (19742/33461)
+156	Updating files:  60% (20077/33461)
+157	Updating files:  61% (20412/33461)
+158	Updating files:  62% (20746/33461)
+159	Updating files:  63% (21081/33461)
+160	Updating files:  64% (21416/33461)
+161	Updating files:  65% (21750/33461)
+162	Updating files:  66% (22085/33461)
+163	Updating files:  67% (22419/33461)
+164	Updating files:  68% (22754/33461)
+165	Updating files:  69% (23089/33461)
+166	Updating files:  70% (23423/33461)
+167	Updating files:  71% (23758/33461)
+168	Updating files:  72% (24092/33461)
+169	Updating files:  73% (24427/33461)
+170	Updating files:  74% (24762/33461)
+171	Updating files:  75% (25096/33461)
+172	Updating files:  76% (25431/33461)
+173	Updating files:  77% (25765/33461)
+174	Updating files:  78% (26100/33461)
+175	Updating files:  79% (26435/33461)
+176	Updating files:  80% (26769/33461)
+177	Updating files:  81% (27104/33461)
+178	Updating files:  82% (27439/33461)
+179	Updating files:  83% (27773/33461)
+180	Updating files:  84% (28108/33461)
+181	Updating files:  85% (28442/33461)
+182	Updating files:  86% (28777/33461)
+183	Updating files:  87% (29112/33461)
+184	Updating files:  88% (29446/33461)
+185	Updating files:  88% (29575/33461)
+186	Updating files:  89% (29781/33461)
+187	Updating files:  90% (30115/33461)
+188	Updating files:  91% (30450/33461)
+189	Updating files:  92% (30785/33461)
+190	Updating files:  93% (31119/33461)
+191	Updating files:  94% (31454/33461)
+192	Updating files:  95% (31788/33461)
+193	Updating files:  96% (32123/33461)
+194	Updating files:  97% (32458/33461)
+195	Updating files:  98% (32792/33461)
+196	Updating files:  99% (33127/33461)
+197	Updating files: 100% (33461/33461)
+198	Updating files: 100% (33461/33461), done.
+199	Note: switching to 'refs/remotes/pull/59338/merge'.
+200
+201	You are in 'detached HEAD' state. You can look around, make experimental
+202	changes and commit them, and you can discard any commits you make in this
+203	state without impacting any branches by switching back to a branch.
+204
+205	If you want to create a new branch to retain commits you create, you may
+206	do so (now or later) by using -c with the switch command. Example:
+207
+208	  git switch -c <new-branch-name>
+209
+210	Or undo this operation with:
+211
+212	  git switch -
+213
+214	Turn off this advice by setting config variable advice.detachedHead to false
+215
+216	HEAD is now at 89aab48d Merge 052cb4b943203098365d4267aa6fb24a22d91c53 into 8061c3e5b605e58a0555157ee3be1bee5d33f844
+217	##[endgroup]
+218	[command]/usr/bin/git log -1 --format=%H
+219	89aab48d9acf475957fa279dad906d2446a8b633
+220	##[group]Run actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
+221	with:
+222	  path: ~/.m2/repository
+223	  key: m2-cache-2026-12-main-2026-50
+224	  restore-keys: m2-cache-2026-12-main-
+225	m2-cache-2026-12-
+226
+227	  enableCrossOsArchive: false
+228	  fail-on-cache-miss: false
+229	  lookup-only: false
+230	env:
+231	  LANG: en_US.UTF-8
+232	  COMMON_MAVEN_ARGS: -e -B --settings .github/mvn-settings.xml --fail-at-end
+233	  COMMON_TEST_MAVEN_ARGS: -Dformat.skip -Denforcer.skip -DskipDocs -Dforbiddenapis.skip -DskipExtensionValidation -DskipCodestartValidation -Dscalpel.enabled=false
+234	  NATIVE_TEST_MAVEN_ARGS: -Dtest-containers -Dstart-containers -Dquarkus.native.native-image-xmx=6g -Dnative -Dnative.surefire.skip -Dno-descriptor-tests clean install -DskipDocs
+235	  JVM_TEST_MAVEN_ARGS: -Dtest-containers -Dstart-containers -Dquarkus.test.hang-detection-timeout=300
+236	  PTS_MAVEN_ARGS:
+237	  PULL_REQUEST_NUMBER: 59338
+238	  MVNW_REPOURL: https://maven-central.storage-download.googleapis.com/maven2
+239	  API_HOST: ***
+240	  TESTPILOT_CLIENT_ID: ***
+241	  TESTPILOT_TOKEN: [REDACTED]
+242	  NODE_EXTRA_CA_CERTS: ***
+243	  REQUESTS_CA_BUNDLE: ***
+244	  TESTPILOT_JAVA_TRUSTED_STORE: ***
+245	  TESTPILOT_JAVA_TRUSTED_STORE_PASSWORD: [REDACTED]
+246	  JAVA_TOOL_OPTIONS: -XX:-UseContainerSupport -Djavax.net.ssl.trustStore=*** -Djavax.net.ssl.trustStorePassword=***
+247	  GE_TAGS: oracle-test-pilot-19c-native
+248	  GE_CUSTOM_VALUES: gh-job-name=Oracle Test Pilot 19c - Native
+249	##[endgroup]
+250	Cache hit for: m2-cache-2026-12-main-2026-50
+251	Received 104857600 of 2274862427 (4.6%), 100.0 MBs/sec
+252	Received 222298112 of 2274862427 (9.8%), 105.9 MBs/sec
+253	Received 310378496 of 2274862427 (13.6%), 98.6 MBs/sec
+254	Received 457179136 of 2274862427 (20.1%), 109.0 MBs/sec
+255	Received 583008256 of 2274862427 (25.6%), 111.2 MBs/sec
+256	Received 721420288 of 2274862427 (31.7%), 114.6 MBs/sec
+257	Received 884998144 of 2274862427 (38.9%), 120.6 MBs/sec
+258	Received 981467136 of 2274862427 (43.1%), 117.0 MBs/sec
+259	Received 1149239296 of 2274862427 (50.5%), 121.8 MBs/sec
+260	Received 1249902592 of 2274862427 (54.9%), 119.2 MBs/sec
+261	Received 1417674752 of 2274862427 (62.3%), 122.9 MBs/sec
+262	Received 1501560832 of 2274862427 (66.0%), 119.3 MBs/sec
+263	Received 1631584256 of 2274862427 (71.7%), 119.7 MBs/sec
+264	Received 1803550720 of 2274862427 (79.3%), 122.8 MBs/sec
+265	Received 1950351360 of 2274862427 (85.7%), 124.0 MBs/sec
+266	Received 2109734912 of 2274862427 (92.7%), 125.7 MBs/sec
+267	Received 2239758336 of 2274862427 (98.5%), 125.6 MBs/sec
+268	Received 2274862427 of 2274862427 (100.0%), 124.8 MBs/sec
+269	Cache Size: ~2169 MB (2274862427 B)
+270	[command]/usr/bin/tar -xf /home/ubuntu/actions-runner/_work/_temp/ce6c7415-8e7c-488d-9326-529e7bf93b78/cache.tzst -P -C /home/ubuntu/actions-runner/_work/quarkus/quarkus --use-compress-program unzstd
+271	Cache restored successfully
+272	Cache restored from key: m2-cache-2026-12-main-2026-50
+273	##[group]Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+274	with:
+275	  name: m2-content
+276	  path: .
+277	  merge-multiple: false
+278	  repository: quarkusio/quarkus
+279	  run-id: 49309556607
+280	  skip-decompress: false
+281	  digest-mismatch: error
+282	env:
+283	  LANG: en_US.UTF-8
+284	  COMMON_MAVEN_ARGS: -e -B --settings .github/mvn-settings.xml --fail-at-end
+285	  COMMON_TEST_MAVEN_ARGS: -Dformat.skip -Denforcer.skip -DskipDocs -Dforbiddenapis.skip -DskipExtensionValidation -DskipCodestartValidation -Dscalpel.enabled=false
+286	  NATIVE_TEST_MAVEN_ARGS: -Dtest-containers -Dstart-containers -Dquarkus.native.native-image-xmx=6g -Dnative -Dnative.surefire.skip -Dno-descriptor-tests clean install -DskipDocs
+287	  JVM_TEST_MAVEN_ARGS: -Dtest-containers -Dstart-containers -Dquarkus.test.hang-detection-timeout=300
+288	  PTS_MAVEN_ARGS:
+289	  PULL_REQUEST_NUMBER: 59338
+290	  MVNW_REPOURL: https://maven-central.storage-download.googleapis.com/maven2
+291	  API_HOST: ***
+292	  TESTPILOT_CLIENT_ID: ***
+293	  TESTPILOT_TOKEN: [REDACTED]
+294	  NODE_EXTRA_CA_CERTS: ***
+295	  REQUESTS_CA_BUNDLE: ***
+296	  TESTPILOT_JAVA_TRUSTED_STORE: ***
+297	  TESTPILOT_JAVA_TRUSTED_STORE_PASSWORD: [REDACTED]
+298	  JAVA_TOOL_OPTIONS: -XX:-UseContainerSupport -Djavax.net.ssl.trustStore=*** -Djavax.net.ssl.trustStorePassword=***
+299	  GE_TAGS: oracle-test-pilot-19c-native
+300	  GE_CUSTOM_VALUES: gh-job-name=Oracle Test Pilot 19c - Native
+301	##[endgroup]
+302	Downloading single artifact
+303	Preparing to download the following artifacts:
+304	- m2-content (ID: 16765656442, Size: 131929735, Expected Digest: sha256:d9f003ec23cce5da883e8d02a8eee604cd3da3c5c47dfc6d05b3b7bed808fd8c)
+305	Attempt 1 of 5 failed with error: Request timeout: /twirp/github.actions.results.api.v1.ArtifactService/GetSignedArtifactURL. Retrying request in 8000 ms...
+306	Redirecting to blob download url: https://productionresultssa10.blob.core.windows.net/actions-results/5fb6f562-98e8-8d79-9316-653523eb7b3c/workflow-job-run-df8d4bc1-e88d-58a4-9b1f-d1d09f4feeff/artifacts/2cc2fa2cc7f0baaf3ab58780aee6ae2c1f71f047200874280c9eb9aafee6c79b.zip
+307	Starting download of artifact to: /home/ubuntu/actions-runner/_work/quarkus/quarkus
+308	(node:3455) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+309	(Use `node --trace-deprecation ...` to show where the warning was created)
+310	SHA256 digest of downloaded artifact is d9f003ec23cce5da883e8d02a8eee604cd3da3c5c47dfc6d05b3b7bed808fd8c
+311	Artifact download completed successfully.
+312	Total of 1 artifact(s) downloaded
+313	Download artifact has finished successfully
+314	##[error]The operation was canceled.
+315	##[group]Run 7z a -tzip build-reports.zip -r \
+316	7z a -tzip build-reports.zip -r \
+317	    'integration-tests/**/target/*-reports/TEST-*.xml' \
+318	    'integration-tests/**/target/build-report.json' \
+319	    'integration-tests/**/target/gradle-build-scan-url.txt' \
+320	    LICENSE
+321	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+322	env:
+323	  LANG: en_US.UTF-8
+324	  COMMON_MAVEN_ARGS: -e -B --settings .github/mvn-settings.xml --fail-at-end
+325	  COMMON_TEST_MAVEN_ARGS: -Dformat.skip -Denforcer.skip -DskipDocs -Dforbiddenapis.skip -DskipExtensionValidation -DskipCodestartValidation -Dscalpel.enabled=false
+326	  NATIVE_TEST_MAVEN_ARGS: -Dtest-containers -Dstart-containers -Dquarkus.native.native-image-xmx=6g -Dnative -Dnative.surefire.skip -Dno-descriptor-tests clean install -DskipDocs
+327	  JVM_TEST_MAVEN_ARGS: -Dtest-containers -Dstart-containers -Dquarkus.test.hang-detection-timeout=300
+328	  PTS_MAVEN_ARGS:
+329	  PULL_REQUEST_NUMBER: 59338
+330	  MVNW_REPOURL: https://maven-central.storage-download.googleapis.com/maven2
+331	  API_HOST: ***
+332	  TESTPILOT_CLIENT_ID: ***
+333	  TESTPILOT_TOKEN: [REDACTED]
+334	  NODE_EXTRA_CA_CERTS: ***
+335	  REQUESTS_CA_BUNDLE: ***
+336	  TESTPILOT_JAVA_TRUSTED_STORE: ***
+337	  TESTPILOT_JAVA_TRUSTED_STORE_PASSWORD: [REDACTED]
+338	  JAVA_TOOL_OPTIONS: -XX:-UseContainerSupport -Djavax.net.ssl.trustStore=*** -Djavax.net.ssl.trustStorePassword=***
+339	  GE_TAGS: oracle-test-pilot-19c-native
+340	  GE_CUSTOM_VALUES: gh-job-name=Oracle Test Pilot 19c - Native
+341	##[endgroup]
+342
+343	7-Zip 23.01 (x64) : Copyright (c) 1999-2023 Igor Pavlov : 2023-06-20
+344	 64-bit locale=en_US.UTF-8 Threads:4 OPEN_MAX:524288
+345
+346	Scanning the drive:
+347	3 files, 34076 bytes (34 KiB)
+348
+349	Creating archive: build-reports.zip
+350
+351	Add new data to archive: 3 files, 34076 bytes (34 KiB)
+352
+353
+354	Files read from disk: 3
+355	Archive size: 12284 bytes (12 KiB)
+356	Everything is Ok
+357	##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+358	with:
+359	  name: build-reports-1-Oracle Test Pilot 19c - Native
+360	  path: build-reports.zip
+361
+362	  retention-days: 7
+363	  if-no-files-found: warn
+364	  compression-level: 6
+365	  overwrite: false
+366	  include-hidden-files: false
+367	  archive: true
+368	env:
+369	  LANG: en_US.UTF-8
+370	  COMMON_MAVEN_ARGS: -e -B --settings .github/mvn-settings.xml --fail-at-end
+371	  COMMON_TEST_MAVEN_ARGS: -Dformat.skip -Denforcer.skip -DskipDocs -Dforbiddenapis.skip -DskipExtensionValidation -DskipCodestartValidation -Dscalpel.enabled=false
+372	  NATIVE_TEST_MAVEN_ARGS: -Dtest-containers -Dstart-containers -Dquarkus.native.native-image-xmx=6g -Dnative -Dnative.surefire.skip -Dno-descriptor-tests clean install -DskipDocs
+373	  JVM_TEST_MAVEN_ARGS: -Dtest-containers -Dstart-containers -Dquarkus.test.hang-detection-timeout=300
+374	  PTS_MAVEN_ARGS:
+375	  PULL_REQUEST_NUMBER: 59338
+376	  MVNW_REPOURL: https://maven-central.storage-download.googleapis.com/maven2
+377	  API_HOST: ***
+378	  TESTPILOT_CLIENT_ID: ***
+379	  TESTPILOT_TOKEN: [REDACTED]
+380	  NODE_EXTRA_CA_CERTS: ***
+381	  REQUESTS_CA_BUNDLE: ***
+382	  TESTPILOT_JAVA_TRUSTED_STORE: ***
+383	  TESTPILOT_JAVA_TRUSTED_STORE_PASSWORD: [REDACTED]
+384	  JAVA_TOOL_OPTIONS: -XX:-UseContainerSupport -Djavax.net.ssl.trustStore=*** -Djavax.net.ssl.trustStorePassword=***
+385	  GE_TAGS: oracle-test-pilot-19c-native
+386	  GE_CUSTOM_VALUES: gh-job-name=Oracle Test Pilot 19c - Native
+387	##[endgroup]
+388	With the provided path, there will be 1 file uploaded
+389	Artifact name is valid!
+390	Root directory input is valid!
+391	Uploading artifact: build-reports-1-Oracle Test Pilot 19c - Native.zip
+392	Beginning upload of artifact content to blob storage
+393	Uploaded bytes 11608
+394	Finished uploading artifact content to blob storage!
+395	SHA256 digest of uploaded artifact is 2f99f764c1a964c68491a2acfcad1ed1bc49da0d1ae2e5b270797cf1d27b0780
+396	Finalizing artifact upload
+397	Artifact build-reports-1-Oracle Test Pilot 19c - Native successfully finalized. Artifact ID 16772860049
+398	Artifact build-reports-1-Oracle Test Pilot 19c - Native has been successfully uploaded! Final size is 11608 bytes. Artifact ID is 16772860049
+399	Artifact download URL: https://github.com/quarkusio/quarkus/actions/runs/49309556607/artifacts/16772860049
+400	Post job cleanup.
+401	[command]/usr/bin/git version
+402	git version 2.43.0
+403	Temporarily overriding HOME='/home/ubuntu/actions-runner/_work/_temp/d33ea11c-8b54-4bc2-824d-6f6a3a1e9b18' before making global git config changes
+404	Adding repository directory to the temporary git global config as a safe directory
+405	[command]/usr/bin/git config --global --add safe.directory /home/ubuntu/actions-runner/_work/quarkus/quarkus
+406	Removing SSH command configuration
+407	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+408	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+409	Removing HTTP extra header
+410	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+411	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+412	Removing includeIf entries pointing to credentials config files
+413	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+414	includeif.gitdir:/home/ubuntu/actions-runner/_work/quarkus/quarkus/.git.path
+415	includeif.gitdir:/home/ubuntu/actions-runner/_work/quarkus/quarkus/.git/worktrees/*.path
+416	includeif.gitdir:/github/workspace/.git.path
+417	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+418	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/ubuntu/actions-runner/_work/quarkus/quarkus/.git.path
+419	/home/ubuntu/actions-runner/_work/_temp/git-credentials-2dc88377-87cf-46ce-b6e6-f8b08748d8fa.config
+420	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/ubuntu/actions-runner/_work/quarkus/quarkus/.git.path \/home\/ubuntu\/actions\-runner\/_work\/_temp\/git\-credentials\-2dc88377\-87cf\-46ce\-b6e6\-f8b08748d8fa\.config
+421	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/ubuntu/actions-runner/_work/quarkus/quarkus/.git/worktrees/*.path
+422	/home/ubuntu/actions-runner/_work/_temp/git-credentials-2dc88377-87cf-46ce-b6e6-f8b08748d8fa.config
+423	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/ubuntu/actions-runner/_work/quarkus/quarkus/.git/worktrees/*.path \/home\/ubuntu\/actions\-runner\/_work\/_temp\/git\-credentials\-2dc88377\-87cf\-46ce\-b6e6\-f8b08748d8fa\.config
+424	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+425	/github/runner_temp/git-credentials-2dc88377-87cf-46ce-b6e6-f8b08748d8fa.config
+426	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-2dc88377\-87cf\-46ce\-b6e6\-f8b08748d8fa\.config
+427	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+428	/github/runner_temp/git-credentials-2dc88377-87cf-46ce-b6e6-f8b08748d8fa.config
+429	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-2dc88377\-87cf\-46ce\-b6e6\-f8b08748d8fa\.config
+430	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+431	Removing credentials config '/home/ubuntu/actions-runner/_work/_temp/git-credentials-2dc88377-87cf-46ce-b6e6-f8b08748d8fa.config'
+432	Cleaning up orphan processes

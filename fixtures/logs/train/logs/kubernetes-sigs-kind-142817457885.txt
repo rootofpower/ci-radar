@@ -1,0 +1,276 @@
+0	Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/setup-go@cdcb36043654635271a94b9a6d1392de5bb323a7. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+0	undefined: any
+0	undefined: any
+0	undefined: any
+0	undefined: any
+0	undefined: any
+0	undefined: any
+0	undefined: any
+0	undefined: any
+0	undefined: any
+0	undefined: any
+0	Failed to restore: Cache service responded with 400
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261111.635
+5	Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+6	Build Date: 2026-11-11T01:49:01Z
+7	Worker ID: {95266272-b6ca-4934-b87f-38fdbf70b042}
+8	Region: westus3
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	24.04.5
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-24.04
+18	Version: 20261122.23.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261122.23/images/ubuntu/Ubuntu2404-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261122.23
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Contents: read
+24	Metadata: read
+25	##[endgroup]
+26	Secret source: None
+27	Cache mode: write
+28	Prepare workflow directory
+29	Prepare all required actions
+30	Getting action download info
+31	Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+32	Download action repository 'actions/setup-go@cdcb36043654635271a94b9a6d1392de5bb323a7' (SHA:cdcb36043654635271a94b9a6d1392de5bb323a7)
+33	Complete job name: Vet
+34	##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+35	with:
+36	  repository: kubernetes-sigs/kind
+37	  token: [REDACTED]
+38	  ssh-strict: true
+39	  ssh-user: git
+40	  persist-credentials: true
+41	  clean: true
+42	  sparse-checkout-cone-mode: true
+43	  fetch-depth: 1
+44	  fetch-tags: false
+45	  show-progress: true
+46	  lfs: false
+47	  submodules: false
+48	  set-safe-directory: true
+49	  allow-unsafe-pr-checkout: false
+50	##[endgroup]
+51	Syncing repository: kubernetes-sigs/kind
+52	##[group]Getting Git version info
+53	Working directory is '/home/runner/work/kind/kind'
+54	[command]/usr/bin/git version
+55	git version 2.56.1
+56	##[endgroup]
+57	Temporarily overriding HOME='/home/runner/work/_temp/62be92b4-acaa-4ca9-9c45-a5584a87c7d5' before making global git config changes
+58	Adding repository directory to the temporary git global config as a safe directory
+59	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/kind/kind
+60	Deleting the contents of '/home/runner/work/kind/kind'
+61	##[group]Determining repository object format
+62	##[endgroup]
+63	##[group]Initializing the repository
+64	[command]/usr/bin/git init /home/runner/work/kind/kind
+65	hint: Using 'master' as the name for the initial branch. This default branch name
+66	hint: will change to "main" in Git 3.0. To configure the initial branch name
+67	hint: to use in all of your new repositories, which will suppress this warning,
+68	hint: call:
+69	hint:
+70	hint: 	git config --global init.defaultBranch <name>
+71	hint:
+72	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+73	hint: 'development'. The just-created branch can be renamed via this command:
+74	hint:
+75	hint: 	git branch -m <name>
+76	hint:
+77	hint: Disable this message with "git config set advice.defaultBranchName false"
+78	Initialized empty Git repository in /home/runner/work/kind/kind/.git/
+79	[command]/usr/bin/git remote add origin https://github.com/kubernetes-sigs/kind
+80	##[endgroup]
+81	##[group]Disabling automatic garbage collection
+82	[command]/usr/bin/git config --local gc.auto 0
+83	##[endgroup]
+84	##[group]Setting up auth
+85	Removing SSH command configuration
+86	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+87	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+88	Removing HTTP extra header
+89	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+90	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+91	Removing includeIf entries pointing to credentials config files
+92	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+93	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+94	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-7eeb0c6e-312f-4752-952b-823d8ed16e9e.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+95	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/kind/kind/.git.path /home/runner/work/_temp/git-credentials-7eeb0c6e-312f-4752-952b-823d8ed16e9e.config
+96	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/kind/kind/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-7eeb0c6e-312f-4752-952b-823d8ed16e9e.config
+97	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-7eeb0c6e-312f-4752-952b-823d8ed16e9e.config
+98	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-7eeb0c6e-312f-4752-952b-823d8ed16e9e.config
+99	##[endgroup]
+100	##[group]Fetching the repository
+101	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +db9223deee763a444c29f2a2fdffefa8d0c95cdc:refs/remotes/pull/4317/merge
+102	From https://github.com/kubernetes-sigs/kind
+103	 * [new ref]         db9223deee763a444c29f2a2fdffefa8d0c95cdc -> pull/4317/merge
+104	##[endgroup]
+105	##[group]Determining the checkout info
+106	##[endgroup]
+107	[command]/usr/bin/git sparse-checkout disable
+108	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+109	##[group]Checking out the ref
+110	[command]/usr/bin/git checkout --progress --force refs/remotes/pull/4317/merge
+111	Note: switching to 'refs/remotes/pull/4317/merge'.
+112
+113	You are in 'detached HEAD' state. You can look around, make experimental
+114	changes and commit them, and you can discard any commits you make in this
+115	state without impacting any branches by switching back to a branch.
+116
+117	If you want to create a new branch to retain commits you create, you may
+118	do so (now or later) by using -c with the switch command. Example:
+119
+120	  git switch -c <new-branch-name>
+121
+122	Or undo this operation with:
+123
+124	  git switch -
+125
+126	Turn off this advice by setting config variable advice.detachedHead to false
+127
+128	HEAD is now at db9223d Merge 155f327d18af0be8d88cb531c621c91cf95e024b into a42ef688e26f6e3ba5a2405be8204b4af40f4922
+129	##[endgroup]
+130	[command]/usr/bin/git log -1 --format=%H
+131	db9223deee763a444c29f2a2fdffefa8d0c95cdc
+132	##[group]Run actions/setup-go@cdcb36043654635271a94b9a6d1392de5bb323a7
+133	with:
+134	  go-version-file: go.mod
+135	  check-latest: false
+136	  token: [REDACTED]
+137	  cache: true
+138	##[endgroup]
+139	Setup go version spec 1.17
+140	Attempting to download 1.17...
+141	(node:2108) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+142	(Use `node --trace-deprecation ...` to show where the warning was created)
+143	matching 1.17...
+144	Acquiring 1.17.13 from https://github.com/actions/go-versions/releases/download/1.17.13-2779743212/go-1.17.13-linux-x64.tar.gz
+145	Extracting Go...
+146	[command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/cb417d59-0a0a-474b-87bd-5d1457d7800c -f /home/runner/work/_temp/ecbc52a1-4cba-42c6-8f68-65776582b37d
+147	Successfully extracted go to /home/runner/work/_temp/cb417d59-0a0a-474b-87bd-5d1457d7800c
+148	Adding to the cache ...
+149	Successfully cached go to /opt/hostedtoolcache/go/1.17.13/x64
+150	Added go to the path
+151	Successfully set up Go version 1.17
+152	[command]/opt/hostedtoolcache/go/1.17.13/x64/bin/go env GOMODCACHE
+153	[command]/opt/hostedtoolcache/go/1.17.13/x64/bin/go env GOCACHE
+154	/home/runner/go/pkg/mod
+155	/home/runner/.cache/go-build
+156	##[warning]Failed to restore: Cache service responded with 400
+157	Cache is not found
+158	go version go1.17.13 linux/amd64
+159
+160	##[group]go env
+161	GO111MODULE=""
+162	GOARCH="amd64"
+163	GOBIN=""
+164	GOCACHE="/home/runner/.cache/go-build"
+165	GOENV="/home/runner/.config/go/env"
+166	GOEXE=""
+167	GOEXPERIMENT=""
+168	GOFLAGS=""
+169	GOHOSTARCH="amd64"
+170	GOHOSTOS="linux"
+171	GOINSECURE=""
+172	GOMODCACHE="/home/runner/go/pkg/mod"
+173	GONOPROXY=""
+174	GONOSUMDB=""
+175	GOOS="linux"
+176	GOPATH="/home/runner/go"
+177	GOPRIVATE=""
+178	GOPROXY="https://proxy.golang.org,direct"
+179	GOROOT="/opt/hostedtoolcache/go/1.17.13/x64"
+180	GOSUMDB="sum.golang.org"
+181	GOTMPDIR=""
+182	GOTOOLDIR="/opt/hostedtoolcache/go/1.17.13/x64/pkg/tool/linux_amd64"
+183	GOVCS=""
+184	GOVERSION="go1.17.13"
+185	GCCGO="gccgo"
+186	AR="ar"
+187	CC="gcc"
+188	CXX="g++"
+189	CGO_ENABLED="1"
+190	GOMOD="/home/runner/work/kind/kind/go.mod"
+191	CGO_CFLAGS="-g -O2"
+192	CGO_CPPFLAGS=""
+193	CGO_CXXFLAGS="-g -O2"
+194	CGO_FFLAGS="-g -O2"
+195	CGO_LDFLAGS="-g -O2"
+196	PKG_CONFIG="pkg-config"
+197	GOGCCFLAGS="-fPIC -m64 -pthread -fmessage-length=0 -fdebug-prefix-map=/tmp/go-build1245607411=/tmp/go-build -gno-record-gcc-switches"
+198
+199	##[endgroup]
+200	##[group]Run go version
+201	go version
+202	go vet ./...
+203	shell: /usr/bin/bash -e {0}
+204	##[endgroup]
+205	go version go1.17.13 linux/amd64
+206	go: downloading github.com/spf13/pflag v1.0.5
+207	go: downloading al.essio.dev/pkg/shellescape v1.5.1
+208	go: downloading go.yaml.in/yaml/v3 v3.0.4
+209	go: downloading sigs.k8s.io/yaml v1.4.0
+210	go: downloading github.com/pelletier/go-toml v1.9.5
+211	go: downloading github.com/spf13/cobra v1.8.0
+212	go: downloading github.com/pkg/errors v0.9.1
+213	go: downloading github.com/mattn/go-isatty v0.0.20
+214	go: downloading github.com/BurntSushi/toml v1.4.0
+215	go: downloading github.com/evanphx/json-patch/v5 v5.6.0
+216	go: downloading golang.org/x/sys v0.6.0
+217	# github.com/BurntSushi/toml
+218	##[error]../../../go/pkg/mod/github.com/!burnt!sushi/toml@v1.4.0/decode.go:21:16: undefined: any
+219	##[error]../../../go/pkg/mod/github.com/!burnt!sushi/toml@v1.4.0/decode.go:27:31: undefined: any
+220	##[error]../../../go/pkg/mod/github.com/!burnt!sushi/toml@v1.4.0/decode.go:35:28: undefined: any
+221	##[error]../../../go/pkg/mod/github.com/!burnt!sushi/toml@v1.4.0/decode.go:40:32: undefined: any
+222	##[error]../../../go/pkg/mod/github.com/!burnt!sushi/toml@v1.4.0/decode.go:51:42: undefined: any
+223	##[error]../../../go/pkg/mod/github.com/!burnt!sushi/toml@v1.4.0/decode.go:72:12: undefined: any
+224	##[error]../../../go/pkg/mod/github.com/!burnt!sushi/toml@v1.4.0/decode.go:136:30: undefined: any
+225	##[error]../../../go/pkg/mod/github.com/!burnt!sushi/toml@v1.4.0/decode.go:193:60: undefined: any
+226	##[error]../../../go/pkg/mod/github.com/!burnt!sushi/toml@v1.4.0/decode.go:204:32: undefined: any
+227	##[error]../../../go/pkg/mod/github.com/!burnt!sushi/toml@v1.4.0/meta.go:16:21: undefined: any
+228	##[error]../../../go/pkg/mod/github.com/!burnt!sushi/toml@v1.4.0/decode.go:204:32: too many errors
+229	note: module requires Go 1.18
+230	##[error]Process completed with exit code 2.
+231	Post job cleanup.
+232	[command]/usr/bin/git version
+233	git version 2.56.1
+234	Temporarily overriding HOME='/home/runner/work/_temp/c533c2b2-cafb-424d-99d8-9a02f690dd40' before making global git config changes
+235	Adding repository directory to the temporary git global config as a safe directory
+236	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/kind/kind
+237	Removing SSH command configuration
+238	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+239	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+240	Removing HTTP extra header
+241	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+242	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+243	Removing includeIf entries pointing to credentials config files
+244	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+245	includeif.gitdir:/home/runner/work/kind/kind/.git.path
+246	includeif.gitdir:/home/runner/work/kind/kind/.git/worktrees/*.path
+247	includeif.gitdir:/github/workspace/.git.path
+248	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+249	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/kind/kind/.git.path
+250	/home/runner/work/_temp/git-credentials-7eeb0c6e-312f-4752-952b-823d8ed16e9e.config
+251	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/kind/kind/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-7eeb0c6e\-312f\-4752\-952b\-823d8ed16e9e\.config
+252	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/kind/kind/.git/worktrees/*.path
+253	/home/runner/work/_temp/git-credentials-7eeb0c6e-312f-4752-952b-823d8ed16e9e.config
+254	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/kind/kind/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-7eeb0c6e\-312f\-4752\-952b\-823d8ed16e9e\.config
+255	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+256	/github/runner_temp/git-credentials-7eeb0c6e-312f-4752-952b-823d8ed16e9e.config
+257	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-7eeb0c6e\-312f\-4752\-952b\-823d8ed16e9e\.config
+258	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+259	/github/runner_temp/git-credentials-7eeb0c6e-312f-4752-952b-823d8ed16e9e.config
+260	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-7eeb0c6e\-312f\-4752\-952b\-823d8ed16e9e\.config
+261	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+262	Removing credentials config '/home/runner/work/_temp/git-credentials-7eeb0c6e-312f-4752-952b-823d8ed16e9e.config'
+263	Cleaning up orphan processes
+264	##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/setup-go@cdcb36043654635271a94b9a6d1392de5bb323a7. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

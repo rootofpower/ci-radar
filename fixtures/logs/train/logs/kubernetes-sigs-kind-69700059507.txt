@@ -1,0 +1,4 @@
+0	The job has exceeded the maximum execution time of 30m0s
+0	No files were found with the provided path: /tmp/kind/logs. No artifacts will be uploaded.
+0	Process completed with exit code 1.
+0	The operation was canceled.

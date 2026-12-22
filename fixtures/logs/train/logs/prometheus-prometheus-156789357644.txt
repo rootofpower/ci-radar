@@ -1,0 +1,187 @@
+0	Process completed with exit code 1.
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261207.648
+5	Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+6	Build Date: 2026-12-07T12:11:09Z
+7	Worker ID: {4c0bc69d-6081-4889-8c38-5e29f1775900}
+8	Region: eastus
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	26.04.1
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-26.04
+18	Version: 20261214.36.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Contents: read
+24	Metadata: read
+25	PullRequests: read
+26	##[endgroup]
+27	Secret source: None
+28	Cache mode: write
+29	Prepare workflow directory
+30	Prepare all required actions
+31	Getting action download info
+32	Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+33	Complete job name: check
+34	##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+35	with:
+36	  persist-credentials: false
+37	  repository: prometheus/prometheus
+38	  token: [REDACTED]
+39	  ssh-strict: true
+40	  ssh-user: git
+41	  clean: true
+42	  sparse-checkout-cone-mode: true
+43	  fetch-depth: 1
+44	  fetch-tags: false
+45	  show-progress: true
+46	  lfs: false
+47	  submodules: false
+48	  set-safe-directory: true
+49	  allow-unsafe-pr-checkout: false
+50	##[endgroup]
+51	Syncing repository: prometheus/prometheus
+52	##[group]Getting Git version info
+53	Working directory is '/home/runner/work/prometheus/prometheus'
+54	[command]/usr/bin/git version
+55	git version 2.56.1
+56	##[endgroup]
+57	Temporarily overriding HOME='/home/runner/work/_temp/6a10e43d-dec5-4863-9e6c-e7b2c7c62438' before making global git config changes
+58	Adding repository directory to the temporary git global config as a safe directory
+59	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/prometheus/prometheus
+60	Deleting the contents of '/home/runner/work/prometheus/prometheus'
+61	##[group]Determining repository object format
+62	##[endgroup]
+63	##[group]Initializing the repository
+64	[command]/usr/bin/git init /home/runner/work/prometheus/prometheus
+65	hint: Using 'master' as the name for the initial branch. This default branch name
+66	hint: will change to "main" in Git 3.0. To configure the initial branch name
+67	hint: to use in all of your new repositories, which will suppress this warning,
+68	hint: call:
+69	hint:
+70	hint: 	git config --global init.defaultBranch <name>
+71	hint:
+72	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+73	hint: 'development'. The just-created branch can be renamed via this command:
+74	hint:
+75	hint: 	git branch -m <name>
+76	hint:
+77	hint: Disable this message with "git config set advice.defaultBranchName false"
+78	Initialized empty Git repository in /home/runner/work/prometheus/prometheus/.git/
+79	[command]/usr/bin/git remote add origin https://github.com/prometheus/prometheus
+80	##[endgroup]
+81	##[group]Disabling automatic garbage collection
+82	[command]/usr/bin/git config --local gc.auto 0
+83	##[endgroup]
+84	##[group]Setting up auth
+85	Removing SSH command configuration
+86	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+87	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+88	Removing HTTP extra header
+89	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+90	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+91	Removing includeIf entries pointing to credentials config files
+92	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+93	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+94	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-9da8e5e4-247b-4bce-99d3-54d5484f8c34.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+95	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/prometheus/prometheus/.git.path /home/runner/work/_temp/git-credentials-9da8e5e4-247b-4bce-99d3-54d5484f8c34.config
+96	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/prometheus/prometheus/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-9da8e5e4-247b-4bce-99d3-54d5484f8c34.config
+97	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-9da8e5e4-247b-4bce-99d3-54d5484f8c34.config
+98	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-9da8e5e4-247b-4bce-99d3-54d5484f8c34.config
+99	##[endgroup]
+100	##[group]Fetching the repository
+101	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +7ca30c3fa0e9515978843ddae110cd5ca56d3a6e:refs/remotes/pull/20967/merge
+102	From https://github.com/prometheus/prometheus
+103	 * [new ref]         7ca30c3fa0e9515978843ddae110cd5ca56d3a6e -> pull/20967/merge
+104	##[endgroup]
+105	##[group]Determining the checkout info
+106	##[endgroup]
+107	[command]/usr/bin/git sparse-checkout disable
+108	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+109	##[group]Checking out the ref
+110	[command]/usr/bin/git checkout --progress --force refs/remotes/pull/20967/merge
+111	Note: switching to 'refs/remotes/pull/20967/merge'.
+112
+113	You are in 'detached HEAD' state. You can look around, make experimental
+114	changes and commit them, and you can discard any commits you make in this
+115	state without impacting any branches by switching back to a branch.
+116
+117	If you want to create a new branch to retain commits you create, you may
+118	do so (now or later) by using -c with the switch command. Example:
+119
+120	  git switch -c <new-branch-name>
+121
+122	Or undo this operation with:
+123
+124	  git switch -
+125
+126	Turn off this advice by setting config variable advice.detachedHead to false
+127
+128	HEAD is now at 7ca30c3 Merge 81a91e1947b416cfdb51efd732c747320a3d75f3 into 032e10b20723050d460ef9c273c4321e5af207b5
+129	##[endgroup]
+130	[command]/usr/bin/git log -1 --format=%H
+131	7ca30c3fa0e9515978843ddae110cd5ca56d3a6e
+132	##[group]Removing auth
+133	Removing SSH command configuration
+134	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+135	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+136	Removing HTTP extra header
+137	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+138	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+139	Removing includeIf entries pointing to credentials config files
+140	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+141	includeif.gitdir:/home/runner/work/prometheus/prometheus/.git.path
+142	includeif.gitdir:/home/runner/work/prometheus/prometheus/.git/worktrees/*.path
+143	includeif.gitdir:/github/workspace/.git.path
+144	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+145	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/prometheus/prometheus/.git.path
+146	/home/runner/work/_temp/git-credentials-9da8e5e4-247b-4bce-99d3-54d5484f8c34.config
+147	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/prometheus/prometheus/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-9da8e5e4\-247b\-4bce\-99d3\-54d5484f8c34\.config
+148	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/prometheus/prometheus/.git/worktrees/*.path
+149	/home/runner/work/_temp/git-credentials-9da8e5e4-247b-4bce-99d3-54d5484f8c34.config
+150	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/prometheus/prometheus/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-9da8e5e4\-247b\-4bce\-99d3\-54d5484f8c34\.config
+151	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+152	/github/runner_temp/git-credentials-9da8e5e4-247b-4bce-99d3-54d5484f8c34.config
+153	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-9da8e5e4\-247b\-4bce\-99d3\-54d5484f8c34\.config
+154	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+155	/github/runner_temp/git-credentials-9da8e5e4-247b-4bce-99d3-54d5484f8c34.config
+156	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-9da8e5e4\-247b\-4bce\-99d3\-54d5484f8c34\.config
+157	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+158	Removing credentials config '/home/runner/work/_temp/git-credentials-9da8e5e4-247b-4bce-99d3-54d5484f8c34.config'
+159	##[endgroup]
+160	##[group]Run echo "$PR_DESCRIPTION" | ./scripts/check_release_notes.sh
+161	echo "$PR_DESCRIPTION" | ./scripts/check_release_notes.sh
+162	shell: /usr/bin/bash -e {0}
+163	env:
+164	  PR_DESCRIPTION: Add config.UnmarshalStrict to expand YAML merge keys (<<:) via go.yaml.in/yaml/v3 before running strict yaml/v2 unmarshaling, so overridden keys from anchored mappings no longer fail with duplicate-key errors.
+165	Use config.UnmarshalStrict in config loading and promtool rule unit testing and file target loading while keeping strict unknown-field and duplicate-key validation intact.
+166	Fixes #2347.
+167	##[endgroup]
+168	Checking the release-notes block in the PR description
+169	Error: release-notes block empty or not found, see template at https://github.com/prometheus/prometheus/blob/main/.github/PULL_REQUEST_TEMPLATE.md?plain=1
+170	##[error]Process completed with exit code 1.
+171	Post job cleanup.
+172	[command]/usr/bin/git version
+173	git version 2.56.1
+174	Temporarily overriding HOME='/home/runner/work/_temp/83b29ca7-c410-43d3-b93e-6a61004e2515' before making global git config changes
+175	Adding repository directory to the temporary git global config as a safe directory
+176	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/prometheus/prometheus
+177	Removing SSH command configuration
+178	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+179	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+180	Removing HTTP extra header
+181	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+182	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+183	Removing includeIf entries pointing to credentials config files
+184	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+185	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+186	Cleaning up orphan processes

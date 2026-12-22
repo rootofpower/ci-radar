@@ -1,0 +1,401 @@
+0	Process completed with exit code 1.
+3832	1.29s call     airflow-core/tests/unit/models/test_mappedoperator.py::test_min_one_success_trigger_rule_expands_in_nested_task_group[none_failed_min_one_success]
+3833	1.21s call     airflow-core/tests/unit/jobs/test_scheduler_job.py::TestSchedulerJob::test_backfill_maxed_out_no_prevent_non_backfill_max_out
+3834	1.20s call     airflow-core/tests/unit/models/test_mappedoperator.py::TestMappedSetupTeardown::test_mapped_task_group_work_fail_or_skip[taskflow]
+3835	1.15s call     airflow-core/tests/unit/models/test_serialized_dag.py::TestSerializedDagModel::test_write_dag[compress-serialized_dags]
+3836	1.12s call     airflow-core/tests/unit/models/test_dagrun.py::test_loop_runs_through_scheduler_sdk_and_api[mapped]
+3837	1.11s call     airflow-core/tests/unit/models/test_mappedoperator.py::test_one_failed_trigger_rule_runs_on_indirect_failure_in_mapped_task_group
+3838	1.09s call     airflow-core/tests/unit/models/test_dag.py::TestDag::test_dag_test_threads_of_a_task_push_and_read_xcoms
+3839	1.08s setup    airflow-core/tests/unit/utils/test_db_cleanup.py::TestDBCleanup::test_run_cleanup_confirm[true]
+3840	1.08s call     airflow-core/tests/unit/models/test_serialized_dag.py::TestSerializedDagModel::test_read_all_dags_only_picks_the_latest_serdags[compress-serialized_dags]
+3841	1.07s call     airflow-core/tests/unit/models/test_mappedoperator.py::TestMappedSetupTeardown::test_skip_one_mapped_task_from_task_group
+3842	1.07s call     airflow-core/tests/unit/models/test_serialized_dag.py::TestSerializedDagModel::test_read_dags[compress-serialized_dags]
+3843	1.06s call     airflow-core/tests/unit/jobs/test_triggerer_job.py::test_clean_unused_retries_failed_batches_in_new_transactions
+3844	1.06s call     airflow-core/tests/unit/models/test_taskinstance.py::TestMappedTaskInstanceReceiveValue::test_map_literal_cross_product
+3845	1.05s call     airflow-core/tests/unit/models/test_taskinstance.py::TestMappedTaskInstanceReceiveValue::test_iterate_in_a_loop_is_read_from_outside_the_loop_and_by_the_next_pass
+3846	1.03s call     airflow-core/tests/unit/models/test_serialized_dag.py::TestSerializedDagModel::test_get_dependencies[compress-serialized_dags]
+3847	1.03s call     airflow-core/tests/unit/models/test_serialized_dag.py::TestSerializedDagModel::test_example_dag_sorting_serialised_dag[raw-serialized_dags]
+3848	1.03s call     airflow-core/tests/unit/models/test_serialized_dag.py::TestSerializedDagModel::test_serialization_metric_exports_new_and_legacy_names[raw-serialized_dags]
+3849	1.02s call     airflow-core/tests/unit/ti_deps/deps/test_trigger_rule_dep.py::test_upstream_in_mapped_group_triggers_only_relevant
+3850	1.01s call     airflow-core/tests/unit/models/test_serialized_dag.py::TestSerializedDagModel::test_read_dags[raw-serialized_dags]
+3851	1.01s call     airflow-core/tests/unit/jobs/test_base_job.py::TestJobTeams::test_teams_survive_the_heartbeat_merge
+3852	1.00s call     airflow-core/tests/unit/utils/test_sqlalchemy.py::TestIsLockNotAvailableError::test_lock_held_by_another_transaction[lock-timeout]
+3853	1.00s setup    airflow-core/tests/unit/jobs/test_scheduler_job.py::TestRouteDagProcessorCallbacks::test_routes_a_task_callback_by_whether_the_task_started[None-TaskCallbackRequest-never-started]
+3854	0.99s call     airflow-core/tests/unit/models/test_serialized_dag.py::TestSerializedDagModel::test_get_dependencies[raw-serialized_dags]
+3855	0.99s call     airflow-core/tests/unit/models/test_mappedoperator.py::test_one_failed_trigger_rule_in_mapped_task_group_is_per_index
+3856	0.98s call     airflow-core/tests/unit/models/test_serialized_dag.py::TestSerializedDagModel::test_serialization_metric_incremented_on_new_write[raw-serialized_dags]
+3857	0.97s call     airflow-core/tests/unit/models/test_mappedoperator.py::TestMappedSetupTeardown::test_many_one_explicit_odd_setup_all_setups_fail[classic]
+3858	0.93s call     airflow-core/tests/unit/models/test_mappedoperator.py::test_task_mapping_with_dag_and_list_of_pandas_dataframe
+3859	0.92s call     airflow-core/tests/unit/models/test_mappedoperator.py::test_min_one_success_decides_per_index_in_mapped_task_group[all_done_min_one_success-None-skip-skipped]
+3860	0.90s call     airflow-core/tests/unit/models/test_dagrun.py::test_mapped_task_length_reduction_rerun_downstream_not_deadlocked
+3861	0.88s call     airflow-core/tests/unit/models/test_mappedoperator.py::test_min_one_success_decides_per_index_in_mapped_task_group[all_done_min_one_success-fail-success-success]
+3862	0.87s call     airflow-core/tests/unit/models/test_mappedoperator.py::TestMappedSetupTeardown::test_one_to_many_with_teardown_and_fail_fast_more_tasks_mapped_setup
+3863	0.87s call     airflow-core/tests/unit/models/test_mappedoperator.py::test_short_circuit_skips_later_tasks_in_task_group_mapped_over_upstream_output[none_failed]
+3864	0.87s call     airflow-core/tests/unit/models/test_mappedoperator.py::test_min_one_success_trigger_rule_expands_in_nested_task_group[all_done_min_one_success]
+3865	0.86s call     airflow-core/tests/unit/models/test_dag.py::TestDag::test_dag_test_syncs_sibling_for_trigger_dagrun
+3866	0.86s call     airflow-core/tests/unit/models/test_mappedoperator.py::test_short_circuit_skips_later_tasks_in_task_group_mapped_over_upstream_output[all_done]
+3867	0.85s call     airflow-core/tests/unit/utils/test_log_handlers.py::TestFileTaskLogHandler::test_file_task_handler_with_multiple_executors[KubernetesExecutor]
+3868	0.84s call     airflow-core/tests/unit/models/test_dag.py::TestDag::test_dag_test_marks_a_failed_branch_while_another_task_awaits_input
+3869	0.83s call     airflow-core/tests/unit/models/test_mappedoperator.py::test_min_one_success_trigger_rule_expands_in_mapped_task_group[all_done_min_one_success]
+3870	0.83s call     airflow-core/tests/unit/models/test_mappedoperator.py::test_min_one_success_decides_per_index_in_mapped_task_group[none_failed_min_one_success-skip-fail-upstream_failed]
+3871	0.82s call     airflow-core/tests/unit/models/test_mappedoperator.py::test_min_one_success_trigger_rule_expands_in_mapped_task_group[none_failed_min_one_success]
+3872	0.82s call     airflow-core/tests/unit/models/test_taskinstance.py::TestMappedTaskInstanceReceiveValue::test_iterate_concurrent_sync_indexed_tasks_share_the_in_process_supervisor
+3873	0.82s call     airflow-core/tests/unit/models/test_dag.py::TestDag::test_dag_test_hitl_task_stays_parked_until_external_response
+3874	0.81s call     airflow-core/tests/unit/models/test_dag.py::TestDag::test_dag_test_retries_use_consecutive_attempts[False]
+3875	0.81s setup    airflow-core/tests/unit/models/test_team.py::TestTeam::test_get_all_team_names_with_teams
+3876	0.79s call     airflow-core/tests/unit/models/test_mappedoperator.py::TestMappedSetupTeardown::test_skip_one_mapped_task_from_task_group_with_generator
+3877	0.79s call     airflow-core/tests/unit/models/test_mappedoperator.py::test_min_one_success_decides_per_index_in_mapped_task_group[all_done_min_one_success-None-fail-upstream_failed]
+3878	0.77s call     airflow-core/tests/unit/models/test_mappedoperator.py::test_min_one_success_decides_per_index_in_mapped_task_group[none_failed_min_one_success-None-fail-upstream_failed]
+3879	0.74s call     airflow-core/tests/unit/models/test_mappedoperator.py::TestMappedSetupTeardown::test_mapped_task_group_work_fail_or_skip[classic]
+3880	0.72s call     airflow-core/tests/unit/jobs/test_scheduler_job.py::TestSchedulerJob::test_retry_still_in_executor
+3881	0.72s call     airflow-core/tests/unit/models/test_dagrun.py::test_loop_runs_through_scheduler_sdk_and_api[handled_failure]
+3882	0.72s call     airflow-core/tests/unit/models/test_task_data.py::test_uuid_write_shadows_legacy_without_modifying_it[False]
+3883	=============================================================================== Warning summary. Total: 3,721, Unique: 74 ================================================================================
+3884	other: total 39, unique 19
+3885	  collect: total 3, unique 3
+3886	  runtest: total 36, unique 16
+3887	providers: total 6, unique 5
+3888	  runtest: total 6, unique 5
+3889	tests: total 3,676, unique 51
+3890	  collect: total 10, unique 9
+3891	  runtest: total 3,666, unique 42
+3892	Warnings saved into /files/warnings-core-postgres.txt file.
+3893	======================================================================================== short test summary info =========================================================================================
+3894	FAILED airflow-core/tests/unit/jobs/test_scheduler_job.py::TestSchedulerJobQueriesCount::test_execute_queries_count_with_harvested_dags[23-1-1] - AssertionError: The expected number of db queries is 23 with extra margin: 15. The current number is 39.
+3895
+3896	Recorded query locations:
+3897		_execution.py:_multicall:147 > python.py:pytest_pyfunc_call:187 > test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3577 > scheduler_job_runner.py:adopt_or_reset_orphaned_tasks:5811:	1
+3898		_execution.py:_multicall:147 > python.py:pytest_pyfunc_call:187 > test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3577 > scheduler_job_runner.py:adopt_or_reset_orphaned_tasks:5829:	1
+3899		_execution.py:_multicall:147 > python.py:pytest_pyfunc_call:187 > test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3577 > scheduler_job_runner.py:adopt_or_reset_orphaned_tasks:5865:	1
+3900		_execution.py:_multicall:147 > python.py:pytest_pyfunc_call:187 > test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3656 > scheduler_job_runner.py:_hand_back_waiting_callbacks:2841:	1
+3901		scheduler_job_runner.py:_do_scheduling:3847 > retries.py:wrapped_function:107 > scheduler_job_runner.py:_create_dagruns_for_dags:4420 > scheduler_job_runner.py:_create_dagruns_for_partitioned_asset_dags:4235 > scheduler_job_runner.py:_claim_pending_partition_dag_runs:4097:	1
+3902		scheduler_job_runner.py:_do_scheduling:3847 > retries.py:wrapped_function:107 > scheduler_job_runner.py:_create_dagruns_for_dags:4420 > scheduler_job_runner.py:_create_dagruns_for_partitioned_asset_dags:4235 > scheduler_job_runner.py:_claim_pending_partition_dag_runs:4099:	1
+3903		scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3847 > retries.py:wrapped_function:107 > scheduler_job_runner.py:_create_dagruns_for_dags:4422 > dag.py:dags_needing_dagruns:750:	1
+3904		scheduler_job_runner.py:_do_scheduling:3847 > retries.py:wrapped_function:107 > scheduler_job_runner.py:_create_dagruns_for_dags:4422 > dag.py:dags_needing_dagruns:779 > serialized_dag.py:get_latest_serialized_dags:946:	1
+3905		scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3847 > retries.py:wrapped_function:107 > scheduler_job_runner.py:_create_dagruns_for_dags:4422 > dag.py:dags_needing_dagruns:857:	1
+3906		scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3847 > retries.py:wrapped_function:107 > scheduler_job_runner.py:_create_dagruns_for_dags:4432 > scheduler_job_runner.py:_create_dag_runs:4482:	1
+3907		scheduler_job_runner.py:_do_scheduling:3847 > retries.py:wrapped_function:107 > scheduler_job_runner.py:_create_dagruns_for_dags:4432 > scheduler_job_runner.py:_create_dag_runs:4496 > dagrun.py:active_runs_of_dags:843:	1
+3908		retries.py:wrapped_function:107 > scheduler_job_runner.py:_create_dagruns_for_dags:4432 > scheduler_job_runner.py:_create_dag_runs:4535 > scheduler_job_runner.py:_get_current_dag:1227 > serialized_dag.py:get:1029:	1
+3909		retries.py:wrapped_function:107 > scheduler_job_runner.py:_create_dagruns_for_dags:4432 > scheduler_job_runner.py:_create_dag_runs:4583 > dag.py:create_dagrun:740 > dag.py:_create_orm_dagrun:1523:	1
+3910		scheduler_job_runner.py:_create_dagruns_for_dags:4432 > scheduler_job_runner.py:_create_dag_runs:4583 > dag.py:create_dagrun:740 > dag.py:_create_orm_dagrun:1526 > dag_version.py:get_latest_version:220:	1
+3911		retries.py:wrapped_function:107 > scheduler_job_runner.py:_create_dagruns_for_dags:4432 > scheduler_job_runner.py:_create_dag_runs:4583 > dag.py:create_dagrun:740 > dag.py:_create_orm_dagrun:1551:	1
+3912		retries.py:wrapped_function:107 > scheduler_job_runner.py:_create_dagruns_for_dags:4432 > scheduler_job_runner.py:_create_dag_runs:4583 > dag.py:create_dagrun:740 > dag.py:_create_orm_dagrun:1556:	1
+3913		dag.py:_create_orm_dagrun:1562 > dagrun.py:verify_integrity:2218 > dagrun.py:_check_for_removed_or_restored_tasks:2359 > dagrun.py:get_task_instances:1189 > dagrun.py:fetch_task_instances:1127:	1
+3914		scheduler_job_runner.py:_create_dag_runs:4583 > dag.py:create_dagrun:740 > dag.py:_create_orm_dagrun:1562 > dagrun.py:verify_integrity:2247 > dagrun.py:_create_task_instances:2704:	1
+3915		scheduler_job_runner.py:_do_scheduling:3847 > retries.py:wrapped_function:107 > scheduler_job_runner.py:_create_dagruns_for_dags:4440 > <string>:commit:2 > <string>:_prepare_impl:2:	1
+3916		scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3849 > scheduler_job_runner.py:_start_queued_dagruns:5011 > retries.py:wrapped_function:107 > dagrun.py:get_queued_dag_runs_to_set_running:971:	1
+3917		python.py:pytest_pyfunc_call:187 > test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3849 > scheduler_job_runner.py:_start_queued_dagruns:5025:	1
+3918		scheduler_job_runner.py:_do_scheduling:3849 > scheduler_job_runner.py:_start_queued_dagruns:5073 > dagbag.py:get_dag_for_run:212 > dagbag.py:_version_from_dag_run:199 > dag_version.py:get_latest_version:220:	1
+3919		scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3849 > scheduler_job_runner.py:_start_queued_dagruns:5073 > dagbag.py:get_dag_for_run:215 > dagbag.py:_get_dag:139:	1
+3920		python.py:pytest_pyfunc_call:187 > test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3849 > scheduler_job_runner.py:_start_queued_dagruns:5120:	1
+3921		test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3850 > <string>:commit:2 > <string>:_prepare_impl:2:	1
+3922		test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3899 > scheduler_job_runner.py:_critical_section_queue_task_instances:2233 > scheduler_job_runner.py:_acquire_pool_capacity:1515:	1
+3923		scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3899 > scheduler_job_runner.py:_critical_section_queue_task_instances:2233 > scheduler_job_runner.py:_acquire_pool_capacity:1530 > pool.py:slots_stats:219:	1
+3924		scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3899 > scheduler_job_runner.py:_critical_section_queue_task_instances:2233 > scheduler_job_runner.py:_acquire_pool_capacity:1530 > pool.py:slots_stats:253:	1
+3925		scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3899 > scheduler_job_runner.py:_critical_section_queue_task_instances:2236 > scheduler_job_runner.py:_select_task_instances_to_queue:1574 > scheduler_job_runner.py:load:382:	1
+3926		test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3899 > scheduler_job_runner.py:_critical_section_queue_task_instances:2236 > scheduler_job_runner.py:_select_task_instances_to_queue:1622:	3
+3927		scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3899 > scheduler_job_runner.py:_critical_section_queue_task_instances:2236 > scheduler_job_runner.py:_select_task_instances_to_queue:1867 > scheduler_job_runner.py:_mark_task_instances_queued:2103:	1
+3928		test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3918 > scheduler_job_runner.py:_enqueue_workloads_or_reset:2297 > scheduler_job_runner.py:_enqueue_workloads:2253:	1
+3929		_manager.py:_hookexec:183 > _execution.py:_multicall:147 > python.py:pytest_pyfunc_call:187 > test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3765:	1
+3930		_execution.py:_multicall:147 > python.py:pytest_pyfunc_call:187 > test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3777 > scheduler_job_runner.py:_enqueue_executor_callbacks:2408:	1
+3931		_execution.py:_multicall:147 > python.py:pytest_pyfunc_call:187 > test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3779 > scheduler_job_runner.py:_enqueue_connection_tests:6552:	1
+3932		_execution.py:_multicall:147 > python.py:pytest_pyfunc_call:187 > test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3779 > scheduler_job_runner.py:_enqueue_connection_tests:6560:	1
+3933		_execution.py:_multicall:147 > python.py:pytest_pyfunc_call:187 > test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3779 > scheduler_job_runner.py:_enqueue_connection_tests:6581:	1
+3934	FAILED airflow-core/tests/unit/jobs/test_scheduler_job.py::TestSchedulerJobQueriesCount::test_execute_queries_count_with_harvested_dags[23-1-5] - AssertionError: The expected number of db queries is 23 with extra margin: 15. The current number is 39.
+3935
+3936	Recorded query locations:
+3937		_execution.py:_multicall:147 > python.py:pytest_pyfunc_call:187 > test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3577 > scheduler_job_runner.py:adopt_or_reset_orphaned_tasks:5811:	1
+3938		_execution.py:_multicall:147 > python.py:pytest_pyfunc_call:187 > test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3577 > scheduler_job_runner.py:adopt_or_reset_orphaned_tasks:5829:	1
+3939		_execution.py:_multicall:147 > python.py:pytest_pyfunc_call:187 > test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3577 > scheduler_job_runner.py:adopt_or_reset_orphaned_tasks:5865:	1
+3940		_execution.py:_multicall:147 > python.py:pytest_pyfunc_call:187 > test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3656 > scheduler_job_runner.py:_hand_back_waiting_callbacks:2841:	1
+3941		scheduler_job_runner.py:_do_scheduling:3847 > retries.py:wrapped_function:107 > scheduler_job_runner.py:_create_dagruns_for_dags:4420 > scheduler_job_runner.py:_create_dagruns_for_partitioned_asset_dags:4235 > scheduler_job_runner.py:_claim_pending_partition_dag_runs:4097:	1
+3942		scheduler_job_runner.py:_do_scheduling:3847 > retries.py:wrapped_function:107 > scheduler_job_runner.py:_create_dagruns_for_dags:4420 > scheduler_job_runner.py:_create_dagruns_for_partitioned_asset_dags:4235 > scheduler_job_runner.py:_claim_pending_partition_dag_runs:4099:	1
+3943		scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3847 > retries.py:wrapped_function:107 > scheduler_job_runner.py:_create_dagruns_for_dags:4422 > dag.py:dags_needing_dagruns:750:	1
+3944		scheduler_job_runner.py:_do_scheduling:3847 > retries.py:wrapped_function:107 > scheduler_job_runner.py:_create_dagruns_for_dags:4422 > dag.py:dags_needing_dagruns:779 > serialized_dag.py:get_latest_serialized_dags:946:	1
+3945		scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3847 > retries.py:wrapped_function:107 > scheduler_job_runner.py:_create_dagruns_for_dags:4422 > dag.py:dags_needing_dagruns:857:	1
+3946		scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3847 > retries.py:wrapped_function:107 > scheduler_job_runner.py:_create_dagruns_for_dags:4432 > scheduler_job_runner.py:_create_dag_runs:4482:	1
+3947		scheduler_job_runner.py:_do_scheduling:3847 > retries.py:wrapped_function:107 > scheduler_job_runner.py:_create_dagruns_for_dags:4432 > scheduler_job_runner.py:_create_dag_runs:4496 > dagrun.py:active_runs_of_dags:843:	1
+3948		retries.py:wrapped_function:107 > scheduler_job_runner.py:_create_dagruns_for_dags:4432 > scheduler_job_runner.py:_create_dag_runs:4535 > scheduler_job_runner.py:_get_current_dag:1227 > serialized_dag.py:get:1029:	1
+3949		retries.py:wrapped_function:107 > scheduler_job_runner.py:_create_dagruns_for_dags:4432 > scheduler_job_runner.py:_create_dag_runs:4583 > dag.py:create_dagrun:740 > dag.py:_create_orm_dagrun:1523:	1
+3950		scheduler_job_runner.py:_create_dagruns_for_dags:4432 > scheduler_job_runner.py:_create_dag_runs:4583 > dag.py:create_dagrun:740 > dag.py:_create_orm_dagrun:1526 > dag_version.py:get_latest_version:220:	1
+3951		retries.py:wrapped_function:107 > scheduler_job_runner.py:_create_dagruns_for_dags:4432 > scheduler_job_runner.py:_create_dag_runs:4583 > dag.py:create_dagrun:740 > dag.py:_create_orm_dagrun:1551:	1
+3952		retries.py:wrapped_function:107 > scheduler_job_runner.py:_create_dagruns_for_dags:4432 > scheduler_job_runner.py:_create_dag_runs:4583 > dag.py:create_dagrun:740 > dag.py:_create_orm_dagrun:1556:	1
+3953		dag.py:_create_orm_dagrun:1562 > dagrun.py:verify_integrity:2218 > dagrun.py:_check_for_removed_or_restored_tasks:2359 > dagrun.py:get_task_instances:1189 > dagrun.py:fetch_task_instances:1127:	1
+3954		scheduler_job_runner.py:_create_dag_runs:4583 > dag.py:create_dagrun:740 > dag.py:_create_orm_dagrun:1562 > dagrun.py:verify_integrity:2247 > dagrun.py:_create_task_instances:2704:	1
+3955		scheduler_job_runner.py:_do_scheduling:3847 > retries.py:wrapped_function:107 > scheduler_job_runner.py:_create_dagruns_for_dags:4440 > <string>:commit:2 > <string>:_prepare_impl:2:	1
+3956		scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3849 > scheduler_job_runner.py:_start_queued_dagruns:5011 > retries.py:wrapped_function:107 > dagrun.py:get_queued_dag_runs_to_set_running:971:	1
+3957		python.py:pytest_pyfunc_call:187 > test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3849 > scheduler_job_runner.py:_start_queued_dagruns:5025:	1
+3958		scheduler_job_runner.py:_do_scheduling:3849 > scheduler_job_runner.py:_start_queued_dagruns:5073 > dagbag.py:get_dag_for_run:212 > dagbag.py:_version_from_dag_run:199 > dag_version.py:get_latest_version:220:	1
+3959		scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3849 > scheduler_job_runner.py:_start_queued_dagruns:5073 > dagbag.py:get_dag_for_run:215 > dagbag.py:_get_dag:139:	1
+3960		python.py:pytest_pyfunc_call:187 > test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3849 > scheduler_job_runner.py:_start_queued_dagruns:5120:	1
+3961		test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3850 > <string>:commit:2 > <string>:_prepare_impl:2:	1
+3962		test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3899 > scheduler_job_runner.py:_critical_section_queue_task_instances:2233 > scheduler_job_runner.py:_acquire_pool_capacity:1515:	1
+3963		scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3899 > scheduler_job_runner.py:_critical_section_queue_task_instances:2233 > scheduler_job_runner.py:_acquire_pool_capacity:1530 > pool.py:slots_stats:219:	1
+3964		scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3899 > scheduler_job_runner.py:_critical_section_queue_task_instances:2233 > scheduler_job_runner.py:_acquire_pool_capacity:1530 > pool.py:slots_stats:253:	1
+3965		scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3899 > scheduler_job_runner.py:_critical_section_queue_task_instances:2236 > scheduler_job_runner.py:_select_task_instances_to_queue:1574 > scheduler_job_runner.py:load:382:	1
+3966		test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3899 > scheduler_job_runner.py:_critical_section_queue_task_instances:2236 > scheduler_job_runner.py:_select_task_instances_to_queue:1622:	3
+3967		scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3899 > scheduler_job_runner.py:_critical_section_queue_task_instances:2236 > scheduler_job_runner.py:_select_task_instances_to_queue:1867 > scheduler_job_runner.py:_mark_task_instances_queued:2103:	1
+3968		test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3722 > scheduler_job_runner.py:_do_scheduling:3918 > scheduler_job_runner.py:_enqueue_workloads_or_reset:2297 > scheduler_job_runner.py:_enqueue_workloads:2253:	1
+3969		_manager.py:_hookexec:183 > _execution.py:_multicall:147 > python.py:pytest_pyfunc_call:187 > test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3765:	1
+3970		_execution.py:_multicall:147 > python.py:pytest_pyfunc_call:187 > test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3777 > scheduler_job_runner.py:_enqueue_executor_callbacks:2408:	1
+3971		_execution.py:_multicall:147 > python.py:pytest_pyfunc_call:187 > test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3779 > scheduler_job_runner.py:_enqueue_connection_tests:6552:	1
+3972		_execution.py:_multicall:147 > python.py:pytest_pyfunc_call:187 > test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3779 > scheduler_job_runner.py:_enqueue_connection_tests:6560:	1
+3973		_execution.py:_multicall:147 > python.py:pytest_pyfunc_call:187 > test_scheduler_job.py:test_execute_queries_count_with_harvested_dags:16308 > scheduler_job_runner.py:_run_scheduler_loop:3779 > scheduler_job_runner.py:_enqueue_connection_tests:6581:	1
+3974	===================================================== 2 failed, 4815 passed, 40 skipped, 1387 deselected, 1 xfailed, 1 warning in 536.56s (0:08:56) ======================================================
+3975
+3976	Dumping logs on error
+3977
+3978	###########################################################################################
+3979	                   Dumping logs from all the airflow tasks
+3980	###########################################################################################
+3981	                   Logs dumped to /files/airflow_logs_2026-12-21_0_0.log.tar.gz
+3982	###########################################################################################
+3983
+3984	Test failed with 1.
+3985	Wait 10 seconds for logs to find their way to stderr.
+3986
+3987	Dumping container logs: ['breeze-airflow-test-core-postgres-1'] for compose project breeze-airflow-test-core (cp.
+3988
+3989	Dumping container log breeze-airflow-test-core-postgres-1 to /home/runner/work/airflow/airflow/files/container_logs_breeze-airflow-test-core-postgres-1_2026_21_12_21_26_19.log
+3990
+3991
+3992	There were errors when running some tasks. Quitting.
+3993
+3994
+3995	────────────────────────────────────────────────────────────────────────────────
+3996	HOW TO REPRODUCE LOCALLY
+3997
+3998	# 1. Fetch the same code as CI (pull request merge ref) — or: gh pr checkout 79542
+3999	git fetch https://github.com/apache/airflow.git refs/pull/79542/merge
+4000	git checkout 0b2d0c2d088f5c0ba227dea7eda0969f835a7dba
+4001
+4002	# 2. Build the CI image locally
+4003	breeze ci-image build --platform linux/amd64 --python 3.11
+4004
+4005	# 3. Run the same Breeze command locally
+4006	breeze testing core-tests --backend postgres --db-reset --github-repository apache/airflow --mount-sources skip --parallel-test-types 'Core Other Serialization' --python 3.11 --run-db-tests-only --run-in-parallel --total-test-timeout 3426
+4007
+4008	────────────────────────────────────────────────────────────────────────────────
+4009
+4010	+ RESULT=1
+4011
+4012	+ set +x
+4013	The core test DB failed! Giving up
+4014
+4015	##[error]Process completed with exit code 1.
+4016	Prepare all required actions
+4017	Getting action download info
+4018	Download action repository 'actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a' (SHA:043fb46d1a93c77aae656e7c1c64a875d1fc6a0a)
+4019	##[group]Run ./.github/actions/post_tests_failure
+4020	env:
+4021	  BACKEND: postgres
+4022	  BACKEND_VERSION: 15
+4023	  DB_RESET: true
+4024	  DEBUG_RESOURCES: false
+4025	  DOWNGRADE_SQLALCHEMY: false
+4026	  DOWNGRADE_PENDULUM: false
+4027	  EXCLUDED_PROVIDERS: {}
+4028	  FORCE_LOWEST_DEPENDENCIES: false
+4029	  GITHUB_REPOSITORY: apache/airflow
+4030	  GITHUB_TOKEN: [REDACTED]
+4031	  GITHUB_USERNAME: ephraimbuddy
+4032	  INCLUDE_SUCCESS_OUTPUTS: false
+4033	  PLATFORM: linux/amd64
+4034	  JOB_ID: core-Core...Serialization-DB-Postgres-postgres-15-3.11
+4035	  MOUNT_SOURCES: skip
+4036	  PARALLEL_TEST_TYPES: Core Other Serialization
+4037	  PYTHON_MAJOR_MINOR_VERSION: 3.11
+4038	  UPGRADE_BOTO: false
+4039	  UPGRADE_SQLALCHEMY: false
+4040	  AIRFLOW_MONITOR_DELAY_TIME_IN_SECONDS: 20
+4041	  VERBOSE: true
+4042	  DEFAULT_BRANCH: main
+4043	  JOB_TIMEOUT_MINUTES: 65
+4044	  DIAGNOSE_TEST_STALLS: false
+4045	  JOB_START_EPOCH: 1797887627
+4046	  pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+4047	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+4048	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+4049	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+4050	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+4051	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+4052	##[endgroup]
+4053	##[start-action display=Upload airflow logs;id=__self_5.__actions_upload-artifact]
+4054	##[group]Run actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+4055	with:
+4056	  name: airflow-logs-core-Core...Serialization-DB-Postgres-postgres-15-3.11
+4057	  path: ./files/airflow_logs*
+4058	  retention-days: 7
+4059	  if-no-files-found: ignore
+4060	  compression-level: 6
+4061	  overwrite: false
+4062	  include-hidden-files: false
+4063	  archive: true
+4064	env:
+4065	  BACKEND: postgres
+4066	  BACKEND_VERSION: 15
+4067	  DB_RESET: true
+4068	  DEBUG_RESOURCES: false
+4069	  DOWNGRADE_SQLALCHEMY: false
+4070	  DOWNGRADE_PENDULUM: false
+4071	  EXCLUDED_PROVIDERS: {}
+4072	  FORCE_LOWEST_DEPENDENCIES: false
+4073	  GITHUB_REPOSITORY: apache/airflow
+4074	  GITHUB_TOKEN: [REDACTED]
+4075	  GITHUB_USERNAME: ephraimbuddy
+4076	  INCLUDE_SUCCESS_OUTPUTS: false
+4077	  PLATFORM: linux/amd64
+4078	  JOB_ID: core-Core...Serialization-DB-Postgres-postgres-15-3.11
+4079	  MOUNT_SOURCES: skip
+4080	  PARALLEL_TEST_TYPES: Core Other Serialization
+4081	  PYTHON_MAJOR_MINOR_VERSION: 3.11
+4082	  UPGRADE_BOTO: false
+4083	  UPGRADE_SQLALCHEMY: false
+4084	  AIRFLOW_MONITOR_DELAY_TIME_IN_SECONDS: 20
+4085	  VERBOSE: true
+4086	  DEFAULT_BRANCH: main
+4087	  JOB_TIMEOUT_MINUTES: 65
+4088	  DIAGNOSE_TEST_STALLS: false
+4089	  JOB_START_EPOCH: 1797887627
+4090	  pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+4091	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+4092	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+4093	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+4094	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+4095	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+4096	##[endgroup]
+4097	With the provided path, there will be 1 file uploaded
+4098	Artifact name is valid!
+4099	Root directory input is valid!
+4100	Uploading artifact: airflow-logs-core-Core...Serialization-DB-Postgres-postgres-15-3.11.zip
+4101	Beginning upload of artifact content to blob storage
+4102	Uploaded bytes 2271
+4103	Finished uploading artifact content to blob storage!
+4104	SHA256 digest of uploaded artifact is 26d60bdc5fd2dc58e863fc845864e22ae94eb2e71158cd06f703c32843132a2b
+4105	Finalizing artifact upload
+4106	Artifact airflow-logs-core-Core...Serialization-DB-Postgres-postgres-15-3.11 successfully finalized. Artifact ID 17481082836
+4107	Artifact airflow-logs-core-Core...Serialization-DB-Postgres-postgres-15-3.11 has been successfully uploaded! Final size is 2271 bytes. Artifact ID is 17481082836
+4108	Artifact download URL: https://github.com/apache/airflow/actions/runs/50840386769/artifacts/17481082836
+4109	##[end-action id=__self_5.__actions_upload-artifact;outcome=success;conclusion=success;duration_ms=1006]
+4110	##[start-action display=Upload container logs;id=__self_5.__actions_upload-artifact_2]
+4111	##[group]Run actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+4112	with:
+4113	  name: container-logs-core-Core...Serialization-DB-Postgres-postgres-15-3.11
+4114	  path: ./files/container_logs*
+4115	  retention-days: 7
+4116	  if-no-files-found: ignore
+4117	  compression-level: 6
+4118	  overwrite: false
+4119	  include-hidden-files: false
+4120	  archive: true
+4121	env:
+4122	  BACKEND: postgres
+4123	  BACKEND_VERSION: 15
+4124	  DB_RESET: true
+4125	  DEBUG_RESOURCES: false
+4126	  DOWNGRADE_SQLALCHEMY: false
+4127	  DOWNGRADE_PENDULUM: false
+4128	  EXCLUDED_PROVIDERS: {}
+4129	  FORCE_LOWEST_DEPENDENCIES: false
+4130	  GITHUB_REPOSITORY: apache/airflow
+4131	  GITHUB_TOKEN: [REDACTED]
+4132	  GITHUB_USERNAME: ephraimbuddy
+4133	  INCLUDE_SUCCESS_OUTPUTS: false
+4134	  PLATFORM: linux/amd64
+4135	  JOB_ID: core-Core...Serialization-DB-Postgres-postgres-15-3.11
+4136	  MOUNT_SOURCES: skip
+4137	  PARALLEL_TEST_TYPES: Core Other Serialization
+4138	  PYTHON_MAJOR_MINOR_VERSION: 3.11
+4139	  UPGRADE_BOTO: false
+4140	  UPGRADE_SQLALCHEMY: false
+4141	  AIRFLOW_MONITOR_DELAY_TIME_IN_SECONDS: 20
+4142	  VERBOSE: true
+4143	  DEFAULT_BRANCH: main
+4144	  JOB_TIMEOUT_MINUTES: 65
+4145	  DIAGNOSE_TEST_STALLS: false
+4146	  JOB_START_EPOCH: 1797887627
+4147	  pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+4148	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+4149	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+4150	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+4151	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+4152	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+4153	##[endgroup]
+4154	With the provided path, there will be 1 file uploaded
+4155	Artifact name is valid!
+4156	Root directory input is valid!
+4157	Uploading artifact: container-logs-core-Core...Serialization-DB-Postgres-postgres-15-3.11.zip
+4158	Beginning upload of artifact content to blob storage
+4159	Uploaded bytes 1676
+4160	Finished uploading artifact content to blob storage!
+4161	SHA256 digest of uploaded artifact is e2102781de27822524e22a2355c2b043733afd82a28eed787739725bb4f52ea9
+4162	Finalizing artifact upload
+4163	Artifact container-logs-core-Core...Serialization-DB-Postgres-postgres-15-3.11 successfully finalized. Artifact ID 17480413829
+4164	Artifact container-logs-core-Core...Serialization-DB-Postgres-postgres-15-3.11 has been successfully uploaded! Final size is 1676 bytes. Artifact ID is 17480413829
+4165	Artifact download URL: https://github.com/apache/airflow/actions/runs/50840386769/artifacts/17480413829
+4166	##[end-action id=__self_5.__actions_upload-artifact_2;outcome=success;conclusion=success;duration_ms=992]
+4167	##[start-action display=Upload other logs;id=__self_5.__actions_upload-artifact_3]
+4168	##[group]Run actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+4169	with:
+4170	  name: container-logs-core-Core...Serialization-DB-Postgres-postgres-15-3.11
+4171	  path: ./files/other_logs*
+4172	  retention-days: 7
+4173	  if-no-files-found: ignore
+4174	  compression-level: 6
+4175	  overwrite: false
+4176	  include-hidden-files: false
+4177	  archive: true
+4178	env:
+4179	  BACKEND: postgres
+4180	  BACKEND_VERSION: 15
+4181	  DB_RESET: true
+4182	  DEBUG_RESOURCES: false
+4183	  DOWNGRADE_SQLALCHEMY: false
+4184	  DOWNGRADE_PENDULUM: false
+4185	  EXCLUDED_PROVIDERS: {}
+4186	  FORCE_LOWEST_DEPENDENCIES: false
+4187	  GITHUB_REPOSITORY: apache/airflow
+4188	  GITHUB_TOKEN: [REDACTED]
+4189	  GITHUB_USERNAME: ephraimbuddy
+4190	  INCLUDE_SUCCESS_OUTPUTS: false
+4191	  PLATFORM: linux/amd64
+4192	  JOB_ID: core-Core...Serialization-DB-Postgres-postgres-15-3.11
+4193	  MOUNT_SOURCES: skip
+4194	  PARALLEL_TEST_TYPES: Core Other Serialization
+4195	  PYTHON_MAJOR_MINOR_VERSION: 3.11
+4196	  UPGRADE_BOTO: false
+4197	  UPGRADE_SQLALCHEMY: false
+4198	  AIRFLOW_MONITOR_DELAY_TIME_IN_SECONDS: 20
+4199	  VERBOSE: true
+4200	  DEFAULT_BRANCH: main
+4201	  JOB_TIMEOUT_MINUTES: 65
+4202	  DIAGNOSE_TEST_STALLS: false
+4203	  JOB_START_EPOCH: 1797887627
+4204	  pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+4205	  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+4206	  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+4207	  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+4208	  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+4209	  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+4210	##[endgroup]
+4211	No files were found with the provided path: ./files/other_logs*. No artifacts will be uploaded.
+4212	##[end-action id=__self_5.__actions_upload-artifact_3;outcome=success;conclusion=success;duration_ms=99]
+4213	Post job cleanup.
+4214	##[start-action display=Setup python;id=__31a499d0-248d-4782-b940-e1a0f0814bc4.__actions_setup-python]
+4215	##[end-action id=__31a499d0-248d-4782-b940-e1a0f0814bc4.__actions_setup-python;outcome=skipped;conclusion=skipped;duration_ms=0]
+4216	Post job cleanup.
+4217	[command]/usr/bin/git version
+4218	git version 2.56.1
+4219	Temporarily overriding HOME='/home/runner/work/_temp/1958f72e-a1dc-4912-965a-3bf80d1bde2e' before making global git config changes
+4220	Adding repository directory to the temporary git global config as a safe directory
+4221	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/airflow/airflow
+4222	Removing SSH command configuration
+4223	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+4224	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+4225	Removing HTTP extra header
+4226	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+4227	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+4228	Removing includeIf entries pointing to credentials config files
+4229	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+4230	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+4231	Cleaning up orphan processes

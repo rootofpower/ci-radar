@@ -1,0 +1,347 @@
+0	Process completed with exit code 128.
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261111.635
+5	Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+6	Build Date: 2026-11-11T01:49:01Z
+7	Worker ID: {38c75d15-c646-40b1-85d7-8ed21d86bc36}
+8	Region: westus2
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	26.04.1
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-26.04
+18	Version: 20261129.15.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Contents: read
+24	Metadata: read
+25	##[endgroup]
+26	Secret source: Actions
+27	Cache mode: write
+28	Prepare workflow directory
+29	Prepare all required actions
+30	Getting action download info
+31	Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+32	Complete job name: Update Homebrew Tap
+33	##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+34	with:
+35	  repository: spring-projects/spring-boot
+36	  token: [REDACTED]
+37	  ssh-strict: true
+38	  ssh-user: git
+39	  persist-credentials: true
+40	  clean: true
+41	  sparse-checkout-cone-mode: true
+42	  fetch-depth: 1
+43	  fetch-tags: false
+44	  show-progress: true
+45	  lfs: false
+46	  submodules: false
+47	  set-safe-directory: true
+48	  allow-unsafe-pr-checkout: false
+49	##[endgroup]
+50	Syncing repository: spring-projects/spring-boot
+51	##[group]Getting Git version info
+52	Working directory is '/home/runner/work/spring-boot/spring-boot'
+53	[command]/usr/bin/git version
+54	git version 2.56.1
+55	##[endgroup]
+56	Temporarily overriding HOME='/home/runner/work/_temp/c3c53401-cf8b-413f-9911-cbf86b4a837e' before making global git config changes
+57	Adding repository directory to the temporary git global config as a safe directory
+58	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/spring-boot/spring-boot
+59	Deleting the contents of '/home/runner/work/spring-boot/spring-boot'
+60	##[group]Determining repository object format
+61	##[endgroup]
+62	##[group]Initializing the repository
+63	[command]/usr/bin/git init /home/runner/work/spring-boot/spring-boot
+64	hint: Using 'master' as the name for the initial branch. This default branch name
+65	hint: will change to "main" in Git 3.0. To configure the initial branch name
+66	hint: to use in all of your new repositories, which will suppress this warning,
+67	hint: call:
+68	hint:
+69	hint: 	git config --global init.defaultBranch <name>
+70	hint:
+71	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+72	hint: 'development'. The just-created branch can be renamed via this command:
+73	hint:
+74	hint: 	git branch -m <name>
+75	hint:
+76	hint: Disable this message with "git config set advice.defaultBranchName false"
+77	Initialized empty Git repository in /home/runner/work/spring-boot/spring-boot/.git/
+78	[command]/usr/bin/git remote add origin https://github.com/spring-projects/spring-boot
+79	##[endgroup]
+80	##[group]Disabling automatic garbage collection
+81	[command]/usr/bin/git config --local gc.auto 0
+82	##[endgroup]
+83	##[group]Setting up auth
+84	Removing SSH command configuration
+85	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+86	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+87	Removing HTTP extra header
+88	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+89	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+90	Removing includeIf entries pointing to credentials config files
+91	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+92	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+93	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-fdd411e2-3713-481c-8386-805def2f64e9.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+94	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/spring-boot/spring-boot/.git.path /home/runner/work/_temp/git-credentials-fdd411e2-3713-481c-8386-805def2f64e9.config
+95	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/spring-boot/spring-boot/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-fdd411e2-3713-481c-8386-805def2f64e9.config
+96	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-fdd411e2-3713-481c-8386-805def2f64e9.config
+97	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-fdd411e2-3713-481c-8386-805def2f64e9.config
+98	##[endgroup]
+99	##[group]Fetching the repository
+100	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +refs/tags/v4.1.4:refs/tags/v4.1.4
+101	From https://github.com/spring-projects/spring-boot
+102	 * [new tag]           v4.1.4     -> v4.1.4
+103	[command]/usr/bin/git tag --list v4.1.4
+104	v4.1.4
+105	[command]/usr/bin/git rev-parse refs/tags/v4.1.4^{commit}
+106	bbb0892ca8fe15747afd57ed9f2d7355fb475f55
+107	##[endgroup]
+108	##[group]Determining the checkout info
+109	##[endgroup]
+110	[command]/usr/bin/git sparse-checkout disable
+111	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+112	##[group]Checking out the ref
+113	[command]/usr/bin/git checkout --progress --force refs/tags/v4.1.4
+114	Note: switching to 'refs/tags/v4.1.4'.
+115
+116	You are in 'detached HEAD' state. You can look around, make experimental
+117	changes and commit them, and you can discard any commits you make in this
+118	state without impacting any branches by switching back to a branch.
+119
+120	If you want to create a new branch to retain commits you create, you may
+121	do so (now or later) by using -c with the switch command. Example:
+122
+123	  git switch -c <new-branch-name>
+124
+125	Or undo this operation with:
+126
+127	  git switch -
+128
+129	Turn off this advice by setting config variable advice.detachedHead to false
+130
+131	HEAD is now at bbb0892c Release 4.1.4
+132	##[endgroup]
+133	[command]/usr/bin/git log -1 --format=%H
+134	bbb0892ca8fe15747afd57ed9f2d7355fb475f55
+135	Prepare all required actions
+136	Getting action download info
+137	##[group]Run ./.github/actions/update-homebrew-tap
+138	with:
+139	  spring-boot-version: 4.1.4
+140	  token: [REDACTED]
+141	##[endgroup]
+142	##[start-action display=Check Out Homebrew Tap Repo;id=__self.__actions_checkout]
+143	##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+144	with:
+145	  path: updated-homebrew-tap-repo
+146	  repository: spring-io/homebrew-tap
+147	  token: [REDACTED]
+148	  ssh-strict: true
+149	  ssh-user: git
+150	  persist-credentials: true
+151	  clean: true
+152	  sparse-checkout-cone-mode: true
+153	  fetch-depth: 1
+154	  fetch-tags: false
+155	  show-progress: true
+156	  lfs: false
+157	  submodules: false
+158	  set-safe-directory: true
+159	  allow-unsafe-pr-checkout: false
+160	##[endgroup]
+161	Syncing repository: spring-io/homebrew-tap
+162	##[group]Getting Git version info
+163	Working directory is '/home/runner/work/spring-boot/spring-boot/updated-homebrew-tap-repo'
+164	[command]/usr/bin/git version
+165	git version 2.56.1
+166	##[endgroup]
+167	Temporarily overriding HOME='/home/runner/work/_temp/8dd8a1c3-d6f7-4e71-bdda-854e072943af' before making global git config changes
+168	Adding repository directory to the temporary git global config as a safe directory
+169	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/spring-boot/spring-boot/updated-homebrew-tap-repo
+170	##[group]Determining repository object format
+171	##[endgroup]
+172	##[group]Initializing the repository
+173	[command]/usr/bin/git init /home/runner/work/spring-boot/spring-boot/updated-homebrew-tap-repo
+174	hint: Using 'master' as the name for the initial branch. This default branch name
+175	hint: will change to "main" in Git 3.0. To configure the initial branch name
+176	hint: to use in all of your new repositories, which will suppress this warning,
+177	hint: call:
+178	hint:
+179	hint: 	git config --global init.defaultBranch <name>
+180	hint:
+181	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+182	hint: 'development'. The just-created branch can be renamed via this command:
+183	hint:
+184	hint: 	git branch -m <name>
+185	hint:
+186	hint: Disable this message with "git config set advice.defaultBranchName false"
+187	Initialized empty Git repository in /home/runner/work/spring-boot/spring-boot/updated-homebrew-tap-repo/.git/
+188	[command]/usr/bin/git remote add origin https://github.com/spring-io/homebrew-tap
+189	##[endgroup]
+190	##[group]Disabling automatic garbage collection
+191	[command]/usr/bin/git config --local gc.auto 0
+192	##[endgroup]
+193	##[group]Setting up auth
+194	Removing SSH command configuration
+195	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+196	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+197	Removing HTTP extra header
+198	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+199	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+200	Removing includeIf entries pointing to credentials config files
+201	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+202	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+203	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-0a433a90-7385-4646-b963-c06559bf5527.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+204	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/spring-boot/spring-boot/updated-homebrew-tap-repo/.git.path /home/runner/work/_temp/git-credentials-0a433a90-7385-4646-b963-c06559bf5527.config
+205	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/spring-boot/spring-boot/updated-homebrew-tap-repo/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-0a433a90-7385-4646-b963-c06559bf5527.config
+206	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/updated-homebrew-tap-repo/.git.path /github/runner_temp/git-credentials-0a433a90-7385-4646-b963-c06559bf5527.config
+207	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/updated-homebrew-tap-repo/.git/worktrees/*.path /github/runner_temp/git-credentials-0a433a90-7385-4646-b963-c06559bf5527.config
+208	##[endgroup]
+209	##[group]Determining the default branch
+210	Retrieving the default branch name
+211	Default branch 'main'
+212	##[endgroup]
+213	##[group]Fetching the repository
+214	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +refs/heads/main:refs/remotes/origin/main
+215	From https://github.com/spring-io/homebrew-tap
+216	 * [new branch]      main       -> origin/main
+217	##[endgroup]
+218	##[group]Determining the checkout info
+219	##[endgroup]
+220	[command]/usr/bin/git sparse-checkout disable
+221	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+222	##[group]Checking out the ref
+223	[command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+224	Switched to a new branch 'main'
+225	branch 'main' set up to track 'origin/main'.
+226	##[endgroup]
+227	[command]/usr/bin/git log -1 --format=%H
+228	136469419d277be5a26c24b6578a900e8591cfd0
+229	##[end-action id=__self.__actions_checkout;outcome=success;conclusion=success;duration_ms=1401]
+230	##[start-action display=Await Formula;id=__self.__self]
+231	Prepare all required actions
+232	##[group]Run ./.github/actions/await-http-resource
+233	with:
+234	  url: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-cli/4.1.4/spring-boot-cli-4.1.4-homebrew.rb
+235	##[endgroup]
+236	##[start-action display=Await HTTP resource;id=__self.__self.__run]
+237	##[group]Run url=https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-cli/4.1.4/spring-boot-cli-4.1.4-homebrew.rb
+238	url=https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-cli/4.1.4/spring-boot-cli-4.1.4-homebrew.rb
+239	echo "Waiting for $url"
+240	until curl --fail --head --silent https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-cli/4.1.4/spring-boot-cli-4.1.4-homebrew.rb > /dev/null
+241	do
+242	  echo "."
+243	  sleep 60
+244	done
+245	echo "$url is available"
+246	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+247	##[endgroup]
+248	Waiting for https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-cli/4.1.4/spring-boot-cli-4.1.4-homebrew.rb
+249	https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-cli/4.1.4/spring-boot-cli-4.1.4-homebrew.rb is available
+250	##[end-action id=__self.__self.__run;outcome=success;conclusion=success;duration_ms=124]
+251	##[end-action id=__self.__self;outcome=success;conclusion=success;duration_ms=131]
+252	##[start-action display=Update Homebrew Tap;id=__self.__run]
+253	##[group]Run pushd updated-homebrew-tap-repo > /dev/null
+254	pushd updated-homebrew-tap-repo > /dev/null
+255	curl https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-cli/4.1.4/spring-boot-cli-4.1.4-homebrew.rb --output spring-boot-cli-4.1.4-homebrew.rb
+256	rm spring-boot.rb
+257	mv spring-boot-cli-*.rb spring-boot.rb
+258	git config user.name "Spring Builds" > /dev/null
+259	git config user.email "[REDACTED]" > /dev/null
+260	git add spring-boot.rb > /dev/null
+261	git commit -m "Upgrade to Spring Boot 4.1.4" > /dev/null
+262	git push
+263	echo "DONE"
+264	popd > /dev/null
+265	shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+266	##[endgroup]
+267	  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+268	                                 Dload  Upload  Total   Spent   Left   Speed
+269
+270	  0      0   0      0   0      0      0      0                              0
+271	100    661 100    661   0      0  21209      0                              0
+272	100    661 100    661   0      0  21168      0                              0
+273	100    661 100    661   0      0  21136      0                              0
+274	remote: The 'spring-io' organization has enabled or enforced SAML SSO.
+275	remote: To access this repository, visit https://github.com/orgs/spring-io/sso?authorization_request=[REDACTED] and try your request again.
+276	fatal: unable to access 'https://github.com/spring-io/homebrew-tap/': The requested URL returned error: 403
+277	##[error]Process completed with exit code 128.
+278	##[end-action id=__self.__run;outcome=failure;conclusion=failure;duration_ms=215]
+279	Post job cleanup.
+280	##[start-action display=Check Out Homebrew Tap Repo;id=__835d8138-05e1-4435-9c5e-321232f8cc8a.__actions_checkout]
+281	Post job cleanup.
+282	[command]/usr/bin/git version
+283	git version 2.56.1
+284	Temporarily overriding HOME='/home/runner/work/_temp/ad2b8b2b-c7b2-4e04-9c9f-a8b0568fc9d3' before making global git config changes
+285	Adding repository directory to the temporary git global config as a safe directory
+286	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/spring-boot/spring-boot/updated-homebrew-tap-repo
+287	Removing SSH command configuration
+288	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+289	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+290	Removing HTTP extra header
+291	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+292	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+293	Removing includeIf entries pointing to credentials config files
+294	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+295	includeif.gitdir:/home/runner/work/spring-boot/spring-boot/updated-homebrew-tap-repo/.git.path
+296	includeif.gitdir:/home/runner/work/spring-boot/spring-boot/updated-homebrew-tap-repo/.git/worktrees/*.path
+297	includeif.gitdir:/github/workspace/updated-homebrew-tap-repo/.git.path
+298	includeif.gitdir:/github/workspace/updated-homebrew-tap-repo/.git/worktrees/*.path
+299	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/spring-boot/spring-boot/updated-homebrew-tap-repo/.git.path
+300	/home/runner/work/_temp/git-credentials-0a433a90-7385-4646-b963-c06559bf5527.config
+301	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/spring-boot/spring-boot/updated-homebrew-tap-repo/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-0a433a90\-7385\-4646\-b963\-c06559bf5527\.config
+302	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/spring-boot/spring-boot/updated-homebrew-tap-repo/.git/worktrees/*.path
+303	/home/runner/work/_temp/git-credentials-0a433a90-7385-4646-b963-c06559bf5527.config
+304	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/spring-boot/spring-boot/updated-homebrew-tap-repo/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-0a433a90\-7385\-4646\-b963\-c06559bf5527\.config
+305	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/updated-homebrew-tap-repo/.git.path
+306	/github/runner_temp/git-credentials-0a433a90-7385-4646-b963-c06559bf5527.config
+307	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/updated-homebrew-tap-repo/.git.path \/github\/runner_temp\/git\-credentials\-0a433a90\-7385\-4646\-b963\-c06559bf5527\.config
+308	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/updated-homebrew-tap-repo/.git/worktrees/*.path
+309	/github/runner_temp/git-credentials-0a433a90-7385-4646-b963-c06559bf5527.config
+310	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/updated-homebrew-tap-repo/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-0a433a90\-7385\-4646\-b963\-c06559bf5527\.config
+311	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+312	Removing credentials config '/home/runner/work/_temp/git-credentials-0a433a90-7385-4646-b963-c06559bf5527.config'
+313	##[end-action id=__835d8138-05e1-4435-9c5e-321232f8cc8a.__actions_checkout;outcome=success;conclusion=success;duration_ms=201]
+314	Post job cleanup.
+315	[command]/usr/bin/git version
+316	git version 2.56.1
+317	Temporarily overriding HOME='/home/runner/work/_temp/b8b78c06-346b-4cb1-a696-02d49b0601a2' before making global git config changes
+318	Adding repository directory to the temporary git global config as a safe directory
+319	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/spring-boot/spring-boot
+320	Removing SSH command configuration
+321	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+322	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+323	Removing HTTP extra header
+324	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+325	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+326	Removing includeIf entries pointing to credentials config files
+327	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+328	includeif.gitdir:/home/runner/work/spring-boot/spring-boot/.git.path
+329	includeif.gitdir:/home/runner/work/spring-boot/spring-boot/.git/worktrees/*.path
+330	includeif.gitdir:/github/workspace/.git.path
+331	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+332	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/spring-boot/spring-boot/.git.path
+333	/home/runner/work/_temp/git-credentials-fdd411e2-3713-481c-8386-805def2f64e9.config
+334	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/spring-boot/spring-boot/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-fdd411e2\-3713\-481c\-8386\-805def2f64e9\.config
+335	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/spring-boot/spring-boot/.git/worktrees/*.path
+336	/home/runner/work/_temp/git-credentials-fdd411e2-3713-481c-8386-805def2f64e9.config
+337	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/spring-boot/spring-boot/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-fdd411e2\-3713\-481c\-8386\-805def2f64e9\.config
+338	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+339	/github/runner_temp/git-credentials-fdd411e2-3713-481c-8386-805def2f64e9.config
+340	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-fdd411e2\-3713\-481c\-8386\-805def2f64e9\.config
+341	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+342	/github/runner_temp/git-credentials-fdd411e2-3713-481c-8386-805def2f64e9.config
+343	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-fdd411e2\-3713\-481c\-8386\-805def2f64e9\.config
+344	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+345	Removing credentials config '/home/runner/work/_temp/git-credentials-fdd411e2-3713-481c-8386-805def2f64e9.config'
+346	Cleaning up orphan processes

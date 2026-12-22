@@ -1,0 +1,314 @@
+0	Process completed with exit code 1.
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261207.648
+5	Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+6	Build Date: 2026-12-07T12:11:09Z
+7	Worker ID: {87f11389-d4da-475a-bbae-c144bb2e1417}
+8	Region: westcentralus
+9	Cloud: Azure
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	26.04.1
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-26.04
+18	Version: 20261214.36.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Contents: read
+24	Metadata: read
+25	##[endgroup]
+26	Secret source: None
+27	Cache mode: write
+28	Prepare workflow directory
+29	Prepare all required actions
+30	Getting action download info
+31	Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+32	Download action repository 'actions/setup-node@v7' (SHA:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce)
+33	Complete job name: Ensure npm packages exist
+34	##[group]Run actions/checkout@v7
+35	with:
+36	  persist-credentials: false
+37	  repository: babel/babel
+38	  token: [REDACTED]
+39	  ssh-strict: true
+40	  ssh-user: git
+41	  clean: true
+42	  sparse-checkout-cone-mode: true
+43	  fetch-depth: 1
+44	  fetch-tags: false
+45	  show-progress: true
+46	  lfs: false
+47	  submodules: false
+48	  set-safe-directory: true
+49	  allow-unsafe-pr-checkout: false
+50	##[endgroup]
+51	Syncing repository: babel/babel
+52	##[group]Getting Git version info
+53	Working directory is '/home/runner/work/babel/babel'
+54	[command]/usr/bin/git version
+55	git version 2.56.1
+56	##[endgroup]
+57	Temporarily overriding HOME='/home/runner/work/_temp/eb4b9684-729f-4914-b4c7-52747fa94db8' before making global git config changes
+58	Adding repository directory to the temporary git global config as a safe directory
+59	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/babel/babel
+60	Deleting the contents of '/home/runner/work/babel/babel'
+61	##[group]Determining repository object format
+62	##[endgroup]
+63	##[group]Initializing the repository
+64	[command]/usr/bin/git init /home/runner/work/babel/babel
+65	hint: Using 'master' as the name for the initial branch. This default branch name
+66	hint: will change to "main" in Git 3.0. To configure the initial branch name
+67	hint: to use in all of your new repositories, which will suppress this warning,
+68	hint: call:
+69	hint:
+70	hint: 	git config --global init.defaultBranch <name>
+71	hint:
+72	hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+73	hint: 'development'. The just-created branch can be renamed via this command:
+74	hint:
+75	hint: 	git branch -m <name>
+76	hint:
+77	hint: Disable this message with "git config set advice.defaultBranchName false"
+78	Initialized empty Git repository in /home/runner/work/babel/babel/.git/
+79	[command]/usr/bin/git remote add origin https://github.com/babel/babel
+80	##[endgroup]
+81	##[group]Disabling automatic garbage collection
+82	[command]/usr/bin/git config --local gc.auto 0
+83	##[endgroup]
+84	##[group]Setting up auth
+85	Removing SSH command configuration
+86	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+87	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+88	Removing HTTP extra header
+89	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+90	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+91	Removing includeIf entries pointing to credentials config files
+92	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+93	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+94	[command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-ebb5830c-b991-4ae2-a530-114133cc500f.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+95	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/babel/babel/.git.path /home/runner/work/_temp/git-credentials-ebb5830c-b991-4ae2-a530-114133cc500f.config
+96	[command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/babel/babel/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-ebb5830c-b991-4ae2-a530-114133cc500f.config
+97	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-ebb5830c-b991-4ae2-a530-114133cc500f.config
+98	[command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-ebb5830c-b991-4ae2-a530-114133cc500f.config
+99	##[endgroup]
+100	##[group]Fetching the repository
+101	[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +527abc8a919f839d570ef77dd2deaa9a72544e76:refs/remotes/pull/18416/merge
+102	From https://github.com/babel/babel
+103	 * [new ref]           527abc8a919f839d570ef77dd2deaa9a72544e76 -> pull/18416/merge
+104	##[endgroup]
+105	##[group]Determining the checkout info
+106	##[endgroup]
+107	[command]/usr/bin/git sparse-checkout disable
+108	[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+109	##[group]Checking out the ref
+110	[command]/usr/bin/git checkout --progress --force refs/remotes/pull/18416/merge
+111	Updating files:  57% (18358/31661)
+112	Updating files:  58% (18364/31661)
+113	Updating files:  59% (18680/31661)
+114	Updating files:  60% (18997/31661)
+115	Updating files:  61% (19314/31661)
+116	Updating files:  62% (19630/31661)
+117	Updating files:  63% (19947/31661)
+118	Updating files:  64% (20264/31661)
+119	Updating files:  65% (20580/31661)
+120	Updating files:  66% (20897/31661)
+121	Updating files:  67% (21213/31661)
+122	Updating files:  68% (21530/31661)
+123	Updating files:  69% (21847/31661)
+124	Updating files:  70% (22163/31661)
+125	Updating files:  71% (22480/31661)
+126	Updating files:  72% (22796/31661)
+127	Updating files:  73% (23113/31661)
+128	Updating files:  74% (23430/31661)
+129	Updating files:  75% (23746/31661)
+130	Updating files:  76% (24063/31661)
+131	Updating files:  77% (24379/31661)
+132	Updating files:  78% (24696/31661)
+133	Updating files:  79% (25013/31661)
+134	Updating files:  80% (25329/31661)
+135	Updating files:  81% (25646/31661)
+136	Updating files:  82% (25963/31661)
+137	Updating files:  83% (26279/31661)
+138	Updating files:  84% (26596/31661)
+139	Updating files:  85% (26912/31661)
+140	Updating files:  86% (27229/31661)
+141	Updating files:  87% (27546/31661)
+142	Updating files:  88% (27862/31661)
+143	Updating files:  89% (28179/31661)
+144	Updating files:  90% (28495/31661)
+145	Updating files:  91% (28812/31661)
+146	Updating files:  92% (29129/31661)
+147	Updating files:  93% (29445/31661)
+148	Updating files:  94% (29762/31661)
+149	Updating files:  95% (30078/31661)
+150	Updating files:  96% (30395/31661)
+151	Updating files:  97% (30712/31661)
+152	Updating files:  98% (31028/31661)
+153	Updating files:  99% (31345/31661)
+154	Updating files: 100% (31661/31661)
+155	Updating files: 100% (31661/31661), done.
+156	Note: switching to 'refs/remotes/pull/18416/merge'.
+157
+158	You are in 'detached HEAD' state. You can look around, make experimental
+159	changes and commit them, and you can discard any commits you make in this
+160	state without impacting any branches by switching back to a branch.
+161
+162	If you want to create a new branch to retain commits you create, you may
+163	do so (now or later) by using -c with the switch command. Example:
+164
+165	  git switch -c <new-branch-name>
+166
+167	Or undo this operation with:
+168
+169	  git switch -
+170
+171	Turn off this advice by setting config variable advice.detachedHead to false
+172
+173	HEAD is now at 527abc8a Merge 687c6eace8bf13fa5a5f7954663064943a33140e into a1fe879f5820a7f67ab7171410ab7316bb2001d1
+174	##[endgroup]
+175	[command]/usr/bin/git log -1 --format=%H
+176	527abc8a919f839d570ef77dd2deaa9a72544e76
+177	##[group]Removing auth
+178	Removing SSH command configuration
+179	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+180	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+181	Removing HTTP extra header
+182	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+183	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+184	Removing includeIf entries pointing to credentials config files
+185	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+186	includeif.gitdir:/home/runner/work/babel/babel/.git.path
+187	includeif.gitdir:/home/runner/work/babel/babel/.git/worktrees/*.path
+188	includeif.gitdir:/github/workspace/.git.path
+189	includeif.gitdir:/github/workspace/.git/worktrees/*.path
+190	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/babel/babel/.git.path
+191	/home/runner/work/_temp/git-credentials-ebb5830c-b991-4ae2-a530-114133cc500f.config
+192	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/babel/babel/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-ebb5830c\-b991\-4ae2\-a530\-114133cc500f\.config
+193	[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/babel/babel/.git/worktrees/*.path
+194	/home/runner/work/_temp/git-credentials-ebb5830c-b991-4ae2-a530-114133cc500f.config
+195	[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/babel/babel/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-ebb5830c\-b991\-4ae2\-a530\-114133cc500f\.config
+196	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+197	/github/runner_temp/git-credentials-ebb5830c-b991-4ae2-a530-114133cc500f.config
+198	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-ebb5830c\-b991\-4ae2\-a530\-114133cc500f\.config
+199	[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+200	/github/runner_temp/git-credentials-ebb5830c-b991-4ae2-a530-114133cc500f.config
+201	[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-ebb5830c\-b991\-4ae2\-a530\-114133cc500f\.config
+202	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+203	Removing credentials config '/home/runner/work/_temp/git-credentials-ebb5830c-b991-4ae2-a530-114133cc500f.config'
+204	##[endgroup]
+205	##[group]Run actions/setup-node@v7
+206	with:
+207	  node-version: 26
+208	  check-latest: true
+209	  cache: yarn
+210	  allow-alpha: false
+211	  token: [REDACTED]
+212	  package-manager-cache: true
+213	##[endgroup]
+214	Attempt to resolve the latest version from manifest...
+215	Resolved as '26.15.1'
+216	Attempting to download 26.15.1...
+217	Acquiring 26.15.1 - x64 from https://github.com/actions/node-versions/releases/download/26.15.1-50210310702/node-26.15.1-linux-x64.tar.gz
+218	Extracting ...
+219	[command]/usr/bin/tar xz --strip 1 --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/eb954418-32c3-4612-92e0-c5bca388522f -f /home/runner/work/_temp/7935699e-7dcd-49da-9ada-28c511a73306
+220	Adding to the cache ...
+221	##[group]Environment details
+222	node: v26.15.1
+223	npm: 11.21.3
+224	yarn: 4.19.0
+225	##[endgroup]
+226	[command]/usr/local/bin/yarn --version
+227	4.19.0
+228	[command]/usr/local/bin/yarn config get cacheFolder
+229	/home/runner/.yarn/berry/cache
+230	[command]/usr/local/bin/yarn config get enableGlobalCache
+231	true
+232	Cache hit for: node-cache-Linux-x64-yarn-cdfa76b0b3234671a6a9ccf6a30d63b1db5a1b22f33a0457bbb35b362cf6ae61
+233	Received 50344374 of 62927286 (80.0%), 48.0 MBs/sec
+234	Received 62927286 of 62927286 (100.0%), 54.6 MBs/sec
+235	Cache Size: ~60 MB (62927286 B)
+236	[command]/usr/bin/tar -xf /home/runner/work/_temp/3bf77851-848d-4f7b-8586-76da0e499d95/cache.tzst -P -C /home/runner/work/babel/babel --use-compress-program unzstd
+237	Cache restored successfully
+238	Cache restored from key: node-cache-Linux-x64-yarn-cdfa76b0b3234671a6a9ccf6a30d63b1db5a1b22f33a0457bbb35b362cf6ae61
+239	##[group]Run yarn install
+240	yarn install
+241	shell: /usr/bin/bash -e {0}
+242	##[endgroup]
+243	➤ YN0000: · Yarn 4.19.0
+244	➤ YN0000: ┌ Resolution step
+245	##[group]Resolution step
+246	##[endgroup]
+247	➤ YN0000: └ Completed in 0s 233ms
+248	➤ YN0000: ┌ Post-resolution validation
+249	##[group]Post-resolution validation
+250	➤ YN0060: │ @babel/core is listed by your project with version 8.1.7 (p5fada6), which doesn't satisfy what @rollup/plugin-babel and other dependencies request (but they have non-overlapping ranges!).
+251	➤ YN0060: │ @babel/core is listed by your project with version 8.1.9 (p33ae7d), which doesn't satisfy what @babel/plugin-proposal-record-and-tuple and other dependencies request (but they have non-overlapping ranges!).
+252	➤ YN0060: │ @babel/core is listed by your project with version 8.1.9 (p7fb75e), which doesn't satisfy what @babel/plugin-proposal-record-and-tuple (via @babel/plugin-proposal-pipeline-operator) and other dependencies request (but they have non-overlapping ranges!).
+253	➤ YN0060: │ eslint is listed by your project with version 10.17.0 (p10c3b6), which doesn't satisfy what eslint-plugin-import and other dependencies request (but they have non-overlapping ranges!).
+254	➤ YN0060: │ eslint is listed by your project with version 10.17.0 (p92cce6), which doesn't satisfy what eslint-plugin-import and other dependencies request (but they have non-overlapping ranges!).
+255	➤ YN0060: │ eslint is listed by your project with version 10.17.0 (pf4378a), which doesn't satisfy what eslint-plugin-import and other dependencies request (^2.0.0 || ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.2.0 || ^8.0.0 || ^9.0.0).
+256	➤ YN0060: │ typescript is listed by your project with version 6.0.2 (pa9c555), which doesn't satisfy what rollup-plugin-dts and other dependencies request (^5.4.0).
+257	➤ YN0002: │ @babel/core@workspace:packages/babel-core doesn't provide @types/node (p7ceb2b), requested by ts-node.
+258	➤ YN0002: │ @babel/core@workspace:packages/babel-core doesn't provide typescript (p53120b), requested by ts-node.
+259	➤ YN0002: │ @babel/eslint-parser@workspace:eslint/babel-eslint-parser [2c186] doesn't provide typescript (pc924fa), requested by typescript-eslint.
+260	➤ YN0002: │ @babel/eslint-parser@workspace:eslint/babel-eslint-parser [9548c] doesn't provide typescript (pd92711), requested by typescript-eslint.
+261	➤ YN0002: │ @babel/eslint-parser@workspace:eslint/babel-eslint-parser doesn't provide typescript (pe26c8b), requested by typescript-eslint.
+262	➤ YN0086: │ Some peer dependencies are incorrectly met by your project; run yarn explain peer-requirements <hash> for details, where <hash> is the six-letter p-prefixed code.
+263	➤ YN0086: │ Some peer dependencies are incorrectly met by dependencies; run yarn explain peer-requirements for details.
+264	##[endgroup]
+265	➤ YN0000: └ Completed
+266	➤ YN0000: ┌ Fetch step
+267	##[group]Fetch step
+268	##[endgroup]
+269	➤ YN0000: └ Completed in 0s 219ms
+270	➤ YN0000: ┌ Link step
+271	##[group]Link step
+272	➤ YN0000: │ The pnpm linker doesn't support providing different versions to workspaces' peer dependencies
+273	➤ YN0004: │ @parcel/watcher@npm:2.6.0 lists build scripts, but all build scripts have been disabled.
+274	➤ YN0004: │ core-js-pure@npm:3.51.0 lists build scripts, but all build scripts have been disabled.
+275	➤ YN0004: │ core-js@npm:3.51.0 lists build scripts, but all build scripts have been disabled.
+276	➤ YN0004: │ esbuild@npm:0.28.2 lists build scripts, but all build scripts have been disabled.
+277	➤ YN0007: │ babel@workspace:. must be built because it never has been before or the last one failed
+278	##[endgroup]
+279	➤ YN0000: └ Completed in 6s 103ms
+280	➤ YN0000: · Done with warnings in 6s 997ms
+281	##[group]Run node ./scripts/ensure-packages-exist.ts --check-only
+282	node ./scripts/ensure-packages-exist.ts --check-only
+283	shell: /usr/bin/bash -e {0}
+284	##[endgroup]
+285	The following packages do not exist on npm:
+286	- @babel/helper-create-destructuring-plugin
+287	- @babel/helper-named-evaluation
+288	A maintainer needs to create these missing packages, and set up OIDC publishing with the following settings:
+289	  Publisher: GitHub Actions
+290	  Organization or user: babel
+291	  Repository: babel
+292	  Workflow filename: release.yml
+293	  Environment name: npm
+294	  Permissions: stage publish only (not publish)
+295	They can also run locally the following command:
+296	  node scripts/ensure-packages-exist.ts
+297	##[error]Process completed with exit code 1.
+298	Post job cleanup.
+299	[command]/usr/bin/git version
+300	git version 2.56.1
+301	Temporarily overriding HOME='/home/runner/work/_temp/aed7d0c5-a321-4848-b0dc-c90e65216e23' before making global git config changes
+302	Adding repository directory to the temporary git global config as a safe directory
+303	[command]/usr/bin/git config --global --add safe.directory /home/runner/work/babel/babel
+304	Removing SSH command configuration
+305	[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+306	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+307	Removing HTTP extra header
+308	[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+309	[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+310	Removing includeIf entries pointing to credentials config files
+311	[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+312	[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+313	Cleaning up orphan processes

@@ -1,0 +1,51 @@
+0	Process completed with exit code 137.
+1	Current runner version: '2.338.2'
+2	##[group]Runner Image Provisioner
+3	Hosted Compute Agent
+4	Version: 20261111.635
+5	Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+6	Build Date: 2026-11-11T01:49:01Z
+7	Worker ID: {1b69f6d1-ac73-4596-aff7-15382f49ae05}
+8	Region: us-east-1
+9	Cloud: AWS
+10	##[endgroup]
+11	##[group]Operating System
+12	Ubuntu
+13	24.04.5
+14	LTS
+15	##[endgroup]
+16	##[group]Runner Image
+17	Image: ubuntu-24.04
+18	Version: 20261129.29.1
+19	Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+20	Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+21	##[endgroup]
+22	##[group]GITHUB_TOKEN Permissions
+23	Metadata: read
+24	##[endgroup]
+25	Secret source: Actions
+26	Cache mode: write
+27	Prepare workflow directory
+28	Prepare all required actions
+29	Complete job name: Integration (memory-heavy)
+30	##[group]Run if (( RANDOM % 100 < 5 )); then
+31	if (( RANDOM % 100 < 5 )); then
+32	  echo "Loading a 2 GiB fixture into a container limited to 64 MiB..."
+33	  docker run --rm --memory=64m --memory-swap=64m \
+34	    alpine:3@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e \
+35	    tail /dev/zero
+36	fi
+37	echo "Fixture loaded."
+38	shell: /usr/bin/bash -e {0}
+39	##[endgroup]
+40	Loading a 2 GiB fixture into a container limited to 64 MiB...
+41	Unable to find image 'alpine:3@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e' locally
+42	docker.io/library/alpine@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e: Pulling from library/alpine
+43	da0a1c98e295: Pulling fs layer
+44	da0a1c98e295: Verifying Checksum
+45	da0a1c98e295: Download complete
+46	da0a1c98e295: Pull complete
+47	Digest: sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
+48	Status: Downloaded newer image for alpine@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
+49	##[error]Process completed with exit code 137.
+50	Cleaning up orphan processes
