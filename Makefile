@@ -9,7 +9,7 @@ IMAGE   ?= ci-radar:local
 # PEP 440 version from git tags, computed exactly like the package build does.
 VERSION ?= $(shell uvx --quiet --from hatchling --with hatch-vcs hatchling version 2>/dev/null || echo 0.0.0)
 
-.PHONY: help install fmt lint typecheck test check image up down logs demo clean
+.PHONY: help install fmt lint typecheck test check image up down logs replay demo clean
 
 help: ## Show this help
 	@grep -hE '^[a-z-]+:.*## ' $(MAKEFILE_LIST) | awk -F':.*## ' '{printf "  \033[36m%-10s\033[0m %s\n", $$1, $$2}'
@@ -29,7 +29,7 @@ lint: ## Lint and check formatting
 typecheck: ## Type-check with mypy --strict
 	uv run mypy
 
-test: ## Run the test suite with coverage
+test: ## Run the test suite with coverage (needs Docker)
 	uv run pytest --cov
 
 check: lint typecheck test ## Everything CI runs on the Python code
@@ -47,8 +47,11 @@ down: ## Stop the local stack (keeps the database volume)
 logs: ## Follow the logs of the local stack
 	$(COMPOSE) logs --follow
 
+replay: ## Send the webhook fixtures to the local stack
+	CI_RADAR_WEBHOOK_SECRET=$${CI_RADAR_WEBHOOK_SECRET:-ci-radar-local-secret} uv run scripts/replay.py
+
 demo: up ## Full demo on fixtures without a GitHub token (complete from Milestone 4)
-	@echo "Milestone 0: the demo is the bare stack. Dashboards and fixture replay arrive in M4."
+	@echo "The demo is the bare stack for now; try: make replay. Dashboards arrive in M4."
 
 clean: ## Remove caches and the local stack, including the database volume
 	$(COMPOSE) down --volumes

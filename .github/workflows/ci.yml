@@ -73,7 +73,7 @@ jobs:
       - name: Install dependencies
         run: uv sync --locked
 
-      - name: Pytest with coverage
+      - name: Pytest with coverage (starts PostgreSQL in Docker)
         run: uv run pytest --cov --cov-report=term
 
   workflows:
@@ -154,6 +154,8 @@ jobs:
           docker run --rm ci-radar:ci --version | tee /dev/stderr | grep -Fx "ci-radar ${VERSION}"
           test "$(docker image inspect ci-radar:ci --format '{{.Config.User}}')" = "65532:65532"
           docker run --detach --name smoke --read-only --cap-drop ALL \
+            --env CI_RADAR_DATABASE_URL=postgresql://unused@127.0.0.1/unused \
+            --env CI_RADAR_WEBHOOK_SECRET=smoke-test-only-secret \
             --publish 127.0.0.1:8000:8000 ci-radar:ci
           trap 'docker logs smoke; docker rm --force smoke > /dev/null' EXIT
           # --retry-all-errors, not --retry-connrefused: docker-proxy accepts the TCP
